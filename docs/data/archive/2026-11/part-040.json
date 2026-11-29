@@ -1,7 +1,768 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-11-29T12:35:41.900Z",
+  "updatedAt": "2026-11-29T13:16:12.164Z",
   "articles": [
+    {
+      "title": "Minfy & AWS Extend Pact to 2031 for Global Enterprise AI - Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd21BNktHN0FUa3ZpRTJyaXR5VU1jNWpPNW5vd0pYUXR1UnZYaDZ4MjJCT29VT2NKZHpWamotVFJySUViMXA5QUkzV24zWTJ6RWpwYzFYT0N2Vl9SWHdGN0Y1enVFclphU25zNy1ycm50OVVFNzZ2b0VTcEtLQWJYTUwySFdYck1IdUZCMGlSWmx3aUNMbFdoLVZIaUtuU24zV09ocE9ybjB5Z9IBrwFBVV95cUxPVkVNamgyR2hJc0kzQmkxbk5MU3lUckVZWFVJM05FS0U2N3VfSEdzNzdHX0tGRzhSX2lLNXE4dnBJQWFhdk5SZEYzRlNVdHgtdUxQbUdzeHhBODhCR3E4WHllYnh5aHpTY01rb2JFeGhRMXVlSEQtb2RPTzJDdGM0QlB0QTZQWFVkS09NLUtnUWM0bjRMc3JpU0FleGpRdWp3QW1pSVlkQmJQd3pHYnNJ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:26:45 GMT",
+      "summary": "Minfy & AWS Extend Pact to 2031 for Global Enterprise AI &nbsp;&nbsp; Rediff MoneyWiz",
+      "outlet": "Rediff MoneyWiz",
+      "outletUrl": "https://money.rediff.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "NVIDIA to Cut Gaming GPU Supply by 20-30%, Notified Partners Right After CEO Huang's Return - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42SkIwbnVSMTZJQmx3cTV2OHFyNGUwZmFmdmlxR1F3amxwNlZxTEVyQVVWX3UwX1d6NHRkN2lmYnVwSmJLdWVGZFoyTzJOY0V6SVJtQTRQRXVTV3M2bF9Zc21xdl85ZXNBZ2VzSlZwZ3F5NnM0T0E?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:25:00 GMT",
+      "summary": "NVIDIA to Cut Gaming GPU Supply by 20-30%, Notified Partners Right After CEO Huang's Return &nbsp;&nbsp; BigGo Finance",
+      "outlet": "BigGo Finance",
+      "outletUrl": "https://finance.biggo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "Huang Rally Fizzles as AI Stocks Slide Before the Bell - www.trendingtopics.eu",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wVzNQVVVzN0Y4YnZKQXIxbGhzVUZ0MGV0VTRBbWFEVEtFT0Z6R2ZzRWlYVmREUkxBcjVfVENLZjlSVTJWdllFejQxNkg2WVBXMVE1d0t5ejlSdEFlTWJGc0VjYVgzTG9DU0JiMF9XdWdYQXZ6?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:24:31 GMT",
+      "summary": "Huang Rally Fizzles as AI Stocks Slide Before the Bell &nbsp;&nbsp; www.trendingtopics.eu",
+      "outlet": "www.trendingtopics.eu",
+      "outletUrl": "https://www.trendingtopics.eu",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-27T08:56:42.117Z"
+    },
+    {
+      "title": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1hjS1dVUDJqSTI4aEt1UzlqMVEwY3NUQlJVdGp0c1FHanp2bTBzaWttZFEwS24xUW5rOVNHSzBpUTZGS2xwQ3ZwQWlsOXctT3BHYVpTWXVyWDJnT2V6UmNqUE5yeEhyN21HWUxzWWEyaGJqX21MU3JWMjdIRUx4QVN4NXJYMmZfd2tzQ2Qxd1BlRTNwbk5rZDN2c252YlloNWRWUHVzb054NlNCbjZpRi1jeFl3WWVtOEFkWjBoZXpyenZqOXpNNkhOXzBVTVdZU1RPM3MwTWRnUQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:23:36 GMT",
+      "summary": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant &nbsp;&nbsp; The Decoder",
+      "outlet": "The Decoder",
+      "outletUrl": "https://the-decoder.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "Google"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 23,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-28T12:54:43.823Z"
+    },
+    {
+      "title": "Federal Reserve warns AI infrastructure debt tops $680 billion - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SNmt3VUk5ZDJCOVN5bVJJUzBzMFhNQjdIMnNLdG5VTEhhb2w1a1F6RXpMbklhZ20zbkVuNHJqczZGSG9LNFlqcl94dlBHS1ZSWElmVjVsWGM3Q01nQzZTYldXU205RXkwSVBDT1FxbHV1LUhDWHJKbkJZYmh3cjg?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:23:26 GMT",
+      "summary": "Federal Reserve warns AI infrastructure debt tops $680 billion &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-28T12:54:43.823Z"
+    },
+    {
+      "title": "Nvidia's AI Crown Under Threat: Why Its Biggest Customers Want Their Own Chips - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVFoTzZLY1JxT0JIellCVkg2cW5zS0tKR0ZEQUcwR3RzRmRTOG96QjJZQ2R3YXhkU2dEUGh4UXhWOEVSeEFNVXJnZDNCOWg5RTJpRFZ4QkFTYS1PUFhOdmNrSzhOdlEwbXpaQkxWclhKdWNDOWN1YjVYY2xGQ1o4eFV2QUxEc2FMZW4wd1c4T2V5RGhKcEJZMkhrVGI0TXpWTTJSSURobkdJVUtXV19UeUg1dERtdWlz0gHAAUFVX3lxTE5XOG01Y2NQXzR6X0podm9SWVhBcDlCTlhJWkRLeTkybTQ0UEkwYTByYzNNRHUySDFJaTBGWkhua3RqVEZfOXhMdldpc0NXbjZ3cXlsOEpXRnZNakhmdWQtZ0FGM3BDTzZBNVU1OFlqd2V1cUdOR2ZVRFg2WU91VkJEdng2NUstN18tRjVvMTR0Q0x0bXp0d05seUJaLXQzaEFDOFQ3WDhlcnlvekR5VHJ2SFFPZUVDYVJUUE1reEd6NQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:21:26 GMT",
+      "summary": "Nvidia's AI Crown Under Threat: Why Its Biggest Customers Want Their Own Chips &nbsp;&nbsp; NDTV",
+      "outlet": "NDTV",
+      "outletUrl": "https://www.ndtv.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai",
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-26T03:06:52.789Z"
+    },
+    {
+      "title": "NVIDIA gaming GPU supply to be cut by 20 to 30%, deepening the RTX 50-series crunch - TweakTown",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaWozWVBLYndORUk3WTRVT25TRUhoRkw2aFh6ZUdmRjV3OGdDTHpxNFo3czVZZ1ctR0NSdy0tVGNwZEsxbklKb0V6U1c4VmU4Z3pxdjhSYTRsTHNzOTBGbUFLOWVyWUFtNDBXcUJhd1FVdmFFbjlnZ3E1a1pZbHdzLWVRb05DdW5NWXRpNENvRzM4MWNKZHpNLXVabjNkMWJ3VUg0QjdjaW1rYXJyNWdxbExXbUxvTkZvdFpqMWJINE1GLXN6d3hEd0dWVXh5V3ZaUXYtZg?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:20:04 GMT",
+      "summary": "NVIDIA gaming GPU supply to be cut by 20 to 30%, deepening the RTX 50-series crunch &nbsp;&nbsp; TweakTown",
+      "outlet": "TweakTown",
+      "outletUrl": "https://www.tweaktown.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-26T22:36:20.963Z"
+    },
+    {
+      "title": "GDS Q3 2026 slides: revenue rises 10%, bookings surge on AI demand - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEh0c2NfTW94elpEeE9lcEhXcnhMTDNVRHhvbFhPUnJnV0d5NjlsVktBWTJScmtXR3JndkQ1eGZac0tPUzdUUE1SOExUSmZjQ1lwYlNhTnlXSVVvNWhyeEhfaHJzcnd3Y1UyckE5a19obkFoM0Y0SjM2dWs0SzJGZ1RZNjV4ZFEzS2Exc3B5Nks4aFlSdU5HbjRvbHZBaE14S3M3R0ZhWkdCeFRFMlVYZVlEczI0b05TWXhObw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:17:31 GMT",
+      "summary": "GDS Q3 2026 slides: revenue rises 10%, bookings surge on AI demand &nbsp;&nbsp; Investing.com",
+      "outlet": "Investing.com",
+      "outletUrl": "https://www.investing.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "Okta (OKTA) Stock May Be 5% Overvalued Following AI Agent Buzz - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNm1iajZoT1dZc3c1bkpPR3RjWE1ZOUdjbWRpSHk3SXN4bVFhRmlVeDR5dWREbXlyT28wUTZvTXpBeW83NUZhV21BbkVPeUhib0lad0R2a2hONFZ0WThNZzFOUGk1NVVTODZMU1hDcFdtOVBXeXZpMXlITTFGa0hPalEzV04xZUl6Qm9Qandlcw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:12:45 GMT",
+      "summary": "Okta (OKTA) Stock May Be 5% Overvalued Following AI Agent Buzz &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-26T03:06:52.789Z",
+      "lastSeenAt": "2026-11-28T12:54:43.823Z"
+    },
+    {
+      "title": "Dow Jones Futures Fall, Techs Dive; Trump Says 'Not Too Late' For U.S. To Take Nvidia Stake - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ1pxUXlOYnQzSVRGaGRVLWxzNXdsV0ZQS18tLTk4NEk5VTBlUmVUb0VTT2tLaGFYa01wOVFBUHhBRkx5XzdPV1hDYkxtcE1mU1VCOXNYNWZ3S0pLZEJkbnBOUExWaXJwWFpwWTBncGxpb2JtQkh1RnJjVGdSalBtU2NGT1VrQjNxV3RQb3FTVmYxenJvYUpsLVF5WVNoZGRPdk1jSWtQdHk5ZVFpQTZyakdnQXNrQl8xYWs0N2g2eEQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:12:00 GMT",
+      "summary": "Dow Jones Futures Fall, Techs Dive; Trump Says 'Not Too Late' For U.S. To Take Nvidia Stake &nbsp;&nbsp; Investor's Business Daily",
+      "outlet": "Investor's Business Daily",
+      "outletUrl": "https://www.investors.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "Broadcom's Google TPU Scare Puts a New Spotlight on Its Other AI Customers - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjhYdVJaRHNOZ3JBSk5VYUZIWXhfS3lZSm1mV3g3MlVEbGsyVlRYWmJmY1ZpbEVRV284ZHU0OUNzQ0M1Z003aXlsYVpWcHVZZDYyU3pfQy1KYTF4RkdRWFVPeHJjLVMzd2tkRU5fcmNRRFZvVmNVMzNYMkhVS3RIdUxDZFBFRjN6TUgyY2VrTXVrcHlEYVB0VlFKYw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:10:00 GMT",
+      "summary": "Broadcom's Google TPU Scare Puts a New Spotlight on Its Other AI Customers &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google",
+        "Broadcom"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-11-26T13:49:43.427Z",
+      "lastSeenAt": "2026-11-27T08:56:42.117Z"
+    },
+    {
+      "title": "AI stock rout deepens, with Anthropic hitting $74 - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUJGdDhuLWlUSEFRY19iQ1RRQWYxQXctMXk3cHQtRXR6Q0xtc2puTlBXTnluUkFXckVCQk9sYm5zRUZxVTZMUHVnQ1MzWHp2MmtLZ3pRQmhJeEppNlhKLTJYdFFtVS1fQ0dQUkdFNmZVa3BjUlVjNmEwQS1QM1UxM1JHekl1VERldHY0YjBXZkVNdWlCeS1MemIyNUNpMWJ1OGNtN2ktUXlQTEdHSWdB?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:07:08 GMT",
+      "summary": "AI stock rout deepens, with Anthropic hitting $74 &nbsp;&nbsp; The Globe and Mail",
+      "outlet": "The Globe and Mail",
+      "outletUrl": "https://www.theglobeandmail.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "Do all Nvidia’s problems end with Huang? - Tomorrow's Affairs",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuQXhjMGx1RlB6RjZUWGJmM3laS0pfZ18xUzlSR0QzWmp4QVB3cjJFWFpLakhlbmM1d0w5UjhuNlRFRjhxWGpVUENKWV9nWG9xR3Joa3dNRTlKaE1FUDFuazRwS1pndVlrb2hUZm5xVFFQOWVWSFE?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:05:30 GMT",
+      "summary": "Do all Nvidia’s problems end with Huang? &nbsp;&nbsp; Tomorrow's Affairs",
+      "outlet": "Tomorrow's Affairs",
+      "outletUrl": "https://tomorrowsaffairs.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "Black Friday Sale on AI Stocks: 4 Buy-On-Dip Opportunities - Zacks Investment Research",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWm5jMktSa1IzQ2hFWmJEc0M1MTVrOXNSZ1RhYTBQRk9mMDZZYnVTVjJLdUJiYUlZc1VySHhjWE50aDFsdjQ1ZXFJVThiRGc1WDAtNEdnWWJEMGRjRnpmWTVRN1FGUUFEQmo1Q2lhSkJZV0lBZ2tPZnFtcFFNa042N0xPeTZNeHhsWVQtelVWNmdrS0V3dE1nZ21nUWx6ZEk?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:04:38 GMT",
+      "summary": "Black Friday Sale on AI Stocks: 4 Buy-On-Dip Opportunities &nbsp;&nbsp; Zacks Investment Research",
+      "outlet": "Zacks Investment Research",
+      "outletUrl": "https://www.zacks.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-28T08:17:04.166Z"
+    },
+    {
+      "title": "Formula E Preserves Race Archives with Google Cloud & Gemini - AI Magazine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdklIUWVSVmNiak1BUFlSOGgtNzJ1QUF5ZnFnbnNFYVdVUlZJdVdnMkJHU3RHWlA0QWVuTTlGOElqNzM4NnNVLTEtdkpERWZmQmRlYW91dzg1UHpmWktZaG01Ty1KNGtoOGtUTnBpU0pPaVlZUlYzOUcxekJuUGhSYURXQUJlY0Q5am90T1JxNA?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:02:29 GMT",
+      "summary": "Formula E Preserves Race Archives with Google Cloud & Gemini &nbsp;&nbsp; AI Magazine",
+      "outlet": "AI Magazine",
+      "outletUrl": "https://aimagazine.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 23,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-27T22:57:12.928Z"
+    },
+    {
+      "title": "How to optimize images for AI search in ChatGPT and Google - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUTJlaXNGYXNCYjZ3azA1WE5RM2pmbUU0YVhZMEF1ZEpvWlBaSXZEdzFJcFBTQ0tYdTBOWUd4MTJJOVFoa3RUTWRwc1YzaXVVVmR4N2h1a045dHhsS284ODFnWDYtRm9iRXd4U0p0cG1EX1JBdkJHTWstTXl1NXI4N01R?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:00:00 GMT",
+      "summary": "How to optimize images for AI search in ChatGPT and Google &nbsp;&nbsp; Search Engine Land",
+      "outlet": "Search Engine Land",
+      "outletUrl": "https://searchengineland.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-28T12:54:43.823Z"
+    },
+    {
+      "title": "Amazon's Israeli AI Deal: What's In It For Media Buyers - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFhVZmllYmFkeHNDUC1ZV2xHM1FLNElsLVl6U05GMHh0SWRaaGx1QWwwbHJfMlJVcnNTejVsOXhuaVJwaTZsbHcyUzZrbFE4ZTIzUGFTZjVqTG9OaExHRG9GN0dqYVJwb25SeEVZWHAyWXJfRE5IOUdVYjJDT2RQZVo5Ri0yVmJ5QUpVMmF3RlRDTXZFUk9qXw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:00:00 GMT",
+      "summary": "Amazon's Israeli AI Deal: What's In It For Media Buyers &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "글로벌 가속기 전략적 거래",
+      "sourceIds": [
+        "accelerator-strategic-deals-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 11,
+      "firstSeenAt": "2026-11-27T22:57:12.928Z",
+      "lastSeenAt": "2026-11-27T22:57:12.928Z"
+    },
+    {
+      "title": "China's memory giants have a record year as Huawei ships HBM without a named source - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOXA3OUhVRjQxMk1xbUkxMEdVZHc3V0RCd2VLYTZPUnN0QTU2R0Y4Y21STG9pSUpROWxSX1RUcHdtWVFSRUU0NVVsSU5pZGxEaWl0aWtBWU9FRkVQMDdwamh5QndkUGx2YTV3ejNCb3VQYW5LbkdYaHdFVVVCME85MzlDcjB1NmtvQkFGd1NpM2hNNVNXaXdidzBYR0kySGR3dk96XzNmVU1oQW1aZ1JrdGNkdnBRaWRGU1NBMmFBRU50RDQwekR4Mll3cnFIVmZrS0pLeGdkZXhxMU1qaG9WbkJYcnhPano4OGc?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 13:00:00 GMT",
+      "summary": "China's memory giants have a record year as Huawei ships HBM without a named source &nbsp;&nbsp; Tom's Hardware",
+      "outlet": "Tom's Hardware",
+      "outletUrl": "https://www.tomshardware.com",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 10,
+      "firstSeenAt": "2026-11-26T22:36:20.963Z",
+      "lastSeenAt": "2026-11-28T12:54:43.823Z"
+    },
+    {
+      "title": "과기정통부, '2026 인공지능 소프트웨어 인재 축제' 25일 개막 - 한국사회복지저널",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0UUxmMEhfZzBobWY2X0REdmJZM0NNdzA4aFRyak9wQ0FTcFNEX3dCMzhnMHk5eXdHUnhCelhNMUFoVmVzdG94WERtdFpMb05hbm9zWmZFUUJfWnFfbmU4UlpKS2xhS0xUX2NB?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:56:38 GMT",
+      "summary": "과기정통부, '2026 인공지능 소프트웨어 인재 축제' 25일 개막 &nbsp;&nbsp; 한국사회복지저널",
+      "outlet": "한국사회복지저널",
+      "outletUrl": "http://www.ksw-news.com",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "",
+      "score": 26,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-27T08:56:42.117Z"
+    },
+    {
+      "title": "Strengthened regulation of generative AI necessary - China Daily Global Edition",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1JydUN6MG5zQkx2aGdDejA4Q0JYQVZYbExaazFiU0sxTDBtUy1PVE1jREs2d3I4QmVfUGx5S3ZXQUFwY0RYbTM5R251RDBhVkw2YVVtQVpQRnh1Yk5vWEFYblkxakw5NjJpOGdWNlU3Z3hsSUNLYjNsM1VXRlU1RTlR?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:56:38 GMT",
+      "summary": "Strengthened regulation of generative AI necessary &nbsp;&nbsp; China Daily Global Edition",
+      "outlet": "China Daily Global Edition",
+      "outletUrl": "https://global.chinadaily.com.cn",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-26T08:46:11.595Z"
+    },
+    {
+      "title": "[美특징주]반도체 3배 ETF SOXL, 개장전 급락…엔비디아發 리스크+암바렐리 쇼크 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEtFdzNmV2FMaUs2T2Z0Um9Ea25xemVrMGxjd0RsWmtYNDctSVBZZy1QMEFHSkJ0WExIenczck40emFuQ1FjQzNldDltdGlMaFRabDlFODFCMUpwcm5hYTJYVndEQmhtR3lwSlc5X0JrZmNSUHZzRlN2TEZITzFHZw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:55:16 GMT",
+      "summary": "[美특징주]반도체 3배 ETF SOXL, 개장전 급락…엔비디아發 리스크+암바렐리 쇼크 &nbsp;&nbsp; 이데일리",
+      "outlet": "이데일리",
+      "outletUrl": "https://www.edaily.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "AI Horror Short 'Sikkal' Wins WIF India x Google Flow Filmathon - Variety",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQnF0eFg1LWVQNklSdnNKUkh0Sjc4NWE5eGpwcHktU2V0Nm5qblVYMW1RUWU5VTV5clcyZk8tRGJxeXEwMnd6VUJfdmMwQmxMZHZPY05PcGlDMDlvLWY5SDIyRVJKNjJJSlRBRlowSEFGbTBpTnE2ekxlVWZYRUZXOHVKNHRjVHhjeGVBVThRYnZhVGZZc0h1elBXNlVOSzBUVGp3d2JHTktnUQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:52:00 GMT",
+      "summary": "AI Horror Short 'Sikkal' Wins WIF India x Google Flow Filmathon &nbsp;&nbsp; Variety",
+      "outlet": "Variety",
+      "outletUrl": "https://variety.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-27T22:57:12.928Z"
+    },
+    {
+      "title": "마작 찬타 뜻 기본 조작에 필요한 버튼 - www.icaremn.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWozUk45WEdDUExhU2RBb2hXVFJJeE1nUlZpeENjVGZwYWpZV1IwVG5RbUxCU2NfS0REejF1S0k3aFlBWDgyYzBZLTFfN1N5YWQ3YXRwOGh6MXFpRXE4cHRUN0dnMWdQZUVLY0FiNFRNMWRidjBDTXcwUDBwV3llZmEtRnVqbWpCV29UaWVUaXZyZDI2ZDlMVUt2ODViNWt3R2docUVZSngwVFlJdUJBdjJ4ZGdKMzRJ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:49:16 GMT",
+      "summary": "마작 찬타 뜻 기본 조작에 필요한 버튼 &nbsp;&nbsp; www.icaremn.com",
+      "outlet": "www.icaremn.com",
+      "outletUrl": "https://www.icaremn.com",
+      "source": "글로벌 기업·한국 반도체 협력",
+      "sourceIds": [
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 6,
+      "firstSeenAt": "2026-11-28T03:51:56.710Z",
+      "lastSeenAt": "2026-11-28T08:17:04.166Z"
+    },
+    {
+      "title": "The bond market never bought it - Axios",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TRUtueFI0ay1JYTZOT1Qzdnk0Rkw4UnIxUUR2NTNuZTNGcDMyYzRpWjNzOWF5S2NhUHJ4ODA0eTh4RE5SM3lFeU8yZFM1SGY0MkJTMEdDcmZwRDVtdWJQU2FTSlVwQQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:48:43 GMT",
+      "summary": "The bond market never bought it &nbsp;&nbsp; Axios",
+      "outlet": "Axios",
+      "outletUrl": "https://www.axios.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "Lyzr Introduces a New Brand Identity as It Advances Its Vision for Enterprise AI - The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeVhTS0hlbE56MFlxU25KaC04OGxoZU9zQ3NuZ0xwanI3djh0WWxRU3JvbEJUMVktUkVTNnBqLTZOZkJ6bmZPbHl4M3dWZXlmSFJNY1NfZWxmUkxndWQzZ1pwdUlpMkNWWWZGSDlLYjFWSzduelJ1c25JLVF6bnBySVJjZmZYekVOcWFnZUY1M0RJR2d6cklPYkV2SHNrZ0NKOWxpT1N5MnYwRHhJTUlId1NLWWJSdDh1eXU4d0ZTbkNjN2JwbXVISkZUTjRMcjNaUHJxUWtZM0sxdw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:46:07 GMT",
+      "summary": "Lyzr Introduces a New Brand Identity as It Advances Its Vision for Enterprise AI &nbsp;&nbsp; The Des Moines Register",
+      "outlet": "The Des Moines Register",
+      "outletUrl": "https://www.desmoinesregister.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-29T07:40:26.575Z"
+    },
+    {
+      "title": "Generative AI Indian Feature ‘Maharaja in Denims,’ Inspired by Sikh Ruler Maharaja Ranjit Singh, Sets April 2027 Release (Exclusive) - IMDb",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WQmFJUHF0UFNlc3RTSXBTbVNBR1hKbDZfWmFqSFdPRWdQak1VTnViT0toeHh2UVV3LVU2a3pVM0RlVGZYZnVEYU9VSl9RTWNhMDZOY3VSNHlsTklaMzdJak5Eak5GZw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:45:32 GMT",
+      "summary": "Generative AI Indian Feature ‘Maharaja in Denims,’ Inspired by Sikh Ruler Maharaja Ranjit Singh, Sets April 2027 Release (Exclusive) &nbsp;&nbsp; IMDb",
+      "outlet": "IMDb",
+      "outletUrl": "https://www.imdb.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-26T13:49:43.427Z"
+    },
+    {
+      "title": "NVIDIA Reportedly Notifies Board Partners Of 20-30% Reduction In Gaming GPU Supply, As Soon As Jensen’s Reinstatement As CEO - Wccftech",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWpMTTZfX1ppU3phNkJWWURFb0huUzB6MEpjbUlqaWQ2QXJfZXVmMkt6d2dYeFQ5dVI5M1FkZ1EtNzdERm4tOFF6UFVERDJmRUU5TG1iam1WSTQ1SWg4R1JDTVQwa1FvTDJlTkRzUGUxSjYxZHp4bXNHckF6cWxpQXIzU0NfTjZCTGlLNklvQ1c4djBlVXJ30gGcAUFVX3lxTE9DRjBiRVFaWlE2cXNtUU1VWmNiR0JjRWVEMXp0QlVyUGpwVmhfdy1OX1M4dXpRcDJNN0d0ckRJZVhnUENNT2ttNFNrV0FJcDVHN1FBTjlhcmJIM0NxX0xra0Z3eml4VW1TYlRSeU9uRUt3cDB1aTZCd3lIWFNDMy1sR0pUZVFKdzNhZVRYT2hmYl9KV21iOG4tMkhDMA?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:44:38 GMT",
+      "summary": "NVIDIA Reportedly Notifies Board Partners Of 20-30% Reduction In Gaming GPU Supply, As Soon As Jensen’s Reinstatement As CEO &nbsp;&nbsp; Wccftech",
+      "outlet": "Wccftech",
+      "outletUrl": "https://wccftech.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-27T08:56:42.117Z"
+    },
+    {
+      "title": "삼성전자, 임원 131명 승진…‘HBM·휴머노이드’ 미래 기술 인재 전진 배치 - 지이코노미",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DdkFoQ2Ntc2pyZHVjXzAwUWZIaU85WUJvXzNoaGNDWDZ4ZENKNG5aLVBPdlBSZVdvTzZqZjJqMm5vR0dwei04dEpldGtGSmd4TWJhZjZNOTJydHdsQU9lZ24wQTk?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:42:31 GMT",
+      "summary": "삼성전자, 임원 131명 승진…‘HBM·휴머노이드’ 미래 기술 인재 전진 배치 &nbsp;&nbsp; 지이코노미",
+      "outlet": "지이코노미",
+      "outletUrl": "https://www.geconomy.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-28T08:17:04.166Z"
+    },
+    {
+      "title": "Is Microsoft Stock Worth Owning as AI Capex Weighs on Free Cash Flow? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTFrRzFPS2FrbHk2TjJGR1NvdDd5eGFyd1o3bjY1blFYU045bElKUGQwUHpNWHh5SEszU0p2SkwtS1VDUE8zdWY5aFhvaWQ3ZHV4T0tWOXR0U3FjTndpM1RMQTRNZjk1My04OGFMTW9HejRVcWdkR2RoOC0wZGFkQzNOZ3FrSml5OVNzZ2JnajBGRlZzOWRPWmF5dlRONm9MTDQyb2ZHUGdSenB4T3psNlZUb0cxeTVvSFFjaEVZOERadw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:40:00 GMT",
+      "summary": "Is Microsoft Stock Worth Owning as AI Capex Weighs on Free Cash Flow? &nbsp;&nbsp; TradingView",
+      "outlet": "TradingView",
+      "outletUrl": "https://www.tradingview.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-27T13:48:52.958Z"
+    },
+    {
+      "title": "AI agent proves its worth for Peacock Salt - Food and Drink Technology",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVDMxUjZvQk9lRF9wcUduSXdxaS1FTXBZTFpTR3lDWjl6N2MxZl9OUS1KSU1PUlI3WE5MNWZzQjVVOTlFM1NjdTBta0RyeEo3c2tLbGZ1ZS1xcFh3czZ1WDVUal9CM3k3TmhhajgzRW9xU3pxRVdUZ2J5R0g0WTlnSkRpZktuSUdya0M0OGRicFdTbFdUbm41eQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:37:33 GMT",
+      "summary": "AI agent proves its worth for Peacock Salt &nbsp;&nbsp; Food and Drink Technology",
+      "outlet": "Food and Drink Technology",
+      "outletUrl": "https://www.foodanddrinktechnology.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "Workday Q3 FY2027 Earnings Sees AI Revenue Soar 12.8% as Agentic Platform Gains Traction - Enterprise Times",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVnpZNFNCazBTaTJGR0NnVExXUGpLQXo3Yk5UM0tDUjJaT0VieXEzVTFrQjVOV0NpVDI2OFNEbVdnSnhBbE9WOUFwQlhxaV83ajJLbWdVUWVDRWgxLWFjd3VpMVZVazJOZzJybVdycl9EdUdwTTZpZV9mSzU1TS00bFg3SXZjekNIdXJoaE00NktESFJ6YlVvQ0hwMGlfcWxTNWljenp3cDdXNkphY1l2NkljSTdXemx4aVhYY0c2OWRzTVoxQzlObnczNWlmZw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:36:36 GMT",
+      "summary": "Workday Q3 FY2027 Earnings Sees AI Revenue Soar 12.8% as Agentic Platform Gains Traction &nbsp;&nbsp; Enterprise Times",
+      "outlet": "Enterprise Times",
+      "outletUrl": "https://www.enterprisetimes.co.uk",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "AI에이전트"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-26T08:46:11.595Z"
+    },
+    {
+      "title": "Stock Sell-Off Continues as Investors Fret About A.I., Tariffs and Inflation - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02aG9MTzVQV1FPaHZkWUlkbUctTTNOWWxwTHplcDc2akxGWU4xRy1MQndiMUxhU0tEN2Y5WkdRTlIxRU80aUxmbGNJOWVVdE12VjZ1YnM2NU8xN0VoX0ZmNVNrbDlGOEdLV0kzV19fcEJrNDVjUk1KZnhVMA?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:36:07 GMT",
+      "summary": "Stock Sell-Off Continues as Investors Fret About A.I., Tariffs and Inflation &nbsp;&nbsp; The New York Times",
+      "outlet": "The New York Times",
+      "outletUrl": "https://www.nytimes.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-25T17:56:40.780Z"
+    },
+    {
+      "title": "[美특징주]클린스파크, AI 데이터센터 사업 전환 가속·매출 하회…주가는↓ - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTkR3V1J3MGMzVGpwZGpIWllVcHVjSF9aZlcxWGl6UGVjMVMzbi1RRE1oc1VZcmtwQ0hlZS1uNk93cVA0cklaWXJaM0dmaVAwV2tSd0h2cmpSMlVLREZrVDRrMGhDLVJYRUp2NXZrNXVBc0J4X2h0c0JwVURObGxzMw?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:35:40 GMT",
+      "summary": "[美특징주]클린스파크, AI 데이터센터 사업 전환 가속·매출 하회…주가는↓ &nbsp;&nbsp; 이데일리",
+      "outlet": "이데일리",
+      "outletUrl": "https://www.edaily.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-26T08:34:33.116Z"
+    },
+    {
+      "title": "AI Stocks Kept Sliding As Infrastructure Bills Grew Louder - Finimize",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMC1TQk0xU2FlblJaT1ZWTGxnREpiRTRlbWxSOWdDSnNhWDdhaU1JZUtCTmstMkxLSW8yaEdpakcwUHdaV2NyOEhsTWRvaDE2RENUQ1FoWFRnY2pwVzJUODFWYWQ3R2h2dWtoQmNpSDlIZ29zSUMtZ2RNLVJzWUx3MEM5VlNZMERQN0tEMVNZSjk?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 12:34:24 GMT",
+      "summary": "AI Stocks Kept Sliding As Infrastructure Bills Grew Louder &nbsp;&nbsp; Finimize",
+      "outlet": "Finimize",
+      "outletUrl": "https://finimize.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-25T17:56:40.780Z",
+      "lastSeenAt": "2026-11-27T08:46:46.763Z"
+    },
     {
       "title": "It’s ‘Coming’—Massive AI Crash Predicted To Trigger $25 Trillion Bitcoin Price Boom - Forbes",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmxWSk5HTFBVRER1SUJkQklZQ3JFdV8wdzN3ZlQwRm8tbDhMcmp4NVdlWFduUGhNTHBzUWZvYUdoTlo0Z0ZBSXN3dG8wQ3ROZ2ZQa0hRMmFZSEN2V3FqX3d0VGZRX1IxWnAtWjBMQzZReE83RmtEcEh6eEg3OTh5T3NKanByc29ha0hXQV8tZDljdks4TFpYOXF5YUY0OVVKRGlrcU93UEJxVWs0MGFvUXM2M0V2R0RsSEkzMlNaak5sUmlDNjhUcnpDblU5eWNB?oc=5",
@@ -1471,777 +2232,6 @@
       "score": 13,
       "firstSeenAt": "2026-11-25T17:56:40.780Z",
       "lastSeenAt": "2026-11-26T04:06:59.276Z"
-    },
-    {
-      "title": "Global tech selloff deepens amid growing risks surrounding AI spending - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUFycncyaUtZUl9UQXNPRXc5T0tvT2E3SS1YS2hpMjItXzFpV3djMlpEN2JGa3RKZGR4X285UEdKUFd1Z0R2ZnJyMXhDYzhHN2poamJaMnlkck9KNEdOSjJZb1FfOXZKRHg2M1dlZU1jbkVIRU9aQmVFWkxUOTkxZlJqSEY?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:08:11 GMT",
-      "summary": "Global tech selloff deepens amid growing risks surrounding AI spending &nbsp;&nbsp; Traders Union",
-      "outlet": "Traders Union",
-      "outletUrl": "https://tradersunion.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-25T17:56:40.780Z"
-    },
-    {
-      "title": "Anoris Capital's Maggie Wang: The Risk in AI Infrastructure Isn't Demand—It's a Timing Mismatch - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldWtlV05qRlZmZi11bmFqM1ZVT3huVXFodGJvcEN1NW1PZnp2TldPWTFyOFVWaXdxNzhDXzZMVml2NVRxT2NIenRCRVNCQjBTRmVGTWZkTGc0aGM?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:08:00 GMT",
-      "summary": "Anoris Capital's Maggie Wang: The Risk in AI Infrastructure Isn't Demand—It's a Timing Mismatch &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-11-26T22:36:20.963Z",
-      "lastSeenAt": "2026-11-26T22:36:20.963Z"
-    },
-    {
-      "title": "Will China Get Access to Nvidia's AI Chips? Huang's Return Intensifies US-China Technology Battle - Modern Diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPODc1RF9hQnFVMTNhV0hBYlBjeVhySkU3d2pDRFFadnlRQ01VUHpmaHMtWUp6WjVzWGNhOENYZWdRdWZsSkd6U2xzQWhvbXBmQ19sVnNxamNTMlpqQjA1WXN0ZzdlTzFGNXRiQ3dRUDBpcnFOMVQ2VVB6UjJQaG9xamxuaFJTVXFKWHhqcVJkQlJnNm9PdkNrM0ZYbElkWTFQXzR3QnlXUUcwYW52N29xaEQ1SWF2OFNMUmwtcV9HcWxMZ3hDZjJSbGI2NUhydw?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:06:01 GMT",
-      "summary": "Will China Get Access to Nvidia's AI Chips? Huang's Return Intensifies US-China Technology Battle &nbsp;&nbsp; Modern Diplomacy",
-      "outlet": "Modern Diplomacy",
-      "outletUrl": "https://moderndiplomacy.eu",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 23,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-25T17:56:40.780Z"
-    },
-    {
-      "title": "Is an ‘AI agent’ coming for our sourdough starter? - Pioneer Press",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGcwazRiUnZ1M29oX05LVC1ZSEdmeWVscHVxSzJpRTFzcV9MYWdaT3luX3ZiaDJsSlBOQmYtemlvVzdIRTN6WTl1VFJzU2RxcE13Z01KazdrTGpZQzFsOUJzMjNncjdmbTN0V3Q4dE01b2RSN0NwRzJSOTNLMk1sQWhWc1pzRWdyOUU1TUUwNA?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:05:05 GMT",
-      "summary": "Is an ‘AI agent’ coming for our sourdough starter? &nbsp;&nbsp; Pioneer Press",
-      "outlet": "Pioneer Press",
-      "outletUrl": "https://www.twincities.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T04:06:59.276Z"
-    },
-    {
-      "title": "Ed Yardeni Says Jensen Huang’s Return To Nvidia Could Ease AI Financing Concerns But Intensify Regulatory Scrutiny - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaFc0U1Y1ZXc3QmVvUHZLMVZVQTFsU2VOb3BYOEF2NUNjS3hXcktHZUFiajZjWHQxUVJCVHVGcjhqT2FJOUg2bGVIa1E4TEg5ZmhyTmgwNGhVOC05Q3N2NW56c3BFUVZOZFZ4TUxMel9IX2dvTFBUQTNsNWVtdXlRRWsxdEtpQ3djeHhXNUpVazZzcjUzUWR3a2llNUlMU1BsdW9JYTNtU2xfUU1NdjJ5ay1Sc2VlOER2MTlHS19rVWhldnNaOTlPUTF6YVlFTHhXcjZpdmhBZEZjcEhLMVlMY09VZDNwM0dMMEN3T0VwX3ZRWWs2RVBjbVAzWmZTWTZsSjZadWZB?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:02:53 GMT",
-      "summary": "Ed Yardeni Says Jensen Huang’s Return To Nvidia Could Ease AI Financing Concerns But Intensify Regulatory Scrutiny &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global",
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-25T17:56:40.780Z"
-    },
-    {
-      "title": "Decart to Amazon: 3 Founders In, $7.5B Still Unconfirmed - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYS1VRkNZZHpGS1lDTWZ0ajhhN0J4enhENUt5YWR4dmJrUE4ycmJybHVVdjRaeGRYMUE0NFA5N2hwT0dnRndZUldDdEVoZGVYRC1idU9rakk3SHV3TlVDVFQyNTUtVXY4d0tvRGVGY1VrTVFFcXJzNFAwMlIxQktoSXllS1Z0aG5KdENjQWloaExpMmpYbnVLTVBPTGZYdmM?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:01:28 GMT",
-      "summary": "Decart to Amazon: 3 Founders In, $7.5B Still Unconfirmed &nbsp;&nbsp; shattered.io",
-      "outlet": "shattered.io",
-      "outletUrl": "https://shattered.io",
-      "source": "글로벌 가속기 전략적 거래",
-      "sourceIds": [
-        "accelerator-strategic-deals-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "(트렌드) 데이터센터의 진화…‘이(異)기종, 개방형 연결’ - 애플경제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJTWk2QktFR3NCOHF5RF9kZUMxN2xnYmZlRG9fdTJEQzV3VmZaRzRVTndwU2RpYXFjRDhGYVp4NkkzTkpwbGI5LXAzX3JVa2RlOFdEWWE3N3VMUnZUNUFyQnNCcVRsWEpiNEpydnByUEQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:00:26 GMT",
-      "summary": "(트렌드) 데이터센터의 진화…‘이(異)기종, 개방형 연결’ &nbsp;&nbsp; 애플경제",
-      "outlet": "애플경제",
-      "outletUrl": "https://www.apple-economy.com",
-      "source": "국내 가속기 운영 SW 보도",
-      "sourceIds": [
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 11,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T22:36:20.963Z"
-    },
-    {
-      "title": "EUV 막힌 중국, 화웨이는 HBM을 이렇게 만들었다 - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vVENFODBwRWNrQ2tpOFZMVzVBVklpYjhnRUtRa3gybU5Dc3hYNUd6eS1WcmUzcjdBT0xwMm1nS2VBYWRjVWxHREliTQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:00:08 GMT",
-      "summary": "EUV 막힌 중국, 화웨이는 HBM을 이렇게 만들었다 &nbsp;&nbsp; 서울경제",
-      "outlet": "서울경제",
-      "outletUrl": "https://www.sedaily.com",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "Nvidia’s stock soared on Monday, dipped on Tuesday. How long can the AI boom last? - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFpNNG9Hc0tockJFLW5ZMlFLUGhLeGp0V2U2alR1YlBrZnhKTDlSQ0RDeThBU2xwaEd0Nk9YdlVMb29lYTdheVJCUVZYa013MUtRdXVDTlNOSHJHVDhFOUR1ZzgzV3hrTTJNTjJ6UVUxVDhGbkVFaWRBdnpqX3FYc185QnVwTmJ2cVJfY1hzRFByTUh1dnczTnBtUjBUNDNLQW01Qk1WaGVFRHpkQWJLTl9QU0o2bjItV3NxaGxYWGlGQQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "summary": "Nvidia’s stock soared on Monday, dipped on Tuesday. How long can the AI boom last? &nbsp;&nbsp; Los Angeles Times",
-      "outlet": "Los Angeles Times",
-      "outletUrl": "https://www.latimes.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T08:46:11.595Z"
-    },
-    {
-      "title": "Trump Doesn’t Care Who Might Get Hurt - The Atlantic",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVYmV5NWVuVFNVY1ZfOTNaN2tuTjVuZEVvTmdnVlRQZkI0b003X0JybFBhbElyWnZIeU9sNHRmRWN2b2JzRF9BSDRrcGYteEY5OEdsdkxOU0FDWnlESGUzUWVCaW0zeHVpOGR5TzZFUTZTWFp1YldoNlYtSW8?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "summary": "Trump Doesn’t Care Who Might Get Hurt &nbsp;&nbsp; The Atlantic",
-      "outlet": "The Atlantic",
-      "outletUrl": "https://www.theatlantic.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-26T03:06:52.789Z",
-      "lastSeenAt": "2026-11-26T03:06:52.789Z"
-    },
-    {
-      "title": "Liberator Bets on Quant-Backed AI Agent Ahead of 2027 Rollout - Nation Thailand",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55amsyNG9mbmhubVo0MzE5aE81aU5uTFhRUjRvdzBpd0RndWhqMVpKTTNmSTZHWktmV1dJTzkxc1BEZ1Y5TTVZN203dXI4MnhFM0tFZW5oMmQ3R0N3ZzF0MkN5cw?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:55:00 GMT",
-      "summary": "Liberator Bets on Quant-Backed AI Agent Ahead of 2027 Rollout &nbsp;&nbsp; Nation Thailand",
-      "outlet": "Nation Thailand",
-      "outletUrl": "https://www.nationthailand.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T08:46:11.595Z"
-    },
-    {
-      "title": "Schneider Electric doubles liquid cooling capacity at Italian facility to meet AI demand - Data Centre Solutions",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHRXQUUxTlBQcy1ubVJyZ1BHelJ6UVVOWExMcW9MMEVyeEYzT3RuYWVtTUs5Sll3VzMwWTZ3MEdtaVJkeEttZGVaWExUaFAyN1gzaWdtZFJJLV9WT3J3NWlQWUo0XzRmVU5fSTBheTNZdTVfZV9xWElrXzVqTnFRRzQ2akhJU0plYTBXLTNjd2pNQ0kxcng5M3JER3VKUGlwTXIwRk5PbjNER243RC1fMS1seGNUR2NEU2hQemloUjREUFE5SExB?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:53:35 GMT",
-      "summary": "Schneider Electric doubles liquid cooling capacity at Italian facility to meet AI demand &nbsp;&nbsp; Data Centre Solutions",
-      "outlet": "Data Centre Solutions",
-      "outletUrl": "https://datacentre.solutions",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "데이터센터"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-25T17:56:40.780Z"
-    },
-    {
-      "title": "GPU Exchange Launches Escrow-Backed Marketplace for Enterprise AI Hardware - The Courier-Journal",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRzF6Sy02OEZydUV1VldCb0E4TUh1RmU5VkFTSTVCSnRKWF9hb0ozaW1YckV3UHA3LVBERkhndWlmRWphUHFPVjBhRkJkb3AwbkdZYndGMU1LUzR0ZktzaVJpRk94OC1SM0UzZy0tSkNVZDNLZV9DUTR6aGMyTUowcHlZN2oxT3hhZm9NY3l1TzhTM1d3Q3BGZ051X1BxRDRKMlpSRTUxSEJWNHNxT2J5M29KY3pxZGpaaWJMaHFYVmhsQTNyb1dUZms3MnRZTHc?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:52:02 GMT",
-      "summary": "GPU Exchange Launches Escrow-Backed Marketplace for Enterprise AI Hardware &nbsp;&nbsp; The Courier-Journal",
-      "outlet": "The Courier-Journal",
-      "outletUrl": "https://www.courier-journal.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-26T03:06:52.789Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "AI 투자 의존도 커진 美 경제…\"거품 붕괴시 닷컴버블보다 큰 충격\" - 머니투데이 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tNnNRYjlHVTg2ME9Sbl9xUHdoQmlVUGV0cGtsZU1udlRaallaUWlLZjhhc3pTRWVfT1M2S2VzSy1VZzJ0MlpRWXNMWnFNNXVUay1adl9fWkFadU1uQW1UY3pIWkRNUWJhYUZTdnlLMTVBSHlFbHfSAXtBVV95cUxOblJGeC1pd0k2OVk3WXJYX2c2MzVZbFBCd1dUcWszOGdkVzJJSDlFSjhZanJHek9OYTNGb2wtclNjU2x5TFd5dVdVLUJpbDBpMWI0TXBOR1RYR2ZUaVIxOEhiVkRkYTkwMlNPdy1WUVoxQU5NT2ZLYVdNZzA?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:49:27 GMT",
-      "summary": "AI 투자 의존도 커진 美 경제…\"거품 붕괴시 닷컴버블보다 큰 충격\" - 머니투데이 &nbsp;&nbsp; 머니투데이",
-      "outlet": "머니투데이",
-      "outletUrl": "https://www.mt.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T04:06:59.276Z"
-    },
-    {
-      "title": "GPU Exchange Launches Escrow-Backed Marketplace for Enterprise AI Hardware - Wisconsin Farmer",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHZkN1Z2ZE1XOV9GT2pGYUp4Ukw4S2VYWWpHaENCZkdyYmh5N3lqcENiV3Bhb1pVVzRYTDhRS1VMZ0h2Y0kzSmVkRFhxUU9nUkpfcnQ3dkVrR3huQkM1ZTNpRHJfZ1BWYTFzQU5Selh4T3d1Tml0eWUwb3FwLW84QXlNM0llSnJ4MHM0Y3hqVkJUY05MTkRSOU1SM1FsTndHbWNRUXpnWGplRXlnU0VYZUtrREcwV1R1cWlqNmhSNVZMWXJpSmI0?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:48:04 GMT",
-      "summary": "GPU Exchange Launches Escrow-Backed Marketplace for Enterprise AI Hardware &nbsp;&nbsp; Wisconsin Farmer",
-      "outlet": "Wisconsin Farmer",
-      "outletUrl": "https://www.wisfarmer.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Arm"
-      ],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-25T10:29:12.133Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "California AG OpenAI lawsuit: claims and remedies - NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkpZdWxTV0ZJN3dDUXNEblV0LUhXU2lxQXVfTE40VkRpVzAxV2ZSXzYtWExLMlVWVXNic3FnNDNzcGMzOFFyQlg0S0dDQWxRVnJDMzdkMTBqTmUzZ1Jxbl91cXBVdlUzdmdSVm42NnBOdldKTXJTTGJad0ZpdGhvN2d1THNseEZPY2JMeU83MlRiUQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:42:39 GMT",
-      "summary": "California AG OpenAI lawsuit: claims and remedies &nbsp;&nbsp; NeoTeo",
-      "outlet": "NeoTeo",
-      "outletUrl": "https://www.neoteo.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-25T17:56:40.780Z"
-    },
-    {
-      "title": "Bespoke AI Appliances – Samsung Newsroom South Africa - samsung.com",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIN0ZBSEtlSUtiNFdEX3hFei1UOXlkQVdZUXhQOWxPaWNBN3ZSM1dweTB3Qm40WWl6cUg4TlFCdzhfY044SDctMUNzR3pmNnIxRTZ6ZXk0M29qWnpWZ1dfR0d1MA?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:41:54 GMT",
-      "summary": "Bespoke AI Appliances – Samsung Newsroom South Africa &nbsp;&nbsp; samsung.com",
-      "outlet": "samsung.com",
-      "outletUrl": "https://news.samsung.com",
-      "source": "반도체 기업 공식발표",
-      "sourceIds": [
-        "official-chip-news"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Samsung"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 17,
-      "firstSeenAt": "2026-11-26T03:06:52.789Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "맷 가먼 AWS CEO \"에이전트에게 사람 권한 그대로 주면 안 된다\"…클라우드 설계 다시 짜고 GPU는 스타트업 몫 남긴다 - 테크수다",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT3N3OVFadldUcDFVT2NVX3lKYU9ibU1SUlpJbUt2MnNwN3F2WkFlREtlS2JqODg0OWl6ckcxU3l3N0U2cnE0aVBWa1AwejZrNDdWMzItQTRTc1lPa1JfZ2hTNERSQ3RwRjBKUWY5LUxvRGxmaVU3SmUxZTI1eXlPQzdIX21RRkV4TkhBSWM0MVpLN3JNWVJuSnNHV1rSAaIBQVVfeXFMTTA1WS1OYWNFa0daSWFEY3lZYTRiNFZCMU0tdjl4MEY3Zm5SMGgzNjZmdEhieVdWX0dZVXFiZzFJQXlzY2k0Z1daUXd6TURWR29ndi1fM0o4Uy1CaTRsMUdUZUQtOFNzN2hwSjlINFNJTmEwMEJNaGpKUzVoT3VCQzBZcGpLM2EtOHIxRVZjNjBJeE5oMEEwZHZ1ZF9RV3g2UFVB?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:41:10 GMT",
-      "summary": "맷 가먼 AWS CEO \"에이전트에게 사람 권한 그대로 주면 안 된다\"…클라우드 설계 다시 짜고 GPU는 스타트업 몫 남긴다 &nbsp;&nbsp; 테크수다",
-      "outlet": "테크수다",
-      "outletUrl": "https://www.techsuda.com",
-      "source": "국내 가속기 운영 SW 보도",
-      "sourceIds": [
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "AI인프라"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 18,
-      "firstSeenAt": "2026-11-27T04:11:24.114Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "Saudi AI startup 009 raises $1.4 million pre-seed led by Outliers Venture Capital - Wamda",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnVQOGJPMzE0T1BUbFFrSW1qN2liNmxZVG93My1aYjVPbGlfLXFadUtwdTZ6a0cwbm51Z3p5ZUdIOGRnVjR1YlZaOUdqcVF0enVxNVFWbWF6OXRyaDdhV2ZXUWtjS2NxT0pBZE5KcFVyN2lwSEt2aW56dmYwU24xQ0NfSk9kVUlMTFNEU29hUVJfTzVER08zLU85RkJYbkxYX19hLTVia3dxOHM?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:39:08 GMT",
-      "summary": "Saudi AI startup 009 raises $1.4 million pre-seed led by Outliers Venture Capital &nbsp;&nbsp; Wamda",
-      "outlet": "Wamda",
-      "outletUrl": "https://www.wamda.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "GPU Exchange Launches Escrow-Backed Marketplace for Enterprise AI Hardware - Sarasota Herald-Tribune",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXNBWWs0VjJBbUlkNzF5b1d2cDFma3VyWFdpQXVGZTNYS2JaVjJFTzJfdzNsMHJmRF9Rd0E4dFA4T3hRTEZyVXVNRFZGbVdHRXVHYXEzYmRaTVhaa2MwY0d2QVJuWXNSRWlkcmFIbE9HVGFSMTVESGdhdHpONm5ldEpQMFo5dUVIN1M2Rkc1b3FRRVZyNWRHVmNyZlZsUEVYa1Y3WU0weVBubWFEMEdTdTY3YWlCS1JrOWx6MFUzeXVyOGpXNlhOS1BZRlU?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:39:03 GMT",
-      "summary": "GPU Exchange Launches Escrow-Backed Marketplace for Enterprise AI Hardware &nbsp;&nbsp; Sarasota Herald-Tribune",
-      "outlet": "Sarasota Herald-Tribune",
-      "outletUrl": "https://www.heraldtribune.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud",
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-26T03:06:52.789Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "과학기술정보통신부, 2026 인공지능·소프트웨어 인재 축제 개최 - 시사일보",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JOU1meHh3Yzd6X1c5N1VWZ3M1WlI4Y0xweFVqU1B0X1F0VEFDeVo5dnJtbzdEQ2NockVMLS1rWHByNEpxWVp4TFFTLW4?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:39:00 GMT",
-      "summary": "과학기술정보통신부, 2026 인공지능·소프트웨어 인재 축제 개최 &nbsp;&nbsp; 시사일보",
-      "outlet": "시사일보",
-      "outletUrl": "http://www.koreasisailbo.com",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "",
-      "score": 26,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "‘These guys have a lane’: The AI startup quietly winning over big retail - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1RNYUR0NV8xTk5FX1UxcE9mbFBVN21TdGhoeExjX3gtbHBSRXB5TklPZGktUks5MFZXZVZMa0Qwek1USWREVU5NR3dGTEp2WENESVg2TlNQdmNZaXNwMWR4cWVRUkROWVJGUUN3SmNRSEV6RkFUVllvWm01ellSRC03VVZkRHRWTjI5WA?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:37:00 GMT",
-      "summary": "‘These guys have a lane’: The AI startup quietly winning over big retail &nbsp;&nbsp; Fortune",
-      "outlet": "Fortune",
-      "outletUrl": "https://fortune.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "[쏙쏙뉴스] 골프장 이렇게 많은데 왜 하필... 용인국가산단 둘러싼 의문 - OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Nc1JHNlFRcmJtckE3a0VIUXBSZTN4Y0Q4dTNPOXJtNkNFVW1aalpIY2NFMEFRWVhXSk5IZk5MMGlSZTIzSm5KSkVCN2tyakgwdTFVVG5iTTU2UnRWMEE0NDNHcFk2MG9XTzRXMjkzWVd5dlAxc0dZS3Blbw?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:36:19 GMT",
-      "summary": "[쏙쏙뉴스] 골프장 이렇게 많은데 왜 하필... 용인국가산단 둘러싼 의문 &nbsp;&nbsp; OhmyNews",
-      "outlet": "OhmyNews",
-      "outletUrl": "https://www.ohmynews.com",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-26T03:06:52.789Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "과학기술정보통신부, 인공지능 자율화가 바꿀 미래 산업·사회 질서 논의 - 코리아방송",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UZXp5TWNGVnFSR1hGNGw5QUpqUFhtZ2ZOcEoxS0NrUEFKbGQxT2tRWUM4SFh6a2JBYW1GRHNZenRPRDItVTVBdWdKZ2RYVkZRMWVSRUZGUnh0VTdCR2FOcVBXYkxleFE?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:35:08 GMT",
-      "summary": "과학기술정보통신부, 인공지능 자율화가 바꿀 미래 산업·사회 질서 논의 &nbsp;&nbsp; 코리아방송",
-      "outlet": "코리아방송",
-      "outletUrl": "https://www.hnlife.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "",
-      "score": 26,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "Jensen Huang's Return Fails to Ease AI Valuation Worries as U.S. Stocks Face Dual Test From PCE and Beige Book This Week - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yaGVoUzdJSGpUZlJJN1hEcE5CNExyYXJDODVyV2RDVk5LYzlsUVM1SlVXbV9yZVgyWmF4Nk5WU3lQUUlfeHRSb3E5QVNhRE8wdm1hZkRqb0dCNTQwcTN6VGFHSVpVY3ItQU9XdnV6ZjRmbFJkckE?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:35:00 GMT",
-      "summary": "Jensen Huang's Return Fails to Ease AI Valuation Worries as U.S. Stocks Face Dual Test From PCE and Beige Book This Week &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T04:06:59.276Z"
-    },
-    {
-      "title": "Walmart Opens Black Friday Deals to Meta’s Muse AI Agent - AI Insider",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUkZPZU1iV21nd0tpTmtjSS1iZ01ha29uZlprS1h1eWR3RFM1UUtDNXFpY2QwZFB6TFRyRjBkSHk4Q0pwRVJyZHN6c1JZUnpVMWZfNHFJOU13b2V5NDlLRVVjVHhWakNDM1Bwd091UTVYc3lvVmZWd2YzaWxOQ0ZuaW84MUNNWWczMzZlSVF2c3BRa1dnOG9vSQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:34:10 GMT",
-      "summary": "Walmart Opens Black Friday Deals to Meta’s Muse AI Agent &nbsp;&nbsp; AI Insider",
-      "outlet": "AI Insider",
-      "outletUrl": "https://theaiinsider.tech",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T08:56:42.117Z"
-    },
-    {
-      "title": "가스공사, 국산 AI 반도체 기반 CCTV로 현장 안전관리 고도화 - 에너지플랫폼뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RcDlsVEpWWlNITnd0SGdYTmN2c1I3VUd4b3FPN0RFQ3UzOUlnR3JIMTRPdnVYalBIUGRXZV9IQkZiZzliN3QxdGVOQWt3X0hZYzJYSjl0NlMtQkY3cVEyYmhJUk5INkRUT01XZdIBcEFVX3lxTE9vM2pQYzVQbV8wRkRkV294U05QWUw1a1FZYXdwV21paVlPTDhDWGJsa25MUjYxQWV3TWxMS28wMzNmNlJqWm5QTVVLejJIMW9YZ0FfMklYeXdsQmlwVU1EeFN4c3pJdGVuRDE4NGMzOVY?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:34:10 GMT",
-      "summary": "가스공사, 국산 AI 반도체 기반 CCTV로 현장 안전관리 고도화 &nbsp;&nbsp; 에너지플랫폼뉴스",
-      "outlet": "에너지플랫폼뉴스",
-      "outletUrl": "http://www.e-platform.net",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy",
-        "ai-chip-public-program",
-        "npu-commercialization",
-        "local-government-npu"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-26T03:06:52.789Z",
-      "lastSeenAt": "2026-11-28T08:00:39.933Z"
-    },
-    {
-      "title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSnk0UjI4Ry1BSTdRMlhyMHp6Z1ZUS3lvV1dSalhYTjdFVlljRlRtLUVhQi1KZHF6LUR6SWREYmpNN0pSZWt5TlpXVjlfcWt0NHllVlFaelBMTmxteWZTVi1kUHVVZXY4dVJtUHJwdXkxWGFmbC1RanRPdmJBSk5DZ0FFdXpxZHVwQ0hQQm9zV1BCUXJSWG13NndZQlRBVDZhY2RqT1VlX2tDQ0s2Z3ZTOA?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:32:00 GMT",
-      "summary": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo &nbsp;&nbsp; The Economist",
-      "outlet": "The Economist",
-      "outletUrl": "https://www.economist.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T04:11:24.114Z"
-    },
-    {
-      "title": "Huawei forms patent teams for chips, AI in bid to rival Nvidia - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWs3YnVOMVpmUWFsdERwOGFacjI3YW5sX0hwNXgyMkFjamdDLUo4cHNaS3pxQVpSQ0RsTG16NDlSTjU3a2VpNG1kZmo4Mndub2hndGUydXN2Zmk1SmdmaFZLMmJVQW13UmhnUU9FWk02R3FHSkZDWmFJWGt6RC1YUklOLUNlS0FkdnhTR3J4WXJxTUpzbGx5cjhscHRjT2xOaXFGeDJLc3lVM25RM213SkNFQWo0dXk5OTRr?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:30:07 GMT",
-      "summary": "Huawei forms patent teams for chips, AI in bid to rival Nvidia &nbsp;&nbsp; South China Morning Post",
-      "outlet": "South China Morning Post",
-      "outletUrl": "https://www.scmp.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 23,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-25T17:56:40.780Z"
-    },
-    {
-      "title": "Nvidia Threw an AI Party. Anthropic Wasn’t Invited. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjNza3gwcTMwRGZuWkhzak8wdW42SlpaM2VjRmZ5aFhtTEc3RWM5QlItaHRqMkYwMy1QdDQ4ZmIzc243RkM2RTVqbEs2bXNtend6dHhubkJrbjRwTkd2UmtmbFc3S0NuWGRiVU1zaHBQdDNHbm5GQnRIUl8tZm15YnFXSmhNYWhOV2VOdE1wU2c4eXJw?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:30:00 GMT",
-      "summary": "Nvidia Threw an AI Party. Anthropic Wasn’t Invited. &nbsp;&nbsp; Barron's",
-      "outlet": "Barron's",
-      "outletUrl": "https://www.barrons.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T04:06:59.276Z"
-    },
-    {
-      "title": "Text Santa is the latest AI startup from Columbus entrepreneur Jeff Schumann - The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmtJREF1cXR1MzFTMG9oWC1zVWxRemw4dmVsODRIdGNUQXRhQ2czVVFUZlB6WkswVU9idzVxZjdmQWJfNFl3WUd5RlRFQnBNOFd2aU12dXJDX3RteTMxcHhxQ2ZQU1dOV2YydHc1R25UcGF6RTlzUnh6Zk9CbFJkSVRPOXY4aDkxdXN6RVlR?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:30:00 GMT",
-      "summary": "Text Santa is the latest AI startup from Columbus entrepreneur Jeff Schumann &nbsp;&nbsp; The Business Journals",
-      "outlet": "The Business Journals",
-      "outletUrl": "https://www.bizjournals.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "Samsung plans CXL 3.2 memory module samples for early 2027 - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdlFWUjRPVko3WlZocUl2U2JYY3BudEY5TEU3YUdrN0VWaTRkenhYamliUUVqMkU0azJHUzB5N3Jab1Z1MEUyMEVBYWdVZExKOXVOZjFTYXJUN3hlbEtUTGhQWUZsZmxnSGxHM3U5MkRBUU0?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:29:57 GMT",
-      "summary": "Samsung plans CXL 3.2 memory module samples for early 2027 &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Samsung"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 12,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T08:34:33.116Z"
-    },
-    {
-      "title": "한국가스공사, 국산 NPU 기반 'AI CCTV' 구축…내년부터 생산현장 시범 도입 - SR타임스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tLUZDSUp4cXpNdm8zRWF4U09iWjNLbl9WbmFNYjcyUkFYOXJ2ekpGX29zeE1sUmI1ZHhYM3k1VGpXeE5CUVlPRlh2WXdoUnVWWklNVlRJc0QwVGJOdGFFbmNvV2F5TkJWMEFF0gFrQVVfeXFMTm0tRkNJSnhxek12bzNFYXhTT2JaM0tuX1ZuYU1iNzJSQVg5cnZ6SkZfb3N4TWxSYjVkeFgzeTVUald4TkJRWU9GWHZZd2hSdVZaSU1WVElzRDBUYk50YUVuY29XYXlOQlYwQUU?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:28:10 GMT",
-      "summary": "한국가스공사, 국산 NPU 기반 'AI CCTV' 구축…내년부터 생산현장 시범 도입 &nbsp;&nbsp; SR타임스",
-      "outlet": "SR타임스",
-      "outletUrl": "http://www.srtimes.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy",
-        "ai-chip-public-program",
-        "government-npu-policy",
-        "korea-npu",
-        "npu-commercialization"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "NPU",
-        "K-엔비디아"
-      ],
-      "issueCategory": "NPU",
-      "score": 19,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-28T08:17:04.166Z"
-    },
-    {
-      "title": "Maple Raises $5.3M Seed for Privacy-Focused Cloud AI Agent - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEFuRUxYdlhJdUUteVdqV3plajMwWmc5Nm83RXBZbDNvU01ETFppTTF5SXU3SUFfTWpVdDBUOF9fMmJyZHZUQ2t3NGtSTFpHTC1TZmtNbDJoTWRhU3VuWjJ6M3AtZi1jdThiX092cmFTZ3pqVHVmWFZoaU5GZUh6U0NNRWhzaHRhbnRuaVRFOWpVQnM?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 10:26:46 GMT",
-      "summary": "Maple Raises $5.3M Seed for Privacy-Focused Cloud AI Agent &nbsp;&nbsp; shattered.io",
-      "outlet": "shattered.io",
-      "outletUrl": "https://shattered.io",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "AI인프라"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 19,
-      "firstSeenAt": "2026-11-26T03:06:52.789Z",
-      "lastSeenAt": "2026-11-26T13:49:43.427Z"
     }
   ]
 }
