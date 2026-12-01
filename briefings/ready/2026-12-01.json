@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-01",
+  "cutoff_at": "2026-12-01T09:30:00+09:00",
+  "window_start": "2026-11-30T09:30:00+09:00",
+  "created_at": "2026-12-01T10:48:19+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "국민성장펀드는 퓨리오사AI 3,700억원과 리벨리온 2,500억원 등 6,200억원의 직접투자를 승인했으며, 이는 첨단전략산업기금 직접투자 승인액의 40.4%다.",
+        "두 기업의 기업가치가 지난해 매출의 662배와 106배로 형성돼, 국산 NPU 정책금융의 성과 판단이 기술개발을 넘어 매출·수익성과 회수 가능성 검증으로 이동하고 있다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "과기정통부는 K-Perf 시범검증에 이어 12월 16일 TTA 공식 검증서비스를 출시하고, 서버용 기준을 로봇·모빌리티용 온디바이스 반도체로 확대할 계획이다.",
+        "국산 NPU 성능평가가 단발성 벤치마크에서 제3자 검증·공공조달·현장 레퍼런스를 잇는 도입 인프라로 전환되는 단계가 구체화됐다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "엔비디아는 해외 네오클라우드 사업자에 GPU 위치·정품 여부를 확인하는 Fleet Intelligence 사용을 요구하고, CEO와 이사회에 보고하는 최고준법책임자 직책을 신설했다.",
+        "AI 가속기 수출통제가 판매 허가에서 배치 이후의 위치·접근·감사까지 확장되면서 해외 클라우드의 운영 절차와 고객 확인 비용이 공급망 조건으로 편입되고 있다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "신안군과 KDC인프라는 2027~2030년 최대 3조5,000억원을 투입해 압해읍에 500MW급 데이터센터를 조성하는 투자협약을 체결했다.",
+        "대규모 AI 인프라가 재생에너지 산지와 결합하는 구상이 구체화됐지만, 향후 전력계통·인허가·고객·금융조달이 실제 착공과 가동을 가르는 핵심 조건이다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "대구시는 2027~2031년 84억원 규모 공동 R&D 얼라이언스를 출범시키고, 2029년까지 212억원이 투입되는 고신뢰반도체 검증지원센터 운영을 시작했다.",
+        "비수도권 팹리스의 고가 검증장비 접근과 공동개발을 한 체계로 묶어, 지역 반도체 지원이 기업 유치에서 제품 검증·성능개선의 사업화 기반으로 확장됐다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "첨단기금 직접투자 40.4%, 퓨리오사AI·리벨리온에 집중",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-11-30T23:28:44.925+09:00",
+      "original_published_at": "2026-11-30T19:05:26+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XYVBONFFneXJ3a3E2WFNNY0ZiMUpWV2FuQmNhM3JzMVRLb29NMXdMQllxRHNkM19tS1JQWW1mUkhRQVlTTlM4YVlpMk1mVWJxNDBVTFZsNXhPTXc1d0dzZFM5eERxMlpXN1ZtR0FYYmlkdw?oc=5",
+      "main_points": [
+        "국민성장펀드 기금운용심의회는 올해 리벨리온에 2,500억원, 퓨리오사AI에 3,700억원의 첨단전략산업기금 직접투자를 승인했다. 두 회사에 투입하기로 한 6,200억원은 11월 말 기준 첨단전략산업기금 직접투자 승인액 1조5,360억원의 40.4%에 해당한다.",
+        "퓨리오사AI는 8,200억원 규모 시리즈D에서 약 3조8,000억원, 리벨리온은 6,400억원 규모 프리IPO에서 3조4,000억원의 기업가치를 인정받았다. 지난해 연결 매출은 각각 57억4,000만원과 320억원으로, 투자 당시 기업가치는 매출의 약 662배와 106배 수준이었다.",
+        "기사에 공개된 투자 검토자료는 퓨리오사AI의 2029년 예상 매출 중 98.3%를 차세대 제품과 파생제품에서, 리벨리온의 가치평가 중 93.4%를 2030년 이후 현금흐름에서 산출했다고 전했다. 이는 확정 매출이 아니라 사업계획과 상장·회수 가정을 반영한 전망치다."
+      ],
+      "importance": [
+        "국산 NPU 기업에 대한 정책금융이 초기 기술개발 지원을 넘어 조 단위 기업가치와 대규모 직접투자 단계로 확대됐음을 보여준다. 동시에 직접투자 승인액의 상당 부분이 두 기업에 집중되면서 고객 확보와 반복매출, 차세대 제품 출시가 정책자금의 성과와 회수 가능성을 함께 좌우하게 됐다.",
+        "기업가치 산정의 핵심이 아직 출시되지 않은 제품과 장기 매출 전망에 놓여 있다는 점은 기술경쟁력과 재무성과를 분리해 볼 필요성을 키운다. 국내 NPU 산업의 성장 속도뿐 아니라 예상 매출이 실제 유상 도입과 수익성으로 전환되는지가 정책금융 평가의 중심 지표가 된다."
+      ],
+      "implications": [
+        "후속 판단에서는 투자 승인액 자체보다 기업별 제품 출시 일정, 유상 PoC에서 본계약으로의 전환, 고객 집중도와 반복구매를 함께 확인할 필요가 있다. 계획 매출과 확정 수주를 구분하면 기업가치에 반영된 성장 가정이 어느 단계에서 현실화되는지 추적할 수 있다.",
+        "차세대 칩 매출 비중이 큰 기업은 설계·양산 일정뿐 아니라 컴파일러와 서빙도구, 고객 모델 이식 비용이 수익화 속도에 직접 영향을 준다. 정책금융의 산업적 성과도 칩 공급량만이 아니라 실제 서비스 가동률과 고객의 총소유비용 개선으로 검증될 가능성이 크다.",
+        "두 기업에 대한 집중 투자는 국내 선도기업의 글로벌 확장을 빠르게 할 수 있지만, 일정 지연이나 시장가격 변화가 펀드 수익률에 미치는 영향도 커진다. 향후 공개되는 투자 집행, 매출 실현, 후속 조달과 회수 조건은 국산 AI반도체 정책금융의 위험분산 구조를 평가하는 핵심 자료가 된다."
+      ],
+      "event_id": "national-growth-fund-furiosa-rebellions-concentration-valuation-2026-11-30",
+      "event_first_published_at": "2026-11-30T19:05:26+09:00",
+      "event_evidence_url": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04234486645650968",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "AI기업 두곳에 쏠린 첨단기금..몸값 더 오를까 의구심 고개",
+          "publisher": "이데일리 마켓인",
+          "published_at": "2026-11-30T19:05:26+09:00",
+          "url": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04234486645650968",
+          "verification": "full_text",
+          "verified_at": "2026-12-01T10:47:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "K-Perf, 12월 TTA 검증서비스로 전환…온디바이스까지 확대",
+      "category": "AI시장",
+      "collected_at": "2026-11-30T23:28:44.925+09:00",
+      "original_published_at": "2026-11-30T18:08:06+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53aEFFLUdFbktTMm1NcDJuUDZ1cjMwTk9tOVNGWVNIXzlfV0VWR0h4TmhoUW1PRHhKdjQ1VXV0M3huTUlmdHFPekRmTmxNRzBTRF9ZUkxpejBkUQ?oc=5",
+      "main_points": [
+        "과학기술정보통신부 이도규 정보통신정책실장은 K-Perf가 공급기업의 연산성능만 비교하지 않고 응답속도, 동시 이용자 처리능력, 전력효율, 답변 정확도 등 실제 서비스 환경의 요구를 평가하도록 설계됐다고 설명했다. 지난해 12월 처음 발표된 기준에는 리벨리온·퓨리오사AI를 포함한 칩 개발사와 클라우드·AI 모델 기업 등 30여개 기관이 참여했다.",
+        "과기정통부·TTA·IITP는 지난 6월 리벨리온 리벨100과 퓨리오사AI 레니게이드를 대상으로 생성형 AI 서비스 시범검증을 수행했고, 한전은 10월부터 변전시설 영상분석에 K-Perf를 적용하는 현장검증을 추진하고 있다. 실험실 성능지표를 수요기관의 도입 판단과 실제 운영환경으로 연결하는 단계가 진행 중이다.",
+        "TTA는 12월 16일 K-Perf 기반 공식 인증서를 발급하는 'K-Perf TTA Verified' 서비스를 출시할 예정이다. 정부는 검증결과를 공공조달과 연계하고, 현재 서버용 AI반도체 중심인 평가범위를 로봇·모빌리티에 쓰이는 온디바이스 AI반도체로 확대할 계획이다."
+      ],
+      "importance": [
+        "K-Perf가 시범 벤치마크에서 제3자 인증서비스와 공공 현장검증으로 넘어가면서 국산 NPU의 성능 신뢰를 실제 구매·조달 과정에 연결할 제도적 경로가 구체화됐다. 수요기업이 동일한 서비스 수준에서 칩을 비교할 수 있어야 기술 성능이 도입 레퍼런스로 축적될 수 있다는 문제의식이 반영됐다.",
+        "평가범위를 온디바이스로 넓히는 계획은 서버형 추론과 로봇·모빌리티의 지연시간, 전력, 정확도 조건이 서로 다르다는 점을 제도에 반영하려는 변화다. 한 가지 점수로 모든 칩을 서열화하기보다 수요 환경별 검증체계를 만드는 방향이 시장 확산에 더 직접적인 영향을 줄 수 있다."
+      ],
+      "implications": [
+        "공식 검증서비스가 정착하려면 시험 조건과 모델·데이터셋, 동시 사용자 수, 정확도와 전력 측정방식이 반복 가능하게 공개돼야 한다. 수요기관은 인증서 자체보다 자사 워크로드의 서비스 수준과 운영비용을 재현할 수 있는지를 도입 판단에 활용하게 된다.",
+        "공공조달 연계는 초기 레퍼런스를 만드는 수단이 될 수 있지만, 인증 통과와 실제 구매·장기운영은 별개의 단계다. 한전 실증에서 장애율, 유지보수, 모델 갱신과 비용절감 결과가 축적되면 민간 수요처가 국산 NPU 전환비용을 판단하는 근거가 넓어진다.",
+        "온디바이스 분야에서는 칩 단독 성능보다 센서·모델·런타임과 완제품 통합이 중요하다. 향후 K-Perf가 로봇·모빌리티의 실시간성 및 전력 제약을 어떤 시험 항목으로 구체화하는지가 국내 칩 기업과 수요기업의 공동개발 범위를 결정할 수 있다."
+      ],
+      "event_id": "k-perf-tta-verified-launch-on-device-expansion-2026-11-30",
+      "event_first_published_at": "2026-11-30T18:08:06+09:00",
+      "event_evidence_url": "https://www.fnnews.com/news/202611301808295444",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "수요·공급기업 잇는 공용어 K-Perf…믿고 쓰는 국산 AI반도체 기준 될 것",
+          "publisher": "파이낸셜뉴스",
+          "published_at": "2026-11-30T18:08:06+09:00",
+          "url": "https://www.fnnews.com/news/202611301808295444",
+          "verification": "full_text",
+          "verified_at": "2026-12-01T10:47:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "엔비디아, 해외 네오클라우드에 GPU 위치검증 도구 의무화",
+      "category": "AI인프라",
+      "collected_at": "2026-11-30T23:28:44.925+09:00",
+      "original_published_at": "2026-11-30T23:28:08+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUG9BcEFRMmRNU1BpS2pWMWRINXpJQ25ZSmUyMU55ZE9sWmwtczFlLTNibkhaOWdEdzZzbEZVeURwZzdaazNDSC1mYkdrV09rREJoOGJncXczeWxnQ1NsSTREU3NZSGhZN20yVHV5SkMxZi1UVlExX0E5dlV3Q1JhT0I1MS1uYVV1eDdGWGRLeFQ0b1ZMX1E?oc=5",
+      "main_points": [
+        "엔비디아는 미국 밖에서 자사 AI 칩을 임대하는 네오클라우드 사업자에게 Fleet Intelligence 사용을 요구하기로 했다. 이 도구는 고객이 보유한 GPU의 정품 여부와 위치를 확인해 미국 수출당국의 감사를 지원하며, 엔비디아는 2025년 도입 이후 10만개가 넘는 데이터센터 GPU를 관리하고 있다고 밝혔다.",
+        "회사는 수출통제와 무역규정을 포함한 전사 준법을 감독하는 최고준법책임자 직책을 신설해 CEO와 이사회에 보고하도록 했다. 국가안보·수출통제 담당 조직도 확대해 칩의 판매, 배치와 원격접근에 대한 감독을 강화한다.",
+        "이번 조치는 첨단 AI 칩이 중국으로 우회 유입된다는 미국 의회의 압박과 원격 클라우드 접근 규제 강화 속에서 발표됐다. 제품 출하 시점의 고객확인을 넘어 배치 이후의 위치와 접근을 지속적으로 확인하는 운영통제가 공급 조건에 포함된 것이다."
+      ],
+      "importance": [
+        "첨단 가속기의 수출통제가 물리적 판매허가만이 아니라 해외 클라우드의 배치·임대·원격접근을 추적하는 운영체계로 이동하고 있다. 엔비디아의 시장지배력이 높은 만큼 Fleet Intelligence 의무화는 네오클라우드의 고객확인, 자산관리와 감사 대응을 사실상 공급망 표준으로 만들 수 있다.",
+        "추적 도구가 10만개 이상 GPU에 이미 적용됐다는 점은 규제준수가 칩 내부 기능과 클라우드 운영 SW의 결합으로 구현되고 있음을 보여준다. 가속기 접근성과 데이터 주권, 고객 프라이버시 사이의 긴장도 장비 도입 이후의 운영비용과 계약조건으로 구체화될 가능성이 크다."
+      ],
+      "implications": [
+        "해외 GPU를 임대하거나 국내에서 재판매하는 사업자는 최종 고객의 신원·위치·원격접근 기록을 공급사 및 수출당국 요구에 맞춰 관리해야 할 가능성이 커진다. 규제 대상 국가와 연결된 고객을 구분하는 절차가 지연되면 가속기 공급과 서비스 개통 일정에도 영향을 줄 수 있다.",
+        "이 변화는 하드웨어 성능뿐 아니라 자산 원격검증, 테넌트 분리와 감사로그가 클라우드 경쟁력의 일부가 된다는 뜻이다. 이기종 가속기 운영 플랫폼도 스케줄링·모니터링 외에 공급사별 수출통제와 접근정책을 함께 다루는 기능이 요구될 수 있다.",
+        "Fleet Intelligence의 실제 적용범위와 데이터 수집항목, 오탐·분쟁 처리, 각국 법률과의 충돌 여부가 향후 관건이다. 규제가 강화될수록 대체 가속기의 기회가 생길 수 있지만, 해당 칩과 소프트웨어 생태계 역시 유사한 고객확인 요구를 피하기 어렵다."
+      ],
+      "event_id": "nvidia-fleet-intelligence-neocloud-export-compliance-2026-11-30",
+      "event_first_published_at": "2026-11-30T23:06:18+09:00",
+      "event_evidence_url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+          "publisher": "Reuters",
+          "published_at": "2026-11-30T23:06:18+09:00",
+          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+          "verification": "full_text",
+          "verified_at": "2026-12-01T10:47:30+09:00"
+        },
+        {
+          "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+          "publisher": "NVIDIA Newsroom",
+          "published_at": "2026-11-30",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "verification": "public_primary",
+          "verified_at": "2026-12-01T10:47:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "NVIDIA 공식 발표와 동일한 Fleet Intelligence 의무화·최고준법책임자 신설 사실을 Reuters가 2026-11-30 23:06:18 KST에 공개했으며, Daily Desk 아카이브가 관련 보도를 2026-12-01 00:15:02 KST에 수집했다. 공식 페이지는 11월 30일자이고 검색 시점까지 수정된 표시가 없었으며 두 공개본문의 핵심 사실이 일치해 12월 1일 09:30 KST 이전 공개를 확인했다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "신안 압해에 500MW 데이터센터 추진…최대 3.5조원 투자협약",
+      "category": "데이터센터",
+      "collected_at": "2026-11-30T17:40:20.428+09:00",
+      "original_published_at": "2026-11-30T15:57:28+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZTjd4N2g1aEpVZm44eXpzOFlTd01Mb1FTbF9mWTJyOEd1NTd3VnNuYmFMYWEzQ3Q0WWVmQnRWZ1Z1c3J4WWlRVE9hdnNrUExWaHRJYkpDNUJDWFHSAWBBVV95cUxQblpVOE8zZkxQWHM5UVc3ckVRUHRsZHNZcFBYQmtWSUcxUlFnLTQzS0RxSEhlclBzSUhuSGs4Vm9UcVAzYTJ6WDdnMFdNR29WMFFxb0dUU29KOTJldGlJTXc?oc=5",
+      "main_points": [
+        "전남 신안군과 KDC인프라는 11월 30일 압해읍 데이터센터 조성사업을 위한 투자협약을 체결했다. KDC인프라는 2027년부터 2030년까지 2조5,000억원에서 최대 3조5,000억원을 투입해 500MW급 데이터센터를 조성할 계획이다.",
+        "사업은 신안의 재생에너지 자원과 AI·클라우드용 데이터센터를 연계하는 구상이다. 회사는 건립·운영 과정에서 지역주민 우선채용과 지역사회 기여방안을 모색하고, 군은 행정적 지원과 지역 산업생태계 조성을 추진하기로 했다.",
+        "현재 단계는 지자체와 사업자 사이의 투자협약과 2027년 착공 계획이다. 전력계통 접속, 부지·인허가, 서버 고객과 구체적 금융조달 조건은 후속 실행 과정에서 확정돼야 한다."
+      ],
+      "importance": [
+        "500MW는 지역 전력계통과 송전망, 재생에너지 조달에 큰 영향을 주는 규모로, 데이터센터 입지가 수도권 수요지에서 발전자원이 있는 지역으로 이동하려는 흐름을 보여준다. 최대 3조5,000억원의 장기 투자구상은 AI 인프라 경쟁이 서버 구매만이 아니라 전력과 지역개발을 함께 묶는 구조로 확대됐다는 신호다.",
+        "재생에너지 연계는 전력비와 탄소배출을 줄일 가능성이 있지만 발전 변동성, 계통 보강과 24시간 무탄소전력 조달이 실제 운영조건이 된다. 투자협약 이후의 수요계약과 자금조달이 확보돼야 계획규모가 현실적인 구축단계로 전환될 수 있다."
+      ],
+      "implications": [
+        "대규모 AI 데이터센터는 전력 인입 일정과 서버 가동률이 사업성의 핵심이다. 착공 전 단계에서 변전소·송전망 보강비, 재생에너지 직접구매 방식, 냉각용수와 비상전원 조건을 함께 확인해야 계획규모와 실제 운영규모의 차이를 판단할 수 있다.",
+        "국산 NPU와 서버·운영 SW 기업에는 지역 데이터센터가 새로운 실증·도입 공간이 될 수 있지만, 현재 협약만으로 특정 가속기나 고객이 결정된 것은 아니다. 향후 앵커테넌트와 클라우드 운영사가 확정되면 이기종 가속기 채택과 지역 수요 연계 가능성을 구체적으로 비교할 수 있다.",
+        "재생에너지 산지형 데이터센터가 확산되면 입지 경쟁은 토지가격보다 계통접속, 전력품질, 통신망과 전문인력 확보로 이동한다. 신안 사업의 인허가·전력·금융 진행상황은 비수도권 AI 인프라가 실제 투자와 가동으로 이어지는지를 보여주는 사례가 된다."
+      ],
+      "event_id": "shinan-kdc-infra-500mw-data-center-mou-2026-11-30",
+      "event_first_published_at": "2026-11-30T15:57:28+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261130135100054",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "신안군-KDC인프라, 압해 데이터센터 조성사업 협약",
+          "publisher": "연합뉴스",
+          "published_at": "2026-11-30T15:57:28+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261130135100054",
+          "verification": "full_text",
+          "verified_at": "2026-12-01T10:47:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "대구, 반도체 공동 R&D와 팹리스 검증지원센터 동시 가동",
+      "category": "국내 반도체 산업기반",
+      "collected_at": "2026-11-30T17:40:20.428+09:00",
+      "original_published_at": "2026-11-30T16:52:03+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00YnZ4QTVDT3FLVlVUZF81VWhIbmQtSkwzU0tEU0JPMDFyY0cyT3lqWVl2aGtoOUg3dXZaSGlPUnJFWWExSFlvVVViWVNZUQ?oc=5",
+      "main_points": [
+        "대구시는 11월 30일 산업계·학계·연구계가 참여하는 '대구 반도체 기술개발 얼라이언스'를 출범시켰다. 초대 회장사는 블랭크마스크 기업 에스앤에스텍이 맡았으며, 시는 2027년부터 2031년까지 약 84억원을 투입해 핵심기업과 중소기업의 기술수요를 연결하는 공동 R&D 과제를 발굴·지원할 계획이다.",
+        "대구시는 경북대 산학협력단과 함께 고신뢰반도체 검증지원센터 운영도 시작했다. 센터에는 2029년까지 총 212억원이 투입되며, 비수도권에서 팹리스 제품검증을 지원하는 유일한 시설로 소개됐다.",
+        "센터는 중소 팹리스가 자체 구축하기 어려운 고가 장비를 활용해 제품개발, 검증과 성능개선을 지원한다. 얼라이언스의 공동연구와 검증시설을 연결해 지역 시스템반도체 기업의 개발비용과 시장진입 시간을 줄이는 구조다."
+      ],
+      "importance": [
+        "지역 반도체 정책이 기업유치나 교육에 머물지 않고 공동 R&D와 제품검증이라는 사업화 병목을 동시에 다루기 시작했다. 팹리스가 설계 이후 양산·고객평가로 넘어가기 위해 필요한 신뢰성 검증장비를 공동 활용하면 작은 기업의 초기 고정비와 개발 반복기간을 줄일 수 있다.",
+        "NPU를 직접 지정한 사업은 아니지만 시스템반도체 검증 기반은 AI 가속기를 포함한 팹리스 제품의 고객채택과 양산 준비에 공통적으로 필요한 산업기반이다. 비수도권에서 설계기업과 수요기업이 검증데이터를 축적할 수 있는지가 지역 생태계의 지속성을 좌우한다."
+      ],
+      "implications": [
+        "센터의 산업적 성과는 장비 구축액보다 이용기업 수, 시험 대기시간, 검증 완료 제품의 고객평가·양산 전환으로 측정될 가능성이 크다. 공동 R&D 과제가 센터의 실제 시험능력과 연계되면 기술개발 지원이 시제품 단계에서 멈추는 위험을 낮출 수 있다.",
+        "국내 NPU 기업에는 전력·열·신뢰성 시험과 패키지·보드 수준 검증을 지역에서 수행할 선택지가 늘어날 수 있다. 다만 센터 장비와 인력이 AI 가속기의 고전력·고속인터커넥트 시험까지 지원하는지는 후속 운영계획과 이용실적을 통해 확인해야 한다.",
+        "얼라이언스는 핵심기업과 중소기업의 수요를 잇는 구조이므로 과제 선정이 실제 공급망 문제와 고객 요구를 얼마나 반영하는지가 중요하다. 향후 참여기업, 시험범위, 공동개발 결과와 매출·납품 연결 사례가 공개되면 지역 검증 인프라의 확산 가능성을 비교할 수 있다."
+      ],
+      "event_id": "daegu-semiconductor-rd-alliance-verification-center-2026-11-30",
+      "event_first_published_at": "2026-11-30T15:13:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261130114700053",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "대구시, 반도체 기술개발 협력체 출범…검증지원센터도 가동",
+          "publisher": "연합뉴스",
+          "published_at": "2026-11-30",
+          "url": "https://www.yna.co.kr/view/AKR20261130114700053",
+          "verification": "full_text",
+          "verified_at": "2026-12-01T10:47:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "연합뉴스 공개본문이 2026-11-30 15:13 KST 송고 시각을 표시했고 같은 사실을 담은 전자신문 보도가 16:52 KST에 공개됐다. Daily Desk 아카이브는 전자신문 보도를 17:40:20 KST에 수집했으며, 두 공개본문의 핵심 사실과 금액·일정이 일치해 12월 1일 09:30 KST 이전 공개를 확인했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "11월 30일 아카이브와 리벨리온·퓨리오사AI·딥엑스·하이퍼엑셀·모빌린트 공개채널을 확인했다. 퓨리오사AI·리벨리온에 대한 첨단기금 6,200억원 집중과 기업가치 산정 근거, K-Perf의 TTA 검증서비스 출시·온디바이스 확대를 선정했다. 개별 기업의 새 유상 PoC·납품·양산매출·반복구매는 확인되지 않았다. collection은 12월 1일 00:14:59 KST 한 차례뿐이고 09:20·09:27 결과가 없어 오전 공백을 직접 검색으로 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP, 중앙정부·지자체·공공기관의 NPU·GPU 지원, 조달·실증·정책금융과 반도체 검증·데이터센터 사업을 확인했다. K-Perf 공식검증 일정, 신안 데이터센터 투자협약, 대구 공동 R&D·검증센터를 선정했다. NIPA AI반도체 관련 수집원은 empty였으며 공식 사업공고·기관 및 공개언론 검색으로 확인했으나 신규 NPU 구매·배정·집행 결과는 찾지 못했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "NVIDIA·AMD·Intel·Google TPU·AWS Trainium의 11월 30일 공식 발표와 공개보도를 확인했다. 엔비디아의 해외 네오클라우드 Fleet Intelligence 의무화와 최고준법책임자 신설은 가속기 공급 후 운영통제를 바꾸는 신규 사건으로 선정했다. AMD C9a CPU 인스턴스는 날짜만 확인되고 마감 전 공개시각 근거가 부족하며 가속기 변화보다 직접성이 낮아 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "vLLM·SGLang·ROCm·OpenXLA, 국내 NPU SDK·컴파일러·런타임·서빙과 이기종 운영도구를 확인했다. 마감 전 신규 상류 릴리스나 국내 고객 운영성과는 확인되지 않았다. Fleet Intelligence는 성능 최적화 SW가 아니라 GPU 자산·준법 운영도구로 구분했고, K-Perf는 도입검증 체계로 평가했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·CXL·첨단패키징·인터커넥트, 데이터센터 전력·재생에너지·금융구조와 지역 반도체 기반을 비교했다. 신안 500MW 데이터센터 투자협약과 대구 팹리스 검증지원센터를 선정했다. 천안 소재·부품 기업의 시설투자와 통상 HBM·장비 보도는 직접 NPU·운영 생태계 변화가 작아 후순위로 제외했다. 최신 아카이브 실제 수집시각은 12월 1일 00:15:02 KST였다."
+      }
+    },
+    "selected": [
+      {"article_number": 1, "reason": "국산 NPU 두 기업에 첨단기금 직접투자 승인액의 40.4%가 집중되고 기업가치 산정의 장기 매출 가정이 공개돼 정책금융의 고객·매출·수익 검증 과제가 구체화됐다."},
+      {"article_number": 2, "reason": "K-Perf가 12월 16일 TTA 인증서비스와 공공조달 연계, 온디바이스 확대 계획으로 넘어가 국산 NPU 검증에서 실제 도입으로 이어지는 절차가 구체화됐다."},
+      {"article_number": 3, "reason": "엔비디아가 해외 네오클라우드에 GPU 위치·정품 검증을 요구해 수출통제가 배치 후 운영·감사로 확장되는 중대한 글로벌 공급조건 변화를 보여준다."},
+      {"article_number": 4, "reason": "재생에너지 산지에 500MW급 데이터센터를 조성하는 최대 3조5,000억원 투자협약으로 AI 인프라의 전력·지역입지·금융 실행 조건을 비교할 수 있다."},
+      {"article_number": 5, "reason": "비수도권 팹리스의 공동 R&D와 제품검증 장비를 동시에 지원하는 시설이 가동돼 지역 반도체 정책이 사업화 병목 해소 단계로 이동했다."}
+    ],
+    "excluded": [
+      {"title": "6th Gen AMD EPYC CPUs Power New Amazon EC2 C9a Instance Preview", "url": "https://newsroom.amd.com/news/6th-gen-epyc-power-amazon-ec2-c9a-instance-preview/", "reason": "11월 30일 공식 발표와 CPU AI 추론 성능은 확인했지만 공개시각이 날짜로만 표시돼 12월 1일 09:30 이전 공개 근거가 충분하지 않았고, 이번 후보의 가속기·NPU 변화보다 직접성이 낮았다."},
+      {"title": "내년 40조 푸는 국민성장펀드…투자처·수익성 확보 비상", "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04270566645650968", "reason": "정책펀드 전체의 투자처·수익성 문제는 중요하지만 11월 30일 원고의 현대차 GPU 복합금융과 사건 범위가 겹쳐, 이번에는 NPU 두 기업의 구체적 투자집중·가치평가 자료를 우선했다."},
+      {"title": "천안 반도체 기업 2곳 2,301억원 시설투자 지원", "url": "https://asandaily.kr/View.aspx?No=4336693", "reason": "마감 전 공개된 지역 공급망 투자 후보로 검토했으나 기업명·NPU 수요·고객·제품 단계가 공개되지 않았고 통상 소재·부품 시설투자 성격이 강해 더 직접적인 검증·인프라 후보를 우선했다."},
+      {"title": "Kioxia와 NVIDIA, SSD를 GPU 확장 메모리로 활용", "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261126-1.html", "reason": "11월 27일 원고에서 동일 기술협력을 이미 다뤘고 이번 기간에 새 제품·성능·고객 실행이 추가되지 않아 사건 중복으로 제외했다."},
+      {"title": "Google Belgium data center construction halt", "url": "https://www.reuters.com/sustainability/climate-energy/google-halts-construction-data-center-belgium-after-contractor-finds-building-2026-11-27/", "reason": "11월 29일 원고에서 동일 사건을 다뤘으며 이번 기간에 공사 재개나 새로운 전력·인허가 결정이 확인되지 않았다."},
+      {"title": "K-Perf 한전 현장검증 기존 보도", "url": "https://www.yna.co.kr/view/AKR20261002108500017", "reason": "10월 현장검증 자체는 과거 사건이지만 이번 인터뷰에서 12월 16일 TTA 검증서비스 출시와 온디바이스 확대 일정이 새로 확인돼 기존 사실은 별도 이슈로 재선정하지 않고 기사 2의 배경으로만 사용했다."}
+    ],
+    "count_reason": "최근 24시간 아카이브 후보 1,067건과 48시간 적합 후보 1,759건을 비교하고 다섯 영역의 공개본문·공식자료 보완검색을 다시 완료했다. 국내 NPU 정책금융·검증서비스, 글로벌 가속기 운영통제, 데이터센터 전력 인프라, 지역 팹리스 검증기반의 독립된 5건을 선정했다. 개별 NPU 신규 고객·납품과 마감 전 신규 운영 SW 릴리스는 확인되지 않았고, 마감 전 공개시각 근거가 부족한 AMD 발표, 최근 14일 중복 사건, 통상 소재·장비 보도로 6건을 채우지 않았다.",
+    "company_overlap_review": "퓨리오사AI와 리벨리온이 기사 1과 2에 함께 등장하지만 기사 1은 정책금융 집중과 장기 수익가정, 기사 2는 제3자 검증·공공도입 인프라의 신규 일정으로 사건과 판단지점이 다르다. 엔비디아·KDC인프라·대구 지역기업 후보는 주체와 단계가 독립적이며 동일 기업집단 중심 편중은 없다.",
+    "candidate_counts": {
+      "discovered": 2848,
+      "time_eligible": 1759,
+      "independent_events": 12,
+      "verified": 9,
+      "selected": 5,
+      "basis": "docs/data/archive/index.json의 2026년 11월 아카이브 조각 367개 전부(36,689건)를 다시 읽었다. candidates.py의 시간 조건과 동일하게 firstSeenAt이 마감 전 72시간 초과부터 당일 작성시각 이하인 기사 2,848건을 발견했고, publishedAt 기준 48시간 적합 기사는 1,759건, 주 분석구간 기사는 1,067건이었다. 중복보도·범용 AI·과거 사건 재서술을 묶어 12개 독립 사건을 최종 비교하고 공개본문으로 9개를 검증해 5건을 선정했다. 당일 collection은 00:14:59 KST 실행 1회로 43개 출처 ok, mobilint-global과 nipa-ai-chip 2개 출처 empty, failed 0이었으며 09:20·09:27 실행은 없었다. 직접 보완검색 결과는 아카이브 수치에 더하지 않았다."
+    },
+    "history_review": {
+      "start_date": "2026-11-17",
+      "end_date": "2026-11-30",
+      "checked_dates": ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"],
+      "note": "14개 날짜의 실제 ready 원고 77건을 제목·event_id·주요 내용·original_url·검증 출처까지 읽어 사건 단위로 대조했다. 최근 퓨리오사AI 조달병목, 리벨리온 매출·사업화, 한전 K-Perf, AMD Taalas·MI350X, 국민성장펀드 현대차 GPU, Kioxia GPU 확장메모리, 벨기에 데이터센터 중단과의 중복을 확인했다. 이번 5건은 투자집중 수치, 검증서비스 일정, GPU 운영통제, 신안 투자협약, 대구 검증센터 가동이라는 실질적 새 사실이 있다."
+    },
+    "event_reviews": [
+      {"article_number": 1, "result": "new_event", "previous_editions": [], "note": "퓨리오사AI·리벨리온의 과거 투자·사업화 보도와 달리 두 기업의 첨단기금 승인액 비중 40.4%, 매출배수와 장기 가치평가 가정이 함께 처음 공개된 신규 분석 사건이다."},
+      {"article_number": 2, "result": "material_update", "previous_editions": ["2026-11-27"], "new_fact": "TTA가 2026년 12월 16일 K-Perf 공식 검증서비스를 출시하고 평가범위를 온디바이스 AI반도체로 확대할 계획이 공개됐다.", "evidence_url": "https://www.fnnews.com/news/202611301808295444", "note": "11월 27일 풀스택 검증협력은 기존 사건이지만 공식 인증서비스 출시일과 온디바이스 확대는 최근 원고에 없는 실질적 추가 사실이다. 더 이른 한전 현장검증은 기사 배경으로만 구분했다."},
+      {"article_number": 3, "result": "material_update", "previous_editions": ["2026-11-17", "2026-11-24"], "new_fact": "엔비디아가 미국 밖 네오클라우드 사업자에 Fleet Intelligence 사용을 요구하고 10만개 이상 GPU 적용 현황과 최고준법책임자 신설을 공개했다.", "evidence_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs", "note": "기존 미국 원격접근 규칙과 엔비디아 수출통제 감독위원회 보도 이후, 공급사가 해외 네오클라우드의 GPU 위치·정품 검증을 운영조건으로 의무화한 실질적 추가 사실이다."},
+      {"article_number": 4, "result": "new_event", "previous_editions": [], "note": "신안군과 KDC인프라가 500MW·최대 3조5,000억원·2027~2030년 일정의 데이터센터 투자협약을 체결한 사실은 최근 14일 원고에 없는 신규 사건이다."},
+      {"article_number": 5, "result": "new_event", "previous_editions": [], "note": "대구 반도체 공동 R&D 얼라이언스 출범과 비수도권 팹리스 검증지원센터 가동이 함께 공개된 신규 산업기반 사건이다."}
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 11월 30일~12월 1일 리벨리온 퓨리오사AI 딥엑스 하이퍼엑셀 모빌린트 국산 NPU 고객 도입 공동개발 실증 양산 매출 K-Perf 공식 발표",
+          "official_sources": "NIPA AI반도체 사업화 적시지원 공개 페이지(https://www.nipa.kr/home/bsnsAll/00/detail?bsnsDtlsIemNo=858), 이데일리 공개본문(https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04234486645650968), 파이낸셜뉴스 공개본문(https://www.fnnews.com/news/202611301808295444)을 확인했다.",
+          "result": "NPU 두 기업 정책금융 집중과 K-Perf 검증서비스 일정을 선정했다. 12월 1일 재검색에서도 마감 전 신규 유상 PoC·납품·반복구매는 확인되지 않았다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "2026년 11월 30일 과기정통부 NIPA IITP NPU GPU AI반도체 국비 예산 실증 도입 조달 지자체 공공기관 테크노파크 데이터센터 검증센터",
+          "official_sources": "NIPA AI반도체 사업화 적시지원(https://www.nipa.kr/home/bsnsAll/00/detail?bsnsDtlsIemNo=858), AI반도체 최적화 설계지원(https://www.nipa.kr/home/bsnsAll/0/detail?bsnsDtlsIemNo=836), 신안 데이터센터 연합뉴스 공개본문(https://www.yna.co.kr/view/AKR20261130135100054), 대구 검증지원센터 연합뉴스 공개본문(https://www.yna.co.kr/view/AKR20261130114700053)을 확인했다.",
+          "result": "K-Perf 공식검증, 신안 데이터센터 투자협약, 대구 공동 R&D·검증센터 가동을 선정했다. 12월 1일 재검색에서도 마감 전 신규 NPU 구매·지원사업 배정 결과는 확인되지 않았다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "November 30 2026 NVIDIA AMD Intel Google TPU AWS Trainium AI accelerator export control acquisition partnership official announcement",
+          "official_sources": "NVIDIA 공식 발표(https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs), Reuters 공개본문(https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/), AMD Newsroom 목록(https://newsroom.amd.com/all-news/)을 확인했다.",
+          "result": "NVIDIA Fleet Intelligence 의무화를 선정했다. AMD C9a는 공식 목록에서 11월 30일 발표를 확인했지만 마감 전 공개시각 근거와 가속기 직접성이 부족해 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "November 30 2026 SGLang vLLM ROCm OpenXLA runtime kernel compiler MLOps; 국산 NPU SDK 컴파일러 운영 SW 보안",
+          "official_sources": "AMD ROCm 10.2 공식 블로그(https://rocm.blogs.amd.com/ecosystems-and-partners/rocm-10.2-blog/README.html), Google Open Source의 XLA Serving Engine 발표(https://opensource.googleblog.com/2026/11/supercharging-xla-inference-xla-serving-engine.html), vLLM·SGLang 공개채널을 확인했다.",
+          "result": "재검색 결과 ROCm 10.2와 XLA Serving Engine은 각각 11월 18일과 5일 공개돼 이번 기간의 신규 사건이 아니었다. 마감 전 신규 상류 릴리스·고객 운영성과는 확인되지 않았고 Fleet Intelligence는 규제준수 운영도구로 구분해 선정했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 11월 30일 HBM CXL 패키징 인터커넥트 반도체 클러스터 부지 전력 용수 인허가 데이터센터 금융구조 팹리스 검증",
+          "official_sources": "신안 데이터센터 연합뉴스 공개본문(https://www.yna.co.kr/view/AKR20261130135100054), 대구 반도체 검증지원센터 연합뉴스 공개본문(https://www.yna.co.kr/view/AKR20261130114700053), 삼성 커스텀 HBM 관련 전자신문 공개본문(https://www.etnews.com/20261126000308)을 확인했다.",
+          "result": "신안 500MW 데이터센터와 대구 검증센터를 선정했다. 삼성 커스텀 HBM은 11월 26일 사건이고 통상 HBM·소재장비와 NPU 연결이 불명확한 시설투자는 이번 후보보다 시의성과 업무 직접성이 낮아 제외했다."
+        }
+      },
+      "alternative_sources": "mobilint-global과 nipa-ai-chip 수집원이 empty였고 09:20·09:27 수집이 없어 12월 1일 원고 확정 단계에서 과기정통부·NIPA·IITP, 국내 NPU 기업·협력사, NVIDIA·AMD·Intel·Google·AWS, vLLM·SGLang·ROCm·OpenXLA, HBM·CXL·데이터센터·지역 검증시설을 공개검색으로 다시 보완했다. 최종 5건은 이데일리·파이낸셜뉴스·Reuters·NVIDIA·연합뉴스의 공개본문을 확인했고, RSS 메타데이터와 직접 원문 시각이 다른 대구 후보는 연합뉴스 송고시각과 전자신문·아카이브 수집기록을 대조했다. 유료벽 대체가 필요한 최종 후보는 없었으며 RSS 제목이나 검색 요약만으로 본문을 작성하지 않았다."
+    }
+  }
+}
