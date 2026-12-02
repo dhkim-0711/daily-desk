@@ -1,7 +1,186 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T00:21:45.931Z",
+  "updatedAt": "2026-12-02T11:45:35.670Z",
   "articles": [
+    {
+      "title": "Bloomberg: Nvidia Servers Banned for Export to China Found in Shanghai - ForkLog",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeExVTGlBUmNiZnFsN2F6Q0FPTGV1Qmd4R3BOWG5idHVyVllKRnJqMkZpakM0N2czbGJuVHNUOGJQam5vNDhpS21Nd0tsN3BsekdwSjB4Q040R3JwLTFwcy1SbWJ5WGc3SnZtOHZha25BaHE4d3VVbUJ0Q2M1NjM1QXdKT1hZb1VGTDVGR2c1Q3p1bDZ2VUltOQ?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:56:52 GMT",
+      "summary": "Bloomberg: Nvidia Servers Banned for Export to China Found in Shanghai &nbsp;&nbsp; ForkLog",
+      "outlet": "ForkLog",
+      "outletUrl": "https://forklog.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 18,
+      "firstSeenAt": "2026-11-29T12:35:41.900Z",
+      "lastSeenAt": "2026-11-29T13:16:12.164Z"
+    },
+    {
+      "title": "GS, 동해 1.2GW AI 데이터센터 착공… 허태수 “글로벌 AI 허브 도약” - 비즈트리뷴",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrYlRUVG9kTlEtaDgzZV9PSHEyZjFCWGJaYzRqOVVFSUt5bEZXcjZGYnZTcV9sZWg1T0lEc0VIdmhsZUV2c0ZBSmFXemMyaFo5UGkyMUR4S3BfOTd0NEFYcEdMT24wM2UwelViS0pORjI?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:55:09 GMT",
+      "summary": "GS, 동해 1.2GW AI 데이터센터 착공… 허태수 “글로벌 AI 허브 도약” &nbsp;&nbsp; 비즈트리뷴",
+      "outlet": "비즈트리뷴",
+      "outletUrl": "https://www.biztribune.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-11-29T12:35:41.900Z",
+      "lastSeenAt": "2026-11-30T03:22:19.718Z"
+    },
+    {
+      "title": "[빅테크 AI 인프라] 한 분기에 2,087억 달러 쏟았다…알파벳·메타 현금흐름 '마이너스' - 코인리더스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VaGVIOXdBal93ZFBjUFVpcUw3cEItTDZfSHMza3R4QmVHOVppUDBQWnNkVGhSWGF5Qng1NWpnRHVGQVZ1d0VtRUN3?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:51:07 GMT",
+      "summary": "[빅테크 AI 인프라] 한 분기에 2,087억 달러 쏟았다…알파벳·메타 현금흐름 '마이너스' &nbsp;&nbsp; 코인리더스",
+      "outlet": "코인리더스",
+      "outletUrl": "https://www.coinreaders.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-29T12:35:41.900Z",
+      "lastSeenAt": "2026-11-30T03:22:19.718Z"
+    },
+    {
+      "title": "美학교 내 AI 사용 갈등 확산… LA, 교내 컴퓨터서 구글 ‘AI 개요’ 비활성화 - www.dt.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUclhZaFNFSlRaaDJFbXBVN3lrbE9UVVRUdkw2dmZTVEFBZHZxQk9XWEcwTTkwaFQ3c2V5Y19ja0JmdDlyS2N1dUxFSFU0dw?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:49:07 GMT",
+      "summary": "美학교 내 AI 사용 갈등 확산… LA, 교내 컴퓨터서 구글 ‘AI 개요’ 비활성화 &nbsp;&nbsp; www.dt.co.kr",
+      "outlet": "www.dt.co.kr",
+      "outletUrl": "https://www.dt.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-29T12:35:41.900Z",
+      "lastSeenAt": "2026-11-30T08:40:20.428Z"
+    },
+    {
+      "title": "At 23, these Indian-origin Gen Z founders are worth Rs 40,000 crore each: How their AI startup Mercor became a $20 billion company, rank in top 10 youngest self-made billionaires - Education Times",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdTZpcV9MU3psVGdBMTJ1b3RJQXBlQjJpSG55ejhxYjdTWHVTM0xjV1JKR0VxR0dvWUsxNXdjSUNTcFcySVpOMGpSVjdRaXJyckdJUWI2aVViWFVQekdPakdhM2VvS2F2MnN6U0FNTU9Vb1lPR2o2bEVBcmY2SXp2bUdKSlRZZktUVm9iTmhWT0lrY01adnB6R1dBczhvd194cjRIRTI5b0dWWWZqc2FCS0Fab0VZdU5Ud0tlVkNwVllnM2xwaXMtUjA3cDltdi1IN0EtdmZTQnJEUk0zZFpkajdKY3RSVWNpQ2dvVVd0VDQ2MXl0bHdQWjEzSDdEdGdBT21KRzRUU0F2SlRlNlpGc3FlbVFRbm95dWRPOA?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:48:50 GMT",
+      "summary": "At 23, these Indian-origin Gen Z founders are worth Rs 40,000 crore each: How their AI startup Mercor became a $20 billion company, rank in top 10 youngest self-made billionaires &nbsp;&nbsp; Education Times",
+      "outlet": "Education Times",
+      "outletUrl": "https://www.educationtimes.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-29T12:35:41.900Z",
+      "lastSeenAt": "2026-11-30T15:15:02.722Z"
+    },
+    {
+      "title": "Alibaba Cloud joins Big Tech panel on bringing blockchain finance to everyday apps - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclllbnVtQnlfSG9VeDNoZ1MzVVNhZkN3RkF2LXRtc09YSlY2eDZYZ3RSVFloNjJiNXpBTXM5QnpQX3ZYTVBFTWxKM1g0ZnJfV3d3ZngzQ2ZBY3lSN0pZS0NPV2FlSW0zek5BVVJkMVQ3UzhlOHQxcFhhYUpiUURHdw?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:47:05 GMT",
+      "summary": "Alibaba Cloud joins Big Tech panel on bringing blockchain finance to everyday apps &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 11,
+      "firstSeenAt": "2026-11-29T13:16:12.164Z",
+      "lastSeenAt": "2026-11-29T13:16:12.164Z"
+    },
+    {
+      "title": "반도체 관세 리스크 재부상…삼성·SK 셈법 '안갯속' - 데일리굿뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Rdi1Gd3NpMXZuVEpsY1QwS2ZXS1hxU0ROcy1pSDl5RGRnQ3k0YXlSNE1BYU9FbmtFTVJzWEg4MFlkRUUzTjBCWDhkWDVHazlVekRFRXVUMG5RLVVpVTcyN1RaenRkaksxa0VpNmJoSVrSAXBBVV95cUxNUXYtRndzaTF2blRKbGNUMEtmV0tYcVNETnMtaUg5eURkZ0N5NGF5UjRNQWFPRW5rRU1Sc1hIODBZZEVFM04wQlg4ZFg1R2s5VXpERUV1VDBuUS1VaVU3MjdUWnp0ZGpLMWtFaTZiaEla?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:43:25 GMT",
+      "summary": "반도체 관세 리스크 재부상…삼성·SK 셈법 '안갯속' &nbsp;&nbsp; 데일리굿뉴스",
+      "outlet": "데일리굿뉴스",
+      "outletUrl": "https://www.goodnews1.com",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-29T12:35:41.900Z",
+      "lastSeenAt": "2026-11-30T08:52:40.022Z"
+    },
+    {
+      "title": "Serenity Says Market Overstates Negative Sentiment on IREN as Long-Term Fundamentals Remain Positive - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOVhZaFdycG9CRkRKTzd3VTJ1T3l1NGs1ZFRsX3BnQ0xvSnNxRFoxRGdkZUMxeks0cENGRjBuVkppTXZicXhHcEQydWQ4ckwydEtPNkRFZ21Oc3BvMUR4TGwxUS1kRmhFSFg5ZnE5S21uOHhuZ3h2V2pJelptRVBCQnJLamxpQ0ptbC0wZk9Tb2RTRWsybHRPdzd2T3ZHMEY2eFI5N29KTjJWY3lYMm5pQ2hEaFV6ZEFVUGtzZEdZUmp2VU54MU1BYlBJc0Y4OTFKSWhOY05WMG00LWx6VTRERjd0V0dpS2pnR2ZmUlRocFR6OE0xTUE?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 09:42:35 GMT",
+      "summary": "Serenity Says Market Overstates Negative Sentiment on IREN as Long-Term Fundamentals Remain Positive &nbsp;&nbsp; TradingView",
+      "outlet": "TradingView",
+      "outletUrl": "https://www.tradingview.com",
+      "source": "글로벌 가속기 전략적 거래",
+      "sourceIds": [
+        "accelerator-strategic-deals-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-11-29T12:35:41.900Z",
+      "lastSeenAt": "2026-12-02T00:21:45.931Z"
+    },
     {
       "title": "李 대통령 \"용인·평택 전력·용수 조달 어려워…준비된 호남으로 가라\" - 남도일보",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zOXdvOVdweU1DOUhOYjNUYjFGTWNwOUZyVkhIbmNpa1ZCV0ZhTlU0Nkhfc0ZkRUViREdVbHJacEloU1JCUVh2dFpOQ01pQ2FQNnBKVHZpckJVRnc4WWprRndqdjBUZDRiekpuSNIBcEFVX3lxTE5HQ1V3TDE5MUdRT0Z5Ujl3YWRhTjBteHh3V0dBdmNpVENwb19vYTNMX0Vpa2dSaEs5YUVZd1hCS0xiZG1RUzkzcVFGeVExUTNMX0xhN21fVXhqb3VHSWU2SEV3ak40MGZ1OTQxbEVjb28?oc=5",
@@ -2018,182 +2197,6 @@
       "score": 16,
       "firstSeenAt": "2026-11-29T07:40:26.575Z",
       "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "美, 반도체·車·석화 과잉생산 지목…충청 주력산업 비상 - 금강일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GSHVCLXd3TVpKRXZjLTVFc1dJX1Y3NHh6TWtxYlVVYUhpeXZaU0ZMbzB5YlZtQjdkbUdaeUpFbXFDa08yRXQ3VXljNkM3bm1wRUFlYmU5OHhCQjFuVnpOQ3hvajhELVZMZlE?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 07:10:37 GMT",
-      "summary": "美, 반도체·車·석화 과잉생산 지목…충청 주력산업 비상 &nbsp;&nbsp; 금강일보",
-      "outlet": "금강일보",
-      "outletUrl": "https://www.ggilbo.com",
-      "source": "글로벌 기업·한국 반도체 협력",
-      "sourceIds": [
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-12-01T05:05:22.292Z"
-    },
-    {
-      "title": "LAUSD temporarily blocks Google AI Overviews on student devices - NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXVtR25TNzNDeWVJVFJHQkVhYUtQVW94aVBhNDZ4eW4wNEhoU1hUcHVzN2pTLVV2b1BrWGdRMW44U2t6T3plSWhmbmEzX1duNEoycllJR05SWUxaazlzYzNxQnZOSTAzSG1iVXhUTi0yWndhSlFTT0Y1RWx4c1ZwazFKNldybWhUU1otNi04SHlqTEU?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 07:06:08 GMT",
-      "summary": "LAUSD temporarily blocks Google AI Overviews on student devices &nbsp;&nbsp; NeoTeo",
-      "outlet": "NeoTeo",
-      "outletUrl": "https://www.neoteo.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "온디바이스AI",
-        "Google"
-      ],
-      "issueCategory": "온디바이스AI",
-      "score": 23,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-11-30T08:52:40.022Z"
-    },
-    {
-      "title": "‘This is just gambling’: Natixis CEO calls for AI regulation after Nvidia chaos - Citywire",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0w0NUdHcXlTZnhCSEN5VlJDWEZNcHcwWWNnT2ZrTVk0MlVaYkZfNDRyVW5iYThDbzBZekpyVFV1Y3JIdC1WRVFZN2d6V2IwUC1XNG5qOEt3WWxKQWh6dEFUM2hyRG5FbDJkRi1UMFlEaWoxQ0t6V2tRT1J0WURFVk1iU2lyMjVuZU9DRDFVaVIwSXhpdzRSWDMyZzVJOV9uTGdjTFJNUnNXdk5iaEhuLTdpMW1JWGs?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 07:03:12 GMT",
-      "summary": "‘This is just gambling’: Natixis CEO calls for AI regulation after Nvidia chaos &nbsp;&nbsp; Citywire",
-      "outlet": "Citywire",
-      "outletUrl": "https://citywire.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-11-29T13:16:12.164Z"
-    },
-    {
-      "title": "The worst is yet to come: Amid Anthropic's flop and the Nvidia scandal, top investors warn the AI bubble is bursting - This is Money",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSUxWX0YzdEtBUTR5VU10UXNYbEFfQlh0dGh5R1VSWDFJZS1ndzVwZWVhN080eUdRemJVZWU4X2Z0SS1MRGlPU19WNk1wM2pBYlVQb1g2UXNibGNoRWlxUFh1WTFUTVluYmhhZDdjbUxIV09qNnc1dzBRVU8tTmN6THVfZlNVLTUzbUFqUVRETW15dUJSbkx4aGFMQXFTbGFkVDFuajRYeFE0dFhULWx5bGpIRHgwOTJrbVJXM2xyVjJNQnpyLWVJYXEwT1gyTy1qQk0wVkVTZ1JubjkyY1J4aDFoSmPSAeoBQVVfeXFMTzJmWkxhSEZ1eE51bWNxSzgwTU5UQTFGUXREZ0JqZ1cyTThOSlU2cF96QW1CYWN2ZHVfTHI5VTd2Tk1rSHRjMVltNGFXXzJQdThldHpzcVNNMDhoZUotODdzcm1VLWRja1J2T0JFNTRyOXdoTzZYWjZMczcwMFBrdG1fWXhIMHJ4VU5Xc0lyblJmUm1vTG9xZk51UmhDRDJxTXNqSGs3S25lWm51VHRLNnY0Nm9mTDJHVGdUT2d0ZnZQMUtWS2ljSHBxNWJSTUp2TzdVcHJHOHRWNFcxWE1wQnQybGgzcUNqOTRB?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 07:00:52 GMT",
-      "summary": "The worst is yet to come: Amid Anthropic's flop and the Nvidia scandal, top investors warn the AI bubble is bursting &nbsp;&nbsp; This is Money",
-      "outlet": "This is Money",
-      "outletUrl": "https://www.thisismoney.co.uk",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-11-29T12:35:41.900Z"
-    },
-    {
-      "title": "광양시, 인공지능 활용 공무 수행 역량 인정 받았다 - 남도일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxNjZmWEFmR1hrQkU5bUV5RmpRSkdBbFEybjZORzhLMW95Yk1VMHlrQWVyR2xOUC1xdEVTYVZpa1piSW5Zblc5WkdwODZBMndyeVhWcW5yRUJ2S3FfczBZa0N3YlZSQlVyeDQ2RNIBcEFVX3lxTE5fNnNuNk9NTzBwME9jaDdSTjI5cUZkZS02N3IxMEw2VkRVUUQ3UFp1clZocy1xTVlaSGRzUXNXSDVGZmQtT292QmVEVkRxZjdaVjJRTXF3ZU9BRnNCTU1jalFvRXVmaEFNWnR1Z2FfQ1U?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 07:00:00 GMT",
-      "summary": "광양시, 인공지능 활용 공무 수행 역량 인정 받았다 &nbsp;&nbsp; 남도일보",
-      "outlet": "남도일보",
-      "outletUrl": "https://www.namdonews.com",
-      "source": "정부 NPU 정책·예산",
-      "sourceIds": [
-        "government-npu-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-11-30T14:28:44.925Z"
-    },
-    {
-      "title": "구례군-한국전기안전공사, 환경개선 사업 전개 - 남도일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNERHX1ZSY0I4c0w1bWI2cVNKRThzUk9sUkJjUDYyd0ZlOGtzeDdma0RGaUNvS001VVQzbkRxMDVqNmlIUGVxLXg4WDJHMHpoQW1qQlgyQXZRbzZURFQ1LUNKdDg3TmpZbWp5U9IBcEFVX3lxTE5CUnMtTU1GVC1MdWkzQXJzSG4xblVodEs2eFRpZXZQeEpfYTVVcnM4d05BYk44X2dpdndlUmhfUkxCZDhMNElreTlrVzA3Q1RkZmJGY0VZekowTmVjTXhWek40RVROUU5tdktHMHFBZUo?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 07:00:00 GMT",
-      "summary": "구례군-한국전기안전공사, 환경개선 사업 전개 &nbsp;&nbsp; 남도일보",
-      "outlet": "남도일보",
-      "outletUrl": "https://www.namdonews.com",
-      "source": "지자체 NPU 정책·사업",
-      "sourceIds": [
-        "local-government-npu"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-12-01T16:28:35.218Z"
-    },
-    {
-      "title": "여수산단 사업재편 ‘늑장’…플랜트 노동자 81% 급감 ‘직격탄’ - 남도일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrZDJHVHUtTDNGUjhHaFNRUUk4WHdXUW01bUpuaEc1eUE2VHNzcGluQWJpWC01S1NjUnkyZk9MZUJ4Mmtsakw0TGVjdjFjRTFOcnlxZFVDUW40X3NCS1h6cWJnWk5sN3huN3NhUNIBcEFVX3lxTE5pZzRmb21DU0VzcmN2cGpSdUN5eE5TQ210Z0I5bVVPdGt3S296SXg0VGpKa0JfMGkyVkJ3aWViTFUtR19uV2daOFBmT1ZaRUNMU0pnU3VmS3M2M1FzRVFyQVNPSmY5OUNua0xVV0VPQ1g?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 07:00:00 GMT",
-      "summary": "여수산단 사업재편 ‘늑장’…플랜트 노동자 81% 급감 ‘직격탄’ &nbsp;&nbsp; 남도일보",
-      "outlet": "남도일보",
-      "outletUrl": "https://www.namdonews.com",
-      "source": "국산 NPU 실증·협력",
-      "sourceIds": [
-        "npu-commercialization",
-        "local-government-npu"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-12-01T16:15:44.587Z"
-    },
-    {
-      "title": "OpenAI India Sees Voice-First, Multilingual AI Adoption Ahead - Elets CIO",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXlVanJhUWVoMExFWVl4VDMyQzAxTExLbDlXNWwtVmhGcW9kNnVwSFNDNlRzMGNCWWpIU2dFdHRRWXVFSkZMRUpqTkp6Y29MVmhLOVN3SEM5cy1BQkhHZ05KMkFkbFVIa0JlRVdRbzJ2b2FZS1B3MEdpMVdtQ0daQ2Nra1VxblBWb0QwZ2ZWVQ?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 06:58:22 GMT",
-      "summary": "OpenAI India Sees Voice-First, Multilingual AI Adoption Ahead &nbsp;&nbsp; Elets CIO",
-      "outlet": "Elets CIO",
-      "outletUrl": "https://cio.eletsonline.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-30T02:57:25.927Z",
-      "lastSeenAt": "2026-11-30T03:22:19.718Z"
     }
   ]
 }

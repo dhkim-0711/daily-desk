@@ -1,7 +1,190 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T00:21:45.931Z",
+  "updatedAt": "2026-12-02T11:45:35.670Z",
   "articles": [
+    {
+      "title": "메모리가 판을 바꾼다: 유럽 AI 칩 스타트업의 추론 비용 도전 - 유스연합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1bDZvbG1oRlZncC0yajJxTGw0aUpTb01QSzhNczMyNkM2T29pMjFqLVhrb3FEaWZHWkFDam8yVm9uUkl6ekZsR1ctMjdaVVhqbU1J?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:58:33 GMT",
+      "summary": "메모리가 판을 바꾼다: 유럽 AI 칩 스타트업의 추론 비용 도전 &nbsp;&nbsp; 유스연합",
+      "outlet": "유스연합",
+      "outletUrl": "https://www.youthassembly.kr",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market",
+        "accelerator-strategic-deals-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "추론"
+      ],
+      "issueCategory": "추론",
+      "score": 16,
+      "firstSeenAt": "2026-11-26T04:06:59.276Z",
+      "lastSeenAt": "2026-11-28T12:54:43.823Z"
+    },
+    {
+      "title": "Nasdaq 100 Drops 2.5% on AI Credit Fears, Nvidia Sinks 7%: Stock Market Today - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN0x2RXFpWTUwd3pGNG1yNHFad3QxVy1tYzkwWXFSdUsyVGRLYVBidTZCSENObDVzNV9IWklqSTM0QVhxdUg5eHpmYWJQVGY1NWFvYy0yaC12aEFYc3pfTHZoR1FGOWRjb25ESmNPejJ6UVE1bXplU0hmbENuOGZWVHNJR0JOcEdRbzFNVWNMRk1rNDJnSllDS0huV1Rzb3IyQ2I4YWlwOEJJU2FFQWUxeXdZNWc5amFwU19tdkxzcEk1dW9PS0tV?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:57:14 GMT",
+      "summary": "Nasdaq 100 Drops 2.5% on AI Credit Fears, Nvidia Sinks 7%: Stock Market Today &nbsp;&nbsp; Benzinga",
+      "outlet": "Benzinga",
+      "outletUrl": "https://www.benzinga.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai",
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-26T03:06:52.789Z",
+      "lastSeenAt": "2026-11-26T13:49:43.427Z"
+    },
+    {
+      "title": "Nasdaq 100 Drops 2.5% on AI Credit Fears: Stock Market Today - Alphabet (NASDAQ:GOOGL) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTVJmNk1VTDFpZ3R4RktyQ3V1WjFZNktvU3MwS2JaZGZmYlp3RENibEFVc3VlSGx1bWQ4NHpmS0RWV1NHd3JrNzloS3dMRFZ2dy14bnplSXRZWUd0Q0g2aG9iZlcteWJuMmxNTzYxSWNnaFFsNEtxanVNYjBkaklEc0JHV19JbXo4MHdVVDkzbGFKS1A3R0FQVVhzdTdkajF1bFNxT0JUQ1FYb3JiWUc5YTFkckpKMkxadU1kV3hreDFPakpIdF9JMzV1MFctY0NrdTRmNDRuSFJCLXlzR0NrQXVwLXphSWFV?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:57:14 GMT",
+      "summary": "Nasdaq 100 Drops 2.5% on AI Credit Fears: Stock Market Today - Alphabet (NASDAQ:GOOGL) &nbsp;&nbsp; Benzinga",
+      "outlet": "Benzinga",
+      "outletUrl": "https://www.benzinga.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-26T04:06:59.276Z",
+      "lastSeenAt": "2026-11-26T08:46:11.595Z"
+    },
+    {
+      "title": "Gold Slumps on Rate Hike Outlook, AI Stocks Selloff - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFpYTWJVNTNBVkh1UXZrNzRWTHJDTHN3RW90M25pTm9leWlnMlQ1WTlheDA0S2NLUndEZnVHdWtVYldHc28wZ3hzVVBaTUd3bGVMdTBJSUwtbDZMbUNsem10N2g0ekg0VG5OUms4eDNBTER0TGM1TEJQQzR1cnZYc1BTaURESFFoV0FvbUdDNzU5SlM1RkdUN0hManhPRjNkN2ZURmRB?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:55:49 GMT",
+      "summary": "Gold Slumps on Rate Hike Outlook, AI Stocks Selloff &nbsp;&nbsp; marketscreener.com",
+      "outlet": "marketscreener.com",
+      "outletUrl": "https://www.marketscreener.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-26T03:06:52.789Z",
+      "lastSeenAt": "2026-11-27T13:48:52.958Z"
+    },
+    {
+      "title": "Musk Praises Google as Neon Sets Record, Antigravity +82% - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUm0xMEw3YnFtYWJSZ2xIMFVaMkdwTFVqbFJuYmMtdXVBd21aRmRkZUxEN2VrWEg2ZlNLNjRtdnp6b0huMEpFRDR1YXdZU3hVUmE0bFRRVkc3eldFZWFZQjcxRDJrWXVjQkg0V1JSSW1VMFptS1ZLTTlwakNPY0M3LWs4RElRNUpSWXlaN3NWajlmTE0zVURwUGJMSThNNkpLT2pqUXgxVTFOQQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:55:26 GMT",
+      "summary": "Musk Praises Google as Neon Sets Record, Antigravity +82% &nbsp;&nbsp; shattered.io",
+      "outlet": "shattered.io",
+      "outletUrl": "https://shattered.io",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-11-26T03:06:52.789Z",
+      "lastSeenAt": "2026-11-26T08:46:11.595Z"
+    },
+    {
+      "title": "Gumlet Benchmark Finds AI Assistants Agree on a Secure Video Top Pick Just 23% of the Time - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV3ZmVUUzc1JmeHpCMklBWXUxN2lYcUJadjRId3lXNFpBaGJiMnU3VFVheEI2bnhYZHRLNFN4TUQxR0JWQ3JjZXVLME95UkdtRHk1YXFtNmVYMGFmcm9idlc1SEt3RTlGMFlhT0F2Q1JfMnN2OEdwN3JLVklsN0lTTFF1ZVl4a0JxVjhDSldWUWk5RnB1OFpXX0lIZnNZTjNYSVRZX3BadGxXZG96bFNfblRTTEk3V3pvUFk1YU9WQ1pla0dPdDdsX0ZoVlNIMGY3MERPSkVuRmc?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:54:13 GMT",
+      "summary": "Gumlet Benchmark Finds AI Assistants Agree on a Secure Video Top Pick Just 23% of the Time &nbsp;&nbsp; USA Today",
+      "outlet": "USA Today",
+      "outletUrl": "https://www.usatoday.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-26T04:06:59.276Z",
+      "lastSeenAt": "2026-11-26T08:46:11.595Z"
+    },
+    {
+      "title": "Freddie Mac: AI investment Volatility Prompts Rates to Pull Back - Realtor.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVlfZVpTTTlGVGpiQTVkb2RjYi00WmtFemVrTjVNU0dYVkJmUkI2ZHhOYThKQnVSOUtiWFNsTzYxQUxXcU92Z012eVR6NDdaUVMxSEF1X21kcTh1UklJelpSZDQ4UFhyZ01GYW1FSVVTRnNyamZ3b3NKY01URTNUYnFYVQ?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:52:36 GMT",
+      "summary": "Freddie Mac: AI investment Volatility Prompts Rates to Pull Back &nbsp;&nbsp; Realtor.com",
+      "outlet": "Realtor.com",
+      "outletUrl": "https://www.realtor.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-11-26T03:06:52.789Z",
+      "lastSeenAt": "2026-11-26T13:49:43.427Z"
+    },
+    {
+      "title": "\"美 대중 AI 규제 강화에 엔비디아 GPU 매물 급증\" - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01aFYwQmFwZ2VZTDVhMkluR29jR19ZQS1ZR3FsMnE4V2YxUjRJZE1PQTMzb0JpbzRoaXRzalQzMmNFeGVURi1yNE80NkxHRnVXRXV2UExESVBYci1MRExjRnBMX1JvM0tDdXNsVmdGTlc?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 17:52:20 GMT",
+      "summary": "\"美 대중 AI 규제 강화에 엔비디아 GPU 매물 급증\" &nbsp;&nbsp; 연합인포맥스",
+      "outlet": "연합인포맥스",
+      "outletUrl": "https://news.einfomax.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-26T03:06:52.789Z",
+      "lastSeenAt": "2026-11-28T14:32:10.903Z"
+    },
     {
       "title": "Vero Security raises $11 mn in seed funding for enterprise AI Security Engineering - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXpNMEgyeWxJZTJmR1VYUFU1YWgySUFpY2JwcTZ4RWtYRW1XSVZjdUUtcnM4ZFBqNTViZTRMTVZHRmR1T2pYWkJqMEtYUzdtTVhqaHdLNk1OLWh6NGhVX0Zfc0lEbVhsTklKOTlLekp4T1pwMmlXTDc2Z3JJNmQxakQ1TzJEcEgtbG83WUctUGppajNUMXVLYlNabVdzUXJXVjRVcXQxRFM?oc=5",
@@ -2105,189 +2288,6 @@
       "score": 8,
       "firstSeenAt": "2026-11-25T17:56:40.780Z",
       "lastSeenAt": "2026-11-26T03:06:52.789Z"
-    },
-    {
-      "title": "CertiProf Defines What AI Agent Managers Do as Businesses Adopt AI Agents - Cincinnati Enquirer",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYWh4SnR4RU1sSDFnVDUzNGs3ZEZOSGt1WXVrOU5DeE0xTG1XQTBUOE9RYmpaMEhOQkJuZ0dQWUdkMURybF80eTlSb2lEdWFFdHhOdEhIZ0lWRVNMdExSQ2gtVHJ5dWJ2MTNhNnZHWFVPclhjc1pObWtfckVkMzU1SldyaHVRb1BQbVMtT2NtTU01YWZ6OFJyYTd4VmJYOXNLMXNpYkREZHNtRVhFRG9MZGZCYmM3Q0xIT2daeVZwOUExekZzV0FF?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 16:04:50 GMT",
-      "summary": "CertiProf Defines What AI Agent Managers Do as Businesses Adopt AI Agents &nbsp;&nbsp; Cincinnati Enquirer",
-      "outlet": "Cincinnati Enquirer",
-      "outletUrl": "https://www.cincinnati.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T08:56:42.117Z"
-    },
-    {
-      "title": "Nvidia’s Central Economic Role Means an AI Market Wipeout Could Trigger Broader Fallout - OODA Loop",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU1NeWZkYVo3dEV1akprX001Y0I2SE1NckRqRlFMcVh4bXNTM3RTVnVTTUZHWm5JdU94Z2xLZ1RhWlRwLW9Pd18yeDl4RjNFUVlZT3paakNaNVFtRGFBTjIydU5oN2VpSVM5SmhhendhbC04bndPc2JGZm11Si0wTHN2RGsxQjRIV1VmVk5zNzVITG8yb0dDV2JfMW1KV1kzLWVFdmhRbkQ1MDR4T0NpSm9vZEE3dlhUOEZIbURwVkstYTBR?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 16:02:07 GMT",
-      "summary": "Nvidia’s Central Economic Role Means an AI Market Wipeout Could Trigger Broader Fallout &nbsp;&nbsp; OODA Loop",
-      "outlet": "OODA Loop",
-      "outletUrl": "https://oodaloop.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global",
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI시장",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T13:48:52.958Z"
-    },
-    {
-      "title": "Google, Blue Origin Plan Orbital AI Compute Test - Data Center Knowledge",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnAxWVZidTZ3UHdSbnhBNmFaSFB4cW9wQU9VeGE1RE44Umo4MHpKZEplMmdJWURJek9kdDJkbmxKcm50bDJtck9oR2dlX3d2VjhGX2R2T3dKM0dKTDh1SzF6NWtjWmJodW5mWElGV08wOTdGMU81dkNGajlQNVFMemM1VkhtZW1LVG5WZk4wc1E1dkZmb2JKa1pYTjhFMmFFVEZz?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 16:00:10 GMT",
-      "summary": "Google, Blue Origin Plan Orbital AI Compute Test &nbsp;&nbsp; Data Center Knowledge",
-      "outlet": "Data Center Knowledge",
-      "outletUrl": "https://www.datacenterknowledge.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "데이터센터",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 26,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T08:46:46.763Z"
-    },
-    {
-      "title": "Nvidia fallout exposes China’s fragility on frontier AI - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QeFU5ekN6Q05kNC15NkpUcGlqejFSYzEwYmIzUmt5WjVCTHhqNk5NajdCd3p1UkEzNndNWmNzenlQVVVJZXQ4c2VaaFlUeEVjNHNMTFFVMUF5RFJRRzhxQzRPUlpkNmNtdGNlWmlfeW0?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 16:00:04 GMT",
-      "summary": "Nvidia fallout exposes China’s fragility on frontier AI &nbsp;&nbsp; Financial Times",
-      "outlet": "Financial Times",
-      "outletUrl": "https://www.ft.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 23,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T08:56:42.117Z"
-    },
-    {
-      "title": "NTU develops chips for on-device generative AI - Taipei Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56WHJHSjgtZ1lzR2xUdnBRb1hIc2t2SVBIRnVfTHV5ekctN1ZpMlh0V2YwZ3hMMHo0WFNaQkFlQllMUjE3cXU1X1ZUUnp6ek5qUXNfV3RBYnJfUE1nU0ZEQXhxYkVDN0RDd3ZnQ0JsRFZsLU5kZ0FCU1NR?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 16:00:00 GMT",
-      "summary": "NTU develops chips for on-device generative AI &nbsp;&nbsp; Taipei Times",
-      "outlet": "Taipei Times",
-      "outletUrl": "https://www.taipeitimes.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "온디바이스AI"
-      ],
-      "issueCategory": "온디바이스AI",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T22:36:20.963Z"
-    },
-    {
-      "title": "Speculative Decoding Draft Model: Fix Underconfident Drafts | AgentsPulse - GitHub",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fMS1DeWh1X21HSlBXR3MtTTdXcFlHVTdWdnVQYmFmbUxOUlBhWnB6M2hjTHJGeks4T09rTXdxS09FNTBfSzVNemIyNmJidi1HQXM0T3JfV1FES205ZDJCZHMyZWhVVzNQNDl2bEZtSGhiX1hCU3lJY3JPc3V4QQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 16:00:00 GMT",
-      "summary": "Speculative Decoding Draft Model: Fix Underconfident Drafts | AgentsPulse &nbsp;&nbsp; GitHub",
-      "outlet": "GitHub",
-      "outletUrl": "https://agentspulse.github.io",
-      "source": "가속기 운영 SW",
-      "sourceIds": [
-        "accelerator-software"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 15,
-      "firstSeenAt": "2026-11-26T22:36:20.963Z",
-      "lastSeenAt": "2026-11-27T22:57:12.928Z"
-    },
-    {
-      "title": "Generative AI John Motson is being added to EA FC 27 - TheSixthAxis",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWYtaDVKQXU2MTFzeEhRQ2NQUjU0cWJkbDFyVlZCRzh6cDhjY0x0dlF5WmM4RHdiZnhOU3JybHUwS1E5aXRwQ2dVWmJnbU5wSjZKMVNLQnJqOHRERlNVSXZtQ0FPT3hPZVJJUW9QUFEzQUJsYUE5Rkt3TVdMQVRlcFE5YmtZc25sNWRrV3ZnekNRdTNmYk1kaQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 15:58:01 GMT",
-      "summary": "Generative AI John Motson is being added to EA FC 27 &nbsp;&nbsp; TheSixthAxis",
-      "outlet": "TheSixthAxis",
-      "outletUrl": "https://www.thesixthaxis.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-26T04:06:59.276Z"
-    },
-    {
-      "title": "TSX Slid As Metals Sank And AI Stocks Sold Off - Finimize",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWC1mS2g2U01ta2I4cklwaENhSWlYNEFZcmhYVUxGQ3F6VnhON2YwMTRkMUgzZHhhdDh5aC1BSTVncFFnVjZwZXkycjFWNHVYTzdwTWJMcFNwbU9YcDdtT3VWNm9ZdEMtMS15bVM4UHVtQmU2QlctRWdvMzZueTFsQQ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 15:55:44 GMT",
-      "summary": "TSX Slid As Metals Sank And AI Stocks Sold Off &nbsp;&nbsp; Finimize",
-      "outlet": "Finimize",
-      "outletUrl": "https://finimize.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T08:56:42.117Z"
     }
   ]
 }

@@ -1,7 +1,202 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T00:21:45.931Z",
+  "updatedAt": "2026-12-02T11:45:35.670Z",
   "articles": [
+    {
+      "title": "엔비디아-SKT-리벨리온 \"소버린AI, '윈도 국산화' 그쳐선 안돼\" - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRTYxcWpOSVhQZHJLREhfaExBOC1ydVdHWVQ3NWhyYzBaUUQyYktXdkFXLWYzOExTcFdmVGYyVFhsNG9DenUxaVhBR2FEUTE3RzFnekN3UEt6WVNNRXBLbw?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:33:19 GMT",
+      "summary": "엔비디아-SKT-리벨리온 \"소버린AI, '윈도 국산화' 그쳐선 안돼\" &nbsp;&nbsp; 뉴스1",
+      "outlet": "뉴스1",
+      "outletUrl": "https://www.news1.kr",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA",
+        "리벨리온"
+      ],
+      "taxonomyHits": [
+        "리벨리온",
+        "NVIDIA"
+      ],
+      "issueCategory": "NPU",
+      "score": 27,
+      "firstSeenAt": "2026-11-09T12:07:37.377Z",
+      "lastSeenAt": "2026-11-09T12:07:37.377Z"
+    },
+    {
+      "title": "Stock Market Today, Nov. 9: Nvidia Stock Falls on Probe into CEO Huang; Focus on Inflation Data, AI Earnings - TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWN2NERhQzJKZS1kbXBNbTUwRzF4V0R1QzJ6OGVTMHhuX0R4OWFWbXJ3eVcxWmVNR1A1OGJkeEdfeklyV1pVaF90Ynk4WmE2bGh5MFRMTDVQMUlvQWg5ZmVEdktSeHhrODN6VFB0b0tZZXVhYXZYcWkwT2NZYnRjcVdKMElwUTVzZVJEUldnUzVVTHJJR1dVS0wyOFRBR0huNGxCMVJjMmxfUk14MnJ4MjlGSE5FcUZUazVhbnhacVRGTW5uaVNMOVh0Rlc0UQ?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:33:17 GMT",
+      "summary": "Stock Market Today, Nov. 9: Nvidia Stock Falls on Probe into CEO Huang; Focus on Inflation Data, AI Earnings &nbsp;&nbsp; TipRanks",
+      "outlet": "TipRanks",
+      "outletUrl": "https://www.tipranks.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI시장",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-11-09T12:07:37.377Z",
+      "lastSeenAt": "2026-11-09T22:58:16.912Z"
+    },
+    {
+      "title": "Sarvam Appoints Ex-Microsoft, Google Cloud India Exec To Its Board - BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemRxSjBzdGdsS0N2UTFuckZvNkZYZl83OXJfQnNwel9LTTlGaHRnSjJBRHJlUm5sTzg3bXVuTTRXYTdIMEQ1MUFJSUo5R0pJVkxxcFJVeVZUM01IMWZ5eHJXOXp2YnJOQTRjQTBHUFg5R2toMmJBWXl2V215VWd1YThhMzRrREg4S2EtcS1IVUpoUzNsQVVNLVUwZHFnYTNjazByYUJZUjhsOGhESGc?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:30:05 GMT",
+      "summary": "Sarvam Appoints Ex-Microsoft, Google Cloud India Exec To Its Board &nbsp;&nbsp; BW Businessworld",
+      "outlet": "BW Businessworld",
+      "outletUrl": "https://www.businessworld.in",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-11-09T12:46:06.088Z",
+      "lastSeenAt": "2026-11-09T12:46:06.088Z"
+    },
+    {
+      "title": "Nvidia, Rebellions, SK Telecom to advance sovereign AI infrastructure - Evertiq",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDMySlM1T2JrOGd5NEFNQ215bVNsa2pEdHpWX1RLMHU2dmctVW5ENDNYeDN6MDI0RXJTSHo4Q0JiWDRsWW81TEwxdHdzU1AxdlRzMXhFTk1EajgtWWZaYmZVQ0xrd0tuYzVpRi1kNHZDbkxJejlEY1JUWHJMb2RIeWR5YUd1UVNsNzRKZ3pUUUU0WDQ1ZWdreG9kNjNxN1dSbTZwS3NaM3o?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:30:00 GMT",
+      "summary": "Nvidia, Rebellions, SK Telecom to advance sovereign AI infrastructure &nbsp;&nbsp; Evertiq",
+      "outlet": "Evertiq",
+      "outletUrl": "https://evertiq.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA",
+        "리벨리온"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "리벨리온",
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "NPU",
+      "score": 33,
+      "firstSeenAt": "2026-11-09T12:07:37.377Z",
+      "lastSeenAt": "2026-11-12T07:32:32.958Z"
+    },
+    {
+      "title": "Kravos AI Addresses Engineering Bottlenecks with Zero-Infrastructure Platform for AI Agent Deployment - Voice of ASIA",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNek9ORTY0MnloVzR1TTU5MHdqWGJ4eWhSS3VRckhVY0FBS256bHhOcVJsb2R0WjlhUlpPSUZpQzNEcHZJMExwNVlJUVRfeFowdFBleTUtWW10cHpiak5MbmxjSGxRTktjSWVCbHBaUllxY1ZXa1F6ZFdUekxOUTVvZlFwUFNua1hDTC1sODVkeTdheEhhUEJKczM4Q2dJVEJRQzQzVFEtbWUyR2RHTFMwOV8xdHlKVS1YV1ZKMzU2ZXhfazEyMndqYjlYWWstZ0lsSFE?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:30:00 GMT",
+      "summary": "Kravos AI Addresses Engineering Bottlenecks with Zero-Infrastructure Platform for AI Agent Deployment &nbsp;&nbsp; Voice of ASIA",
+      "outlet": "Voice of ASIA",
+      "outletUrl": "https://voiceofasean.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트",
+        "실증·조달"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 19,
+      "firstSeenAt": "2026-11-09T12:07:37.377Z",
+      "lastSeenAt": "2026-11-09T22:58:16.912Z"
+    },
+    {
+      "title": "Transforming HRTech with Workforce Data Insights - Analytics India Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRTZEVXlUZFJnLWVwX1g5ZExlR3dNVktSeEhjU3dKeXFicjJOZ05hMm9DVEwyOV9DWmoxQkFTZHFETEpRM0taQVlydnp5dFhMYk5YLWdQVnpfM2tmeGx2S0JjaVNsSkpwdmN1WEFiUmN2NXVkdE9WOWhiTy1aMkQ0LW02b0pZUW1TU1llUDRoWEthM2lYRnU2VWN5Y2s2ejUtckxCQnlsb08yeWNHZHJfNDJneFNKa3lZbUl3?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:30:00 GMT",
+      "summary": "Transforming HRTech with Workforce Data Insights &nbsp;&nbsp; Analytics India Magazine",
+      "outlet": "Analytics India Magazine",
+      "outletUrl": "https://analyticsindiamag.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-09T22:46:16.173Z",
+      "lastSeenAt": "2026-11-10T08:21:30.515Z"
+    },
+    {
+      "title": "Can Nvidia’s boss survive a Chinese-spy controversy? - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnE0QURXVHllci10blA2SjFKT1VyUFBlQjNudkpHaWlXMWdUUmxWeHoxWE5jbVVQU0pxWmpuZEtmdnhVSm9aNVZyLTlmTGVZcFR2Z28zbUhKWlVrdDBTWnVYUHZlcEtZVjNFT29EOURORWdqck1JU0JiajlveGtCbWJzNXVDd0xZQzVqR2xheWtJbUoxRlhBYlY3NGY?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:26:30 GMT",
+      "summary": "Can Nvidia’s boss survive a Chinese-spy controversy? &nbsp;&nbsp; The Economist",
+      "outlet": "The Economist",
+      "outletUrl": "https://www.economist.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-09T12:07:37.377Z",
+      "lastSeenAt": "2026-11-09T22:58:16.912Z"
+    },
+    {
+      "title": "NVIDIA's Spy Scare Hits at the Worst Possible Time for AI Bulls - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFNUcVdVRWhkREFvTUFkSk5MTGtBX3FrT3RHaGh5TzI5RDhZRWV5dGdWSkRoampIM2hxM09kZzNDeWVPVHdZZ0RsdmdHMjRuS3lHS2I1S2NDQkt6WXRwYWZUVUhrTVUxMlVGaXdrcXBRajdjRUVJcnVwMWM4OEF2bTdreTZXQ0dLUE5oWGhJUUtoTzFpaTlBZ3dvNjluVWd3UVZncDN2TG1uSDllX2w1Wlo0Mlp0UQ?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 10:26:02 GMT",
+      "summary": "NVIDIA's Spy Scare Hits at the Worst Possible Time for AI Bulls &nbsp;&nbsp; Benzinga",
+      "outlet": "Benzinga",
+      "outletUrl": "https://www.benzinga.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-09T12:07:37.377Z",
+      "lastSeenAt": "2026-11-09T12:46:06.088Z"
+    },
     {
       "title": "Nvidia를 넘어: AI가 선택한 AI 인프라 수혜 종목들 - Investing.com 한국어",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xV1oxMi1GMFVvWmlhbWxQU1BlMG1Rcm9OUnFpM0ZTc2dsTXdsSHJjUGE2RU92SzBDbEhqYWJsa0pMQlFTb0ctdWRWM0tjUU40ZDhpYWJGV3ZEcmZHYXdRYzFEeFBnWlkwQkRzS0JsU0Q?oc=5",
@@ -2181,199 +2376,6 @@
       "score": 13,
       "firstSeenAt": "2026-11-09T12:07:37.377Z",
       "lastSeenAt": "2026-11-09T12:46:06.088Z"
-    },
-    {
-      "title": "South Korea Enhances AI Security with NVIDIA’s Agentic AI Solutions - The Chenab Times",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWZaY0Q2dHd2QTJTZjc5cmxMVlpfQXlmNDlIMVRfQmdXbEhYeXQ3V1RNX3VrQ1lCSDlzcXVlbjRBdkVyOHFHcjR2SndSU3hRZy1hVmJQVEp4eTJXZ3k2XzVaOWlRWmxZVVVIel9NUTZ3ZzlXX25Ld1h2aFhITUJiWC1WMjk1ZDVDMDBRMTluWTI3M2JZaFJiN0E4UkRRZ1NfdmpGWm1HeE4?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:19:04 GMT",
-      "summary": "South Korea Enhances AI Security with NVIDIA’s Agentic AI Solutions &nbsp;&nbsp; The Chenab Times",
-      "outlet": "The Chenab Times",
-      "outletUrl": "https://thechenabtimes.com",
-      "source": "가속기 운영 SW",
-      "sourceIds": [
-        "accelerator-software"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 23,
-      "firstSeenAt": "2026-11-09T22:46:16.173Z",
-      "lastSeenAt": "2026-11-11T00:54:30.056Z"
-    },
-    {
-      "title": "Google and Clalit to build AI health assistant for 5 million patients - Israel National News",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mR2E1UHdoNXYwUnhRa1dPd2N4QVJLZzFsNER5RHVzV0kzcGl5bDkzTmw0eUxkSmNiRFkyR0g2bkVuLWVERnJYajgtMmZoVFMxVTQtS05KbHVsUQ?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:19:02 GMT",
-      "summary": "Google and Clalit to build AI health assistant for 5 million patients &nbsp;&nbsp; Israel National News",
-      "outlet": "Israel National News",
-      "outletUrl": "https://www.israelnationalnews.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-09T12:07:37.377Z",
-      "lastSeenAt": "2026-11-09T12:46:06.088Z"
-    },
-    {
-      "title": "What to Know About the China Spy Allegations Involving Nvidia’s Jensen Huang - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWpIN19mMDlMdm1vcVY1Vm1CODRyQ3BYYWZRbW4tTVdTSy1uX3E3VzRNSEcxc05JU1Z0TE9McUtVa3pvZFVnd01DMDQySmNMc3lwR0g5anh5aDV3ZFJEajVuNXJTOS1HT1hFN0lWVDI2ZmhCanJnQnRSdnZwOVhKNGp1M29jYU14SV9zTEVsZWJ3SDRNUDBSbUJIT0pyVHZQQS13ZXQ1QXdibUJoVEJfNFBkZ2dIR2IzWXVVdXYxUnZRSUY5NkNjbg?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:18:40 GMT",
-      "summary": "What to Know About the China Spy Allegations Involving Nvidia’s Jensen Huang &nbsp;&nbsp; Bloomberg.com",
-      "outlet": "Bloomberg.com",
-      "outletUrl": "https://www.bloomberg.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 18,
-      "firstSeenAt": "2026-11-09T12:07:37.377Z",
-      "lastSeenAt": "2026-11-09T12:46:06.088Z"
-    },
-    {
-      "title": "Nvidia CEO controversy raises concerns over U.S. AI chip curbs for Samsung and SK hynix - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRmdVWlpwNUV2S01MbDhERW9KbUhyclVqeXJWVUNNTEsyNEdzYlhWMlV3WlAzcGZnMl95dTNwNkc2cndlUzRwU3o1dnl4U1ZWNDBaY1Bxckp3ZlRnWndsSHc1RGR2MENrX0IzeExEQnlPWDZvLUljWE9zRlcwdUo5UXlMbldJT3VLV1g2b0NQWVBneVNHNFRPQW1OdlIxc0pVV2k3TF95cVBTdzF1THBxYloxMWxPa19rUVNfcFNLZHRDMWJiZHp2a0RLeDdlelZYeE1QTw?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:17:04 GMT",
-      "summary": "Nvidia CEO controversy raises concerns over U.S. AI chip curbs for Samsung and SK hynix &nbsp;&nbsp; Korea JoongAng Daily",
-      "outlet": "Korea JoongAng Daily",
-      "outletUrl": "https://www.koreajoongangdaily.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai",
-        "global-ai-chip"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "Samsung"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 24,
-      "firstSeenAt": "2026-11-09T12:07:37.377Z",
-      "lastSeenAt": "2026-11-10T04:20:56.793Z"
-    },
-    {
-      "title": "Nvidia CEO's controversy raises concerns about effect of U.S. AI chip curbs on Samsung and SK hynix - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNemZTc2Y5WGhlVHJjV3hvMnJoZW1yRmVkWDVGUlhRNXNEWS1EVHQxMWV4cFJxN1RHbU9hV3o2d0gzODNfV1lYQzNkalJCZHVMMElHaUxIX0NWdklnWjlXMGtJQ3Rkb2haQ1BONTNTbWhjNWcydHJjck5oZ0JfVEg0UWZNZnBMX0tadmdNbDRiNFlVOXlWZ2RtRWpZemtqLUNYMk1HUGxoaHo4UVpLWFhZQ1pDUGJCdXl0MGl5UVJtVV9MbnlDUFRVNnY1WUJEYXcyd0pqcmJ4eU4yRnVkSlNYMEFJRQ?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:17:04 GMT",
-      "summary": "Nvidia CEO's controversy raises concerns about effect of U.S. AI chip curbs on Samsung and SK hynix &nbsp;&nbsp; Korea JoongAng Daily",
-      "outlet": "Korea JoongAng Daily",
-      "outletUrl": "https://www.koreajoongangdaily.com",
-      "source": "해외 AI반도체",
-      "sourceIds": [
-        "global-ai-chip"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "Samsung"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 24,
-      "firstSeenAt": "2026-11-10T07:28:40.562Z",
-      "lastSeenAt": "2026-11-12T07:32:32.958Z"
-    },
-    {
-      "title": "Only 8% Click AI Search Links, Forcing Agencies to Rethink Earned Media Value - DesignRush",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CV0preEtGVVpVeEtqU0pZbWpMVUpoLVpnTHVMTHExaEN1dmVpRVJMUHNYYzlodXozaktyT2Voel9sZlJlbG9NMzRfY2RJQnhsUm5qaUNRRVk1WGQ3RkVaZ19rNVZGcTNXLVpF?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:16:03 GMT",
-      "summary": "Only 8% Click AI Search Links, Forcing Agencies to Rethink Earned Media Value &nbsp;&nbsp; DesignRush",
-      "outlet": "DesignRush",
-      "outletUrl": "https://news.designrush.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-09T22:46:16.173Z",
-      "lastSeenAt": "2026-11-10T12:59:31.488Z"
-    },
-    {
-      "title": "Nvidia shares slide as it probes alleged Chinese spy scandal - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3VKdWJFVzFQMEtxRW5JaEhiOWpNVkEyd0tJTUhtdWRyS1lCR0lJaFFyN2hvc1ZDZklzSmdyZUwwMVVEV0V3Y2loOFgwSno1ZHlZYXB2bUpjaS1STmt3cTdBRjh3c1o2TFktRzdaVHBaSjVUeU9tLTdweGcxV0hKWmNlTzk?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:15:56 GMT",
-      "summary": "Nvidia shares slide as it probes alleged Chinese spy scandal &nbsp;&nbsp; Financial Times",
-      "outlet": "Financial Times",
-      "outletUrl": "https://www.ft.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-11-09T12:07:37.377Z",
-      "lastSeenAt": "2026-11-09T12:46:06.088Z"
-    },
-    {
-      "title": "젠슨 황 리스크, 삼성·SK하이닉스까지 번지나…HBM 공급망 촉각 - 포인트데일리",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTjdtR3JEZ0lfWm9YTGNNbmlWV3k0TUlkZjBuS2VnRXN3LTU0VkVQeGhvNFFOMExlUHJTYmNPNHBiOWpjYlNXelN2dTNpOW9UMWVlSlFEeDZ1M1hDcHFLOVV6NVIxM2p1c1JYU3NVU3XSAXRBVV95cUxNaU9DUktYMURBNU93U3VXTXRTUlV1MElwZmpjb2N6a0hkRzhSVDloclE2X1BoWl9aUjd5aTB1VVlKTFY4bDl1NTJNN09wNkZ0cDJoZUVUOUdFbnYzSUJ5UlhidW1aNVE4eV94Wkdtd0RjNUhWMw?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 09:12:30 GMT",
-      "summary": "젠슨 황 리스크, 삼성·SK하이닉스까지 번지나…HBM 공급망 촉각 &nbsp;&nbsp; 포인트데일리",
-      "outlet": "포인트데일리",
-      "outletUrl": "https://www.pointdaily.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure",
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-11-09T12:07:37.377Z",
-      "lastSeenAt": "2026-11-11T01:54:03.553Z"
     }
   ]
 }

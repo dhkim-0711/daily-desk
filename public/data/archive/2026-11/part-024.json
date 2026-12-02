@@ -1,7 +1,186 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T00:21:45.931Z",
+  "updatedAt": "2026-12-02T11:45:35.670Z",
   "articles": [
+    {
+      "title": "Nvidia Blackwell Rack Appears in Shanghai Loan Filings Tied to Megaspeed Founder’s Data Center - CASRAI",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQekRfdW1vaVMtMlBMN2FUQjBfOU9BdVREeTJQNERndFFXbkV4RlZUV3l3bkJONUlrbVRxMU9MaWgxZFBWNHh0WF94cDlLMnpCT0tPbmlsVGJobkhHcDk3blRBbFhMVmxTQ3lqU1VKZ1V0cTN6M3ZZSEx0RGhNU2E5blBqSGI?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:33:03 GMT",
+      "summary": "Nvidia Blackwell Rack Appears in Shanghai Loan Filings Tied to Megaspeed Founder’s Data Center &nbsp;&nbsp; CASRAI",
+      "outlet": "CASRAI",
+      "outletUrl": "https://casrai.org",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 18,
+      "firstSeenAt": "2026-11-29T03:00:38.929Z",
+      "lastSeenAt": "2026-11-29T13:16:12.164Z"
+    },
+    {
+      "title": "SK \"K-AI 얼라이언스, 회원사 100개·기업가치 100조로 키울 것\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOMnIyX1VjSkUyMVJNajl2RTJjV3QwZk0zeXZlRGNnSzhWZkt4V2ZCTkhRaWg5OGZYaHRGQXl6enNpS0dqNDJLeldtd3ozSUpILTd2djVndWtkTVdFeTBOQdIBeEFVX3lxTE0wd2RYVFM0Um9VT1RoX3hlNUdzOS1tdUtEeHBEb0phTFNWdlM2cVBqdUJ5TThURnlFNF9pWkRrQm1zUDhFSlE0SVBQdEY5T1BlNnk2UVVzQWRYMUF1bU1VQU9IRzBZYV9JWVQwRWp3NTlWU29zT19PdA?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:32:31 GMT",
+      "summary": "SK \"K-AI 얼라이언스, 회원사 100개·기업가치 100조로 키울 것\" &nbsp;&nbsp; 뉴시스",
+      "outlet": "뉴시스",
+      "outletUrl": "https://www.newsis.com",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "rebellions"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-29T03:00:38.929Z",
+      "lastSeenAt": "2026-12-01T16:28:35.218Z"
+    },
+    {
+      "title": "'호남 반도체 본궤도' 12월초 산단 입주협약…소부장도 담나 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93azNPYTVDTzhvekVSTEpCcGdWWUUzNklXcW1oWFlTZ0dId2gxaE9wNmdsMXE1dkJvRGowUnpaNGdSZ2g1UW9RdDBVbF9LaHp6aHJNN3lmRkx4ZDFFMGQyYtIBeEFVX3lxTE9vNU5CdFVncENFdVotR0luNlpwRzJyVUQ4V3FYc0pMX1ZPdlYxTXFxVzE1aGdZNi1jaWh3VU1LTXNsQUZYcEYtVGYwRko3Uy13Y1c2ejh2WmxUX3g5cllLZkdrNlBFaHFtTVZFVjNuN2ZRVXhBdHpQaw?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:30:00 GMT",
+      "summary": "'호남 반도체 본궤도' 12월초 산단 입주협약…소부장도 담나 &nbsp;&nbsp; 뉴시스",
+      "outlet": "뉴시스",
+      "outletUrl": "https://www.newsis.com",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-29T03:00:38.929Z",
+      "lastSeenAt": "2026-12-02T00:21:45.931Z"
+    },
+    {
+      "title": "SK AI alliance targets 100 members and 100 trillion won in combined value - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1lPODM1SWNUenZ0MktFY25tNjJCdTUtUTRxOHdIYlJFM1JVZEJlbjdIUzVIMmxQVERvVDdnZ1ZWRGpwdGFSeW5zY2JKRGM5YmNqX2llaHJVcHN3ZHdwRHdGb3lfdTJhcnlaT2JiekY5bmV5c0VhNUMxVW9mS2hjSzFB0gGWAUFVX3lxTE9PRjNDQ05PWFVsNVJLWmNMMXlIczFPbHBXMS1KT29PMlFfNk1OZ1ZEY09HLWhPeEFMUy10Yld5aTlDY19HVDh3aVEtOTlLT2ZqZEhYc04yUXc0dDd0QTNTRF8tXzI2WkZNcmpselV4ZXJsWmJZb3QyWDJjVmJpMl92cDNXSENDY1FPZlhyU2F3V3FCVktUUQ?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:26:00 GMT",
+      "summary": "SK AI alliance targets 100 members and 100 trillion won in combined value &nbsp;&nbsp; Chosunbiz",
+      "outlet": "Chosunbiz",
+      "outletUrl": "https://biz.chosun.com",
+      "source": "HyperAccel global",
+      "sourceIds": [
+        "hyperaccel-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-29T03:00:38.929Z",
+      "lastSeenAt": "2026-12-02T00:21:45.931Z"
+    },
+    {
+      "title": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMVM5N0c5LVVVeF9Eb1FoRXc1Z2hFdkpLOVpsclVvdmVmb29wLUNNUU9YTm1LN0tWTFhwMjB2alhrbWtpNHZrRXRIdldRVjBKcnRaQTVBaWtTUllYaXdDa0JyZHpRUlVQaG02cFJ4Y3pFZw?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:25:31 GMT",
+      "summary": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom &nbsp;&nbsp; KuCoin",
+      "outlet": "KuCoin",
+      "outletUrl": "https://www.kucoin.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-29T03:00:38.929Z",
+      "lastSeenAt": "2026-11-29T03:00:38.929Z"
+    },
+    {
+      "title": "AI가 당기는 전력 청구서: 데이터센터 52GW 팽창이 바꾸는 가스 시장과 기후 계산 - 유스연합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtemNzTFhpTnVQekN1c1d5a2JtQng0WWhqV0RUODNVT3g1dWo4RTRQU0tzQzRhUUxaZkRWVU1kRV80b2k5aDBLLWpOeERsUWEzT21j?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:25:27 GMT",
+      "summary": "AI가 당기는 전력 청구서: 데이터센터 52GW 팽창이 바꾸는 가스 시장과 기후 계산 &nbsp;&nbsp; 유스연합",
+      "outlet": "유스연합",
+      "outletUrl": "https://www.youthassembly.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-29T03:00:38.929Z",
+      "lastSeenAt": "2026-11-29T03:00:38.929Z"
+    },
+    {
+      "title": "중국에 단 1%라도 빌려줬다간…“칩 절대 안 팔아” 엔비디아 판매상 초강수 꺼냈다 - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2bTJTSVRlb3NTaFkxc3hFb2YxbzdsM1N4c2tlOVp4bFVKZ2JBVWVHSjB2MmVzbU5oeFZsS0R2N3FvNTg2dUNqWjZ5MzNUMGVHUmfSAVNBVV95cUxNZld5RmRLN2FCRFRyUGhBV2dwV3ZwN1ByandseVg4azJDTXZBMTJ5eHJvMVBtZjJETVBsR252NERjNDVHMnZiaFQyUlBJRzZWUXVSOA?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:24:30 GMT",
+      "summary": "중국에 단 1%라도 빌려줬다간…“칩 절대 안 팔아” 엔비디아 판매상 초강수 꺼냈다 &nbsp;&nbsp; 서울경제",
+      "outlet": "서울경제",
+      "outletUrl": "https://www.sedaily.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-29T07:40:26.575Z",
+      "lastSeenAt": "2026-11-29T07:40:26.575Z"
+    },
+    {
+      "title": "AI 데이터센터 전력 쟁탈전, 가스 발전 급팽창의 경고 - 한국공공정책신문",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1lSFdKeDhQV19feDZMOGtPTDVvR0cyMUVCZTg2YTVvT1VZMUZ3bnRSN0tYb2Rid1lMMlFEODFCLU02UVU?oc=5",
+      "publishedAt": "Sun, 29 Nov 2026 00:21:43 GMT",
+      "summary": "AI 데이터센터 전력 쟁탈전, 가스 발전 급팽창의 경고 &nbsp;&nbsp; 한국공공정책신문",
+      "outlet": "한국공공정책신문",
+      "outletUrl": "http://knpp.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책",
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 19,
+      "firstSeenAt": "2026-11-29T07:40:26.575Z",
+      "lastSeenAt": "2026-11-29T13:16:12.164Z"
+    },
     {
       "title": "\"호남 반도체 클러스터 대비\"…광주 광산구, ‘반지 원정대 새싹 캠프’ 운영 - 진일보 | 전남일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WOEc4TFBsaUQ0azZZWWZaUnotSXZzalpqU3psaDE0WW5pTHViMlgwWkc4ZVRnSUJQWVNIQksxcGlFdzUwdjB5bmFIOWxsUzJIaXBBbWR4cmRjWkJoYmJHc1NSTHdhazFnU0IwZ0lrbw?oc=5",
@@ -2083,184 +2262,6 @@
       "score": 15,
       "firstSeenAt": "2026-11-28T20:53:35.504Z",
       "lastSeenAt": "2026-11-29T03:00:38.929Z"
-    },
-    {
-      "title": "Code-Driven AI Illustrations: SVG vs Image Models - explainx.ai",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNEZueWlkMEVib29mYWloeWtvV1lZcW1NMl9MaGllSDExNkVXRmZCaDBvUUFiNnh3U3VHbTBsOXlLejB3WkRkdXZudzg2Q0lWSm16ZGZ6dUplUkhpY1BzTVVOYmJlTmEzamI1U0ZiQkZzUjlFbVFOMHEzMmN0LTBmTnVGQzJYLS1XdDNLZVRKTDEwU2ZLcXlhVlpKX2RCVENNWTdZdWV1YTJsdExfbDhn?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:39:01 GMT",
-      "summary": "Code-Driven AI Illustrations: SVG vs Image Models &nbsp;&nbsp; explainx.ai",
-      "outlet": "explainx.ai",
-      "outletUrl": "https://explainx.ai",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-29T03:00:38.929Z"
-    },
-    {
-      "title": "Code-Driven AI Illustrations Beat Image Models for Editable Design, Says Willison - explainx.ai",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNEZueWlkMEVib29mYWloeWtvV1lZcW1NMl9MaGllSDExNkVXRmZCaDBvUUFiNnh3U3VHbTBsOXlLejB3WkRkdXZudzg2Q0lWSm16ZGZ6dUplUkhpY1BzTVVOYmJlTmEzamI1U0ZiQkZzUjlFbVFOMHEzMmN0LTBmTnVGQzJYLS1XdDNLZVRKTDEwU2ZLcXlhVlpKX2RCVENNWTdZdWV1YTJsdExfbDhn?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:39:01 GMT",
-      "summary": "Code-Driven AI Illustrations Beat Image Models for Editable Design, Says Willison &nbsp;&nbsp; explainx.ai",
-      "outlet": "explainx.ai",
-      "outletUrl": "https://explainx.ai",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-29T07:40:26.575Z",
-      "lastSeenAt": "2026-11-29T13:16:12.164Z"
-    },
-    {
-      "title": "Google Gemini Notebook upgrades Flashcards with visual learning and study reminders - Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnpIeHhOSklKSWdIeXdDYXVERl93NW5RMnpEYzlnb2JRWjJKdkNkTndNcDVXeDR0VVU4T0t6SVlQUlZUdGRXaDI5dnlnQ3FuOFNPd3lQSkszaHk4SFdieVJsY2xhZzdTWUpMOWJOMU9XVjJId2hYZnhEbzB2WEJFRUczRFYyenVKRGx0a2FtaF9kVTdVcjdpbDRqWG1uc2lK?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:31:53 GMT",
-      "summary": "Google Gemini Notebook upgrades Flashcards with visual learning and study reminders &nbsp;&nbsp; Yahoo Tech",
-      "outlet": "Yahoo Tech",
-      "outletUrl": "https://tech.yahoo.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 15,
-      "firstSeenAt": "2026-11-29T12:35:41.900Z",
-      "lastSeenAt": "2026-11-30T03:22:19.718Z"
-    },
-    {
-      "title": "Musk says Google has ‘expressed interest’ in renting more AI computing power from SpaceX - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dzlVdEZ3VmlKY3BoX1g0ckViZTlxZ1BKS05jcnBxVVc0T2FVdm1sZ3pkcFhBbGNINXV5OWVVdkJXbU96Q21fc0VvQ3ROcThuTmlqT2JRa3JVWXEyUW5rbHVBMGRRbEprYkp4QjFWU0lROGx5TEHSAXtBVV95cUxPbTlxdmY2Q1lkV1lEVk1KNkFlWlRrenBWZlZxMWJuSGZsY1ppU3dLa2MwMWZkZzExYWV5MmZDNThKTWZKSElUNFBtWElaRE16X0VtTy1qaFQtRVdEVjJkX3UzREdUWl82UVhnbDh4dDFiaEVRNG53TEVfU0U?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:30:00 GMT",
-      "summary": "Musk says Google has ‘expressed interest’ in renting more AI computing power from SpaceX &nbsp;&nbsp; The Hill",
-      "outlet": "The Hill",
-      "outletUrl": "https://thehill.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "Forget Nvidia? Jefferies Names 5 Other Tech Stocks to Watch After November's Selloff - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHVLOUxWeWxkNEJhdmJqTkE1YXF3cEEzbXdoZW9GbXRXaGpJU0haZGxGZVFCRGtfM3k0ZUluYUFnSF9rOW1UM3V4Rm5paGhieGN0X1IwSDYwLTQwdUEwX2t2QV9zUWlub05IUlFTWWZyV0I0Wm1jNWgycG5ibVNCeHc5QTVCUm5pbDZzU0lZRC15Tm1Hbmk3Yi1DbHVYQzdKT2pjRHVpY1BmWVltRDVNSA?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:27:13 GMT",
-      "summary": "Forget Nvidia? Jefferies Names 5 Other Tech Stocks to Watch After November's Selloff &nbsp;&nbsp; Coinpaper",
-      "outlet": "Coinpaper",
-      "outletUrl": "https://coinpaper.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-29T13:16:12.164Z"
-    },
-    {
-      "title": "I am switching from Google Drive to OneDrive on Android just because of this single feature - Android Police",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmZEdkpqai1QamJMS0RhajlmV3J3ZzFwbWE2b25WWDRQQkN1Q2xPRnVOeDlVZnd0N3N6MXNrVE5ORzhaVHA0TWJKTVhkdGIySDMzSHFGYng2UXd0cm9NNm1BeUNRNl9WbWFxN1RCcUVqczRwRU9yRFNkendlcFUzbHZwT3NNeHdhTHpPbnlzWHB5d0FMeWZTcUdyWDd3OFU1Rzk1amtMMHRNZzhGYVBlN2J0Rk54Rzh2?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:16:10 GMT",
-      "summary": "I am switching from Google Drive to OneDrive on Android just because of this single feature &nbsp;&nbsp; Android Police",
-      "outlet": "Android Police",
-      "outletUrl": "https://www.androidpolice.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 15,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-29T13:16:12.164Z"
-    },
-    {
-      "title": "Parental Generative AI Advice Linked to Higher Childhood Vaccination Uptake in Japan - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2RPaHdkVkR4R244NUhaQWt6My13VDEwakRTVER0Ql9Xd0tyWmttTHUzQ2pBU09USEU1OHhhVnh2X1kzS05WcDRQYk5OeWZIM1lESjg4c2hKN1pKWjdoRWh3TTB2QW1JOHFvdklkQ3JiVDM0RUtrUTJvTUIxRllkNGJWRGUxLXlna0NBeUttMnpkZE15eFF4UEdqanIydEZBak5IZGUxZGlQSGFJX1E?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:13:34 GMT",
-      "summary": "Parental Generative AI Advice Linked to Higher Childhood Vaccination Uptake in Japan &nbsp;&nbsp; Bioengineer.org",
-      "outlet": "Bioengineer.org",
-      "outletUrl": "https://bioengineer.org",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "Amazon's $578B Backlog Could Explain Why It Refuses to Slow Down AI Spending - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVF5NXBiN1JvUVdpUHZaZ3VjMTgxWGYxeXhyNGYyanZFd0taSmpaeF9LcEZKenZxUGNMb2twMW85YkItTGp0THkzTjVwRVVKVHpTdUFxdDBtV19XVThwWEl1ajVoOGpkMVpIWmdMbkEtV1dSQmY5NzNhdUI2RFF1TjJ0RG1YUVdHdlFacUwxcWdfcG1KLTZrb2lxelVsWGVqODZWcWJDVWUxSWZtYlRr?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 19:11:27 GMT",
-      "summary": "Amazon's $578B Backlog Could Explain Why It Refuses to Slow Down AI Spending &nbsp;&nbsp; Coinpaper",
-      "outlet": "Coinpaper",
-      "outletUrl": "https://coinpaper.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-28T20:53:35.504Z"
     }
   ]
 }
