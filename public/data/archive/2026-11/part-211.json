@@ -1,7 +1,80 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "[AI 프리즘] ‘AI 중앙은행’의 흔들림…젠슨 황의 엔비디아 비밀 장부 열리나 - 위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBscDhLaUpJaEVUX1oySzlyVHprUzVsZHBSYUdTREx5Znp3N3hORUxHWWhjem9hWDZKS2ZtTWxHU1REUFktMW45eUpuYUNsa0I1VVFDdldSYUcxOUROLVhvODVQaS1ObzNkT0NrR09fUWI?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 07:48:27 GMT",
+      "summary": "[AI 프리즘] ‘AI 중앙은행’의 흔들림…젠슨 황의 엔비디아 비밀 장부 열리나 &nbsp;&nbsp; 위키리크스한국",
+      "outlet": "위키리크스한국",
+      "outletUrl": "https://www.wikileaks-kr.org",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-13T12:06:19.034Z"
+    },
+    {
+      "title": "[분석과 전망] ‘젠슨 황 이후’ 엔비디아…韓 협력, 속도 유지할까 - 아이티데일리",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9keHNOdnpROTM3dkVDUVo1QXk4WnJzd0FMYzBXZjBGM05rV2dlSUtEcVdOQlFaWmhCTndva0xfcWw0NFdqUzVPbTFXQWp1Z3haem12RW1DS2lveUNlUWhWUVd2Q25rS1hZ?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 07:48:27 GMT",
+      "summary": "[분석과 전망] ‘젠슨 황 이후’ 엔비디아…韓 협력, 속도 유지할까 &nbsp;&nbsp; 아이티데일리",
+      "outlet": "아이티데일리",
+      "outletUrl": "https://www.itdaily.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies",
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-13T12:06:19.034Z",
+      "lastSeenAt": "2026-11-16T07:03:04.450Z"
+    },
+    {
+      "title": "젠슨 황 사임에 정부 긴급 점검…엔비디아 \"GPU 공급 차질 없어\" - 한국일보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RQ1JBQnQtUWxKdEZ2U2djdU13QVM5dUlIM3A5WnZPNE9aSjBxNEt5Qkw4djB4djVIX3JRT2hJS2ZBVXg5MmVGXzZoakZ2Q0ZzMHM3NzJndjJmejEtaUg0djdvWWdHWDV4emFVMVR30gFzQVVfeXFMUFBTYlpUTUVWdXdERUczUTh2SnNaNGl2WWpkaW9SLUJtd3VYNHhoaWwtM2l0eXU4aHkxVXRRRlU5Ynk1RXFIdkt6S3hFQlpyNXMxb05xMGlqVnVtYTNTMTFfZUdZMkxjaW1HdlQyc1RLNGY1Zw?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 07:47:00 GMT",
+      "summary": "젠슨 황 사임에 정부 긴급 점검…엔비디아 \"GPU 공급 차질 없어\" &nbsp;&nbsp; 한국일보",
+      "outlet": "한국일보",
+      "outletUrl": "https://www.hankookilbo.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-14T02:18:46.312Z"
+    },
     {
       "title": "AI 유니콘 403곳 중 한국은 6곳뿐…중기부 ‘K-AI데카콘’ 승부수 통할까 - 위키리크스한국",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcE5jNVc1V1NzSFlwUTFuV3cyR1lTdVV1MllTcHFrOWFHd1BoVF9nUTJaUW8tMEhzeFdPTVZNNkxSM0RfNnA5VXlfYXJzRkZzUGJSWlFFSk5HamFxNmlDMldjcWkxN1h6WFJRcGZ4cVA?oc=5",
@@ -2191,77 +2264,6 @@
       "score": 14,
       "firstSeenAt": "2026-11-15T11:30:04.859Z",
       "lastSeenAt": "2026-11-16T12:39:32.411Z"
-    },
-    {
-      "title": "Intel forms 23-company Korean AI alliance as it pitches HBM-free inference GPU - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHhHLUptalMyeFNNYk5pSC05S1lqOTl5Z0dZZmlQaElkVHE5TjlVeDN4azRUaGJpNVhoS3dVQmpMVlVLcjIwZlZrWmpQZTlJUENFOXZUc3N4blZyckxGc3FaeFZqa0JIUTlFeGRlcXl5eXVWcFlFaWZuanUxeTJXZ1RUTDhTNVBuVUZfRHE2Zw?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 06:40:01 GMT",
-      "summary": "Intel forms 23-company Korean AI alliance as it pitches HBM-free inference GPU &nbsp;&nbsp; digitimes",
-      "outlet": "digitimes",
-      "outletUrl": "https://www.digitimes.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "추론"
-      ],
-      "issueCategory": "추론",
-      "score": 16,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-16T01:56:15.305Z"
-    },
-    {
-      "title": "젠슨 황 떠난 엔비디아…증권가 \"非엔비디아 진영 주목\" - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBTDFDZ1FKX0pOZHZ5UkJCWWRiX0tIazQzWGJDYTRZbWpiQkJNTTVSRDBWdzh1VGMyWGpjbWJzNkU5b1dvbEthT2NtSGNwSVlIMllxMFNEMTRrZw?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 06:39:47 GMT",
-      "summary": "젠슨 황 떠난 엔비디아…증권가 \"非엔비디아 진영 주목\" &nbsp;&nbsp; 한국경제",
-      "outlet": "한국경제",
-      "outletUrl": "https://www.hankyung.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-13T06:55:40.274Z",
-      "lastSeenAt": "2026-11-13T12:06:19.034Z"
-    },
-    {
-      "title": "젠슨 황 스캔들에…엔비디아 ‘의료 AI 제국’ 야심도 흔들리나 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uSmJrU1RUZm5tSjNKdTV2c3pKM0hmRDNiWHFuRGZ0SlItbWVPdENaWE80cGhsRjB4cHdaUWVwU0VTTDRvclVfWFlGX3VCYW1lMEdGekdhX0Ewdw?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 06:39:15 GMT",
-      "summary": "젠슨 황 스캔들에…엔비디아 ‘의료 AI 제국’ 야심도 흔들리나 &nbsp;&nbsp; 한국경제",
-      "outlet": "한국경제",
-      "outletUrl": "https://www.hankyung.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies",
-        "accelerator-strategic-deals-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-13T06:55:40.274Z",
-      "lastSeenAt": "2026-11-16T01:56:15.305Z"
     }
   ]
 }

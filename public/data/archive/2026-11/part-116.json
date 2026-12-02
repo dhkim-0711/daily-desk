@@ -1,7 +1,77 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "Could Jensen Huang Land At Nvidia Rival Intel? - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYkhHQm5ncjdJOUttaW5CRkVUV0RWTlE4c29LVlRFVnRqWmwtcWhOWmdXeTB5bVlIZExWb3ZSLW1IVWIwM0ZkS3pIZTgxOHNOOGtiVHlWWEhrbVZOV1ZHVGZnY3p4U2U0eWJWeVBvV2Zyc3lOM0h0ZDhmV3NaQ2prLXU3eUdJTVh3ZnI0dmZHbXBLdw?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 20:04:00 GMT",
+      "summary": "Could Jensen Huang Land At Nvidia Rival Intel? &nbsp;&nbsp; Investor's Business Daily",
+      "outlet": "Investor's Business Daily",
+      "outletUrl": "https://www.investors.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-20T21:02:10.373Z",
+      "lastSeenAt": "2026-11-21T16:58:39.799Z"
+    },
+    {
+      "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs - Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWJ2Ynl0elFmc2U2cHV6em9qVVp6SGdacE1hRjdjaEJsZExHRDhkSm95cDYwNGxDN3pwY1dBYkhSSkgzd0JveGJUMExPaDBXS2lrc0hCaUtOd09ZUUdPRWNjNHZJOXZhRkpmajhral9vZDV1WjV3UzItRnhiU3Y5NmtKV3JueDZQVHVlaEFTamxxOG1pUm9KdTlXazlOSXEtLUNFdkJmaFY0cG9td1hqV2dCLTF4b2t0ZXZBVVVQSHh0Zy1OY05EV0NwcmJ1c2Ni?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 20:04:00 GMT",
+      "summary": "Nvidia server suppliers halt Southeast Asia shipments over US curbs &nbsp;&nbsp; Nikkei Asia",
+      "outlet": "Nikkei Asia",
+      "outletUrl": "https://asia.nikkei.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-20T21:02:10.373Z",
+      "lastSeenAt": "2026-11-21T07:34:55.438Z"
+    },
+    {
+      "title": "“We are not querying like humans anymore”: OpenSearch’s Bianca Lewis on why AI agent mistakes look like successes - The New Stack",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51bVlJdmVXMTJzMWdwcHV5MWI0TDVJNVVzeHFKdkt2VU41aC16dXhVRzBvQUZia3lKQlJzM25PTktIajdFYWlFZzZFRFRPNm9RUTNRS1VOa1VnQnVSdGNqUXF5dzBpZFA4?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 20:02:46 GMT",
+      "summary": "“We are not querying like humans anymore”: OpenSearch’s Bianca Lewis on why AI agent mistakes look like successes &nbsp;&nbsp; The New Stack",
+      "outlet": "The New Stack",
+      "outletUrl": "https://thenewstack.io",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-11-21T00:57:38.921Z",
+      "lastSeenAt": "2026-11-23T07:52:11.606Z"
+    },
     {
       "title": "Intensifying AI rout wipes out Nasdaq's 2026 gains. Alphabet is a tech bright spot - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmEtQVFCYWx5emI3RElNeHhOU3VNbGphc0JWdnRJR200azRLcVNualJvOTZEX1BCQ2s5TXFtRHdWVDF6SFNFWXFiMEVXb1dOc0dxOUVlVjFFU1hoRjBDSjh2cUVKb0pVZzN1SEhDdmdmRlBKcnByVmI1T2NCeU41YnMzNkFRN1NISkxLWmZhOFduTmlZZ0VyXzB3Y2w2WVM2RWR4U2MtZFYwWHlrblh2YzVUeGFTRWtIbFE?oc=5",
@@ -2274,78 +2344,6 @@
       "taxonomyHits": [],
       "issueCategory": "AI시장",
       "score": 13,
-      "firstSeenAt": "2026-11-20T18:50:11.817Z",
-      "lastSeenAt": "2026-11-23T14:28:51.610Z"
-    },
-    {
-      "title": "How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale - Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUllEOTg2S2RVUENtalMyQk1HRzc0eXZGcU9aQWdPellyWm16b1JzUXd2U0t3Y0VtY3FoMlZhbUFQZC01YUhtNnN5VTBZLTZPTVZLYU11ODNYZm94LVprMVVoNmJaY1VyNnNITzJQZi05aGlYTWFUaFhweTFqYm9TOURMeHJMbTF3MUNGWmEwQVRvZVN6RHFhV0w1cTRGMk04cXg3cQ?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 17:37:36 GMT",
-      "summary": "How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale &nbsp;&nbsp; Google Cloud",
-      "outlet": "Google Cloud",
-      "outletUrl": "https://cloud.google.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 17,
-      "firstSeenAt": "2026-11-22T02:09:02.238Z",
-      "lastSeenAt": "2026-11-22T20:18:33.558Z"
-    },
-    {
-      "title": "Where $6.6B in AI Agent Security Funding Went - Security Boulevard",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdWlJcExvLWtUWVpaVlR6clAycHpmZXpaU2JYcUNFSHE0b2dqZnJEUXFSMDgzeVhVdlBvSnFtVnBWdHczLVZQRVN2T09CZU00ZVZJcklubkR0R0tzNTBfZW91cEl0ZC1QMXN2R0IxaC1GQUZiTW9qcHpFZXpsM2tobjExcmRIRUEzU2hn?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 17:37:15 GMT",
-      "summary": "Where $6.6B in AI Agent Security Funding Went &nbsp;&nbsp; Security Boulevard",
-      "outlet": "Security Boulevard",
-      "outletUrl": "https://securityboulevard.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-20T18:50:11.817Z",
-      "lastSeenAt": "2026-11-21T12:32:33.070Z"
-    },
-    {
-      "title": "Microsoft's Copilot strategy offers path to enterprise AI growth, says Bank of America - Proactive financial news",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZDcyMjZLS055cVcydXB0MUxGTkkzeVhmMjJGSkVTMEhwZjVfQWp5aHJmR0Qxbk82UGpWZnBTVUJqRDR1ejBsMVUtTE9KdkRZVjBwOGZpWl81LU40LVNwcmFwclFQRXBlVncwak84SjB2c1JOa2h0eXNCdno2Rkx0NGxWSWNFS0VWUHF0U0tSbUtSRmI3RVZYbEZlRGhCWXpEeHM1R3hURTdIQ0JYUW1SSS1XSkE2NHNFSVdCRV9kM0l5c2UxQ0s1Q0ZfZnpXLWxZTWZmamZPS0tfM0FSU1RqZU4wNU16c0JnOUN2SA?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 17:36:00 GMT",
-      "summary": "Microsoft's Copilot strategy offers path to enterprise AI growth, says Bank of America &nbsp;&nbsp; Proactive financial news",
-      "outlet": "Proactive financial news",
-      "outletUrl": "https://www.proactiveinvestors.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "실증·조달"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
       "firstSeenAt": "2026-11-20T18:50:11.817Z",
       "lastSeenAt": "2026-11-23T14:28:51.610Z"
     }

@@ -1,7 +1,83 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "강서구, 구글·퓨리오사AI 현업자 초청 AI 특강…미래 인재 역량 모색 - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fcTJkSzNjWnZEdFU2LUk1QTM3Q0M1WkRpS040eC00eWdRai0zQU1ndmJwNHJHOFZpbWVIeGE5SEw5M0lSNHlJX0V1bl9XOW16ZElCM3BB?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 08:39:19 GMT",
+      "summary": "강서구, 구글·퓨리오사AI 현업자 초청 AI 특강…미래 인재 역량 모색 &nbsp;&nbsp; 헤럴드경제",
+      "outlet": "헤럴드경제",
+      "outletUrl": "https://biz.heraldcorp.com",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "furiosa"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google",
+        "퓨리오사AI"
+      ],
+      "taxonomyHits": [
+        "퓨리오사AI",
+        "Google"
+      ],
+      "issueCategory": "NPU",
+      "score": 27,
+      "firstSeenAt": "2026-11-18T12:58:19.116Z",
+      "lastSeenAt": "2026-11-21T07:34:55.438Z"
+    },
+    {
+      "title": "엔비디아 메모리 장기 계약 확대…젠슨 황 공백에도 삼성·SK, HBM 기대감 - 아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LVmVKbnNLWUpId3o3T1hPaTExYWdBOHhSV0p3NXcxaFdpQktjZ1VYQlpyN1ZMa2xnRTlDc0JpbWlLQzJzYkF2cU15bmtqTUhCeXlhR3lfLUtDS3g3WlNWajV5ay1PMzdiZm9PbWpn?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 08:38:41 GMT",
+      "summary": "엔비디아 메모리 장기 계약 확대…젠슨 황 공백에도 삼성·SK, HBM 기대감 &nbsp;&nbsp; 아시아투데이",
+      "outlet": "아시아투데이",
+      "outletUrl": "https://www.asiatoday.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-11-18T12:58:19.116Z",
+      "lastSeenAt": "2026-11-21T07:34:55.438Z"
+    },
+    {
+      "title": "AMD completes Taalas acquisition to expand AI inference portfolio - varindia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnpBek1PbFA3VFhsc0FkUzFHY1VmazY5MExKSDY4eXRmNlNodHpmWHM5UElCYURZT0ZBZXBIVjE2dGpaYVVyT201dk9NZzczTzFaMkkteFE3cU5FMjUxN0YwanluSU5fUXJpRUdxYlFLQTRPeXBYOVQzNy1GdTBhN0xIV3JudWFZUklTQ2lYMlpfN2hpeXZmNVRWTQ?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 08:38:27 GMT",
+      "summary": "AMD completes Taalas acquisition to expand AI inference portfolio &nbsp;&nbsp; varindia",
+      "outlet": "varindia",
+      "outletUrl": "https://www.varindia.com",
+      "source": "글로벌 가속기 전략적 거래",
+      "sourceIds": [
+        "accelerator-strategic-deals-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "추론",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-11-18T12:58:19.116Z",
+      "lastSeenAt": "2026-11-21T07:34:55.438Z"
+    },
     {
       "title": "유출된 오하이오주 법안, 데이터센터 사업에 대한 수용권 확대 가능성 - Mezha.net",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlRTMjdjV28ydlMzek9XSVdCS0EtVWgyWEhfZWlaVWtjVU9kN3FlZy1UTGJEOVRMbU9RT3hQN0ZVamxRTEFfYzhYam9kcEFRSVN1TGdHZHZhX1VnSmJxS09GZTZjc1d5bWNuLXJERlR4clQ1Yk5FQkRaMV9OVlpoSGkweU5NWGFmV2wyYzV3U0YxWVozcTJ4Y1hxRQ?oc=5",
@@ -2163,68 +2239,6 @@
       "score": 20,
       "firstSeenAt": "2026-11-18T07:50:21.012Z",
       "lastSeenAt": "2026-11-18T13:29:55.717Z"
-    },
-    {
-      "title": "\"GPU·네트워크 넘어 스토리지까지\"...아크릴, '넥스트 2026' 개최 - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xYkx6cjFsTjBkNWNLNUFXRkI2Ym15RWRfLWhMcXhSNkEyUVJOQTQ5aFZyLTNCWlc2bkV1eTF2WGNlMGlkbGVCUnQtM2ZDOFcxQldPenZn?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 07:32:04 GMT",
-      "summary": "\"GPU·네트워크 넘어 스토리지까지\"...아크릴, '넥스트 2026' 개최 &nbsp;&nbsp; 지디넷코리아",
-      "outlet": "지디넷코리아",
-      "outletUrl": "https://zdnet.co.kr",
-      "source": "퓨리오사AI",
-      "sourceIds": [
-        "furiosa"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-18T07:50:21.012Z",
-      "lastSeenAt": "2026-11-18T07:50:21.012Z"
-    },
-    {
-      "title": "경북도, 과기정통부 'K-UBRC 구축사업' 공모 최종 선정 - 글로벌경제신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pT2pFeXBqWnlYbnB0WnZlX0EzVTlVRVBaTWFSbkJRSU9XcVNyMTBFR09razVoa1lhbVNjQU5VQzU3SXJJeXNWaDYwVUYzaXBxc3B2eWIyUXpTUjlGNklnMEI2ZHZHWlEtc251ZNIBcEFVX3lxTE9xX1NmZl9OZmxvckNiYjZ1TGJxYk05dGVTQ2J6Rll5bEFMenlQdS12TmhGc2k1OEJwaE9QVmt6RjE1OTIxcUdJdnB5LUxKYkF0Z2JIQkI3SWthUXZhY09LazdMc3BkZFhPZnlUNGhlWXY?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 07:31:46 GMT",
-      "summary": "경북도, 과기정통부 'K-UBRC 구축사업' 공모 최종 선정 &nbsp;&nbsp; 글로벌경제신문",
-      "outlet": "글로벌경제신문",
-      "outletUrl": "https://www.getnews.co.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "정책",
-      "score": 19,
-      "firstSeenAt": "2026-11-20T12:46:26.120Z",
-      "lastSeenAt": "2026-11-21T07:22:56.393Z"
-    },
-    {
-      "title": "단거리 AESA 레이다 ‘美 수출’···한화시스템, 글로벌 시장 확대 가속 - 이뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ERHpOQUJDaHo2aGRsZnF3NHNDMHVpSGE5bnhIS3NMelhpX285SmJETktwS3lwa0VFLTMxYXlYdlo1NE5jSzdXRUp6Q0pMS0J1YU5mRHZwdW9Xck03RGlkNExrZXpCemlzQmM4anU2cUFWcTcz0gF0QVVfeXFMT0REek5BQkNoejZoZGxmcXc0c0MwdWlIYTlueEhLc0x6WGlfbzlKYkROS3BLeXBrRUUtMzFheVh2WjU0TmNLN1dFSnpDSkxLQnVhTmZEdnB1b1dyTTdEaWQ0TGtlekJ6aXNCYzhqdTZxQVZxNzM?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 07:26:32 GMT",
-      "summary": "단거리 AESA 레이다 ‘美 수출’···한화시스템, 글로벌 시장 확대 가속 &nbsp;&nbsp; 이뉴스투데이",
-      "outlet": "이뉴스투데이",
-      "outletUrl": "http://www.enewstoday.co.kr",
-      "source": "국내 NPU 기업",
-      "sourceIds": [
-        "korea-npu"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 6,
-      "firstSeenAt": "2026-11-21T03:09:46.306Z",
-      "lastSeenAt": "2026-11-21T03:09:46.306Z"
     }
   ]
 }

@@ -1,7 +1,74 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "Jensen Huang - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBycWdOYzJvN2VReDVWSllHaVo3Qm9mYXJUaTR3eU8tbmNyY3R6T0laMi1zV2l0aTlRcXFNLTVkc2ZHMmZ1M3VaOENlMkl1UU9ua2pxUkN3Ukw?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 23:30:00 GMT",
+      "summary": "Jensen Huang &nbsp;&nbsp; Britannica",
+      "outlet": "Britannica",
+      "outletUrl": "https://www.britannica.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-10T08:21:30.515Z",
+      "lastSeenAt": "2026-11-15T17:59:38.310Z"
+    },
+    {
+      "title": "\"젠슨 황 불륜 상대, 中 투자자에 엔비디아 AI칩 확보 장담\" - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTVVCN2JOY3JLUHNVaEFxV2lGWmdmUERqeHhxbFBoU3J1OTlidWo2RlZ2VmYyZ2R0bHlEcUkyN1VVZUpnVmJKdkF6a3pXdjdfUnhoOHBZSGFrTUtIT2dpNW1fWHpFeEpsLWlBNThqTGltM21DaC1oZDBCWS0yN0FuNXNiajRLWUNwMjhCY1dUVWRSbklOaXVrWGM1VlZ6LTYwcmJPcnB6aW9PRVBOM29BcHE5MklkaFg5VVBNb19QT3I1REllMnJhWWRtS0FPa2ZUUWxGMXdNM215UHlObzNBWFlXanJqeUFfTjNwOGRFeUtmS0VDMW51T1JRcnpxRzU5UWZNZTRsSm9oWTczT1E?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 23:28:00 GMT",
+      "summary": "\"젠슨 황 불륜 상대, 中 투자자에 엔비디아 AI칩 확보 장담\" &nbsp;&nbsp; 데일리안",
+      "outlet": "데일리안",
+      "outletUrl": "https://www.dailian.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-11-10T04:20:56.793Z",
+      "lastSeenAt": "2026-11-10T04:20:56.793Z"
+    },
+    {
+      "title": "ONTO: Record backlog and AI demand underpin strong 2027 growth expectations - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNW9jcTZRblNuenVpOUdvN2c1YUtxMlFjdERJckFDMXRPRUhxMDZtREpBck5MNEpxM2hnRFhlQS1nWFp4RmxVUFQ3QTlBbnRlXzlHeXcwMU9xSFFGelB3LXNoYjFnblAteGVZVExvQmpYVVhKZXJKSWctVEpEZEZjNnJYeGl1Wmxuc3VvV3pQVE9nVFF6UkVPQm5ocTdkSlVLdjdDQTB0bDRZSVZ6RGZIT196MFBnUlVXcGFNdXptWWVoYUhmdkoweUVSR1VZQTI4WjYyak9jTFI1RTd5eVZFM2tZMlFFV0Q5TFhXWFVncEdXUlU?oc=5",
+      "publishedAt": "Mon, 09 Nov 2026 23:27:46 GMT",
+      "summary": "ONTO: Record backlog and AI demand underpin strong 2027 growth expectations &nbsp;&nbsp; TradingView",
+      "outlet": "TradingView",
+      "outletUrl": "https://www.tradingview.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-10T04:20:56.793Z",
+      "lastSeenAt": "2026-11-10T12:59:31.488Z"
+    },
     {
       "title": "Anthropic faces near impossible IPO choice after AI stocks felled by Blue Tsunami – ECM Pulse Global - ION Analytics",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOczdfc3UtNHVlUjJRMWFHMjY2SzFRMl93YkltYzluS05vcGFkVGViMWtOQnlpSGZYMHFFaENFOXpHZ1JxbkVKcExZVjZtQlN0SlQ4dEM5ZlRUSmY4ZVlxVDBiTXlmQmN0Mlp0WHY5a0FNYUo1dGxGcnFlT1dVWEJJM0lUdUJoU1AzcW5mT2M5T3hvaGdmU2ZmRGFwS2thQUhTa05MYXgzaHduVHJoblA3NFdsSVRQNzhtcGxBWkRFc2dDZmF2OUZqR3dYRTVCVFZ2NUFFNEVMZjFQR19TSHVJ?oc=5",
@@ -2245,78 +2312,6 @@
       "score": 24,
       "firstSeenAt": "2026-11-09T22:46:16.173Z",
       "lastSeenAt": "2026-11-10T08:21:30.515Z"
-    },
-    {
-      "title": "Zoe Kleinman: Nvidia CEO's affair will cause ripples across US and beyond - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNHMxUE1fbWdNXzh5bXhvY3JNNlpxZmdZS1J0QTQ5Smw0SlhVMGtlLXhrZ1VTYjdIYWFhaExvSlh1bDF6dHk4QkRyNVNtSFpVNVNUV291V1U0bGs?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 21:52:28 GMT",
-      "summary": "Zoe Kleinman: Nvidia CEO's affair will cause ripples across US and beyond &nbsp;&nbsp; BBC",
-      "outlet": "BBC",
-      "outletUrl": "https://www.bbc.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-09T22:46:16.173Z",
-      "lastSeenAt": "2026-11-10T08:21:30.515Z"
-    },
-    {
-      "title": "The mysterious woman at the center of Nvidia's Chinese spy scandal - Axios",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42M2pRSWVMM0s3YV9LdS1FQVF0WTktQ1VfZXBPYU1VODdZZENGeEh1eEtwVURkSjJya2o3ZEtqRk9SVWZUZzNhVzhwcGFNcXRCbGY2Y2dVSzdoZWFtaTFoUDFWZmZSOURxbm92SXZ5TmczSVZxQ2l3?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 21:48:58 GMT",
-      "summary": "The mysterious woman at the center of Nvidia's Chinese spy scandal &nbsp;&nbsp; Axios",
-      "outlet": "Axios",
-      "outletUrl": "https://www.axios.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-09T22:46:16.173Z",
-      "lastSeenAt": "2026-11-09T22:46:16.173Z"
-    },
-    {
-      "title": "What we know about the mystery woman at the center of Nvidia's spy scandal - Axios",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42M2pRSWVMM0s3YV9LdS1FQVF0WTktQ1VfZXBPYU1VODdZZENGeEh1eEtwVURkSjJya2o3ZEtqRk9SVWZUZzNhVzhwcGFNcXRCbGY2Y2dVSzdoZWFtaTFoUDFWZmZSOURxbm92SXZ5TmczSVZxQ2l3?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 21:48:58 GMT",
-      "summary": "What we know about the mystery woman at the center of Nvidia's spy scandal &nbsp;&nbsp; Axios",
-      "outlet": "Axios",
-      "outletUrl": "https://www.axios.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-09T22:58:16.912Z",
-      "lastSeenAt": "2026-11-11T00:54:30.056Z"
     }
   ]
 }

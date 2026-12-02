@@ -1,7 +1,78 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "Rubrik Adds Immutable Backup For Google BigQuery As AI Agents Move Into Production - SMBtech",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2VwdG53SE9UQmdFX0xtbUFrdWotX09ZWnJTOXNCajR6VkhtWEVBbUhMR29JUGFYWTZUM1BHRWFxT2JnMzFaa2I0b216YmtGcTJjR21hbDVmUlpLQ2ZYVHNwS2pxYlJXWFV0Q0FNcnpuWmJWaF9qZXJKOVFpX01sQWdpR0NDVHpwenpaM2ZqV0hYNUNla3hmX2QxQ2ZabC1VM0s3M3phMWhqUnM?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 05:32:22 GMT",
+      "summary": "Rubrik Adds Immutable Backup For Google BigQuery As AI Agents Move Into Production &nbsp;&nbsp; SMBtech",
+      "outlet": "SMBtech",
+      "outletUrl": "https://smbtech.au",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "Google"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 23,
+      "firstSeenAt": "2026-11-13T06:55:40.274Z",
+      "lastSeenAt": "2026-11-13T07:03:48.774Z"
+    },
+    {
+      "title": "[블루웨이브 청구서⑩] LG전자 미국 칠러공장 가동 앞두고 AI 데이터센터 규제 촉각, 냉각장비 사업 변수되나 - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2UEZ5WHY4VE0wQ1lDbW1wYkllbjM1NUxYVkRMRlVLcWRsMnlPTE14YVZLRUI0eEtudGlLY2p6dkxLeUxSUGVpVEZIWThZWDAtc21QZXBzY3k3NngwaUtEV2wyMF91N2Y0NDFzcWVqUEZQS0E?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 05:32:15 GMT",
+      "summary": "[블루웨이브 청구서⑩] LG전자 미국 칠러공장 가동 앞두고 AI 데이터센터 규제 촉각, 냉각장비 사업 변수되나 &nbsp;&nbsp; 비즈니스포스트",
+      "outlet": "비즈니스포스트",
+      "outletUrl": "https://www.businesspost.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-15T23:10:49.428Z"
+    },
+    {
+      "title": "Nvidia CEO Huang resigns amid affair scandals, board names CFO Colette Kress interim CEO - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZzNYVy04Z1l4VlFPaDZDbW5wb0M2d1RTbFJVaWEwTGdSU0oxZkM5UG1aWlkzaVFIZGE5ZmpnaE5EOWZXdnl3Y3dYWmZrZ3l0Q2ItUU5EU1o4dHhYczFuRElaV2ZhcGNhVWlqTkdiWGIwUzNCVG5yRzR0VXJHMVlFT2xmX3ZzbU9SVEdrYzJBczh1eFZPYnduVXNCY21YOE9SMS1jRUtCdnRIckt4VkttOFRrZzNMLWhFUFRyc1k3dkhHMDJNbUFGLWtldmtOcENSbFpXYkNfSFFjRWFJdTFJVg?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 05:32:00 GMT",
+      "summary": "Nvidia CEO Huang resigns amid affair scandals, board names CFO Colette Kress interim CEO &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-13T12:06:19.034Z",
+      "lastSeenAt": "2026-11-13T12:06:19.034Z"
+    },
     {
       "title": "Morning Bid: Scandal topples the AI star - Reuters",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GOFRsaDEtWVBzYU96UkZKNEM5cWJ1cWF6bVZmM2JQeVR5bWkyU0Vxald4ZlVVN0RqTzZrNlN3TXU2MHdqQV9ISllvaklNUWxibU9zamZqUHQ5blppNnRveUEzODBLUnI0bG5YVkx1eDI0M0JiWnd1R3pSMk5OSWs?oc=5",
@@ -2212,74 +2283,6 @@
       "issueCategory": "AI에이전트",
       "score": 14,
       "firstSeenAt": "2026-11-12T20:46:25.042Z",
-      "lastSeenAt": "2026-11-16T01:56:15.305Z"
-    },
-    {
-      "title": "스페이스X, 100조 규모 AI 데이터센터 투자…애리조나에 6GW 추가 - AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ITUx2dkc5QUI2a282VGFpUmRDbk1MemMtdzBoeUFaTVNhNzNVWkZqeER0b0E4RVlSLTJQYW9uNFFHREcyWkRKaWU1bU91dVJ5QnpjeENmWFAzZk9fN0ZqaVhjVVJ6bGdMN1E?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 03:51:26 GMT",
-      "summary": "스페이스X, 100조 규모 AI 데이터센터 투자…애리조나에 6GW 추가 &nbsp;&nbsp; AI타임스",
-      "outlet": "AI타임스",
-      "outletUrl": "https://www.aitimes.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-13T06:55:40.274Z",
-      "lastSeenAt": "2026-11-16T01:56:15.305Z"
-    },
-    {
-      "title": "AMD, 젠슨 황 물러나자 저점서 40% 상승...600달러도 뚫을까? - 코인리더스",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yU0tvcFpPMEpPcWdzeG5UWDE3ZzJTX0xRT3FGdzk1UXUzOFpQS3BvZDlGVHRXRllEN0ZnVE5FdUs5NndsNFJmMnhR?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 03:50:00 GMT",
-      "summary": "AMD, 젠슨 황 물러나자 저점서 40% 상승...600달러도 뚫을까? &nbsp;&nbsp; 코인리더스",
-      "outlet": "코인리더스",
-      "outletUrl": "https://www.coinreaders.com",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 12,
-      "firstSeenAt": "2026-11-13T06:55:40.274Z",
-      "lastSeenAt": "2026-11-16T01:56:15.305Z"
-    },
-    {
-      "title": "SCX.Ai Holdings (ASX:SCX) Advances as Sovereign AI Infrastructure Strategy Evolves - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTWRNV1NTR3E4eVlSdjFGbC1HRVRTWkZzNXd3SHR6bFM5T25oTzUwTU9MOTE4and5TkRPaEI0dmloRUJkTXJOcVhMSVk2V244bWFfbmlqYzdBUFhxUjNVY1dRcnZGbEJLZWxjdWdlc2VmcFBOQjZoYUJsUXpqQjExeXFxcGFKUEctR3BMRTllaGxCRDlYSmNOWXMyeVpIMnctZ01fQUlCdXNBWm5YM3NVQ1ZvcXBZcVZUaHdGMkpfbVo?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 03:48:00 GMT",
-      "summary": "SCX.Ai Holdings (ASX:SCX) Advances as Sovereign AI Infrastructure Strategy Evolves &nbsp;&nbsp; Kalkine",
-      "outlet": "Kalkine",
-      "outletUrl": "https://kalkine.com.au",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 19,
-      "firstSeenAt": "2026-11-13T06:55:40.274Z",
       "lastSeenAt": "2026-11-16T01:56:15.305Z"
     }
   ]

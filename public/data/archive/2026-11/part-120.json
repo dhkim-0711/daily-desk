@@ -1,7 +1,74 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "GS AI데이터센터 \"밑그림 나왔다\" - G1방송",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GQ2R4MEk0X0FVMENIWnl5OWJTd2EyRDVUYms5aUhpOE9DVU1jb0dxRU9KR09scW9yZkdha2NuZlRZRlFFbWpyNFZ1cVBlRmZWb0hJbk1qcjJWREZuMl9VSGlzSUctT0R0dmFZdVp2UEFmcjlGeTF4bzFR?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 12:28:02 GMT",
+      "summary": "GS AI데이터센터 \"밑그림 나왔다\" &nbsp;&nbsp; G1방송",
+      "outlet": "G1방송",
+      "outletUrl": "https://www.g1tv.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-11-20T12:46:26.120Z",
+      "lastSeenAt": "2026-11-22T07:16:30.214Z"
+    },
+    {
+      "title": "First Thing: Blockbuster Anthropic IPO fails to halt global slide in AI stocks - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0NjN1Q3bjR5YVhoUWJDX1dmOEU4QkI4SGM5ckdzWmdnYnR2Q3RoMHViN3hrUGF3aVA2a0lVakFhM3lhRkk0VS14X0RpS0lTa2laLV85ZWVmVjNBRVhJQTdkNzZIR1lXMUFfSFpyeDl3bkFHQmZmSTBLVjVJVHNwYTJEbmZNVFFGelY3UUxXa21XaWZTYXBMWUZNUVhvMzBkNVo1V0dxckNmZl9kTGVwazhYcF9aamQxVDhNbElSMmcwNkU?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 12:28:00 GMT",
+      "summary": "First Thing: Blockbuster Anthropic IPO fails to halt global slide in AI stocks &nbsp;&nbsp; The Guardian",
+      "outlet": "The Guardian",
+      "outletUrl": "https://www.theguardian.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-20T12:46:26.120Z",
+      "lastSeenAt": "2026-11-23T07:59:55.056Z"
+    },
+    {
+      "title": "Reg Wrap: ECB tells JPMorgan it will inspect banks’ AI investment risks in 2027 - TheBanker.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxbUpYUUZrSHg4YlpTeUxwMkJUbzA1VGdxMWQ0bTFGQVRqenlfSEVPZTdUUVpGOHNqamxfM2RnY1pqb0JnY19jeTEwalZHSW5rSWdDcGhhTktMampGOXlyY3ZZTTVlWXpNaTNRcDZqbkZLUFI1Z1A0ak93?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 12:27:17 GMT",
+      "summary": "Reg Wrap: ECB tells JPMorgan it will inspect banks’ AI investment risks in 2027 &nbsp;&nbsp; TheBanker.com",
+      "outlet": "TheBanker.com",
+      "outletUrl": "https://www.thebanker.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-11-20T18:50:11.817Z",
+      "lastSeenAt": "2026-11-23T07:59:55.056Z"
+    },
     {
       "title": "October export orders hit record US$123.82 billion on AI demand - Focus Taiwan",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGUlNVWFVkYy03WnVwSHhDeGpPR1BYYkJYNWtydFJNZEpyQ0pjUkw4TTIzM2tLZXVxNDVFSEZzeUFiNENfcVNCaC13M2l3QUw3TjNSbWU5QQ?oc=5",
@@ -2208,73 +2275,6 @@
       "score": 26,
       "firstSeenAt": "2026-11-20T12:46:26.120Z",
       "lastSeenAt": "2026-11-21T00:57:38.921Z"
-    },
-    {
-      "title": "Nvidia nears deal to buy diffusion AI startup Inception for Nemotron - 디지털투데이",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDBxeXZpSzZMMVhuYXVXWnVEYTN1Vm9yUndINWR2N0JVTG5SMFcxY3dMcUUtaUpfYWNWOXJfZnJZbTJfbEtJWjVLeVlTRkZmVHZHTzBGVmw4U2pHbUNfN0RYMGtBTl9YdzZrS2U4WVVZOFExU2w1YUY5R0pDVFNLeHBpUFFtNXV5NWlPQWJRVG84VGtaT2Q2cjV1RmY5blZ1Y0hCaFJCYmtzZDF3cm4yaHIxWms?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 10:54:25 GMT",
-      "summary": "Nvidia nears deal to buy diffusion AI startup Inception for Nemotron &nbsp;&nbsp; 디지털투데이",
-      "outlet": "디지털투데이",
-      "outletUrl": "https://www.digitaltoday.co.kr",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI시장",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-20T12:46:26.120Z",
-      "lastSeenAt": "2026-11-23T07:59:55.056Z"
-    },
-    {
-      "title": "Ed Yardeni Says Anthropic Earnings Will Offer Clearer Picture Of AI Adoption, Sees Market Selloff As Buying Opportunity - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPME0xd0Y4XzdWZ0ZvNFA2aFdvUFhrTzl0dktuZGJCM1RLMFVFNmstYzlRX3B5TzVYMmZZNW5maWdHd3p3bHE2UUFYbXZQUlc5b3N0Zmx2MkRwWDJWcmYzdEoybTh1UU1IUlR5el9uenpVUHVTdzlyV0YyTmIteHhaZnlQTXlhNVBfVE81UnZiN08wT2dFSXFNUk5nN3Y5dUk?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 10:52:10 GMT",
-      "summary": "Ed Yardeni Says Anthropic Earnings Will Offer Clearer Picture Of AI Adoption, Sees Market Selloff As Buying Opportunity &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-21T00:57:38.921Z",
-      "lastSeenAt": "2026-11-21T22:23:28.798Z"
-    },
-    {
-      "title": "홍순철 청주시의원, ‘반도체 클러스터 청주 유치 건의안’ 대표발의 - 이뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zTUltV3FHWXZrcElyWEJlUHkwZDAwMUtKcEhOVXpiOWt0VzlZYndNaWFSd0UtTFhFQkV6ZGdHaFhvRV91RDUxMWd1dHdoUWZWQW5EdHB4ZFN3bGk3VEJaTXpPN2NnMFI1ODNsaU5zajLSAXRBVV95cUxOVUI3cDRTNXBoWGlUQmJvNWdRSWx5WEI4b0NMZVlDbGpZNlJHdjUtdzhTekl5MFRDUXA1ejBYX0h1ZTZVX0dBSGhodERoLUQwMkNNZHRxc2xYZXJYcjUwSW1sTV9PQm1hRzFVRUw0OGZoQkdVSQ?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 10:45:00 GMT",
-      "summary": "홍순철 청주시의원, ‘반도체 클러스터 청주 유치 건의안’ 대표발의 &nbsp;&nbsp; 이뉴스투데이",
-      "outlet": "이뉴스투데이",
-      "outletUrl": "http://www.enewstoday.co.kr",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-20T12:46:26.120Z",
-      "lastSeenAt": "2026-11-23T02:38:09.063Z"
     }
   ]
 }

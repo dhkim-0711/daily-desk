@@ -1,7 +1,83 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "구글, 스페이스X GPU 더 빌리나…머스크 \"추가 임대에 관심 보여\" - news.sbs.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTVXTVFBdjVNRzc0bTFUd1FkMFVfdE9LMFFtSW8wZ29QakJZbTBoY3RaR1R0eWY4dmVkdkZEYzlBQ2EySU9jcmNqSlRqUFlnWmcyZ2E0bFdXNHpsY1FaZ0wzZWRaa3NwMGM5aXhUcENEdm45RFl6SkFLY3NqTW4tVXJXajRHbDBlcHZsZE9uWQ?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 19:54:46 GMT",
+      "summary": "구글, 스페이스X GPU 더 빌리나…머스크 \"추가 임대에 관심 보여\" &nbsp;&nbsp; news.sbs.co.kr",
+      "outlet": "news.sbs.co.kr",
+      "outletUrl": "https://news.sbs.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies",
+        "accelerator-software-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-28T20:53:35.504Z",
+      "lastSeenAt": "2026-11-30T03:22:19.718Z"
+    },
+    {
+      "title": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUElnNGJHekhIOHNkSnRuRVk0LWgyNjNrZ0N6SmoteFQyYmhJSEZMOWp2Umw2amo2WlZPMW9pOVJ1WWZ0aXNwakE1VFpSSGRFRmprOFo3OEJxUC14VnE3WVptd3UtaFlhT3ViR0EwUmR1dEs3NnVkMnJtekxaY3l5NnNoOS1iTEhGazl2Z29lNnN3VEtxbkF2VUN0R1c0T2NkLXJmaEhFUnlLaWlHaF92UkxmSG1jbXlmSmVxUVFGS2Npd1RGNTBZazI3MEFfdEtJbEdPOU1ZUE9zT2VDVGxF?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 19:53:11 GMT",
+      "summary": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More &nbsp;&nbsp; TradingView",
+      "outlet": "TradingView",
+      "outletUrl": "https://www.tradingview.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 18,
+      "firstSeenAt": "2026-11-29T03:00:38.929Z",
+      "lastSeenAt": "2026-11-29T03:00:38.929Z"
+    },
+    {
+      "title": "엔비디아 최첨단 AI 칩 블랙웰…中 데이터센터 반입 확인 : 기업·산업 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SWmM4RW5LSlVPMld6OThKSGhyeEdBTTJ1QUJhbUYzMlNTMTZ6cE5qNTMyLTl6aU1OWWZ4aWlFWmtUUUdqcTVQc1d0QQ?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 19:51:00 GMT",
+      "summary": "엔비디아 최첨단 AI 칩 블랙웰…中 데이터센터 반입 확인 : 기업·산업 &nbsp;&nbsp; 재경일보",
+      "outlet": "재경일보",
+      "outletUrl": "https://news.jkn.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies",
+        "government-npu-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 23,
+      "firstSeenAt": "2026-11-28T20:53:35.504Z",
+      "lastSeenAt": "2026-11-30T14:28:44.925Z"
+    },
     {
       "title": "Sierra Funding: $1.75B Series F at a $30B Valuation - AI Funding Tracker",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIb1hjQ3pBMFpIWURNYm1obUJIdUtoTElTTGpuWGx1NUFET0Y4VEs1Rk9hdGpGWXVwRjVqLU9faXBjUnBFNnVwaFdPQlpRMnZUSVFUVWtxQQ?oc=5",
@@ -2222,72 +2298,6 @@
       "score": 8,
       "firstSeenAt": "2026-11-29T03:00:38.929Z",
       "lastSeenAt": "2026-11-30T14:28:44.925Z"
-    },
-    {
-      "title": "CNA Explains: Managing the risks of letting a personal AI agent into your life - CNA",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1VhYTdLbF9aVUJDbElWNU11TEgyOG9pQ25rZE9zazg5c2ltcUZsZzVjeURoSjRYQWNfV011eTRIT0xCU1RwMTNMcDdhZ0NtdDdSbHVrZHZyR2w0b1N0UG0wbVNNMzBQR0JZa0NBQ0V5ellBelFjbFRuSTZxSG1ZREZzb1ZkdkNzUHJqY3BybkZvWjFNc3dMTXN3Y0U5OGt3QU43bkRsdzBhclZPdGc?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 14:55:16 GMT",
-      "summary": "CNA Explains: Managing the risks of letting a personal AI agent into your life &nbsp;&nbsp; CNA",
-      "outlet": "CNA",
-      "outletUrl": "https://www.channelnewsasia.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-28T20:53:35.504Z"
-    },
-    {
-      "title": "Switzerland confirms AI-agent breaches at critical-infrastructure operators - Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLUhMWmhOLXJpV29KT19PWU0zdnlPZUhUOW12aUNxOHRDdlpfakJpeHRkcW82dzQ1c0Y2VTVvZGlMbWZoTzFPY0Y3emh1NVBjeWFOUnlicC1KNEZSdWFqNGhubktTakJCbk5VekFjMXNidVFzaVFyM1ZERWJ4cHZTZDIzek9KRUoyalZIZ041aWFsR21hWmNBRng5UWQzVTZ0RlFqY2NMT2k1ZDFyZEE?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 14:53:43 GMT",
-      "summary": "Switzerland confirms AI-agent breaches at critical-infrastructure operators &nbsp;&nbsp; Superpower Daily",
-      "outlet": "Superpower Daily",
-      "outletUrl": "https://superpowerdaily.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "AWS AI spending strategy, explained by its CFO - NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVm1fQ1JOYTA4R3g3U1JrMWw1Ty1SRXhIV0xTVElKTml0bGdEZTVMZU4zZE1CNkZ0U3B1eXlNWmpoLUsxZU51QnVrSzN0MDdaYnpWT3NDREc2T2NQeTdkcENqdjd3R0I2cjFxTVB4d2s2XzZSVGwyTE5QNUtoZTBkSHVwb185U2tRWlNsMFVkYmRrZw?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 14:50:59 GMT",
-      "summary": "AWS AI spending strategy, explained by its CFO &nbsp;&nbsp; NeoTeo",
-      "outlet": "NeoTeo",
-      "outletUrl": "https://www.neoteo.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-28T20:53:35.504Z",
-      "lastSeenAt": "2026-11-29T07:51:15.003Z"
     }
   ]
 }

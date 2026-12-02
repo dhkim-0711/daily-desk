@@ -1,7 +1,82 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "Samsung is building a private AI cloud that could make Galaxy AI far more powerful - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdk9rYXFGUGxidFVyelBqdEJvQTc4UzlhLV9TYk1IUjhULTRCUDc2M25xSk5XeEg1bGR4RFZWZFRVc3cxTHhJRUJLN19YUjQteVRsc0k1RFU3Qnd4X3ZsZXJBaHVEX0kwZTFpWFR4RndYdjZQR3BHQS1sMDNsTDJGWjZCdDBRaHpsNXZWOU5YSjZ2UnBTUGNXdWxrSVYtalliTWNsSnlvSQ?oc=5",
+      "publishedAt": "Thu, 26 Nov 2026 16:01:39 GMT",
+      "summary": "Samsung is building a private AI cloud that could make Galaxy AI far more powerful &nbsp;&nbsp; Android Police",
+      "outlet": "Android Police",
+      "outletUrl": "https://www.androidpolice.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Samsung"
+      ],
+      "taxonomyHits": [
+        "AI인프라"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 20,
+      "firstSeenAt": "2026-11-26T22:36:20.963Z",
+      "lastSeenAt": "2026-11-29T12:35:41.900Z"
+    },
+    {
+      "title": "Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims — data centers in Singapore, other countries, in trouble as Commerce Department requires cloud providers to obtain export license - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPdGpodGZZZkhBY0lBaUZWMkM4QTFrYmJSaHM0ZVRKX2RtYW5UcE5EeERHbHBSZ1QwY0xUaGIybEcxY2pFU0J3dXQtV1lXWkRFbHZOOGFha1hiOEJyb18xb0tjV3NadDR0c015SjdvZ2VvVXJPN1BrSDJsZm9OWWtBSkFpN0g1R0RYRFB6bXJZS0hQVUl6TXdNSDVKa2lVSlJfYUtkLUVRWlVLLWx6MEdkN2FpSUVqeU5zSHVyeUV3Q3RhRGFXZ2lMZnFOSlg1ZzFUdmRiTVhPUk9ZM1EwMzBjWU0zV3k2bzNOZ21sQnE5NkFaODNISE41Q1BfMWwxNUtWbWFXZmNYQjQyYVdXaXI0cDdvcVIwMjV0T2Y2N3l4b09ST0NLbnM0ZnVsbXNsY3hmSWV4bldvT0VMUXg0MTEyZDV6NXNFTkpEQVJiQlhKYWxXeDNwQlNSbg?oc=5",
+      "publishedAt": "Thu, 26 Nov 2026 16:00:00 GMT",
+      "summary": "Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims — data centers in Singapore, other countries, in trouble as Commerce Department requires cloud providers to obtain export license &nbsp;&nbsp; Tom's Hardware",
+      "outlet": "Tom's Hardware",
+      "outletUrl": "https://www.tomshardware.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "데이터센터",
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 29,
+      "firstSeenAt": "2026-11-26T22:36:20.963Z",
+      "lastSeenAt": "2026-11-29T13:16:12.164Z"
+    },
+    {
+      "title": "Nvidia halts server sales to 4 SE Asian nations: ‘FT’ - Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNXzFaTHpSU0dRQ2U4cEphenBFNHRUZV80VHliZ0dGU0p5UE8yTVZKd2ZqbklFd1l3bDd0bjdKRkV4TVc5UzF4SlNsbGJzTlpuaE1KQ095TUtZTm1HOUMySnNwaHFLMHRYVnB6OVMyellGcVNKcGc?oc=5",
+      "publishedAt": "Thu, 26 Nov 2026 16:00:00 GMT",
+      "summary": "Nvidia halts server sales to 4 SE Asian nations: ‘FT’ &nbsp;&nbsp; Taipei Times",
+      "outlet": "Taipei Times",
+      "outletUrl": "https://www.taipeitimes.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-11-26T22:36:20.963Z",
+      "lastSeenAt": "2026-11-26T22:36:20.963Z"
+    },
     {
       "title": "영광군, 전남광주 통합기금 1.8조 건의…RE100·반도체 산단 추진 - 진일보 | 전남일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40UnE3UmhHS1JkOFZVLTFZOXJrN2dBaGxjOVdmTVpHSUh5ZnI2bGpFWFViNjYwdFN3YWhCM3hsbUVzM0MzNjZ4bDBjeTNCRldnV1RSd3BxQ0hBWXFOSHBFWHliX2k3eXl6YXNYbWtZZw?oc=5",
@@ -2158,76 +2233,6 @@
       "score": 20,
       "firstSeenAt": "2026-11-26T13:09:05.658Z",
       "lastSeenAt": "2026-11-29T12:35:41.900Z"
-    },
-    {
-      "title": "Nvidia brings GTC to Washington with four livestreamed executive keynotes - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wVGJzaXFIcFBxX2M5QkRIZWkzQk5EYzFiTWJfd3MyUjZIOG9scHNfUUQzSWpkRG1zZXplUUlKaExpcjFhZ0tTZ2JQNWh0QUZqb3RFMWRCR00zQ2tUa19GenJnX3N4aHlYNks5cFRfaVhCRXFzcklvYjFrcw?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 12:48:19 GMT",
-      "summary": "Nvidia brings GTC to Washington with four livestreamed executive keynotes &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-26T13:09:05.658Z",
-      "lastSeenAt": "2026-11-26T13:49:43.427Z"
-    },
-    {
-      "title": "Why 2027 Will Be About Workforce Readiness, Beyond Just AI Adoption - Indian Startup Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajR0dWduVk1LOG5QSGVVV3Bnd2h3VXpyVkZSX25EbHhvbHd1cU02ejRKOVZId0I5RHdaYWV5WGgycDNPYXFEWWgwVi1lMkloVGp2REFEbm1xYmZNVTNVdGdqM1N6N2Z3Qjgwa0ZHNGZ5OUJGQVpIV3pMck02dVc0ZTFyNG1STHRic25QZUFiU0NLMERraFJJbDB0S1NwWVdDVlY1YmI3Snlwb1E?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 12:44:38 GMT",
-      "summary": "Why 2027 Will Be About Workforce Readiness, Beyond Just AI Adoption &nbsp;&nbsp; Indian Startup Times",
-      "outlet": "Indian Startup Times",
-      "outletUrl": "https://www.indianstartuptimes.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-26T13:49:43.427Z",
-      "lastSeenAt": "2026-11-26T13:49:43.427Z"
-    },
-    {
-      "title": "Nvidia's Chip Freeze Exposes Britain's Fragile AI Ambitions - Distilled Post",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHhnd1o4UTJ4a01wQ2dqRmhwTTB0QWxEaUdkNnRwOUpYbUFkOEpReFA5NUVobjJWNUptdE1xUUV5WDUxWl9VTENTblI0cmE2emg4SHcwUjFzeWEzOHVXbDlVWV9NbExteHVHT0lQMDQ4eFhOS2FVdlZCMGZtWUx2TDZDSFpkM1hYSDJWUjJZbkxrYzdzOVEw?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 12:44:35 GMT",
-      "summary": "Nvidia's Chip Freeze Exposes Britain's Fragile AI Ambitions &nbsp;&nbsp; Distilled Post",
-      "outlet": "Distilled Post",
-      "outletUrl": "https://www.distilledpost.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-26T13:09:05.658Z",
-      "lastSeenAt": "2026-11-26T13:49:43.427Z"
     }
   ]
 }

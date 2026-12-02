@@ -1,7 +1,77 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "Why AI is boosting Meta's ad business while hurting Google search - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96VFFxN2pKNFVfSEdGZVpaUmU0ZUVyWGE2VnEwUE5oZE41bmo5Z2dsTnM2alRKM1VaV0g5ZWcxb2FKcXZxdUZsWUktQzJVel9aelpQQ2FScE43X0RncXl2cnJDY2FjdVBYb3EzR1NySdIBdEFVX3lxTFAxZ0VWZ1FUemdMTjR6NktfMmpJUmYyY3BycTBTQ2tocUZLa2RoaEJZVFAyamFxU1ZwdmJOYjdOZ2xqVWMxbGNVLXNOSjBrUFVFQ0lwZ1ZQcGRXYmtjaERRaE10b3JEWDBnTG1IUHU3YTZZLVNa?oc=5",
+      "publishedAt": "Sun, 01 Nov 2026 12:00:01 GMT",
+      "summary": "Why AI is boosting Meta's ad business while hurting Google search &nbsp;&nbsp; CNBC",
+      "outlet": "CNBC",
+      "outletUrl": "https://www.cnbc.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-01T16:27:12.706Z",
+      "lastSeenAt": "2026-11-02T12:16:34.842Z"
+    },
+    {
+      "title": "“AI 메모리 산업 패권 잡아라”… 바빠진 삼성전자 수뇌부 - 세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GUFNKQmZKREFXMmZURDkwUk84aW9YREdPbDcxd2tJVXpyY2hQMlMteUxmSWI0QVA1WXc5alBHeHJFOUlsNHhtNUJxWUJCWTNt?oc=5",
+      "publishedAt": "Sun, 01 Nov 2026 12:00:00 GMT",
+      "summary": "“AI 메모리 산업 패권 잡아라”… 바빠진 삼성전자 수뇌부 &nbsp;&nbsp; 세계일보",
+      "outlet": "세계일보",
+      "outletUrl": "https://m.segye.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-01T16:47:22.064Z",
+      "lastSeenAt": "2026-11-01T16:47:22.064Z"
+    },
+    {
+      "title": "경북도, 인공지능 반도체 실증·사업화 조성 나선다 - 대구광역일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81Qi1hTy1nS2gxVjdsRFBpalh3N3F6SjcyaFUzckFjVTNBUGlPYkJLNXNLeVlDZjRwRS1hc0pjSXZ4RWZiandnQWYyRzBNcklFUFVsT3pIN3k?oc=5",
+      "publishedAt": "Sun, 01 Nov 2026 11:58:35 GMT",
+      "summary": "경북도, 인공지능 반도체 실증·사업화 조성 나선다 &nbsp;&nbsp; 대구광역일보",
+      "outlet": "대구광역일보",
+      "outletUrl": "http://www.dgy.co.kr",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "ai-chip-public-program",
+        "npu-commercialization",
+        "furiosa"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "NPU",
+        "실증·조달"
+      ],
+      "issueCategory": "NPU",
+      "score": 18,
+      "firstSeenAt": "2026-11-02T22:18:13.619Z",
+      "lastSeenAt": "2026-11-04T11:34:23.623Z"
+    },
     {
       "title": "Test Whether an AI Agent Stays Stopped - Cybersecurity Insiders",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaV9RMGMtUDJsQ2Y1ZzE2MzRBaHpraU9jdk9GM2RrQWNoZHFsbU10Q3VxWGtURzhjQk5jRkN0aUtscUFqM3pkX2gtYTIwSE5HTXloRGIxRU1kc01GNnRJVGd1NUlOa0RYMmxNSFdMZ3YtMGZXVkJkWVFCc1QtYTF1RzkwQ1I?oc=5",
@@ -2163,73 +2233,6 @@
       "score": 16,
       "firstSeenAt": "2026-11-01T16:27:12.706Z",
       "lastSeenAt": "2026-11-02T06:37:02.268Z"
-    },
-    {
-      "title": "Trump supports Nvidia CEO amid spy allegations - Ticker News",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SazJQUTQwZGdDSTU3bG1vNDlxY3JFeGxJcHhubFBFd3FVc0wxalBTTmFPUlBOdE1rbWo2OUV3VzkzLVNjZVBIRkpqcWJhT2NuOUx5OVBnWEgtdHJrZ2tUTk15NFBBZHZpOV9xTHJvNnZqR0xwNkVSaw?oc=5",
-      "publishedAt": "Sun, 01 Nov 2026 08:46:58 GMT",
-      "summary": "Trump supports Nvidia CEO amid spy allegations &nbsp;&nbsp; Ticker News",
-      "outlet": "Ticker News",
-      "outletUrl": "https://tickernews.co",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-01T16:27:12.706Z",
-      "lastSeenAt": "2026-11-02T06:37:02.268Z"
-    },
-    {
-      "title": "이재용, 日 찾아 '패키징 역량 강화' 주문 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13QmRxM3Q1MGI4eTd4Q2gyNnZnME9vZXFjWTV0emt0R0JWeXpqSGRyQUZmbDA5T0JaQ1drcXdYM0RINzJOQW5EYWJwNmp1TmoyUkZkS04tRjlSUQ?oc=5",
-      "publishedAt": "Sun, 01 Nov 2026 08:46:05 GMT",
-      "summary": "이재용, 日 찾아 '패키징 역량 강화' 주문 &nbsp;&nbsp; 한국경제",
-      "outlet": "한국경제",
-      "outletUrl": "https://www.hankyung.com",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure",
-        "ai-chip-policy-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 11,
-      "firstSeenAt": "2026-11-01T16:27:12.706Z",
-      "lastSeenAt": "2026-11-04T06:51:37.030Z"
-    },
-    {
-      "title": "美 중간선거 D-2, 세계경제 운명 가를 세 갈림길…한국 반도체·환율 촉각 - OBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GWUhPc01WTUlqblBueFZWUmYxMEJrSjdrekt5ZFBBQmRBX1FJaFRCSi15U25fV00xd1lvVmdBbDhXb0VsUlM0a0k3WXdvVm9Hb3FXUzV2bzNfa1lRWUhQVkx3NlYyajQz?oc=5",
-      "publishedAt": "Sun, 01 Nov 2026 08:43:07 GMT",
-      "summary": "美 중간선거 D-2, 세계경제 운명 가를 세 갈림길…한국 반도체·환율 촉각 &nbsp;&nbsp; OBC 뉴스",
-      "outlet": "OBC 뉴스",
-      "outletUrl": "http://www.theonetv.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-01T16:27:12.706Z",
-      "lastSeenAt": "2026-11-01T16:47:22.064Z"
     }
   ]
 }

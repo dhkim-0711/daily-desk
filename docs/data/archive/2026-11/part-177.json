@@ -1,7 +1,74 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "네카오, 구글 지도 공세에 AI·사업자 생태계로 맞선다 - 대한경제",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2ay1DZFhmR0dnWnVqVFJEMk1DN2NRSUpQYUFzVDBJMHQ2Z2o0TlZXNW5mM1lkeDJrZkt6QTdMNDNBMHRERmd6NW5saDdqS3ltdHZfdDQ5dFFmd3VZYzBLcEhhY3JXSUZ1ZDZCZ0VXVUdmVzFJ?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 20:20:21 GMT",
+      "summary": "네카오, 구글 지도 공세에 AI·사업자 생태계로 맞선다 &nbsp;&nbsp; 대한경제",
+      "outlet": "대한경제",
+      "outletUrl": "https://www.dnews.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-16T22:51:57.682Z"
+    },
+    {
+      "title": "Chase, Bank of America, and other major banks suffer online outages - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXNZdlBlMHp2NUtXaWRDWTZWeXhQSWVqd1lsN0FjbTZSY21QWGZfbW5EZERkN1FZa0FjTG1KZXBNMGVHMEU0X3czaXQwUWxnM3Z4aWJLekhPNmYwUF9RMTRkWEYwbUZfbHg4SEJ3OUpObFhubDFJODcybDRVVWgzWG13d3dhUQ?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 20:18:44 GMT",
+      "summary": "Chase, Bank of America, and other major banks suffer online outages &nbsp;&nbsp; Yahoo Finance UK",
+      "outlet": "Yahoo Finance UK",
+      "outletUrl": "https://uk.finance.yahoo.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-16T22:51:57.682Z"
+    },
+    {
+      "title": "Nasiko launches AI-agent spending tracker with budget controls - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04UjlYVmZTbDgyTHVjdUtWcGtjQktDTjhjOXRQbkFkR0NRYk5xQzNaZ0k2TEZ1dzJsXzFZTkZBbG13aGYxWk5HRS1HazE1eFZFR1N4eGwxa2ZXYm9VV2FBSDI2UXdTZlZpX1MwMW0tcDZkeDg1Nks4?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 20:17:05 GMT",
+      "summary": "Nasiko launches AI-agent spending tracker with budget controls &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트",
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 19,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-17T14:54:02.524Z"
+    },
     {
       "title": "[월가 레이더] 다우 721포인트 급락·나스닥 2.4%↓…엔비디아 4.2% 내리며 뉴욕증시 휘청 - 포커스온경제",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsdm1SajFRRU9ZcHdoZ3UzMld5c0pCcEJZZy1XLWtqTGNJYm5RbUo2S2prZUxKLUxLZVdRMVNlNGhQR2puZGlB?oc=5",
@@ -2268,78 +2335,6 @@
       "issueCategory": "AI시장",
       "score": 16,
       "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-19T12:54:22.713Z"
-    },
-    {
-      "title": "엔비디아, 밀수 혐의 직원 문제로 TSMC에도 접촉 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbG51eWtvR3A5MFBrOUxmZ3pzZEZ2Q000Z09ZQk1kYVZNaFBLSk15S1NSQ3ZCZGhueVdUUW5wNnRWd3RnWHZSRVJSODRHdVM4aWs5Z0FKVldzdXpvYlpQdk80X0xBOUd6RHlvSERIZF9HTzJKZUdzVnpwWkxzWlpkTmpmZk9IWGM4?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 18:00:00 GMT",
-      "summary": "엔비디아, 밀수 혐의 직원 문제로 TSMC에도 접촉 &nbsp;&nbsp; 글로벌이코노믹",
-      "outlet": "글로벌이코노믹",
-      "outletUrl": "https://www.g-enews.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA",
-        "TSMC"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "파운드리·패키징"
-      ],
-      "issueCategory": "AI시장",
-      "score": 22,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T04:47:39.118Z"
-    },
-    {
-      "title": "Why the wheels are falling off the AI investment boom - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPalVlVzBaUmRoVTZZbGNoY29wcXhnbi1zZk1GV2tIdzVCRjlMVmQyazVYOFdJTUdEUlNoNmxPWGpkeGxWSHkzeGE0UWdVOUFFeW9VMEtHZVJMNnA5OHdfamttQ0UyQWF2dzJmUURQc2hHNnBrZ2pMczRPNE5CMURUOFdadkNwYS1ld0dwTUlrRWlneUVydUp0QUxfelRLaGhHbFAzSVdR?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 18:00:00 GMT",
-      "summary": "Why the wheels are falling off the AI investment boom &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
-      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "outletUrl": "https://www.abc.net.au",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T09:07:14.837Z"
-    },
-    {
-      "title": "2026년 AI 투자 1조 달러, 돈은 어디로 - 브런치",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tWUJROVFIamNqUi1BRnoxdFVGeGZQblNJNFRudmtKODQ5MTZsbVdWanVtd1k5S0ZGREQ4S1FMeFRlSE9ocUE?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 18:00:00 GMT",
-      "summary": "2026년 AI 투자 1조 달러, 돈은 어디로 &nbsp;&nbsp; 브런치",
-      "outlet": "브런치",
-      "outletUrl": "https://brunch.co.kr",
-      "source": "국내 AI 시장",
-      "sourceIds": [
-        "korea-ai-market"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-17T08:05:43.997Z",
       "lastSeenAt": "2026-11-19T12:54:22.713Z"
     }
   ]

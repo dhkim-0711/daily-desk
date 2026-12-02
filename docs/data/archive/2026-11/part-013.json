@@ -1,7 +1,83 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "시높시스, AI반도체팹리스협회와 설계 인재 양성 협력 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAySDRHXzlrTnVxN2ZIdlktbDNfcEdvS01xQ3VGWG1hV244azVYbV80Q0Y3R1ppX1QwckRILVE4MVZ4YmtGYTNLeDYxQzNFZDVLS0UtZ0RPVGRqcU5aQ3Y0VzNXZUpDZw?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 05:47:21 GMT",
+      "summary": "시높시스, AI반도체팹리스협회와 설계 인재 양성 협력 &nbsp;&nbsp; 디일렉",
+      "outlet": "디일렉",
+      "outletUrl": "https://www.thelec.kr",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "rebellions",
+        "furiosa",
+        "mobilint",
+        "mobilint-broad",
+        "korea-ai-policy",
+        "local-government-npu",
+        "npu-commercialization",
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "NPU"
+      ],
+      "issueCategory": "NPU",
+      "score": 16,
+      "firstSeenAt": "2026-11-30T08:40:20.428Z",
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
+    },
+    {
+      "title": "공학한림원 “D램ㆍHBMㆍ낸드 K-반도체 ‘초격차’ 수성 골든타임 1~2년” - 대한경제",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtVjhoQjg1Q3FLb1B4blRiVjlYWkVrWU5TUk5yc19ZZ29NWlFDcDUtZGJTN2wwRHZkUXRKOW5UM0FROGxXb014NzVhTEUwU05CcWoyZW41VGRoTUxxbWoxX0NHRWJEckpKX2Y0UkJNUzB1LTJH?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 05:46:33 GMT",
+      "summary": "공학한림원 “D램ㆍHBMㆍ낸드 K-반도체 ‘초격차’ 수성 골든타임 1~2년” &nbsp;&nbsp; 대한경제",
+      "outlet": "대한경제",
+      "outletUrl": "https://www.dnews.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-30T08:40:20.428Z",
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
+    },
+    {
+      "title": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens - Caixin Global",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVNCUktJRnd4b3VNZVpTemxGblgzd3IySFhnQVIzOWVxTlM1TVRVMEpsaDJzNWk3UWFkQ080QnZxRE93Qm1qZmducVZ6TVgxeU5IMElwcUtQdEpKZWw4eVVDbkFBUWJHbnFLQngtRFphSjFpbDJlOWdSUVVBbkVSRmcxWTRUamdtcVZWWW9Td1ZqU1FjZWdCZmp0R2FERzF3WXhVZkZ3ZzJ6ZHdSeDZVbks3QmYwSWZVZVd0Xzl2NkFiUQ?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 05:46:00 GMT",
+      "summary": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens &nbsp;&nbsp; Caixin Global",
+      "outlet": "Caixin Global",
+      "outletUrl": "https://www.caixinglobal.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai",
+        "global-ai-chip"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 23,
+      "firstSeenAt": "2026-11-30T08:40:20.428Z",
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
+    },
     {
       "title": "'젠슨황, 한번 붙어보자'…아마존 자체 AI 칩 외부판매 본격화 - 머니투데이",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95cnJrY1pGQS1oRHItNWdGMkRaVEY0aWxmU1hHUVBoNVl4bUdEN1cyLXNhb0ZGVGUwYmJ2VHJUaFVBV0Z5cGNyOWFjZVJ0bVRaaDRDQkFkLXVyOWd4UnVyWGJCSnQtaG1P0gFuQVVfeXFMTTZhTGdXb25oWWFaV0dkY0poR3FoZUJZaExDNGktZGVNTm9GLUJYVTd5S001ak1Qc1Y3VXZBMVBOS253alNrUDVld0FBU21vbGtEWjlzRUwzSUhGWHN1VTVHSlZTTG5lcU53ZWlQVWc?oc=5",
@@ -64,7 +140,7 @@
       "issueCategory": "",
       "score": 13,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "[글로벌] 테슬라·스페이스X 합병 협상 속도...일론 머스크, 3조4000억달러 'AI 제국' 구축하나 - 테크M",
@@ -104,7 +180,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "챗GPT 등장 4년...생성형 AI는 세상을 어떻게 바꿨나 - 이코리아",
@@ -126,7 +202,7 @@
       "issueCategory": "AI시장",
       "score": 16,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "[특징주] 효성중공업, AI 데이터센터 전력사업 확대 기대에 급등 - www.ebn.co.kr",
@@ -214,7 +290,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "서형미 의원 \"한국나노기술원 연구개발 생태계, 수원시가 로드맵 제시해야\" - 서울뉴스통신",
@@ -276,7 +352,7 @@
       "issueCategory": "",
       "score": 13,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입 - 블로터",
@@ -410,7 +486,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "동해에 2.4GW급 아시아 최대 AI 데이터센터 첫 삽…GS, 1단계 15조원 투입 - 라이센스뉴스",
@@ -452,7 +528,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "엔비디아 PER 25배→9.8배에도…월가 회의론자들 “AI주 저평가는 신기루” - 헤럴드경제",
@@ -518,7 +594,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "농기평, 내년 농림식품 R&D 투자 방향 한자리서 공개 - 남도일보",
@@ -589,7 +665,7 @@
       "issueCategory": "온디바이스AI",
       "score": 19,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "Gigabyte Control Center 업데이트, NVIDIA GPU 게임 끊김 현상 해결한 것으로 알려져 - Mezha.net",
@@ -653,7 +729,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-12-01T05:05:22.292Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "NH농협금융, 전남·광주에 세 번째 ‘NH금융허브’ 출범…첨단산업 금융지원 강화 - 아시아투데이",
@@ -673,7 +749,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "GDC Report: Game Industry Layoffs Rise as AI Adoption, Co-Development and Switch 2 Interest Grow - MediaNews4U",
@@ -833,7 +909,7 @@
       "issueCategory": "NVIDIA",
       "score": 20,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "타임X AI, 도심형 AI 데이터센터 시장 공략 본격화 - 데이터넷",
@@ -1635,7 +1711,7 @@
       "issueCategory": "데이터센터",
       "score": 14,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "국내외 AI 기업 간 협력 강화와 생태계 확장 위한…′K-AI 얼라이언스 서울 밋업 2026′ 개최 - 데일리매거진",
@@ -1679,7 +1755,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "Leopold Aschenbrenner Predicts $1 Trillion AI Revenue by 2027 Despite 65% Fund Loss - KuCoin",
@@ -1724,7 +1800,7 @@
       "issueCategory": "파운드리·패키징",
       "score": 11,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "Korea Academy of Engineering warns DRAM and NAND face 1–3 year golden time against China - DongA Science",
@@ -1768,7 +1844,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
@@ -1924,7 +2000,7 @@
       "issueCategory": "AI시장",
       "score": 11,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "\"반도체 소부장 메카 입지 굳혔다\"… 천안시, 정부 '국가첨단전략산업 투자지원금' 2차 공모 2개사 선정·2,301억 원 투자 유치 - 충청탑뉴스",
@@ -1947,7 +2023,7 @@
       "issueCategory": "AI시장",
       "score": 24,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "증시 변동성 대응 ‘증안펀드’ 규모 확대한다… 기존 10조7600억원 오늘부터 납입 - 여성신문",
@@ -2033,7 +2109,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "이도테라원, 8700억원 규모 인천 데이터센터 본PF 완료 - 뉴스락",
@@ -2103,7 +2179,7 @@
       "issueCategory": "AI시장",
       "score": 16,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "NH농협금융, 전남광주에 'NH금융허브' 출범…전략산업 금융 지원 - 진일보 | 전남일보",
@@ -2123,7 +2199,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-12-02T21:43:02.380Z"
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
     },
     {
       "title": "Cars24’s enterprise AI venture Deployment Inc. in talks to raise $20-M - Venture Intelligence News",
@@ -2147,73 +2223,6 @@
       "score": 19,
       "firstSeenAt": "2026-11-30T08:40:20.428Z",
       "lastSeenAt": "2026-12-01T05:05:22.292Z"
-    },
-    {
-      "title": "'대통령도 주목한 동해시'…AI데이터센터 첫 삽, 대기업 본사 이전까지 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53VkZzYlRMUVFTQlZsaXludzRKSTJ1Y0RkdmM5MmxUODZoZWF0MmlMZ2doV01Sc3E0a2F6eVFlV2VYY2otNWE2U0ZONlZlSVVLMlNNTg?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 04:28:37 GMT",
-      "summary": "'대통령도 주목한 동해시'…AI데이터센터 첫 삽, 대기업 본사 이전까지 &nbsp;&nbsp; 뉴스1",
-      "outlet": "뉴스1",
-      "outletUrl": "https://www.news1.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 16,
-      "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "창원시 투자협약 4조 4000억원… 62%는 AI 데이터센터 - 천지일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tcVE3bFlGYjQ3LWxrbDhyTXJQZ2Y0ejBseEVTZG1QVnliZEY3YzhPTWk4N1E3VHQ4SU1BSi1tVXA5Z3pCZTAtckZMdWJ6NnhueE1lVTNlMi1LT2ROajVuWEdUa1F6ZEduRHc?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 04:25:06 GMT",
-      "summary": "창원시 투자협약 4조 4000억원… 62%는 AI 데이터센터 &nbsp;&nbsp; 천지일보",
-      "outlet": "천지일보",
-      "outletUrl": "https://www.newscj.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "pass@k vs pass^k: How AI Agent Benchmarks Score Reliability - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qOU04eEc4dktxNDRUbnAtbU1TYnZDUHBzYy1JQ0tTYkZXV2kxR0Q0NzJBaGVOX1FwSDNTX3Nzd3U1TGNsRzg4T2xB?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 04:23:08 GMT",
-      "summary": "pass@k vs pass^k: How AI Agent Benchmarks Score Reliability &nbsp;&nbsp; MLQ.ai",
-      "outlet": "MLQ.ai",
-      "outletUrl": "https://mlq.ai",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-30T08:40:20.428Z",
-      "lastSeenAt": "2026-11-30T08:52:40.022Z"
     }
   ]
 }

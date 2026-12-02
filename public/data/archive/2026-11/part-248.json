@@ -1,7 +1,77 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "Rubrik extends Google Cloud backup to BigQuery & Storage - SecurityBrief Australia",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnhxX2hyLUFLNXJ3TGxDV0I5Q1FfLUF0T3ROVG1EbHh0NGs3SlRqNXhqZXBwSkZsYk95ME1xRGZBOENuUUVhYU93SWd1STZfM0FFWW9FWjEyTF9tXzZ2SkMzQ0lHRU5rUEs1VG9iekhKdllrXzU2RFEzNmo2dlZVejk3NGNLTEpsUWhfVlFDWjA1LVE?oc=5",
+      "publishedAt": "Wed, 11 Nov 2026 02:17:53 GMT",
+      "summary": "Rubrik extends Google Cloud backup to BigQuery & Storage &nbsp;&nbsp; SecurityBrief Australia",
+      "outlet": "SecurityBrief Australia",
+      "outletUrl": "https://securitybrief.com.au",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-11-11T08:23:06.410Z",
+      "lastSeenAt": "2026-11-11T08:23:06.410Z"
+    },
+    {
+      "title": "중국에 엔비디아 AI칩 75억달러어치 흘러갔나…앨리스 황 공급망 의혹 - 뉴스인",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZGZBTWlkdTVleHhrWWlzekVVMVlBeWwxRkk0dGQ5a3dkVi1SS0hYa3VVT09WLXFVVUgtblFRTUFSNFhIbWNTbVppTm5ZM21FZGtQTlZWSV9jWTc2aXo0WDhKd1JyTG1TNlVF?oc=5",
+      "publishedAt": "Wed, 11 Nov 2026 02:17:01 GMT",
+      "summary": "중국에 엔비디아 AI칩 75억달러어치 흘러갔나…앨리스 황 공급망 의혹 &nbsp;&nbsp; 뉴스인",
+      "outlet": "뉴스인",
+      "outletUrl": "https://www.newsin.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-11-11T06:41:26.106Z",
+      "lastSeenAt": "2026-11-11T06:56:02.508Z"
+    },
+    {
+      "title": "‘포토샵 제국’ 어도비, AI 공세에 맞불…외부 AI에 문 열고 동맹 확대 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbUpXb1o0cXhFeDB1b01TbGpGYWREaHNoWFk5MmZpSlF1U25CbTRqMEtzU2JIb0RuZEkydk11LXBCbDQ3OXBwMXNvTUdwU3hXTDZncjVXSXpxT3MzenpfRUU2YUd6eWFDWWZsYnp1MVZTclY1ajJpM0lWM2xicVRlQUVB0gGWAUFVX3lxTE5VOUR5aG5mZE9GaDlkSzRWaE9XcXZDUjRJWU1YYl8xbXhscmw3NlVoUllZckNpT0ZMa2hlWVJWUExQeGgxQWRJMEkxbFZVU283dVdMZHZqdHJZWkhlck82dElNaGR5cXpfX3pOWDdTc3NpWXFYZjZ2T1JqSmxDSV9JWU05Z0g3ek5LdzZYZldWazFROEt0dw?oc=5",
+      "publishedAt": "Wed, 11 Nov 2026 02:17:00 GMT",
+      "summary": "‘포토샵 제국’ 어도비, AI 공세에 맞불…외부 AI에 문 열고 동맹 확대 &nbsp;&nbsp; Chosunbiz",
+      "outlet": "Chosunbiz",
+      "outletUrl": "https://biz.chosun.com",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 11,
+      "firstSeenAt": "2026-11-13T18:03:56.124Z",
+      "lastSeenAt": "2026-11-13T18:03:56.124Z"
+    },
     {
       "title": "구글, 최상위 AI '제미나이4 카본' 일반공개…로보틱스 2.5 첫선 - 연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuS2hPME4xR0pINXI0YnhOanc1ZzZFZDJscDJKV3BwUWZHNjQwM1hNT01Ha1Nqd3lidktjUXlaTHl6NFVhVlhTNU16ZEt4OS1tNE1aNkF0RUpYemt1OEhwV9IBYEFVX3lxTFBuS2hPME4xR0pINXI0YnhOanc1ZzZFZDJscDJKV3BwUWZHNjQwM1hNT01Ha1Nqd3lidktjUXlaTHl6NFVhVlhTNU16ZEt4OS1tNE1aNkF0RUpYemt1OEhwVw?oc=5",
@@ -2213,72 +2283,6 @@
       "score": 13,
       "firstSeenAt": "2026-11-11T01:54:03.553Z",
       "lastSeenAt": "2026-11-13T02:08:27.289Z"
-    },
-    {
-      "title": "딥엑스, 삼성 2나노 칩 'DX-M2' 마스크 제작 착수...내년 4분기 양산 - 디일렉",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxUWE1MHV5WW1adzF1eVVfUmxRNFJCZ3I2NnAzZFU5NFJLQjJfQ1o3elZCS1l1NU1fSTRMTnNQYzFKeDdDVkVEWFJyOUszLTdtc2xoMFdvUExPNmlXWTQ1Uzh4S2Vfdw?oc=5",
-      "publishedAt": "Wed, 11 Nov 2026 00:59:35 GMT",
-      "summary": "딥엑스, 삼성 2나노 칩 'DX-M2' 마스크 제작 착수...내년 4분기 양산 &nbsp;&nbsp; 디일렉",
-      "outlet": "디일렉",
-      "outletUrl": "https://www.thelec.kr",
-      "source": "국내 NPU 기업",
-      "sourceIds": [
-        "korea-npu"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "딥엑스"
-      ],
-      "taxonomyHits": [
-        "딥엑스"
-      ],
-      "issueCategory": "NPU",
-      "score": 15,
-      "firstSeenAt": "2026-11-11T01:54:03.553Z",
-      "lastSeenAt": "2026-11-13T23:52:40.153Z"
-    },
-    {
-      "title": "헨켈 반도체 소재 연구센터 가산에…2031년까지 연구인력 15명 뽑는다 - 데일리팝",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tU3QyckNXb3NNVzMxY256SzlsWXZSbkpFaHNjaDVhdkhZN01PcXFfcm1sekZlQ3MxeU82RHA3UGlBczJibVBxdjFVSXRxQTZVeDRWSHpVazlUdkQzX05xME03R1dsakti?oc=5",
-      "publishedAt": "Wed, 11 Nov 2026 00:59:00 GMT",
-      "summary": "헨켈 반도체 소재 연구센터 가산에…2031년까지 연구인력 15명 뽑는다 &nbsp;&nbsp; 데일리팝",
-      "outlet": "데일리팝",
-      "outletUrl": "http://www.dailypop.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-11T01:54:03.553Z",
-      "lastSeenAt": "2026-11-11T23:03:50.484Z"
-    },
-    {
-      "title": "DSP·엣지 AI·실시간 제어 성능 강화한 산업용 MCU 출시 - 올포칩",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51YU5hNEEzUUVBT2ZkazJ5U3FZWjctdVUwLW52U1daNHExbkhsNEhYT0J1V0JZek1KVU9UMEFkODhTNWc2OGV1dmh3cjJ3b01jQzVpdEs1ZVNGWkJFaV9oSmFIQ1o0dw?oc=5",
-      "publishedAt": "Wed, 11 Nov 2026 00:58:32 GMT",
-      "summary": "DSP·엣지 AI·실시간 제어 성능 강화한 산업용 MCU 출시 &nbsp;&nbsp; 올포칩",
-      "outlet": "올포칩",
-      "outletUrl": "https://all4chip.com",
-      "source": "AI칩·SW 전략적 인수·제휴",
-      "sourceIds": [
-        "accelerator-strategic-deals-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "온디바이스AI"
-      ],
-      "issueCategory": "온디바이스AI",
-      "score": 16,
-      "firstSeenAt": "2026-11-11T06:41:26.106Z",
-      "lastSeenAt": "2026-11-12T12:34:57.116Z"
     }
   ]
 }

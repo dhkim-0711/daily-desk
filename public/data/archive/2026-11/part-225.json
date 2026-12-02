@@ -1,7 +1,80 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T21:43:02.380Z",
+  "updatedAt": "2026-12-02T21:53:48.841Z",
   "articles": [
+    {
+      "title": "Nvidia's $164 billion AI strategy faces an unexpected threat - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeTBhY1IwNHlGVEIwSlNzWkkyLUdSOTliS3dyQ2ZBV3FfVTMzZUFiMzZHYnk4TmVhdGE1ZG5xZHp6OXc5VHVZbms5d1d0NDVSaDNHN1hyWFpVNmN3S044eUJkZS1vMkJQM041aExubV9WZnNiMzdNV0k0dDE2ajRwbHRZOVVNcTg?oc=5",
+      "publishedAt": "Thu, 12 Nov 2026 11:54:32 GMT",
+      "summary": "Nvidia's $164 billion AI strategy faces an unexpected threat &nbsp;&nbsp; Yahoo Finance Singapore",
+      "outlet": "Yahoo Finance Singapore",
+      "outletUrl": "https://sg.finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-12T12:34:57.116Z",
+      "lastSeenAt": "2026-11-12T20:46:25.042Z"
+    },
+    {
+      "title": "엔비디아 덮친 ‘젠슨 황 스캔들’…K반도체 흔들까 - 시사저널",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXWXphMUp3WW4tRzlFMC1pVkJDLVhfUmVmbTBsWmpkd2hqams4aWhpeVdDdEtKZk5TeV9TOG1OZUxYUHZpNnl4TVdvcXZSdkFKcXJ2dVhvOXl1MzlSLW1sOGswM3VhdVNGZ3I0RmlYUdIBc0FVX3lxTE40U3dpQUo3dnlzU2VnU1VtWl93QVdDN2dWNUNuMzlxX0NTem1WVkVlLUxiUmJTMFIzcllsQlhtREhxOEdUMzNqVzNXLVd6c0FrUWVld0FmRkNwZ2RXelBjSzNBakVJSFRfNEEwdjg1VThJZE0?oc=5",
+      "publishedAt": "Thu, 12 Nov 2026 11:54:30 GMT",
+      "summary": "엔비디아 덮친 ‘젠슨 황 스캔들’…K반도체 흔들까 &nbsp;&nbsp; 시사저널",
+      "outlet": "시사저널",
+      "outletUrl": "https://www.sisajournal.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-12T12:34:57.116Z",
+      "lastSeenAt": "2026-11-12T20:46:25.042Z"
+    },
+    {
+      "title": "Google Cloud Signs Deal for 10 Million Liters of Sustainable Aviation Fuel to Tackle Shipping Emissions - ESG Today",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmdyX05MMDM5ZFhwRmdCUEtVREtTYzBKaVFRMEVDeFg4TFhzQndrNDBZYXpQVzVOTHZ4N2t1cXhtckhWcnJaOUppZS1XcHVqUFRFOU9DTTdZS3diY3dKN3c0YXA5OVppM3V3MjZmbEN0WGpqbFBCUmZKUXJJOFNoamNNMjdzTG5oVklnVTI4bEd3R3ZrZm8wdVkwWUJtMzhQSDhQaWZWajZxRUdWekFISTJmUnJtZEpUazQ3MFR2czJtWWJWR2lGaA?oc=5",
+      "publishedAt": "Thu, 12 Nov 2026 11:51:02 GMT",
+      "summary": "Google Cloud Signs Deal for 10 Million Liters of Sustainable Aviation Fuel to Tackle Shipping Emissions &nbsp;&nbsp; ESG Today",
+      "outlet": "ESG Today",
+      "outletUrl": "https://www.esgtoday.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-11-12T12:34:57.116Z",
+      "lastSeenAt": "2026-11-15T11:30:04.859Z"
+    },
     {
       "title": "Is Nvidia’s Jensen Huang too big to fail? It’s the wrong question - Dallas News",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVBXWFZOSzlZTVItTFJRTVVQWVlxRTYzbW9yUFFfT0p1N1doSEpCN1pRQTZ4Y0RQWUY1M0hLUEhXSEJvVjdoQ3VqakUxUHM2TXI3elFaS2VFY3BDOEo0VjhfYmRQazY1OS1LOWRWa0tGYWdGaGJzNEFXRUJQcmYyQ3VvN2xJUHZaVmhDX0VjWmRYV0Z6YnBTRzlncXhXaGJqZzhCblh3WG9ydHM?oc=5",
@@ -2231,72 +2304,6 @@
       "score": 15,
       "firstSeenAt": "2026-11-12T12:34:57.116Z",
       "lastSeenAt": "2026-11-12T13:16:10.111Z"
-    },
-    {
-      "title": "나주시, 정부에 ‘켄텍 에너지클러스터’ 지원 요청 - 더쎈뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00Q3JWYmVCbjNtMk55WW5rZXJmY1ZteUVBMjNQQm10LVhWMi1hV01KMWw0SzBzVFJPaF9aNE5MX3FlTFpMaWFfdW45alo4dHpuT3M0R3hnMm95UnVvemlnakxidnlLX2p5?oc=5",
-      "publishedAt": "Thu, 12 Nov 2026 10:12:28 GMT",
-      "summary": "나주시, 정부에 ‘켄텍 에너지클러스터’ 지원 요청 &nbsp;&nbsp; 더쎈뉴스",
-      "outlet": "더쎈뉴스",
-      "outletUrl": "https://www.mhns.co.kr",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "정책",
-      "score": 8,
-      "firstSeenAt": "2026-11-12T20:46:25.042Z",
-      "lastSeenAt": "2026-11-14T14:31:17.837Z"
-    },
-    {
-      "title": "Nvidia Stock Is Tumbling. What Happens Next If Huang Gets Ousted. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmY5c05oNmptS3d1Z1B6aUtOaEkwMGxxbjBkendjRzNqU2lrclhPNlkxWEdlU2c5NnhUVVQ4a09vSVFOX3ZhNnNpUy1VeHo3aFlHdlAzZVdSLXQyWml3VE0xMnNNUnU5T2NCM2pHNjE2end6NjlRNVBYbkxKOGZOSTR3MU1aYk9IaWtMLQ?oc=5",
-      "publishedAt": "Thu, 12 Nov 2026 10:11:00 GMT",
-      "summary": "Nvidia Stock Is Tumbling. What Happens Next If Huang Gets Ousted. &nbsp;&nbsp; Barron's",
-      "outlet": "Barron's",
-      "outletUrl": "https://www.barrons.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-11-12T12:34:57.116Z",
-      "lastSeenAt": "2026-11-12T12:34:57.116Z"
-    },
-    {
-      "title": "San Francisco hacker houses launch early-stage venture funds in AI startup push - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0lPNlEtRVZpeUxsVWEwcUN2QVZLcDhtSUlBc0lxMUJ2ZGxGd255N3ptR0x6dVNmYnRRM19icDFXUG9ESC1TSENCd3ZqUE5FN2l3Z0c0dnM2akxOM2Rac2RFZFZ6dDFRV05CQURUcnprQkx6czd3VnJYX2pDSWlBVkFxZ0M1Rm1aRjNnRHFlV2Y2MlhIMENVRGNiZG0?oc=5",
-      "publishedAt": "Thu, 12 Nov 2026 10:08:25 GMT",
-      "summary": "San Francisco hacker houses launch early-stage venture funds in AI startup push &nbsp;&nbsp; Traders Union",
-      "outlet": "Traders Union",
-      "outletUrl": "https://tradersunion.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-12T12:34:57.116Z",
-      "lastSeenAt": "2026-11-13T07:03:48.774Z"
     }
   ]
 }
