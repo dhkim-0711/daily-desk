@@ -1,7 +1,240 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-01T16:28:35.218Z",
+  "updatedAt": "2026-12-02T00:21:45.931Z",
   "articles": [
+    {
+      "title": "엔비디아 GPU 지원받아 DGIST, AI 촉매구조 연구 - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SVzRuc21OLWdnaGpvU1dNaVdFQ05HZzF1S3FrWV9Ca2NDUk1NVE9tV2pOenFCNWFtRFFraDdFd00zbzZkOWlLMWdENXNPSFVub0JwZmRRdDVDN29SSEc2eDc5bEJiZ9IBZkFVX3lxTE1SVzRuc21OLWdnaGpvU1dNaVdFQ05HZzF1S3FrWV9Ca2NDUk1NVE9tV2pOenFCNWFtRFFraDdFd00zbzZkOWlLMWdENXNPSFVub0JwZmRRdDVDN29SSEc2eDc5bEJiZw?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:30:00 GMT",
+      "summary": "엔비디아 GPU 지원받아 DGIST, AI 촉매구조 연구 &nbsp;&nbsp; 동아일보",
+      "outlet": "동아일보",
+      "outletUrl": "https://www.donga.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-19T12:54:22.713Z"
+    },
+    {
+      "title": "민형배 시장 “반도체 클러스터 연내 지정 해달라” - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WY0N2aUpfME1Eak5mbHlwcER3YnFWRm5sQjZrWl9pZGJkU21aRE0zUnhpazdwSGpSanVETS1KZ1BxRm1EQTlkT2RHZG5zS0dsd0Y1S3cxeVJ4UXpGbW5nLThwelE4THQ4aHRKVmRMd0xWdVJoTXfSAWZBVV95cUxNYUxVRzdvTEZ6VHl1Nm5uRE9feVNoMU5lZnlvNk0tejVTRHFteHFWcVFUMGlWX28yZGZ4T3QwX3Y1X3htNDUzOGRVZi01RE9tb2pTaEdWUHQ0OFdjZTJSN2FkbXA2RkE?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:30:00 GMT",
+      "summary": "민형배 시장 “반도체 클러스터 연내 지정 해달라” &nbsp;&nbsp; 동아일보",
+      "outlet": "동아일보",
+      "outletUrl": "https://www.donga.com",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-21T16:58:39.799Z"
+    },
+    {
+      "title": "The market's verdict on Nvidia earnings is a problem for the AI boom trade - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNGNmaUZvLXhpOXU0cFkxOUpkRmt2d3pPSkJmSWVTOHdhQWZMeEtqWjM1RDJQVmR4R01LUWJ6N2FobDlPUS1rSXVlY1VSeWlNa29aY3dsSUozUDlEcmdiSEhlMkUtcXJiWlRMaTNnZHpKOGJuVWtoX0xHNXd2ZDMyRGN1cFF4R09TdGVJaHlIRTNkUkVTeGt2NlBVN2xsLXJZR3dUZkhrWEVmY0dq?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:28:58 GMT",
+      "summary": "The market's verdict on Nvidia earnings is a problem for the AI boom trade &nbsp;&nbsp; investingLive",
+      "outlet": "investingLive",
+      "outletUrl": "https://investinglive.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-19T07:37:18.414Z"
+    },
+    {
+      "title": "시마AI, 에이전틱 소프트웨어 ‘팔레트 3.0’ 공개… 피지컬 AI 모델 전반으로 성능 혁신 확장 - 올포칩",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vaDlISW44UGU4MW9pQl9jbTRvSXQ2WnVOUzlQWVpDLW5HOE1iQmxfZmhRT1NLRlY0cWgwZXJ5VVNPNnR3amVBMElBUS1nVkhEYi1IMUx6eHFHNk5DMGx1QzZkUWhydw?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:28:42 GMT",
+      "summary": "시마AI, 에이전틱 소프트웨어 ‘팔레트 3.0’ 공개… 피지컬 AI 모델 전반으로 성능 혁신 확장 &nbsp;&nbsp; 올포칩",
+      "outlet": "올포칩",
+      "outletUrl": "https://all4chip.com",
+      "source": "AI칩·SW 전략적 인수·제휴",
+      "sourceIds": [
+        "accelerator-strategic-deals-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-19T02:49:11.378Z",
+      "lastSeenAt": "2026-11-21T16:58:39.799Z"
+    },
+    {
+      "title": "Dyania Health, NVIDIA partner on hospital AI platform - NJBIZ",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50QjJxdUZHTEFCZEJWclZ1NmFwODFFenE5TFo0LUlaaTNkcjVUcDVvZFVtclFmNlVZSjRwSUJtdzlVMnMzNXhmTjFrWE9SZjY1VEpCUVpfUjZEakN0Y1NSTQ?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:26:59 GMT",
+      "summary": "Dyania Health, NVIDIA partner on hospital AI platform &nbsp;&nbsp; NJBIZ",
+      "outlet": "NJBIZ",
+      "outletUrl": "https://njbiz.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-19T07:46:07.305Z"
+    },
+    {
+      "title": "Wife of Senior Nvidia Executive Caught Up in Alleged AI Chip Smuggling Scandal - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYllIU21xeUp1ZmdnUWRwbUFnbkxFYzN2NXZFdXVlek9kOGdOc2N1YUFsTUtWZEt6Mkx5R3dudm11WW9hWFcwN1BRWnBBYWJaSFVXcEJXcUxTdWVFSjZMRUE2cWRuYzdieG9WTlVvbHRESTZIRFItendOZlYxVzZJUVJpaVhFcHltTzNqem5pUldTaTdadUVmVkpjV09kV01K?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:20:14 GMT",
+      "summary": "Wife of Senior Nvidia Executive Caught Up in Alleged AI Chip Smuggling Scandal &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-19T12:54:22.713Z"
+    },
+    {
+      "title": "Advanced Micro Devices Inc (AMD) 주식 움직였습니다 상승 3.20%에 11월18일: 변동을 뒷받침하는 사실 - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3U4X05uMmhQcEJMZHVSQl93Y3c5cmtTeTdIa0R6NFBqNkdueHFHTEVoYUVSUjdubE1LQWkwQkVvNlY2eVNqZ3lBUW1QQ1pOc2ZRX0ZnN2lWOGg4S21DRW54U18xOHpvNG5kRXJiQjQtdnVVeVNLVUkwUVp3YXFWVFdNZlQ4RDd2MXpGN3JR?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:17:57 GMT",
+      "summary": "Advanced Micro Devices Inc (AMD) 주식 움직였습니다 상승 3.20%에 11월18일: 변동을 뒷받침하는 사실 &nbsp;&nbsp; TradingKey",
+      "outlet": "TradingKey",
+      "outletUrl": "https://www.tradingkey.com",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "온디바이스AI"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-21T16:58:39.799Z"
+    },
+    {
+      "title": "Micron Stock: 3 Catalysts Set to Boost the Memory Chip Maker Beyond Nvidia Earnings - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EUkd4T0FNR1lpSjgxY2pQMm5jR1dJYU1WLU9PT0tybjhIcGpFTTBqemF5djRKUFd2T0gzaENGQU9QUXhuQXhpQmdUNmlZcG50Q1RJMjhFSlRIUlhQWmpGZFZKWWVjRm8wcGk0WmFJaUxVeEkwdnQxQXVaX3g?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:14:00 GMT",
+      "summary": "Micron Stock: 3 Catalysts Set to Boost the Memory Chip Maker Beyond Nvidia Earnings &nbsp;&nbsp; Barron's",
+      "outlet": "Barron's",
+      "outletUrl": "https://www.barrons.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-23T07:52:11.606Z"
+    },
+    {
+      "title": "Wall Street zigzags as Nvidia and other AI stocks keep swinging - News-Press NOW",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdm83dG9aZjhIVVZ4Y1RaSHVtVzFuYjhsUnhpZnd5MGpHcVFmMHl4R3NiN2pIN3BDbnBteENWUk82TWVQQmZNeFY5Um9NUzhCUm9wZTdDcnRYTlRsTmVQbjBKRkdlMGplUktfcmdMWWNqUF9BWHdJbXBKNThyeGhic2NIZW16eGdQYTA1blhTSVFBV1NqR3NVeHhpd3NLN2hrbXo4OE1xZ29vSlZGSXRSWWItSlFjLWJ6WlZfSDBvckNjdXNlVXB2NFNJUUR3WnI1UVBYWHhlWEY1VExLRkNqa0Q4eEFjbGg0eldLa2ZyUQ?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:13:01 GMT",
+      "summary": "Wall Street zigzags as Nvidia and other AI stocks keep swinging &nbsp;&nbsp; News-Press NOW",
+      "outlet": "News-Press NOW",
+      "outletUrl": "https://www.newspressnow.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-20T10:30:16.624Z"
+    },
+    {
+      "title": "Wall Street zigzags as Nvidia and other AI stocks keep swinging - Eagle-Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTE45YkhueVc4MC1ud2VkR2NGYTk1NTFPVzhZaktVSXNBcnVXU2xTYmk2VVdVUzFaMUVuZ3hwcEtsbmM0YmNVTTFaa0dzYUxvczVGZ0M5T3Noekp5MEFTbDVjUm1lSmZGOFFuWUlqRGVaVUtld0RULW9GRExmcHNOLTVGbVNJNDZRYjY2ZDlCQmhwanl2UkhKVU5sbEF2QWIxREFFS2V2VTEwR3loNFM1UklOalhJNXhrRjFDTS1QUEh2bU5EQ3RyOXVWcWw4aHVEOFBuRHdkdGRGejFJWGZtRmZFWQ?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 19:13:01 GMT",
+      "summary": "Wall Street zigzags as Nvidia and other AI stocks keep swinging &nbsp;&nbsp; Eagle-Tribune",
+      "outlet": "Eagle-Tribune",
+      "outletUrl": "https://www.eagletribune.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T21:22:16.881Z",
+      "lastSeenAt": "2026-11-18T21:22:16.881Z"
+    },
     {
       "title": "Media Challengers and Analytic Route Release Joint 2026 AI Search & Attribution Framework to Help Marketers Track User - The Courier-Journal",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNDVKQW1ET0FJZ05yWUhyZUV3SHhLbXRDdi1VMnJoLWEtZGttTXpmNE5NOU5NSG9Mc2xzZm96LWdyRlQ5Z3lnbkw1SjNQMlFyQjBLSFc2NExHQnRtcmZITlJXNUxwemttbWE5amRNUC1IcDBQWnAzUnVsUm02bllTVkVpaDZ4UmFrQ0gzZ3NfQkh4N2Z2eUI5a09vbk1tSGpOaWdfYzNpZW5XcllDNmVNTllodzJiWnNOQnJucGw4ZndLb2k1dkp5NjNtUGlma3RGenNZeG9GU2tMd3QtU0pEMFMxcWMyeDg0dFZJLWxlMEFSYUJtTTlIeXk0T1NxbkI5VmFiMGdZbw?oc=5",
@@ -2073,245 +2306,6 @@
       "score": 16,
       "firstSeenAt": "2026-11-18T21:22:16.881Z",
       "lastSeenAt": "2026-11-19T12:54:22.713Z"
-    },
-    {
-      "title": "Ian Buck, a likely candidate to replace Jensen Huang, got on the Nvidia earnings call. But said nothing. - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFA2UGFkWVYwZ0lxQkFybS1NX0hlM29jZXIyTjRFOG9NWGFnelJndkJ0XzhQMF9xaDFvUjVBZXNRTWJVamZCOEJSbjl4ZTBXSU9yejFCUkxWckpZbmU0X19nVl9vODh2U0JsOTZuT2taTHl5LV84cnNrWTdVd3hzbi1INFVUS3VsYVhwY0hKTDNod1lQbDZIanU0UGRFNmMw?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:18:00 GMT",
-      "summary": "Ian Buck, a likely candidate to replace Jensen Huang, got on the Nvidia earnings call. But said nothing. &nbsp;&nbsp; Business Insider",
-      "outlet": "Business Insider",
-      "outletUrl": "https://www.businessinsider.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-11-18T21:22:16.881Z",
-      "lastSeenAt": "2026-11-19T12:09:24.096Z"
-    },
-    {
-      "title": "Oracle Warns Memory Shortages Could Constrain AI Infrastructure for Years - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSkVRcllicTBZYXNqcXBidjhLSzhRZmtXTlZGRkc4c1oxQWo3VklWTmNkRGtPS2I0Ti1zcUNjRWZ0QTRJTGhGNUZ4bWMzYlc1d0dNYmxfY1lQYXlZVUNyYVZfRFM3bFZuN2pOMzRSZGk1WUEzS3dYZjNkMXZpU3AzWEc4bFoxWWVOcGstZHZJWDd3Z3Nid0VYSTlhNU4tR29wWjRjWndsWnM1NnFxZlpNM1FYbjM5VHRrV3pRRkdoRVR5QlVwX0gxNmFaeGllc1U?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:17:24 GMT",
-      "summary": "Oracle Warns Memory Shortages Could Constrain AI Infrastructure for Years &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 14,
-      "firstSeenAt": "2026-11-20T18:50:11.817Z",
-      "lastSeenAt": "2026-11-21T16:58:39.799Z"
-    },
-    {
-      "title": "SambaNova Expands TACC Partnership, Tripling SambaStack Deployment to Accelerate Scientific AI - SambaNova",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdUR3S2RaeGR1QUktSFVGMC1ESU45Vl82MTBZT3BUZGkxVmREY0c4WjUzTnVIODNkOF9CSEM5QURnMld6RExjSUNxZjd3UVNqLWtBdFRER3BGZzJDakNISFh0U0xOQmw0X1dOOUdKaEdYek4yRmRFUjdqWU1BMGczTFNfLVFpWG9pUDVDdU90NFFLdzlBWjZ4YzZOU2RGNWNnYmlUT09aQzY3Y1gtaWNkb0w3TGdKdWlOS2hjemdyT2VqZ1BSaFBmeXNOWnbSAcwBQVVfeXFMTnVEd0tkWnhkdUFJLUhVRjAtRElOOVZfNjEwWU9wVGRpMVZkRGNHOFo1M051SDgzZDhfQkhDOUFEZzJXekRMY0lDcWY3d1FTai1rQXRUREdwRmcyQ2pDSEhYdFNMTkJsNF9XTjlHSmhHWHpOMkZkRVI3allNQTBnM0xTXy1RaVhvaVA1Q3VPdDRRS3c5QVo2eGM2TlNkRjVjZ2JpVE9PWkM2N2NYLWljZG9MN0xnSnVpTktoY3pnck9lamdQUmhQZnlzTlp2?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:15:54 GMT",
-      "summary": "SambaNova Expands TACC Partnership, Tripling SambaStack Deployment to Accelerate Scientific AI &nbsp;&nbsp; SambaNova",
-      "outlet": "SambaNova",
-      "outletUrl": "https://sambanova.ai",
-      "source": "글로벌 가속기 전략적 거래",
-      "sourceIds": [
-        "accelerator-strategic-deals-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "실증·조달"
-      ],
-      "issueCategory": "실증·조달",
-      "score": 14,
-      "firstSeenAt": "2026-11-21T03:09:46.306Z",
-      "lastSeenAt": "2026-11-21T16:58:39.799Z"
-    },
-    {
-      "title": "HPE and Daxa Discuss Enterprise AI Agent Governance at SC26 - TOKENPOST",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92UHZ1a3p2NXRadFFhSnRQUm1saFRndE4yS3duQXFMUFFLZmZPY1pyYmFWeTNJNTZUZzdiLTN3UTliYmRtSlhndGtDMnpnQ0x5MjFhR29JTS1pZkE?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:15:24 GMT",
-      "summary": "HPE and Daxa Discuss Enterprise AI Agent Governance at SC26 &nbsp;&nbsp; TOKENPOST",
-      "outlet": "TOKENPOST",
-      "outletUrl": "https://www.tokenpost.com",
-      "source": "가속기 운영 SW",
-      "sourceIds": [
-        "accelerator-software"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-19T07:37:18.414Z",
-      "lastSeenAt": "2026-11-21T07:34:55.438Z"
-    },
-    {
-      "title": "You can use Google’s Spark AI agent, renamed Tasks, for free now – with limits - ZDNET",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4bEwzdS1PNTdndDAzV0Z3eHdaSHdPNVc3S21iVGk0X3VRajVIWUNaZVFWMldlNURiakYzRUxPSERwSFFZR29yel9YV01Zcm5TMnE5dTc2dDR5Ql9iOXdpZmhxY1F1ZS1FaXBYOWx5UnNmWUtfUjIwX1c4bXM?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:11:39 GMT",
-      "summary": "You can use Google’s Spark AI agent, renamed Tasks, for free now – with limits &nbsp;&nbsp; ZDNET",
-      "outlet": "ZDNET",
-      "outletUrl": "https://www.zdnet.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "Google"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 23,
-      "firstSeenAt": "2026-11-18T21:22:16.881Z",
-      "lastSeenAt": "2026-11-19T21:26:59.908Z"
-    },
-    {
-      "title": "Nvidia expands AI infrastructure push into high-performance computing - Network World",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSVN2RmlrMFNrN2Jzc0JCSzFfTFd4ZURJcVZWT3RpQjJ6ZDBWXzI3S0NRY2dIcF9pSF9HTkw1a295SDZaa25Wa0JYZHk5ZXBERVQ3cE1QMHFaNUJWLV9YYmpCb3FYVE1nb0w1eEhxZ3BIRW9pZ3lQbi1VQUU2Q19rQjNCNFVFeUlfREw0ejlxZHJCUHc5dkpFMExnSmYtYnVQQzZJNkwtb0hYOHg5YnJ0R2NvUURYZG9mY3JF?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:11:25 GMT",
-      "summary": "Nvidia expands AI infrastructure push into high-performance computing &nbsp;&nbsp; Network World",
-      "outlet": "Network World",
-      "outletUrl": "https://www.networkworld.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 23,
-      "firstSeenAt": "2026-11-18T21:22:16.881Z",
-      "lastSeenAt": "2026-11-19T03:16:29.185Z"
-    },
-    {
-      "title": "Risks spike as enterprise AI agents multiply - TechTarget",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWVrbjl3T1RQQWFJcFRka0VhS3RJMkxpYlJhZExTMml3TW1zRjZTMC1sVVNwZ3QxU0JPUUxCSWdDTnFzOGJYclpTcV8tRjlkSEJGbFExVnBMeWhHUnp4LTJselF2NWlYbXMwSXhZUkxZZDNjemVPNURQb2JaMnAtS3JWcFFGb0VaXzJnaw?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:08:19 GMT",
-      "summary": "Risks spike as enterprise AI agents multiply &nbsp;&nbsp; TechTarget",
-      "outlet": "TechTarget",
-      "outletUrl": "https://www.techtarget.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-18T21:22:16.881Z",
-      "lastSeenAt": "2026-11-20T18:50:11.817Z"
-    },
-    {
-      "title": "Anthropic gears up for blockbuster IPO as Nvidia scandal shakes AI stocks | World News - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDlLVF9XVDd0UVpZMDVRMlNfU0JaT3NxTkRNMXpmQ1F0czk0d1dGYXV4NDZENElnMHdObmJOYUI2Z19ydEQtMWtQelFtX25oQm8xQWMta2RyZEdGNHRVRXRHV20xVFNfMXVBMTJ0TURuOWVjZjVyVGl0M1dCRW9OZ2dSN3dYek5uNWNUckpXcXhfV1hLQmlhN3N5dHRIQkhlTEJ4dEJKbTZGbG5CSzRhQ2preGxsTFpIM3MtbXZHSzFGcXl2aHdoYVJULVprb3F5U2fSAdcBQVVfeXFMTmxjTkN1emZxRGZFR3RXNkJoVEg4MGJNM0pPOWtodFhyb1NPNVFSQnBteG5LcjlCb1NfcGEzNk9ib2xuV0NOel80bGZZaXRObkhpSHh1WGVCQnFtR2lSWTFHcFpKRnc0RjUyeWNWcHBJb2lTcWZheDJNOTBUODltSEFjMUlzZk5ldy1OZllmUU9SMUNfTW5qNTRQdEZ6b05CM1Jsa3ZlR1F6dTMxVmZJZkJtRTNURW1LeGlJaHcxRUpYVWhnWjBlZUVNTmVfUTZuUUdNam9RcEE?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:08:03 GMT",
-      "summary": "Anthropic gears up for blockbuster IPO as Nvidia scandal shakes AI stocks | World News &nbsp;&nbsp; Hindustan Times",
-      "outlet": "Hindustan Times",
-      "outletUrl": "https://www.hindustantimes.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-18T21:22:16.881Z",
-      "lastSeenAt": "2026-11-19T07:46:07.305Z"
-    },
-    {
-      "title": "The Gemini app is now available on lower-memory Android devices. - blog.google",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEQ2ZTZ6ZjFjUklnWnpQTUMtV00wSE1aSHA5OHN6bEVHTk5Ta2hnVjAtNFVLQjRUc0tWbm1FV2Iya3hWdGVIdDA4alhoMFJKdUhwaklqbUZELWZkcThhSjdEQ2dTbzFRQlBnWl9CZWE3ZWN6SUlUcVpzYnF3VWxQT3hnMVRDR2xEWjdoOXlsUQ?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:07:31 GMT",
-      "summary": "The Gemini app is now available on lower-memory Android devices. &nbsp;&nbsp; blog.google",
-      "outlet": "blog.google",
-      "outletUrl": "https://blog.google",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "온디바이스AI",
-        "Google"
-      ],
-      "issueCategory": "온디바이스AI",
-      "score": 18,
-      "firstSeenAt": "2026-11-18T21:22:16.881Z",
-      "lastSeenAt": "2026-11-19T07:46:07.305Z"
-    },
-    {
-      "title": "Introducing Stitch Loop: A new way to build and evolve products - blog.google",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmQ2bHJpUE94TEExanpUQzNyODlRVVBOcmdQUE5OWnIxem04VzhPamxveUR0Q3RNcXFjRmk2UWkyQkVwcHZmQmFEa0lvR0tYLWtmUzZKbFdpdldhRy0xdi1XSGU5WXBMSld1QUlTTjdhS2p1dWZSM1o4M0gwUElZYjZBbmEtMDJ5R1E?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 17:07:31 GMT",
-      "summary": "Introducing Stitch Loop: A new way to build and evolve products &nbsp;&nbsp; blog.google",
-      "outlet": "blog.google",
-      "outletUrl": "https://blog.google",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 15,
-      "firstSeenAt": "2026-11-18T21:22:16.881Z",
-      "lastSeenAt": "2026-11-18T21:22:16.881Z"
     }
   ]
 }

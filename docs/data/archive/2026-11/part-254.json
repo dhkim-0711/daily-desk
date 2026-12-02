@@ -1,7 +1,242 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-01T16:28:35.218Z",
+  "updatedAt": "2026-12-02T00:21:45.931Z",
   "articles": [
+    {
+      "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS1FMM2Rhc1RaOWNteEpIRDZLV2RNanAxOEtlY25LQ0tLejhndUQ1M1lpRFdXQjdkMnJ1SGxQSFhSODByVDhrWHp4dzdqM01pTzhTTVBpY2swLTZncWFJU1NaeXlTYk0tbFFzOVFISWFuamYzaXhiNlFfQmZoekk4YXkyaHdBRDhLMF9DSmo4UEZUV0pWcEVYZUNGci1iZw?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature &nbsp;&nbsp; The Verge",
+      "outlet": "The Verge",
+      "outletUrl": "https://www.theverge.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google",
+        "Arm"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "Google"
+      ],
+      "issueCategory": "AI시장",
+      "score": 27,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-12T13:16:10.111Z"
+    },
+    {
+      "title": "AIM Intelligence Presents Enterprise AI Agent Control with NVIDIA at AI Day Seoul - EIN Presswire",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtSWkZaM3JmbFIxbjl3blRxX0cyLWtNVmxHRXYxMjRxSDR3ZGpPdVhib3lMZUJkdng3Y09tNmduSnF1aGR4N0F5T2ZFX1lKTVVxeXE3RVZuckZKOWVoVjZRekt3dXVmU01lQzhGUkRFdnVLdEtjV3NxVFE1b0ZxaG1YbEFjTDJwOVV5bjc4SDBZZnIyU0htMWZ4bzBOdkJMeXl1SXhVcHhiVjRPaF9nWUxWbWZscmxYRnV4VnhlampUZ19ldjhv?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "AIM Intelligence Presents Enterprise AI Agent Control with NVIDIA at AI Day Seoul &nbsp;&nbsp; EIN Presswire",
+      "outlet": "EIN Presswire",
+      "outletUrl": "https://www.einpresswire.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud",
+        "nvidia-ai",
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI시장",
+        "AI에이전트",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 26,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-13T20:27:34.641Z"
+    },
+    {
+      "title": "World’s Hottest Public AI and Cloud Vendors: #1 Google Cloud, #2 Palantir, #3 Oracle - Cloud Wars",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS2ZJd0hDNHI4dFlBckJBQmtKRHlPRU90dkJ4a2lPcW4tcngzRW5LNjJkRnhuM1daX3hydDc1WDctTHRnSk9Xd1N2dTdITFpaNTVFQ0t1ZVVMYl8xVXN3WjJXRWYtajlIN2h2NEFPRS1JR0JZWTgyZDhWZGpvS1Eya3ctZGdfY1FGaXpvNkNvRzkwc0Vfajh0TDcxczZMU0RwSUN4MXlBZ0ZJdw?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "World’s Hottest Public AI and Cloud Vendors: #1 Google Cloud, #2 Palantir, #3 Oracle &nbsp;&nbsp; Cloud Wars",
+      "outlet": "Cloud Wars",
+      "outletUrl": "https://cloudwars.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 23,
+      "firstSeenAt": "2026-11-11T00:54:30.056Z",
+      "lastSeenAt": "2026-11-12T07:32:32.958Z"
+    },
+    {
+      "title": "Dorado Joins NVIDIA DSX AI Factory Ecosystem - EIN Presswire",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0JQbmk1M2RBVjJnVnFuZloxaVlZSG45eEV1eEZobWhxV3BJM0NLX1UzOUNEZkRaUzJ5V0F4dm10R3k3TzRkRUJ3cEpSSXdTb1FHRUxkN25xc3JIX0ZwVEFUZjZ3dmxsMnRadWJZVGRYUmFZUDd2cFBKQXRKRXVEM1NraE5aMEdqZW5HTVZWbWtiTXhZU2c?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "Dorado Joins NVIDIA DSX AI Factory Ecosystem &nbsp;&nbsp; EIN Presswire",
+      "outlet": "EIN Presswire",
+      "outletUrl": "https://www.einpresswire.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-11T23:03:50.484Z"
+    },
+    {
+      "title": "Gemini 4 Carbon rolling out to Gemini app for AI Ultra, Argon remains - 9to5Google",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVeWZWY3NFRDNZeUk5TGtkdWNRRGJDZDdBVURvN2Vjek9wWDdGXzhkQW1hNWpZTW45V1JDcmtmSWVEbW5zeGZnbDQ0eXdoak5qVnFqUDRGUG9ERDlQMjdLd2NPMDI?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "Gemini 4 Carbon rolling out to Gemini app for AI Ultra, Argon remains &nbsp;&nbsp; 9to5Google",
+      "outlet": "9to5Google",
+      "outletUrl": "https://9to5google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-12T13:16:10.111Z"
+    },
+    {
+      "title": "RainFocus Launches Anthropic Connector for AI Agent Access to Event Data - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRmQtN3cyVHNDUzI5LWZyb3pCZVlEV1hHbTVWWDg5a3lNWXdPaXpEZ1V2WDd2V0gwQTFOcklGdTVOY3FJNG5weHYtNUZ2b2d4M1RCWDJMb0ZPajczd2tXX2RvV2JDYkk1akI5MzNMWWFVV3V6MTNSSzJrYlNzQXR1SUpEUkhPblJXVU9TZTM2cl9xNVVBWGV1TkpYU2ZmOVRNVXh2dGNZY1hWQ3JzZ3YwY2dzRnZMVkwxaEotam1TY2FsZjVSWmdUOEUtdUkxQQ?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "RainFocus Launches Anthropic Connector for AI Agent Access to Event Data &nbsp;&nbsp; Morningstar",
+      "outlet": "Morningstar",
+      "outletUrl": "https://www.morningstar.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-11T11:49:46.967Z"
+    },
+    {
+      "title": "Google's Gemini 4 Carbon Is Now Widely Available Around The World - Engadget",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoR2NxSUVhbmlHVEdKSTNrQ1E3dXl0d2RHMzhfOUszN3BON0h4Y0pTSkdUdTcwcTlua0hycGdGa0s5WVBPWEMxT2U0WDJ2UU9WY1pTT0o0TVltUGNsd3N5OHprZzVwZTB5QW1lc2h0dFNuYU1UUzBxaDVtTXVKUQ?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "Google's Gemini 4 Carbon Is Now Widely Available Around The World &nbsp;&nbsp; Engadget",
+      "outlet": "Engadget",
+      "outletUrl": "https://www.engadget.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-11T11:49:46.967Z"
+    },
+    {
+      "title": "Solutionarian Marketing & Web Design Expands AI Search Services for Contractors - EIN Presswire",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSjVqbWNoWnlMeldudDhxTDFSTjQwbDJzNjFUU3IyOHBzSXdwMlpMb1cyeGZSY1lDTmw0bE9vQWJybmxPcldfbzRPODA2QmVnN2N6LWltdHpNcUhWQmlRMk9fdlVhNDRmYTJNN1h0OU5Ndk8xMXF1ZHlieGxFSEdDNnBSVEUxUW5OM19iNXkwNUNIbEhQclk0VGZqUF9wSjg4ZWFaWENxM1hVbTFERUkxMUxkRGpUZFJPSERGeHhQeW84UQ?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 GMT",
+      "summary": "Solutionarian Marketing & Web Design Expands AI Search Services for Contractors &nbsp;&nbsp; EIN Presswire",
+      "outlet": "EIN Presswire",
+      "outletUrl": "https://www.einpresswire.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-10T17:43:20.720Z"
+    },
+    {
+      "title": "AI stocks: Is the easy money over? Aswath Damodaran warns investors of a new market reality ahead of Anthr - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPQlNFS1lCNmVaRV9GOWtmd2xUdkkzdzRuamNGa0xWOWo4cTlUSWlMNWpxUmhUWXZVQ2lKUnFnRDRKSi1DaXZDWXpXQlFrQ0toWmJuRV8zS0g2QzlVc3I2dUVNUThMM2dzSGFhbFN3RDNHTVBTMTB2LWlVNWxsTGU4MXBkVzBCWGJ4bkJDY3NFc0M4cVFiSWREczZ3Tzc4OUhPTzIwa2lkS1NlSHRjYThOdUpIQktYU1VudGxWQm9ncm93TWd6ZFFHSmJncmNRTE1ZejFlNk9OVnQ2Yms1dG55UE1zX1NvQ05IRkZ6Z0RDMXJhVXpOSW1KTkJwSmdiYlZ3QTNnZXlrOWxHWkI3aVVRWjJoTEJIM1dPc3Q1LTNQeVN5NDY4NldKMWN30gGvAkFVX3lxTE9GeGx4aTEzUjVMdDZaZmYtSEpaeEFCekhjdlVmSktyMUZRQU1QeHJnN2FKYnp4Y25XZWRQR1ZpSEJzektyWjNmWTByQWtOZ1VDMTBMMjJ0U2xtaGMwRWc3b0NwYS1zOEpZZThHSHdxTDUtMFFkeGwtNmh0LUhVTkU1X0t1QWd1V2VpUDRac1pFRHY0ZWpkX09mNDU0R01qMC1FbUQyTFMydWV3dmhLcEY1QkpRUEhzR3Z2dk1oT1haYUZneUU1NjdjN1J2N3VzREJhMWtsb3JNZk5OaHFjdVhZZnRDaEE3MnktYVMwTDRYWDNjUDV6dkFWNGJQVWJibW9BaTVIS1J4eEZWRUI5eGlReEhyeG5KaHNRaDJBdS0tdF9hYlJyVlFiSVdoaUFRNA?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 15:59:14 GMT",
+      "summary": "AI stocks: Is the easy money over? Aswath Damodaran warns investors of a new market reality ahead of Anthr &nbsp;&nbsp; The Economic Times",
+      "outlet": "The Economic Times",
+      "outletUrl": "https://m.economictimes.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-10T17:43:20.720Z",
+      "lastSeenAt": "2026-11-11T06:56:02.508Z"
+    },
+    {
+      "title": "AI stocks: Are the days of easy money over? Aswath Damodaran warns investors of a new market reality ahead - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPQlNFS1lCNmVaRV9GOWtmd2xUdkkzdzRuamNGa0xWOWo4cTlUSWlMNWpxUmhUWXZVQ2lKUnFnRDRKSi1DaXZDWXpXQlFrQ0toWmJuRV8zS0g2QzlVc3I2dUVNUThMM2dzSGFhbFN3RDNHTVBTMTB2LWlVNWxsTGU4MXBkVzBCWGJ4bkJDY3NFc0M4cVFiSWREczZ3Tzc4OUhPTzIwa2lkS1NlSHRjYThOdUpIQktYU1VudGxWQm9ncm93TWd6ZFFHSmJncmNRTE1ZejFlNk9OVnQ2Yms1dG55UE1zX1NvQ05IRkZ6Z0RDMXJhVXpOSW1KTkJwSmdiYlZ3QTNnZXlrOWxHWkI3aVVRWjJoTEJIM1dPc3Q1LTNQeVN5NDY4NldKMWN30gGvAkFVX3lxTE9GeGx4aTEzUjVMdDZaZmYtSEpaeEFCekhjdlVmSktyMUZRQU1QeHJnN2FKYnp4Y25XZWRQR1ZpSEJzektyWjNmWTByQWtOZ1VDMTBMMjJ0U2xtaGMwRWc3b0NwYS1zOEpZZThHSHdxTDUtMFFkeGwtNmh0LUhVTkU1X0t1QWd1V2VpUDRac1pFRHY0ZWpkX09mNDU0R01qMC1FbUQyTFMydWV3dmhLcEY1QkpRUEhzR3Z2dk1oT1haYUZneUU1NjdjN1J2N3VzREJhMWtsb3JNZk5OaHFjdVhZZnRDaEE3MnktYVMwTDRYWDNjUDV6dkFWNGJQVWJibW9BaTVIS1J4eEZWRUI5eGlReEhyeG5KaHNRaDJBdS0tdF9hYlJyVlFiSVdoaUFRNA?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 15:59:14 GMT",
+      "summary": "AI stocks: Are the days of easy money over? Aswath Damodaran warns investors of a new market reality ahead &nbsp;&nbsp; The Economic Times",
+      "outlet": "The Economic Times",
+      "outletUrl": "https://m.economictimes.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-11T08:23:06.410Z",
+      "lastSeenAt": "2026-11-11T11:49:46.967Z"
+    },
     {
       "title": "AI Stock Sell-Off Was A ‘Positioning Reset,’ Not Start Of AI Investment Downturn, Says UBS — Sees $1.5 Trillion Spending In 2028 - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUdUTlhuVDVsY1JTQVg4akl6eTl6UkwtLWVHU0M0QURaSzh2bEdLLUtuLTZfTTBSZHRyYTM0ckhtTmdId0tqNVZsZGMyR3VWT2NiUUl5cnlNZXZmbHRScFVCOTF2M0N0VjlKSTRqNUo3Znlob0tfS2I2ekFzNDEwZlpLYU9zbWhualFTXzkzdVE4c2FYUjVDVml3?oc=5",
@@ -2063,240 +2298,6 @@
       ],
       "issueCategory": "AI시장",
       "score": 19,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-10T17:43:20.720Z"
-    },
-    {
-      "title": "Big Walk developer reveals it used generative AI 'sparingly', estimates 'well under 0.1%' was actually coded using LLMs - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcU15NHRUYjNZbGdCR1ZrY0dLNFpuQWhES2JZYjNMQ0VFaEpNbUdnMzZZVVZuTjZLUTNTaGxDWVhOUmp4TjZKR2I3OWs2WDNCa3ZEcTMxYVp3b2tmYWFlRy1mdHB3dDlNZUpmdG9kV09FcWV1YmxpTFJsZFZWV3YwNm1SVkJrUk4tNWpMcF84R1J6WXdQZG1aQVQ5a3ZFTV9tUFFnaDFYNXp3QWIxOUtMRHpvVWpMWWhHUUtnd3NBV0lrVnhBbURhekZOWldqVkU1SGJFM21oTk1nZDh5LTc1enRQY2NHSS1pMlQtZWx6bkQ?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:36:16 GMT",
-      "summary": "Big Walk developer reveals it used generative AI 'sparingly', estimates 'well under 0.1%' was actually coded using LLMs &nbsp;&nbsp; PC Gamer",
-      "outlet": "PC Gamer",
-      "outletUrl": "https://www.pcgamer.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-11T01:54:03.553Z"
-    },
-    {
-      "title": "Mercor: $750 Million Series D Funding At $20 Billion Valuation To Expand Enterprise AI Training And Evaluation - Pulse 2.0",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdXotcmRXamFld2dqT2UtZWc1eDZYb2hUb21VY1JMaWNsS2RvTzJfYTRydzlKb1BFZHJId0xTdzFMUUg0d2pVMG5WT1RxdVRSNzBBWHNaejlaUElKcEpWUkhXbVZ1T192TG1KM3dFSUloZDlRYmMxQU1JN3cwWjBOX1FxWk5HeVE4bGQxWXJydkQwVDlfX0Vvb044bUpscmwzclp5MlRDel9OV192UHM4clU2aUxiR3gwXzhsRW9rOGthV2d4QUE?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:36:05 GMT",
-      "summary": "Mercor: $750 Million Series D Funding At $20 Billion Valuation To Expand Enterprise AI Training And Evaluation &nbsp;&nbsp; Pulse 2.0",
-      "outlet": "Pulse 2.0",
-      "outletUrl": "https://pulse2.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-11T08:23:06.410Z"
-    },
-    {
-      "title": "Nvidia and Broadcom Are Scaling AI Data Centers With This Growth Stock. Here's Why It Could Soar. - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRm9vUzFwQUNSdVhJZHpzRV9kdXdFeDFqV3lESGJwY1pDTXhiaFY1U2dKZEhfZlhEOFZCNHBqQ2RFdDBNODM0eXY4SW5aODhPaFpscnlPTXdCQkdfcjQwa1JhZm1KMjl5ZXEwRWVlMC03TnlpUVUxUVQ5alJIc3k5dw?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:35:00 GMT",
-      "summary": "Nvidia and Broadcom Are Scaling AI Data Centers With This Growth Stock. Here's Why It Could Soar. &nbsp;&nbsp; AOL.com",
-      "outlet": "AOL.com",
-      "outletUrl": "https://www.aol.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai",
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "Broadcom"
-      ],
-      "taxonomyHits": [
-        "데이터센터",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 27,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-11T01:54:03.553Z"
-    },
-    {
-      "title": "Nvidia and Jensen Huang face shareholder lawsuit alleging investors were misled about spy affair - AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVUVJQ2VKOGljZVBJeFJCcVg5aWw2WWVaVzNlNVkwUnQ0ZzV0R09hbkx3aWRVVjhDaHpUdk96UExZSjF0TlBkY2FUeG9tVjhjdVkzRXllRndzMUJ4ZWZFa2p5QWlPRGhRc0ZXMkd5Y0tyVVdfM1gyX0Q4Y21KUEVYTFhuTnFhZWR0Wm00N29DbWU4WnRpSFpfZ1ZpSQ?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:35:00 GMT",
-      "summary": "Nvidia and Jensen Huang face shareholder lawsuit alleging investors were misled about spy affair &nbsp;&nbsp; AP News",
-      "outlet": "AP News",
-      "outletUrl": "https://apnews.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-11T11:49:46.967Z"
-    },
-    {
-      "title": "IBM, Microsoft Collaborate to Create AI Agent Platform - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamFLTmFKMXJjUXRLdHVwRWRnc3ppS0s4STNvaDhkaXlhS0lSZWp4Q1JBMlJoYkwwcUFjejh6ZTdFYV9KTjlFZWozV3VfbVlVZnpCdU9wUWNzQTlBcWJ5Z2JvY0xHbWhvTGVMQVRIdmxXcER2cG9menJQeTkwZU1lQzUzTDZpeDdtUEo3cUVyalE1WU5oeEJJSnZJbm94YjNOX2c2WmRXQkhMUQ?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:34:20 GMT",
-      "summary": "IBM, Microsoft Collaborate to Create AI Agent Platform &nbsp;&nbsp; marketscreener.com",
-      "outlet": "marketscreener.com",
-      "outletUrl": "https://www.marketscreener.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-10T17:43:20.720Z"
-    },
-    {
-      "title": "Bay: $50 Million Funding To Expand AI Agent Security Platform Across Enterprise Environments - Pulse 2.0",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTJFYmwwYjhoNk9BV01faVZwbnNId1V0NjQtbzZ6QVQwbENFR1VEVTlscHRGVHFoUUdtZkJoazA5d1VOU280cWZuVzdnVExjZXhZTkV6T1RLTllNYi1IR2NHWTB6dFZ6NWpwcVZYVTBjTXptMjBTT2dvQUliVURLMl9KY2FNdHFnWkNBOTRoLVNjQTRyN2NJYnhwUVQ2RzlubmxEYWI4UVlaaXY5V2RZ?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:33:54 GMT",
-      "summary": "Bay: $50 Million Funding To Expand AI Agent Security Platform Across Enterprise Environments &nbsp;&nbsp; Pulse 2.0",
-      "outlet": "Pulse 2.0",
-      "outletUrl": "https://pulse2.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-10T17:43:20.720Z"
-    },
-    {
-      "title": "[AI MY 뉴스] 뉴욕 반도체주 프리뷰...예상 웃돈 CPI에 엔비디아·AMD 일제 하락 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XRzJjN2p4cWFDYXhHVjhaRDg3ZFk0VEI1NlFuNEVScmlWU0x2ZmtKdzlBTTh0dGliaFYzTE82ZTRtb25BaDYwQTRUYmIxcjU5MGhJRzgwNk9uel9t?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:32:00 GMT",
-      "summary": "[AI MY 뉴스] 뉴욕 반도체주 프리뷰...예상 웃돈 CPI에 엔비디아·AMD 일제 하락 &nbsp;&nbsp; 뉴스핌",
-      "outlet": "뉴스핌",
-      "outletUrl": "https://www.newspim.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies",
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA",
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 24,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-13T12:06:19.034Z"
-    },
-    {
-      "title": "IAMPHENOM 2027 Registration Opens: Where HR Leaders Get the Playbook for Turning AI Investment into Outcomes - 巴士的報",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTXNNSUVrbV85UjQzSnhvWnhlazZUbjVmNGE5YVJiUlN3QlhxUVNPQ2wzM2dtTkVlckZHQ0lEaDBNNVR5Rkd1dElwUzBKVTdsUFVSU3FQSVluUTd3ZVNzcUthNHN0bExNeUFMTEtMM00yNEo2SkxVNWE4ZG90WUQ3ZWZxaldaZHMtMFF6aUpCQjl1bjNFZjFpYXJOaGxyV0pheExXM20wSWlHZ1hOYXZjS0lSOTVpNm0wVlAwMkJRMVYwejhZX1JRNlZyWWtKbEVJQnE5OWVIdTNOSVo5NnlVSUVPaU1ZZ24xTGRpMkc5YjQ?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:30:10 GMT",
-      "summary": "IAMPHENOM 2027 Registration Opens: Where HR Leaders Get the Playbook for Turning AI Investment into Outcomes &nbsp;&nbsp; 巴士的報",
-      "outlet": "巴士的報",
-      "outletUrl": "https://www.bastillepost.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-10T17:43:20.720Z"
-    },
-    {
-      "title": "Catholic AI App Surpasses 10,000 Users, Pairing Bible Study With Daily Mass Readings and the Rosary - EIN Presswire",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUlJJNVI1aFN3UlBreGtWZDFFODl5djBQUGJhbWYxR0dqNUJ6ZGJtYmFpMW83SVc5dzVIdnNhbVIxcGtTRUhJeENuVUM2NE12SFJDbkVqMUJIYVhsVGhxcGJGNldBWjRSVjdPdllBLWtLTWQ2NTVCVy1VazhMLWdzRDBxYVRzTUZiRFpSRnNyM3hSYmY5R25xMXdVUVcyQmpIWm1kSUUzazFTLXp4VzYteVpGYy1yT1hsV2E0c0plT016T0tDNVFuQjdSNm5yREFnMGROQ3pYOFQ4UFJOdFE?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:30:00 GMT",
-      "summary": "Catholic AI App Surpasses 10,000 Users, Pairing Bible Study With Daily Mass Readings and the Rosary &nbsp;&nbsp; EIN Presswire",
-      "outlet": "EIN Presswire",
-      "outletUrl": "https://www.einpresswire.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-10T17:43:20.720Z",
-      "lastSeenAt": "2026-11-11T20:09:42.287Z"
-    },
-    {
-      "title": "US political shift and Nvidia curbs push AI compute towards China - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEo0TnloT1Z0a0NzVmhyS1ViOEFkTXRqV1hnczBoNDRQX2RtRDNMT3Azem40Y2xQMmowYkUwd0FLVWVxbWZJU0dHQmQySlVMel9TQVNrX1k5aEJweF8wN3paQlQyX2FBd1FfcV81a1p6d041R0xZVGVpTF9GMDE5WmFaZw?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 14:27:44 GMT",
-      "summary": "US political shift and Nvidia curbs push AI compute towards China &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 26,
       "firstSeenAt": "2026-11-10T17:43:20.720Z",
       "lastSeenAt": "2026-11-10T17:43:20.720Z"
     }

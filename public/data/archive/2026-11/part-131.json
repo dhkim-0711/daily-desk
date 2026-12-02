@@ -1,7 +1,239 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-01T16:28:35.218Z",
+  "updatedAt": "2026-12-02T00:21:45.931Z",
   "articles": [
+    {
+      "title": "vCluster, 전용 AI 하드웨어용 셀프서비스 프라이빗 클라우드 추가 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSEhnZEhpTHJjMVBnZFlYRXJJX2ZLbk05NnlHQ2hfUmtJMG1WMVlxeGc5YTk3TGMxV1BqZF96Z3RaOXVzVXRhN0xub3dyYk9udTNldGJZWHdVVS1UQ1ZaTlF6SW9UUV9mSzI3alFFVDdFQmJGVlBTSUZsNHVmcXIyYUZzOFVqM1VEd3E0?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:41:03 GMT",
+      "summary": "vCluster, 전용 AI 하드웨어용 셀프서비스 프라이빗 클라우드 추가 &nbsp;&nbsp; Unite.AI",
+      "outlet": "Unite.AI",
+      "outletUrl": "https://www.unite.ai",
+      "source": "국내 가속기 운영 SW 보도",
+      "sourceIds": [
+        "accelerator-software-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 14,
+      "firstSeenAt": "2026-11-22T07:16:30.214Z",
+      "lastSeenAt": "2026-11-22T07:16:30.214Z"
+    },
+    {
+      "title": "AI search puts brand advertising back on top - AdNews",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGRwQjNuQUlEdlZuOUJlTC0wNS1SQ3hZaTJ0blBfcVpuUW5CWGd1enhxWnQzS2VsNnlRczFNTmg3bXJodGdOX0Q1MTB0aXYzTjhUMjlrdkUwbGFkUEZBWkNHdFdMeVpCdXhBMlVNZXJDcGVvSGl5UGF4T1I3cmVtZg?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:39:14 GMT",
+      "summary": "AI search puts brand advertising back on top &nbsp;&nbsp; AdNews",
+      "outlet": "AdNews",
+      "outletUrl": "https://www.adnews.com.au",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-20T12:46:26.120Z"
+    },
+    {
+      "title": "[美특징주]AMD, 中 수출 규제 위반 의혹·공매도 보고서에 주가 8%↓ - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGhsQUFTV3FZLVE1TEhwS2N1ZkZoN2VLQmduUjQ0TVNhQnBDSVc3ZDhwVUY1NVlvVDBjYjRjaklsa0tlWWhrZ2ZOYjNNOGJ1ZjAzSXdPTENvaDI2WlBpSjdZUVdsNDlrWUZSeFNZdnhuT296Nk5GNi1weVdCWVVkXw?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:36:54 GMT",
+      "summary": "[美특징주]AMD, 中 수출 규제 위반 의혹·공매도 보고서에 주가 8%↓ &nbsp;&nbsp; 이데일리",
+      "outlet": "이데일리",
+      "outletUrl": "https://www.edaily.co.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 12,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-22T18:02:32.232Z"
+    },
+    {
+      "title": "Plans to disclose Nvidia’s China chip export licenses as requests hit 3.4 million units - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zQS12U1JXYXV1Z1QydjdOS2RCR1RDck1DV0ZZX1ZPSm1pTVBacGR4NnVfMHdQdmRVa2lFRmctMzR5Y25qVWZpZk1SQklzb2ZoWVBZanpHN1htbmEyQkVqdVlOU3M2ZVhOWkNVcmhUMjNUWVIw?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:35:31 GMT",
+      "summary": "Plans to disclose Nvidia’s China chip export licenses as requests hit 3.4 million units &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 18,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-19T20:58:56.698Z"
+    },
+    {
+      "title": "Nvidia, AMD China AI chip export licenses revealed amid high demand - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOenI3WmFYREhSQWJoTHdUSWhiUXE0dmdFb1paSjR6R08xM0ExVEE0aHJzSkRYbFVELW5HT2h2N0RTQTA5UzRWOF92R1QwWU1ybUtWN3h4MmRKcnFzRVptb216UkhnSE1RRTZhTl9xRDFMY0hwaEl0YVdGd1FxRmNrSC1PNnVxTlU0Y0lIRWtXQld2aXJGV3RpVGdn?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:35:28 GMT",
+      "summary": "Nvidia, AMD China AI chip export licenses revealed amid high demand &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA",
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "AI시장",
+      "score": 27,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-20T02:36:39.470Z"
+    },
+    {
+      "title": "Google says its desktop homepage is getting an AI-search history sidebar - Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02OG43ekVtcS1JM3pjZGZrSV9TaVFUeGVHRklUN1JmSEpKUnBRTTZLN3RNb0lUUGloOE9SNVZuc05QbDVi?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:34:43 GMT",
+      "summary": "Google says its desktop homepage is getting an AI-search history sidebar &nbsp;&nbsp; Digg",
+      "outlet": "Digg",
+      "outletUrl": "https://digg.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-20T10:30:16.624Z",
+      "lastSeenAt": "2026-11-20T12:46:26.120Z"
+    },
+    {
+      "title": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - London School of Business and Research (LSBR)",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON2JaSUY0T2dPZTRFS1huMUNoYjJ5SHFnVzNvajQ4QTlXalVQMUNiemhvSzR1YzluWk9LMkJwbGtTeGtCdTB4MjRkMl9QTVA4RGtWX2wwNlRXNEVBWDhoZW14V2dPZ1BBMWtWd3F3eDk2OHVseF9ZQng0ajh2RlBTX3g1elNhZHNoVG8teFJNeEN0YnR6bG5wYlRkdktpdw?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:34:00 GMT",
+      "summary": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 &nbsp;&nbsp; London School of Business and Research (LSBR)",
+      "outlet": "London School of Business and Research (LSBR)",
+      "outletUrl": "https://www.lsbr.uk",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-22T18:02:32.232Z"
+    },
+    {
+      "title": "The Nvidia Affair: How The AI Race Is Exposing The Weaknesses Of America's Technology Controls - OpEd - Eurasia Review",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUE94d2puTHNnZi1ieG8tbUtic0pCemRLWHBQNGlmOGlmZUI3T1BYbndxUmEyVkQ3SF9mbmRIMGg3NWdTUVJmRWxFSWlsWXUya0hoUmU2TTlObVBXNnpmVVotd2JidmlXdFVWRDVPMW9PRHJlSlNVbXV4bS1MMzhhdV83ZDdMNWxCR2lGTHE3NTl0WURsdTRaTXNZcE9xR0Q3MjNoWl9UbGg4NUNtV0ttRGQ0TGVjTWtLYzhSVnI3bm8xWllPUmFwOUsyekkzaGQ0LVg0?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:33:19 GMT",
+      "summary": "The Nvidia Affair: How The AI Race Is Exposing The Weaknesses Of America's Technology Controls - OpEd &nbsp;&nbsp; Eurasia Review",
+      "outlet": "Eurasia Review",
+      "outletUrl": "https://www.eurasiareview.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-20T03:04:16.349Z"
+    },
+    {
+      "title": "Google launches Gemini 4 Neon, its new mid-tier AI model - GSMArena.com news - GSMArena.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzF5cXZJSGZVMFBNRWpUQU8wa3NaTnVQdnRqWkpQbzJxaGwyUktDS2kzZ3kyWmJWSjZMc2ZzNmc1QjV0QWNLYVRSNGg3Z2JCQzdUb19abnl1cE90WHFFWGMtUGMxMVB3WVJmQ05vNVpoa0F6T3VISW1KTENmMzRUMUtZLUpZVnIzRDZpQlItXzNUNWZRMUVZRzZ30gGWAUFVX3lxTFBlejZYcm5welhUY3daZkprWXRndXZRNHVnSmJjWHF0UG9yNDhQRlhLMTdYR3VNekFGdUZVc25aWkdrYnJMQkRiRjhneVRVRW5mdk9YQkJDSmhRMUJBV0JlWHBSTDRtaE1YV0h5LTEzdXpqOEFxRG5fclJDTU9hdTg0Wk1laE9EVENTelBoaDlaR0tWN3lVdw?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:33:02 GMT",
+      "summary": "Google launches Gemini 4 Neon, its new mid-tier AI model - GSMArena.com news &nbsp;&nbsp; GSMArena.com",
+      "outlet": "GSMArena.com",
+      "outletUrl": "https://www.gsmarena.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-20T10:30:16.624Z"
+    },
+    {
+      "title": "What we learned from Nvidia’s first earnings call without Jensen Huang - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWFUzTFFzeW1OQi11OGFDaWVXdkhYUzJDXzY4Tk9IWklxU1dXSjcybk5wWkRpQ0UtZk9ZYmRfYjFwMmJBUXloMXlFbDRoSmRWcXlsRE1EaWJkOG45LUhQWWx1WE1kQndhME5sbm1pRFh6SEtZVGYxQ0U1UmdGQy0xa1pPWUpMOGNjWjRoS0lldVhkY2JWMWpxcURFOEQ0OXBJS2dJZkJfV0h3Zw?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 19:32:00 GMT",
+      "summary": "What we learned from Nvidia’s first earnings call without Jensen Huang &nbsp;&nbsp; SiliconANGLE",
+      "outlet": "SiliconANGLE",
+      "outletUrl": "https://siliconangle.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-11-19T20:58:56.698Z",
+      "lastSeenAt": "2026-11-19T21:26:59.908Z"
+    },
     {
       "title": "충남도, ‘국가첨단전략산업 투자지원’ 공모 선정 - 경충일보",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByVFAyWHNkTzJibVBvMUF4OG54cTFWR09MOWhIN1REcmlmWjcyaFlqVXhDbXB0Qk5DX3ZjVVA4dmxOOHVNOGxycjJFOEJCS3NDdTBtQy1Ec3M?oc=5",
@@ -2070,232 +2302,6 @@
       "score": 12,
       "firstSeenAt": "2026-11-20T07:28:01.232Z",
       "lastSeenAt": "2026-11-22T12:29:48.929Z"
-    },
-    {
-      "title": "AMD Shares Slide as Lisa Su Sidesteps Nvidia Turmoil, Short Seller Targets China Sales - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pclg0UnA1Z3hwRDRCaW5PRkU3Sy1PRV8zYzUxdG1VOTY2d1JxSjZ2UElxLU9ocm9IaG40TW5LTHJGY19XamoyS1pNV3lpanU5QlE1Y3I0Q2k3ZG1FSDVqUUVMWlpGRGhyOU9zMlQ4Y2ljVWhQN2c?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:35:00 GMT",
-      "summary": "AMD Shares Slide as Lisa Su Sidesteps Nvidia Turmoil, Short Seller Targets China Sales &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 22,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-19T20:58:56.698Z"
-    },
-    {
-      "title": "Nasdaq Outlook: Can AI Infrastructure Spending Continue to Drive Technology Stocks? - kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUxUSWFPY1FxQUYxV2tGYndZOEVPcS0wNjliUWFRRjRjc3pUOHIydk43a2VKclNDOWh6OTdDMWV2NzBTc2dUdF95dndjd01sS3M5TlBVVENIdDF1dnFXaW8zekgtS1k3ME1KbzBYRThHR1gwdURkeU16cTh1MEkxSktldGVaOUJpbWxEZjRTT2xwd2wwcnF1MFVUNlJSRGdEOGZ6NmZEcTlmTXBHTDNlS3BfQ1plOVR0c2c?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:34:00 GMT",
-      "summary": "Nasdaq Outlook: Can AI Infrastructure Spending Continue to Drive Technology Stocks? &nbsp;&nbsp; kalkine.ca",
-      "outlet": "kalkine.ca",
-      "outletUrl": "https://kalkine.ca",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-19T21:26:59.908Z",
-      "lastSeenAt": "2026-11-22T12:29:48.929Z"
-    },
-    {
-      "title": "Google Opens Genie 4 World Generation to Gemini API Developers - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGZPNEJZdVpDWk5PaGJEdFpPclZMaHJEUmJ3ZTFGVWxDT1JBVFJBcXdMSjhxT3hiVzhVdnhNRUVsNkZSaDRQdHpKMl93RTVYLWQ3cEVTRzM5bUJ1SWgyblVQaXVWekcyQzBxV1k1YkZrb3hnQ2RqX085MXA1ZHBETG5Cb0RVOXFQTGtaXw?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:33:04 GMT",
-      "summary": "Google Opens Genie 4 World Generation to Gemini API Developers &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-20T03:04:16.349Z"
-    },
-    {
-      "title": "Google, Gemini API 개발자에게 Genie 4 월드 생성 기능 공개 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0xBWEFqUl9vbGdnUFhfdV9GZ3c3ZUhnWFVwcWVVbDVwRGhUS0tzYldMeExzWVFZTEt4ODFXa3VUY1BkMW5ETHhCRG1vcExTb29GWUZlbnI3TVJXMkR1ZGlvTmFHT08zWDA2X3JuLTFzbFlrUF91YVZ3dUJCdHkwTnNMM3ZINUQ3UHVPUXZmeVM?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:33:04 GMT",
-      "summary": "Google, Gemini API 개발자에게 Genie 4 월드 생성 기능 공개 &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-20T03:04:16.349Z"
-    },
-    {
-      "title": "Metano leaves stealth with $12M to secure enterprise AI agents - Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWklsOUoyS3JRRG1sbzNNOWcyUmlncFlUN0drdG9OT2JMcE5TMm1hUTJMQlc4enF4QmpfX1pwQUw1OTgwbW1UWXJTM3JYTlhGQ3gyOWEwVDNiMXM1N1FSRGl2eTljWlZrZFlJa3YxYjZvM1VRNk5KcUlJMHUtc0N0NDVHY09iUlRfbFNDTno5WVhZUXpQYk04OGRnUQ?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:31:33 GMT",
-      "summary": "Metano leaves stealth with $12M to secure enterprise AI agents &nbsp;&nbsp; Dealroom",
-      "outlet": "Dealroom",
-      "outletUrl": "https://app.dealroom.co",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-21T00:57:38.921Z"
-    },
-    {
-      "title": "Under threat: OSU English majors, faculty grapple with the impact of generative AI - ocolly.com",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWVpmWU5aMTRDczJwTlB6WGtyNmdIS21Jdm0zVHg0eHhHWkFDM2hWMWcyVTVrSTNaUl9NQS1oY09Jd0gwMU9XRjkyYWtpX2ZaVWducVVmMUluUjVaU1puRE5fUjF4UF8zVDJwS25wMmdkenBXSlc4RWFpMGVqYnJoTXpWY1ZPSlpZd2N6djFHVkdaVzZ1OWRUTXN2c1J3YVM1dU5meUlGNnhTallNNi15VE9GT2lyMmE0RDdnWEpYOS1hdmo3YU4xMDZxUDNodzdDMHRCZTFWR01TeDc3T2FRZlZIcUhEYmF6MUlZbnlQN2ZXb3JM?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:30:00 GMT",
-      "summary": "Under threat: OSU English majors, faculty grapple with the impact of generative AI &nbsp;&nbsp; ocolly.com",
-      "outlet": "ocolly.com",
-      "outletUrl": "https://www.ocolly.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-20T12:46:26.120Z"
-    },
-    {
-      "title": "AI Agent Governance: Why Database Change Controls Matter - Security Boulevard",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFdDOU1UQ1lXYV84ZVdJUU9VTnZPd2VKdUxuazlPVDFKVmtEQkREYnVpWloybUF1ZGtFRVJjT0RTUVVwd1V2Z1lVQmVEWlZoZDNGdF9UZzgtQ0F5MGw3SWdiVlM5VEEwOVBLVnNPWVVYQkxpajJ4bEZHT3pSSXJtN0lOWk83ZDFJR1FUaldrbjhWbWdzYkZRdmFB?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:29:31 GMT",
-      "summary": "AI Agent Governance: Why Database Change Controls Matter &nbsp;&nbsp; Security Boulevard",
-      "outlet": "Security Boulevard",
-      "outletUrl": "https://securityboulevard.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-20T10:30:16.624Z"
-    },
-    {
-      "title": "Google brings Genie 4’s interactive AI worlds to developers through its API - Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjhGdWV5LTlEZ0toOVpsa0FVekVyQ3Qwb002Q0xfemdRSVdNRVB1bW5WTEVJVmxGQkg1bEhERVVMOVJGSVE2YVZnamN1TlBXUFpQRE9rUFFWczdudW1OVVVyb0oxNTZPR3FLZEF1VDBadS1VQVpEbzF4LVdkVEtoakNRQXpDbXN4NV85azJtOXdEeU91djg1eDIwaGU5ZHJzT19IZGxzbzAwY3Y1YWc?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:29:04 GMT",
-      "summary": "Google brings Genie 4’s interactive AI worlds to developers through its API &nbsp;&nbsp; Superpower Daily",
-      "outlet": "Superpower Daily",
-      "outletUrl": "https://superpowerdaily.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-20T02:36:39.470Z",
-      "lastSeenAt": "2026-11-20T03:04:16.349Z"
-    },
-    {
-      "title": "Commvault at Stephens conference: ai, SaaS and resilience drive growth - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOWFnWWpJRFBCRXM0dGp6SnlvU0JYNGM2SGo2Z1d6cU11Rm5LY054N1JvWGU5SUtpMUZYLUhJRS1zaW5lalk1Zm9TZmpLUDdEV0gzdTJQLURkXzdYc0lYUVFSOEotUE9hekJueGZKOTdlc2tLYjVoeXFRXy1MRGoxelZiVUZVRWFYZHRQM2RiRjhOdTdHQTJXRm90MGZBaG5KOWp6Z2JRZWpMa2RkN2Z6MXZRakxiOUtZVUZQWGxZZGF6UQ?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:26:21 GMT",
-      "summary": "Commvault at Stephens conference: ai, SaaS and resilience drive growth &nbsp;&nbsp; Investing.com",
-      "outlet": "Investing.com",
-      "outletUrl": "https://www.investing.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-20T12:46:26.120Z"
-    },
-    {
-      "title": "Ubisoft has founded a studio dedicated to generative AI in games - Video Games Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcV9oLU1PcmFQaldfcmJBVTA3am9pS1F3M1N6RnR4M1dkVmJxbUxqV2UzejJRZmh4OEh0WkUzS3lzZ29uWUNEblhrQ0FYNDN5bTJqdEpKQkY0cF9YVDhTR0d0Uzl5X1AwTFdGQ3NXZXVXNk5KV1RGOUwtOGZSV2VwSG9yMjVyQmNiMVZjNWdWcjg3U0xfTG5XNzFiMk1SSlM5REhZNVVhNlRvZw?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:26:14 GMT",
-      "summary": "Ubisoft has founded a studio dedicated to generative AI in games &nbsp;&nbsp; Video Games Chronicle",
-      "outlet": "Video Games Chronicle",
-      "outletUrl": "https://www.videogameschronicle.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-11-19T20:58:56.698Z",
-      "lastSeenAt": "2026-11-20T07:38:52.150Z"
     }
   ]
 }

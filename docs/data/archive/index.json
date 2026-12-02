@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T16:28:35.218Z",
+  "updatedAt": "2026-12-02T00:21:45.931Z",
   "recovery": {
     "source": "git-history",
     "recoveredAt": "2026-08-26T04:32:26.161Z",
@@ -11,8 +11,8 @@
     "collectionStartedAt": "2026-06-12T07:01:33.269Z",
     "collectionStartMonth": "2026-06"
   },
-  "totalArticles": 88198,
-  "storedArticles": 88388,
+  "totalArticles": 88730,
+  "storedArticles": 88920,
   "months": [
     {
       "parts": [
@@ -28,12 +28,17 @@
         "2026-12/part-010.json",
         "2026-12/part-011.json",
         "2026-12/part-012.json",
-        "2026-12/part-013.json"
+        "2026-12/part-013.json",
+        "2026-12/part-014.json",
+        "2026-12/part-015.json",
+        "2026-12/part-016.json",
+        "2026-12/part-017.json",
+        "2026-12/part-018.json"
       ],
       "month": "2026-12",
       "file": "2026-12.json",
-      "count": 1252,
-      "newestPublishedAt": "Tue, 01 Dec 2026 16:17:57 GMT",
+      "count": 1774,
+      "newestPublishedAt": "Wed, 02 Dec 2026 00:19:35 GMT",
       "oldestPublishedAt": "Tue, 01 Dec 2026 00:00:00 GMT"
     },
     {
@@ -413,7 +418,7 @@
       ],
       "month": "2026-11",
       "file": "2026-11.json",
-      "count": 37188,
+      "count": 37198,
       "newestPublishedAt": "Mon, 30 Nov 2026 23:59:00 GMT",
       "oldestPublishedAt": "Sun, 01 Nov 2026 00:00:00 GMT"
     },

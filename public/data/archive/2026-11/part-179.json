@@ -1,7 +1,246 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-01T16:28:35.218Z",
+  "updatedAt": "2026-12-02T00:21:45.931Z",
   "articles": [
+    {
+      "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
+      "link": "https://blogs.nvidia.com/blog/rubin-hpc/",
+      "publishedAt": "Mon, 16 Nov 2026 16:00:01 +0000",
+      "summary": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows. As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next [&#8230;]",
+      "outlet": "NVIDIA Blog",
+      "outletUrl": "https://blogs.nvidia.com",
+      "source": "NVIDIA 공식 기술발표",
+      "sourceIds": [
+        "nvidia-official-blog",
+        "nvidia-official-news",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "NVIDIA",
+        "파운드리·패키징"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 26,
+      "fullSummary": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics A record leap in CUDA cores with accelerated data movement shorten time to results for science and engineering workloads. November 16, 2026 by Dan Ernst 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows. As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next steps.",
+      "summarySource": "article",
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-19T12:54:22.713Z"
+    },
+    {
+      "title": "NVIDIA Expands Vera CPU Platform to Accelerate Scientific Discovery",
+      "link": "https://nvidianews.nvidia.com/news/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery",
+      "publishedAt": "Mon, 16 Nov 2026 16:00:00 GMT",
+      "summary": "NVIDIA today announced the NVIDIA Vera CPU rack-scale platform for high-performance computing — combining NVIDIA’s first fully custom data center CPU with the gold standard for HPC networking to drive extreme efficiency and throughput for state-of-the-art scientific modeling, simulation and agentic science.",
+      "outlet": "NVIDIA Newsroom",
+      "outletUrl": "https://nvidianews.nvidia.com",
+      "source": "NVIDIA 공식 보도자료",
+      "sourceIds": [
+        "nvidia-official-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 26,
+      "fullSummary": "News Summary: The NVIDIA Vera CPU rack-scale platform combines NVIDIA processors, NVIDIA Quantum-X800 InfiniBand networking and breakthrough scientific software to boost weather, climate and molecular simulations. DKRZ has selected Vera CPUs for its HLRE-5 supercomputer for climate science. The full Vera CPU platform is coming from Dell Technologies, HPE, Lenovo and Supermicro. NVIDIA today announced the NVIDIA Vera CPU rack-scale platform for high-performance computing &mdash; combining NVIDIA&rsquo;s first fully custom data center CPU with the gold standard for HPC networking to drive extreme efficiency and throughput for state-of-the-art scientific modeling, simulation and agentic science...",
+      "summarySource": "article",
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-19T12:54:22.713Z"
+    },
+    {
+      "title": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents",
+      "link": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
+      "publishedAt": "Mon, 16 Nov 2026 16:00:00 GMT",
+      "summary": "NVIDIA today introduced NVIDIA Nemotron for Science, bringing together scientific applications of its NVIDIA Nemotron™ 3.5 Super VL open model, a new open chemistry dataset and post-training recipes to help researchers build specialized agents for scientific discovery.",
+      "outlet": "NVIDIA Newsroom",
+      "outletUrl": "https://nvidianews.nvidia.com",
+      "source": "NVIDIA 공식 보도자료",
+      "sourceIds": [
+        "nvidia-official-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 23,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-19T12:54:22.713Z"
+    },
+    {
+      "title": "Broad AI Adoption Could Boost Latin America and Caribbean GDP by 5.1% Over a Decade, IDB Report Finds - GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUmZPWTFPT3RmcG92cXVrMzdfV2lxMHBMN0tzNjdDUU9FYW9NM0FrdEExc0xsWmdab3VOdXlWdmpxeXdZZHE5eWIwNFFBRzl0UEVENlhPSGJEczNUN1A4SExtU3BFRHFoWmdPd1hMTDFZRWFydnNJYTc5TUpfMTRPRHBWMmRONTl5elJuUHc4eU9kY2VjMHBBSnJTdTNac1JaQnpaMl9IdEhCMU9rdEFkSml2VE5mdUdmUTVoUmNNeGlVNlNuSHQ3bTFlU2pETXdzdGJSdmtqOUIwb1RhcTVDX2JOSlZZZFM5NDg4N04zNHIxeFFhbkt4MDg5TDJzQmRX?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 16:00:00 GMT",
+      "summary": "Broad AI Adoption Could Boost Latin America and Caribbean GDP by 5.1% Over a Decade, IDB Report Finds &nbsp;&nbsp; GlobeNewswire",
+      "outlet": "GlobeNewswire",
+      "outletUrl": "https://www.globenewswire.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-17T04:47:39.118Z"
+    },
+    {
+      "title": "Data security, privacy seen as challenges to AI adoption - Philstar.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLTdaOE0tUC1EWlgxbVgzRGFZMngwQUVuM1VKYWNnWVBjN09DcW9fVVB5UXF3NzJET0xXQ1F4ZERCbDVXdzJrNFNsbmpCeDBOVS1JeWtyTmNOQ3lGdFhpMzV2dExzXzZocDlYNHBLYzJ4WG1LQ3RiZDlfME5iX3pXbTZqUXVSMUltUmExZ0lINW9tOFRxV3lOc1J0dXd6M2F3ZEwzQdIBqwFBVV95cUxPdC1wQVUyTUM3aC1JYWVHbklVUEV0enZscE1VSTVDbVoyaXpQTjZqV1ZHSlRXZGtoblVvMG56V01aNDZnQXczd0JhUXZ1eW9XemEwSWE4NDlfNGF2S21faG1Xa2VfTGVIa0dyQnRYUzJnQzRJRWFvWkRxcWxfS1JuZVpDSGM5RGc3SXFpTzVSYlJNNldLZW56ZXdLbURwRUhiT1lqanR1ZVZpdFE?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 16:00:00 GMT",
+      "summary": "Data security, privacy seen as challenges to AI adoption &nbsp;&nbsp; Philstar.com",
+      "outlet": "Philstar.com",
+      "outletUrl": "https://www.philstar.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-16T22:51:57.682Z"
+    },
+    {
+      "title": "NVIDIA Announces Collaboration With IBM and Fermi National Accelerator Laboratory to Launch Quantum-Classical Codesign Platform, Plus Error-Correction Breakthrough to Advance Practical Quantum Computing",
+      "link": "https://nvidianews.nvidia.com/news/nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laboratory-to-launch-quantum-classical-codesign-platform-plus-error-correction-breakthrough-to-advance-practical-quantum-computing",
+      "publishedAt": "Mon, 16 Nov 2026 16:00:00 GMT",
+      "summary": "NVIDIA today announced plans for new collaborations with IBM and the U.S. Department of Energy’s Fermi National Accelerator Laboratory that will span research into next-generation modular architectures for quantum computers, scientific applications and supercomputing integration.",
+      "outlet": "NVIDIA Newsroom",
+      "outletUrl": "https://nvidianews.nvidia.com",
+      "source": "NVIDIA 공식 보도자료",
+      "sourceIds": [
+        "nvidia-official-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-19T12:54:22.713Z"
+    },
+    {
+      "title": "SKT·효성重, 대형 AI데이터센터 구축 맞손 - 국민일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vcXJKamVfUTRmY3dReV93dHdJZ0pnWmJBc19oM182Y0o2Q1VRZjB6b2ZXeVlWbGdfNEdJT0NyTkotSnMzR2EzeFVXVmRfWkR1eDQ0dllPbVU?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 15:59:00 GMT",
+      "summary": "SKT·효성重, 대형 AI데이터센터 구축 맞손 &nbsp;&nbsp; 국민일보",
+      "outlet": "국민일보",
+      "outletUrl": "https://www.kmib.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-17T04:47:39.118Z"
+    },
+    {
+      "title": "중국 AI 기업, 해외 GPU 확보 서두르나… 미국, 데이터센터 원격 연산까지 통제 - 테크데일리",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TLXhPSWQ5d0RvM1dCYUVXWFY1bDRseXpiTUxsWGVONHJHMjVKYkgyX1ZtbTBGdFpsNlRrWDVwbVlhVk5qMWFzMF9LMjg0R3hQTmJrOFFNbWhVbDM3OV9saDNUT1R5anFEcVJUQ2J30gFyQVVfeXFMUEpVOFZmd3RrSkd4N0FSSXBlaXZRR2ZEdVk0ZV8tTEUtYk5xY0NuYWR6dFJjNWxsc0phOF9EZ2laNVNEclU4bnVPQ3V5aDF5RUh5N3NXaWp2bVRxdlVYdE8xX1loRzNMZ3hBSkQ2VTZid2Rn?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 15:58:43 GMT",
+      "summary": "중국 AI 기업, 해외 GPU 확보 서두르나… 미국, 데이터센터 원격 연산까지 통제 &nbsp;&nbsp; 테크데일리",
+      "outlet": "테크데일리",
+      "outletUrl": "https://www.techdaily.co.kr",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-11-17T14:54:02.524Z",
+      "lastSeenAt": "2026-11-18T13:29:55.717Z"
+    },
+    {
+      "title": "Live Take | Semiconductor Index Plunges 5% as AI Capex Forecasts Slashed. More Pain Ahead? - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVGY4VlVtUUZ2Z0dSdGtva0dIWlFBYUVHT1lNQ1hGLVVyc3VUc00zRWZTUnBRakJ6Tk9nQThtUTUxWk1va0M0YkVuTGJnUnVOX0FTRFY0S24zbEE5Z2s4SFpCdUJSY1ZubzI3Z2tYdVEzRmRncDRua3dJN0V2R3ktQXowVFY4Y3NYR3ZMQzVhMHRERnktWGc4S1Fpb1NZazdac1IybnRtZ1pRQmppZFFYWHRxdzNhQQ?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 15:55:47 GMT",
+      "summary": "Live Take | Semiconductor Index Plunges 5% as AI Capex Forecasts Slashed. More Pain Ahead? &nbsp;&nbsp; Moomoo",
+      "outlet": "Moomoo",
+      "outletUrl": "https://www.moomoo.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-17T09:07:14.837Z"
+    },
+    {
+      "title": "LS ELECTRIC, 美 빅테크 AI 데이터센터 전력기기 '1300억원 수주' - 인사이트N파워",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ESlRocEo1aHM3M2VSZTduNDRiQTdjcFZMdmFGLUtBemNGdlliMllUY3ZpcFBQWTdvYlNUUEt6TG51RWpQenZLWHVKYUJZYTA3NHpuM2p6Sl9zY1JMZ3hvV3d0RTFjQQ?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 15:54:49 GMT",
+      "summary": "LS ELECTRIC, 美 빅테크 AI 데이터센터 전력기기 '1300억원 수주' &nbsp;&nbsp; 인사이트N파워",
+      "outlet": "인사이트N파워",
+      "outletUrl": "https://www.inpnews.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-16T22:31:13.613Z",
+      "lastSeenAt": "2026-11-17T09:07:14.837Z"
+    },
     {
       "title": "Google Threat Intelligence Group Identifies First Known Instance of Autonomous AI Framework Turning Security Patches Into Working Exploits - OODA Loop",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYzNoZUFaOVA1ZEN2Zy1xU1JuWU9kOEdtVmt1U0lYUzdXREI3SmFhNlpKSG1nbXZKeXJvM0ZFUTJiVzRDOWxsdlBpZGZlNmZqMllwQldQQ0ttVXdvY3N3N3hHN0QzN1RSWWh2OUJ2aXNIUmVKNFBvd2cySkNnb0R0bnhjR1hCTzNNY2JIQ2paanFTaVZmdXA4ZVFZbE1EMnota3Z0MnVudm9vSjZzNzYyS0RuU0NWNWQwN3JqTHE3WF9rSGRCeTZEMFFKT1VXbTZ2TTZDcFlxYVU2b0RUVEpTX0IwU2hqa0loSnFkdlgtbFBGeml6c0Jmckt2emZMbFNCWlpFcV9tcXpWZw?oc=5",
@@ -2061,233 +2300,6 @@
       "score": 17,
       "firstSeenAt": "2026-11-16T22:31:13.613Z",
       "lastSeenAt": "2026-11-18T04:43:57.174Z"
-    },
-    {
-      "title": "Baidu quarterly revenue slips as advertising weakness overshadows AI demand - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUnVvOFNNWnBOdktJZDFDc0J4TkI0MDBoaHdBN1VGZG0xakZmam40R0F5TTd1VlRhNWI0RWdYbWdjSTNVZ0ZpUV92S3B0ZlVBY2w3RmV0VXJyOFFVbkRERkpRdE8ySWNKVXlDdkJ4VkItQl9QLVA0YTd5dFF3R2Y0bkRPYk5BLWZCdHZ3a2hodHRkN1RUaXJaOG5talBzYm1YRkFISzZTUG1LNkVaWnFzTHRqeU9tSmcz?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:24:02 GMT",
-      "summary": "Baidu quarterly revenue slips as advertising weakness overshadows AI demand &nbsp;&nbsp; Reuters",
-      "outlet": "Reuters",
-      "outletUrl": "https://www.reuters.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-18T07:50:21.012Z"
-    },
-    {
-      "title": "Construction begins on giant DUNE - ADS Advance",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vSmt2aWFqSXZzZVFDemNmZnRCZkFxMnNhMUNjR2IxeGNreDA1RkRZeHd3VnZlZDNZSmFfQmQ2UldDNlFxeHlOMkpZRFZVbjM1STJkaHVfOEhGZGtoTWJPSDU3WVpnb25kWU9abzlBSEM?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:24:00 GMT",
-      "summary": "Construction begins on giant DUNE &nbsp;&nbsp; ADS Advance",
-      "outlet": "ADS Advance",
-      "outletUrl": "https://www.adsadvance.co.uk",
-      "source": "글로벌 가속기 전략적 거래",
-      "sourceIds": [
-        "accelerator-strategic-deals-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T20:09:41.223Z"
-    },
-    {
-      "title": "Wharton and Accenture report finds most AI agent tasks don’t need frontier models - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4dFp6ZEdhaFgtTDhJZVVqaHkzVjRNb0pMME5NaWEwLVpEbjBHaUlkNG1FOGZEakFlNlNsNlBtaWphRzhfVkEwa1hIYWcwNFloeXI0MU8zRkxoQ3BJV0FSNmw5aDhpV2NPTGtZVlRtcE8za2k1UGFQV3JPQQ?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:22:59 GMT",
-      "summary": "Wharton and Accenture report finds most AI agent tasks don’t need frontier models &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T09:07:14.837Z"
-    },
-    {
-      "title": "Straker Limited (ASX:STG): How Its Arbitr Transformation Is Reshaping Enterprise AI - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZnhPVVlYamdkLXNFdVhfM3VXaDJ5NlAxUzVJa09DdHdqV2U1RHZ0XzNpQXExdHl4UTNYbWgzNmdpZlJRTGl0VUVkSjZUQ093VnFtenM4b0ZNcml6cXJQcWFydXItVUhLQ2xsM2o4dEM1NXhlNWRwTEpPRHlxWnNVYTBHOWpOcUFqbGVndDI5NDh0Z0xLNnhKUVhlZU1aN1NZUFNRWjdFcy1ZZXlIRndVUjgycklYM3RlRGc?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:22:00 GMT",
-      "summary": "Straker Limited (ASX:STG): How Its Arbitr Transformation Is Reshaping Enterprise AI &nbsp;&nbsp; Kalkine",
-      "outlet": "Kalkine",
-      "outletUrl": "https://kalkine.com.au",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T09:07:14.837Z"
-    },
-    {
-      "title": "AI 칩 中 수출 허용한 트럼프, 엔비디아 주식보유액 10배~100배 늘어 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Q0gzbGp2bElHUHJYeFNOZDlaUEN0Um5raG92R2ltcmh6Rlk3bjVkNjdjcEFudEVEdnRwcVdnSC1peUZZSnJLQUdHS0xKZFpScURmTFllbWt3UQ?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:21:44 GMT",
-      "summary": "AI 칩 中 수출 허용한 트럼프, 엔비디아 주식보유액 10배~100배 늘어 &nbsp;&nbsp; 한국경제",
-      "outlet": "한국경제",
-      "outletUrl": "https://www.hankyung.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-16T22:51:57.682Z"
-    },
-    {
-      "title": "Penguin Solutions Unveils Industry's First Photonics-Based HBM-Class Memory Appliance - TechPowerUp",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXhOZVZSYnlXdnRjSVc5ZVRkUXBaMDl0aG10SGg1dDdWZVE0MkV1ZDV6enVqbFdVYmNfUjN6NV9pX0ppZHc4WEFROWlSRDBidVdMV3pVdm5KRW5DSTM2Y29ELWtMZEd1VHdGNEVBRllCOWhwUG16LXMwQlJVaDFKY01oVU1jajNRQkU3bFczRTN5bnRXRk0tU1lVNUZuWEVfWVU1Ny1jdlJwWF9mb1VoV2FsWXRvMl9ibFJR0gHAAUFVX3lxTE9TVjFuSG9XYndWUm9jckpibnFqY3VVMEIxSXc1OUhVX1lLZ1hpMTh4a284aGJ4N1hrMlhsR3ZmMFoyNTZJa082VE04MEoyXzFYMmViYVhENl9LcVlVUVREUWNFWURhZVFDN1FVMW5yVlNXaVhjU2pPNHhnMmd5bUF2YXBHejJxZ0syV2lGTmNXS1BVWlplaG1Eb1Z2eHFKelNuS0g0TWFLTzRic3c2T0JTeHBfd1Y3U0tMRlNoMVlPUg?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:21:39 GMT",
-      "summary": "Penguin Solutions Unveils Industry's First Photonics-Based HBM-Class Memory Appliance &nbsp;&nbsp; TechPowerUp",
-      "outlet": "TechPowerUp",
-      "outletUrl": "https://www.techpowerup.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-17T09:07:14.837Z",
-      "lastSeenAt": "2026-11-19T02:49:11.378Z"
-    },
-    {
-      "title": "CoreWeave, Nebius lead neocloud decline as AI stocks prepare for Nvidia earnings (CRWV:NASDAQ) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmR5M1RfbGt3eTcxeGZUWGQ1enZLYXJodXRlNWZQR2pCTExfNllHdzNNMHdDS1FOU3A5RS1EbzNYTmJueXNqYnljYTdLbV94NXd6Yy1HZnB1TXZCZmV4Z3RTRVlRTm9qc0lpcHFVNi1LbmtPSjhZWklXRmRGMS1MVWRUV3BjR1pLTklwbllpck9IaUh1aU9BcEluWTNicjVHNlJPTXYzdU1pc0VwMEhKT2MwajlWMHYt?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:19:44 GMT",
-      "summary": "CoreWeave, Nebius lead neocloud decline as AI stocks prepare for Nvidia earnings (CRWV:NASDAQ) &nbsp;&nbsp; Seeking Alpha",
-      "outlet": "Seeking Alpha",
-      "outletUrl": "https://seekingalpha.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-18T03:40:23.097Z"
-    },
-    {
-      "title": "CoreWeave, Nebius lead neocloud decline as AI stocks prepare for Nvidia earnings - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSzVRaENCV1k0WUdMMWxxT3pDSFU2RHBldkp2ekpqNmZ0M3ZINHRIaEoyejdZUXFWYWE2Um50d0ZXZmQ3WG1RNW1XTGJpbzg4cW04ZVpIWDl0Nm5zODJHR3UxcHZhbWlJTTRDdFd5Q2RlQ2k4UkxzRk5iWmZPXzJTZElTNDZUQVlWSjJMRkxDWEtBbzNjSlQwazRaZWxSZWVkRDVxWjJKU0FTQmpNLXpMamM5T0kzUTcyRFB1TDh4MzFfd2o1Y29zOUJOVjRMNmgxT0x1bG5ZWmEtZw?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:19:44 GMT",
-      "summary": "CoreWeave, Nebius lead neocloud decline as AI stocks prepare for Nvidia earnings &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T14:54:02.524Z"
-    },
-    {
-      "title": "Gartner Warns AI Agent Flaws Risk I&O Outages - CASRAI",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTU1OGhYenR2OFd0TE5QQlJSMl9jOG1Idm4zWHRoWGdqRkMwWGZjeVI1QnJMWU5ULWRLU0NaVEFQQi11UGswS010bktWa3ZKZFRDNHF3anUtWExyd25iZ2VfanItS1hmYVZ4RUxzR3BjME9RSFUtWVoxejJNUUp3MnhsMHpWdVk?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:18:50 GMT",
-      "summary": "Gartner Warns AI Agent Flaws Risk I&O Outages &nbsp;&nbsp; CASRAI",
-      "outlet": "CASRAI",
-      "outletUrl": "https://casrai.org",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T09:07:14.837Z"
-    },
-    {
-      "title": "\"Hey Gemini\": Google Returns to the Smart Glasses Market With AI Eyewear - Action News Now",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaERueE54aVE1TU45anhBZm8zeHAyWGhPNlAtcjZyb3daMVY3YnQzWGlKX1FmelJaakQxMVF4Z1NUM2FvelpweXRYZzl0Z2VvVzhDaDdWdFAyREZyazRLZ21xMHFBNlF3WVBpNkN1UERoV3RjczdDSXYzb3FIRXhJa0s4Ri05OXRRaXNDREpIeXhtcmtUSm1oTmVRUnhEUk1mWXBCYUR4VzRsSGRVcWxTRWpEVk9LQTJBbXlVQnZ5cHc0NDJ4QzNlTS12ZHhYX1RIYW9VVk81TW05Z2gteDAxR2tjUXRLaG9N?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 14:18:00 GMT",
-      "summary": "\"Hey Gemini\": Google Returns to the Smart Glasses Market With AI Eyewear &nbsp;&nbsp; Action News Now",
-      "outlet": "Action News Now",
-      "outletUrl": "https://www.actionnewsnow.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-16T22:31:13.613Z",
-      "lastSeenAt": "2026-11-17T09:07:14.837Z"
     }
   ]
 }

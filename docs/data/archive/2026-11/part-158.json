@@ -1,7 +1,241 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-01T16:28:35.218Z",
+  "updatedAt": "2026-12-02T00:21:45.931Z",
   "articles": [
+    {
+      "title": "삼성전기·엔비디아, AI 부품 협력 확대…기판 증설에 추가 지원 검토 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnWndiZ0JNazc3ZFhvRFBGanlDa0Nzd2x3Q293MXVmdFRPLXNPcXMyNjNEVzZad1ZOeFBUcUJSR3JtOVZrUXBTYU5NdElyMUxWN2NYY2FYSm1HQQ?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:45:00 GMT",
+      "summary": "삼성전기·엔비디아, AI 부품 협력 확대…기판 증설에 추가 지원 검토 &nbsp;&nbsp; 브릿지경제",
+      "outlet": "브릿지경제",
+      "outletUrl": "https://www.viva100.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-18T07:50:21.012Z"
+    },
+    {
+      "title": "오텍캐리어, 200MW급 사천 AI 데이터센터 냉각·공조 장비 공급 추진 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR0M5R0VwNDhUWXFTOVVjVXdVTERWa0xGWWlzMFRubjVVMzY0VXZhd1JlMElueXhCMi1yWDhWdXR2dDlUZ3Z2a0lwd3lJRzBaTEFDWHN4ZFJ5ZVRXakFoMllVamRGX285VjRFclJDVXgxRnN0Q2FScXM5ZXgzbW9iNXFSaw?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:45:00 GMT",
+      "summary": "오텍캐리어, 200MW급 사천 AI 데이터센터 냉각·공조 장비 공급 추진 &nbsp;&nbsp; 조선일보",
+      "outlet": "조선일보",
+      "outletUrl": "https://www.chosun.com",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-19T21:26:59.908Z"
+    },
+    {
+      "title": "삼성전기, AI 서버 전력·패키징 부품 공급 확대…고부가 시장 공략 - PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uV29fSUZiemRFSXhUZnpwWHU4MzRWVFVDbmNfTkdrOTVxTndFZm5ZOFR0RHdEUThaSm1aUzRTOEVQZW1fMlRPTjR5LXVHX1ZJZGZNa1AzQXJjOTAyVWZia29ubTZEZw?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:44:20 GMT",
+      "summary": "삼성전기, AI 서버 전력·패키징 부품 공급 확대…고부가 시장 공략 &nbsp;&nbsp; PRESS9",
+      "outlet": "PRESS9",
+      "outletUrl": "https://www.press9.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "파운드리·패키징"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-18T13:29:55.717Z",
+      "lastSeenAt": "2026-11-20T18:50:11.817Z"
+    },
+    {
+      "title": "China's offshore Nvidia GPU rentals face a new US licensing test - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNelNKajQyTUUyWDFpRXUzc19NeFpGZXFIS0NTbi1BUEdIeFRrTE8tX0dBeXRISm1YQ0pZdHZhdmd2bmlxNGZiNERXbkZRdGVGa29TX3lRSWVPZklHZ01yUGxxS0J2Q2FRREg0bWd1OWxORTVJbkExMUlpNnZJcGcxcTk3eU1JUEVPbkYzbURzOTE?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:43:17 GMT",
+      "summary": "China's offshore Nvidia GPU rentals face a new US licensing test &nbsp;&nbsp; digitimes",
+      "outlet": "digitimes",
+      "outletUrl": "https://www.digitimes.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 23,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-18T07:50:21.012Z"
+    },
+    {
+      "title": "[포토] 'K-AI 이노베이터' 축사하는 박윤규 정보통신산업진흥원 원장 - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YbXlJako2NlJZZVR1OUE2MEJLRm5nbWxWUG1CZnVZclk1enBKRG9xU0JCWHUwaG8wRDVlODhraDRuRkY2elVpMmdiTQ?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:42:15 GMT",
+      "summary": "[포토] 'K-AI 이노베이터' 축사하는 박윤규 정보통신산업진흥원 원장 &nbsp;&nbsp; 아이뉴스24",
+      "outlet": "아이뉴스24",
+      "outletUrl": "http://www.inews24.com",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "",
+      "score": 25,
+      "firstSeenAt": "2026-11-19T03:16:29.185Z",
+      "lastSeenAt": "2026-11-19T21:26:59.908Z"
+    },
+    {
+      "title": "과기정통부 \"자바 보안 취약점 주의를\"...업데이트 권고 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lV1cwelpHX3IzN3E0SFktZEhtTmp1Z3U3Q3lsR0dGUERjTVlSR3VIb2xRcnVFb3pvUjZ6aDBBVlJSUC1DSXRHMUFDVF82NDczbHFLQnd3?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:41:46 GMT",
+      "summary": "과기정통부 \"자바 보안 취약점 주의를\"...업데이트 권고 &nbsp;&nbsp; 지디넷코리아",
+      "outlet": "지디넷코리아",
+      "outletUrl": "https://zdnet.co.kr",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "",
+      "score": 21,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-20T12:46:26.120Z"
+    },
+    {
+      "title": "Nvidia's First Post-Huang Earnings Beat Expectations - The Tech Buzz",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDdYZUMwcjNCU0lNWlBueG03OTF6ZGNWeHN1SVZTR2F3WWlJSVRjQl8tZDhwNXhBNkVXZlRKamRHaVpLbGNKcGp0RnZPSm9TQ0ZPRWx5LWZ2c2hyQjlabGo2eFRTQzhmUXFxM0t3Q29NR3lzOTdTdUstOHh2SHFNejBScEVnOUdTaG1UVTRB?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:37:20 GMT",
+      "summary": "Nvidia's First Post-Huang Earnings Beat Expectations &nbsp;&nbsp; The Tech Buzz",
+      "outlet": "The Tech Buzz",
+      "outletUrl": "https://www.techbuzz.ai",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-18T07:50:21.012Z"
+    },
+    {
+      "title": "Nvidia beats Q3 expectations in first report post-Jensen Huang - DW.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3ZiemdteUc1MkhaS0ltX0wwc2kyMGpJbnNHQ1JyMDJnU0hQNGxvN2E2X2xZTGFKQTdnTEhLbDl2NEZRek1aeXhNYUlnZWFVb2Q0TWJrOXhnTlZQOGhLcDljQ0VMWlJwYldfWDRpZnozRWd3dFo5R2RvY2hLSG5BWTVZY2JVNVVKYWtzOFN6MFhITkc0Q05EQUtrTdIBmwFBVV95cUxPZE5reWZMZW9uajZobmZUUkZNUTlGYWhRY0EzNzV5X1Q2ak5za0VqUHJkaTJCbDBRNHFNWEJiYWxVbmZaQ2RJZ01NbUhOT0FPRXJHbURUWGxhWEN2RG5DVkxsa2tpNzktWkQzRU5ZbmdtbUJ6WmF5ODV3SEU3T3Z1dmduNTlhOEhsWS1HUWpQdHJKXzJ3RVNpTS02Zw?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:35:56 GMT",
+      "summary": "Nvidia beats Q3 expectations in first report post-Jensen Huang &nbsp;&nbsp; DW.com",
+      "outlet": "DW.com",
+      "outletUrl": "https://www.dw.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-18T07:50:21.012Z"
+    },
+    {
+      "title": "삼성전기-엔비디아 AI 부품 협력 확대…기판 이어 MLCC도 공급 - 뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50aWkwdVIzLW4zMnZlSFRkSC1mQ24yYWlfM3NUMU0xb1hDSGVRRWVkNWFYTVlfRHM3V0lNdVJCRkg5MkV6VE5QYktOT0xIS0hBaDloWXpqWkR4RG5UMHk4dTdzdmN4NncwSzhRSkp2RdIBc0FVX3lxTE9EbUxTekNjUWF2Tjg2eHV4SGRYNVNySlhBbDFzczFseVB5WjB4T0Vfc0M4bHZqd0lsMXFDd2d3dlQ1d3QyRG9lbTZhekl4SWNwN0lLR1ZnQVFTazZvX01Md1docXlRaURhODJDTW9yN3Fxekk?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:35:08 GMT",
+      "summary": "삼성전기-엔비디아 AI 부품 협력 확대…기판 이어 MLCC도 공급 &nbsp;&nbsp; 뉴스웍스",
+      "outlet": "뉴스웍스",
+      "outletUrl": "https://www.newsworks.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-18T03:40:23.097Z"
+    },
+    {
+      "title": "Nvidia 실적 호조에 반도체·네오클라우드 주식 시간외 급등 By Investing.com - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNHlnVEtxdnVob2MwZnlfTkd2d2dGOTZRT3lGQzZwZkFNMlp5a2JMZThmRThvam5mcF9kZEFRRjZ1Wk40ZWl3Y1FaZmstYzVsTnktam14ckpseE1sOUVBM3Rydnc5d0dIdlQ0aldMMUc?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 00:35:00 GMT",
+      "summary": "Nvidia 실적 호조에 반도체·네오클라우드 주식 시간외 급등 By Investing.com &nbsp;&nbsp; Investing.com 한국어",
+      "outlet": "Investing.com 한국어",
+      "outletUrl": "https://kr.investing.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 18,
+      "firstSeenAt": "2026-11-18T03:40:23.097Z",
+      "lastSeenAt": "2026-11-18T04:43:57.174Z"
+    },
     {
       "title": "엔비디아 '베라 루빈' 매출 200억달러 증가…삼성·SK하이닉스 HBM 공급 확대 '청신호' - 핀포인트뉴스",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UdTUzOGpkMlEwNy1pTXI4c24weHpveDRlMnRyMWdlVDg3dHlDdlBJM0Y1ZF9sQzRSN0tqTU85bGMtMHJBVzd2eVJGeXVma01fYWtXdUtBN3dHa2NkenhiNTE1WTNaWDNkeG4zNHoyYVpNbGPSAXdBVV95cUxPR1c3MERNS2RmVlBuQU5nTXowT2FQaGZNbFFYbXNrSUdUS1JiLWlra2ZsTVM2ZE1NSkVlQTl3SlUtdElxVTVaZUIzQTBXMkl3cUlfQVJRam5ZamFSTFUwblhjSjNUaHY5T1kxQkdTdE4xQXJrTzB5cw?oc=5",
@@ -2083,248 +2317,6 @@
       "score": 18,
       "firstSeenAt": "2026-11-18T03:40:23.097Z",
       "lastSeenAt": "2026-11-18T07:50:21.012Z"
-    },
-    {
-      "title": "Wall Street shakes again as Nvidia and other jittery AI stocks swing lower - Northeast Mississippi Daily Journal",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWFpqQVFNTkxsbkhqTEs0WUlKRDEwS3FUUl9NekRxTDRZTG8zbThKRUNyX3lGaGsyRjliX0lMV01uMGR4YlhuNjhqXzF2eThfQWs0NUc2eVdVbUVvblJsU2tFUDFLbWptX21QcDVQUVZrWG1Ebm8yRndjN0VMS1RZRk8wZ0o1V0pQeElWMU1UUUpBdUZsd1FwTS1LYWRSdEkydDF1RDZySkZlM1NEUnJTT0EyTHpOelJNOFZhQ2k4ZkJnNzRqZ29rM3RLNk5KRDBkZjdJNHVVYUpKcklBN2ZUTHdWYzJVdWc4OUViNVhrakpoTDRZS0E?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:33:00 GMT",
-      "summary": "Wall Street shakes again as Nvidia and other jittery AI stocks swing lower &nbsp;&nbsp; Northeast Mississippi Daily Journal",
-      "outlet": "Northeast Mississippi Daily Journal",
-      "outletUrl": "https://www.djournal.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "ai-investment-market",
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-17T23:10:02.013Z",
-      "lastSeenAt": "2026-11-23T14:28:51.610Z"
-    },
-    {
-      "title": "Jim Cramer’s key takeaway from Nvidia’s first earnings since Huang’s resignation - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXhYcHVidnZvbVdFTFFvdEpQSlNDY2pPMXRxaXdHcUR5N1liQlBfd0xwMlRsOEZqSEZyVDR1QlkzbkNKNkJSOXVYNnRMMC1qSTFCQ29CX3lVUTlpd0JnWEFyQUxpbHoydTVrUnlvRkRGcTdCc2NHbXN2Q2x0OEMzQTMyOE9fNnpHX0VxanA2WnExYlE0d2ZUVVJNVEhzczR3SFlLLUg5ZXppLUJXZ0Zr?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:33:00 GMT",
-      "summary": "Jim Cramer’s key takeaway from Nvidia’s first earnings since Huang’s resignation &nbsp;&nbsp; CNBC",
-      "outlet": "CNBC",
-      "outletUrl": "https://www.cnbc.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-11-18T04:43:57.174Z",
-      "lastSeenAt": "2026-11-18T04:43:57.174Z"
-    },
-    {
-      "title": "AI Agent Finds Critical Java Flaw in Just 3 Hours - BankInfoSecurity",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGFOS3pVWVpRSWxGd0JWcVd2ZTdsdWtlRDZjN2NORENmcURWMUxodUtXQTh6MkdpU3NmWWREdWJLZ2paejZnZWxUR25SeEVVaVl5Qkh0X0xuUERNUFJOLXpIMzdIdGZyMnNJeWQwYzR6WTFXU2FQSHF4THFYSnlPSWt1dUlSdUZ5X096d3BabTVzdlpr?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:32:25 GMT",
-      "summary": "AI Agent Finds Critical Java Flaw in Just 3 Hours &nbsp;&nbsp; BankInfoSecurity",
-      "outlet": "BankInfoSecurity",
-      "outletUrl": "https://www.bankinfosecurity.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-18T03:40:23.097Z",
-      "lastSeenAt": "2026-11-18T13:29:55.717Z"
-    },
-    {
-      "title": "삼성전기·엔비디아, AI 기판 넘어 MLCC 협력 확대…추가 투자도 검토 - www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GNXRhaUdNdlVaZmxBWHpyZmd2YnQtT1V2VU1yTnNFN25Xazd3Qm9HN3IzYi1tck5zRWdtRUNCdTVLVjlBa2c4SVlpaWhyMEpKNXZfeTlsT1kyNFRWVjRfc29aYkE2US1Q?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:31:45 GMT",
-      "summary": "삼성전기·엔비디아, AI 기판 넘어 MLCC 협력 확대…추가 투자도 검토 &nbsp;&nbsp; www.ebn.co.kr",
-      "outlet": "www.ebn.co.kr",
-      "outletUrl": "https://www.ebn.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-18T03:40:23.097Z",
-      "lastSeenAt": "2026-11-18T04:43:57.174Z"
-    },
-    {
-      "title": "엔비디아, 중국에 수출허가 받은 호퍼 AI칩 공급 중단 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZllSS3dTem9FLWpWNEEzMEpqQ0Z2UHhKV2g2ay1vZnVkX2dHUnBodW1kZWpsdTRLdmpJbm12b1RKWG1SemgyWjVydlV1anJVVy12QWw1V1B5VWtJUUF0RGRfcHQ5TEJFdTRoSUl1aTZGODd0VkJpUnEycm42U3d3WW1oVTNZdFZo?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:31:06 GMT",
-      "summary": "엔비디아, 중국에 수출허가 받은 호퍼 AI칩 공급 중단 &nbsp;&nbsp; 글로벌이코노믹",
-      "outlet": "글로벌이코노믹",
-      "outletUrl": "https://www.g-enews.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-18T03:40:23.097Z",
-      "lastSeenAt": "2026-11-18T07:50:21.012Z"
-    },
-    {
-      "title": "삼성전기, 엔비디아 AI 반도체 공급망 핵심 파트너로…세종·부산 투자 확대 - 충청시사신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wNDAzeW5qYkhHOGhJMmZuRnpnT0hWaUtiY25rMnVFN0dNQ3pPbDdUYmF1ekxHSnVVZERFSUVLSzhJZE9sd213TjYzb0FMX1cwVHA5d0pfOU5SYThhLTg2aFdDbEF6WVBQUE44?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:30:39 GMT",
-      "summary": "삼성전기, 엔비디아 AI 반도체 공급망 핵심 파트너로…세종·부산 투자 확대 &nbsp;&nbsp; 충청시사신문",
-      "outlet": "충청시사신문",
-      "outletUrl": "https://www.csnnews.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies",
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 26,
-      "firstSeenAt": "2026-11-18T03:40:23.097Z",
-      "lastSeenAt": "2026-11-18T21:22:16.881Z"
-    },
-    {
-      "title": "JPMorgan is working on AI agent transactions that don’t involve humans - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVh4eHlLNlRjTEtRMFZKMF8wUHk1WFFNdHJhVXJVaGhIVFAweG9CUkttNG1Yakl4TExFektkSFNtcGxkazZjMGQ2ZUw1dm5meW9TME90YUlWamE4eEl3MjVianBhaVZpRFh2R1Y0Rko4bi1IWDZWRkRaeXQwazF4S1Zic9IBiAFBVV95cUxQMFZmbVZHeVo3X21XallydUV2Z1FoVGJMYWFfYVk4bXYwUFFwMEdnSG00RlNySHFqcUg1SzUwUFp4QWZPeHNzczItNHFpdUtYU2JKTXU5RWZ3TTNtaVI3dlFXVTViNHJsSGFyRWJCNGQzTmJCUU1JVnpyUUtkdkFsMTdUWTB6UzNj?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:30:13 GMT",
-      "summary": "JPMorgan is working on AI agent transactions that don’t involve humans &nbsp;&nbsp; CNBC",
-      "outlet": "CNBC",
-      "outletUrl": "https://www.cnbc.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-18T03:40:23.097Z",
-      "lastSeenAt": "2026-11-19T12:54:22.713Z"
-    },
-    {
-      "title": "엔비디아, 삼성전기와 AI 기판 공급 계약…MLCC까지 협력 확대 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWU9JZEtCVEJvQnBkLVVZMTJENjFic1ZxOFptRF9sck9VazVXTEZLVGtaSFQ5MWVaN0VDSkFQMkVyOGZkQVJPWmtzYjJ0Q2tDZ3RXRVNBdkVVNDlOTVJObGdqZmVYYXVvU25wR2ltcjNrU2F5Zkwyd1VwaUpJcEpfelVn0gGWAUFVX3lxTE9CaEFUcnVxeldsTUJ1ejRrQ3RSMElLa2c5UzJLY1kybDN0V2twdWJCeW9PalBiYjhYR0ZjdFNFOTRFUHdLYXhqSHF6cl9rem0zZFgzbHVYaHJJbTZDcVBjdXUyVmZ0aklIUzBRblZldE1Da1V3SmV6Z1IwVzdHZWtodllSUlVvcEFHVDhUUlZtNXJhdTU0QQ?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:29:00 GMT",
-      "summary": "엔비디아, 삼성전기와 AI 기판 공급 계약…MLCC까지 협력 확대 &nbsp;&nbsp; Chosunbiz",
-      "outlet": "Chosunbiz",
-      "outletUrl": "https://biz.chosun.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-18T03:40:23.097Z",
-      "lastSeenAt": "2026-11-18T07:50:21.012Z"
-    },
-    {
-      "title": "삼성전기·엔비디아, AI 반도체 동맹 확대…세종·부산에 추가 투자 추진 - 현대경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qaEQ4UmxlaDVHclJIZ2dLRmUyTk9ybGk2dVRkZTFBcm9SUks1Q2ZOTHlySzdxb0hCaWVES3JhZk5wWW95VHBpcUtTYW1XRHFnbS1wRlJqaUgzSDFHdC0wUmJfc3hjdGFuRTM4?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:28:50 GMT",
-      "summary": "삼성전기·엔비디아, AI 반도체 동맹 확대…세종·부산에 추가 투자 추진 &nbsp;&nbsp; 현대경제",
-      "outlet": "현대경제",
-      "outletUrl": "https://www.hdnews.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-18T07:41:04.560Z",
-      "lastSeenAt": "2026-11-18T07:50:21.012Z"
-    },
-    {
-      "title": "GPUs alone won't carry enterprise AI pilots into production - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3hnLUVhSE80bzZMaVZrcW5leVpzMG8yLTM5RDVnUHpuWERLQ0VRVmE4aEJ3bDhDM2ZPcU1ZWmJlaXhLUG5IQjMtVk84TkpwNlVidDQ0d090N2dfU0VsNDRjTlktei1ENnMwa2hqWkd1R0pRYjRSRDhkQzhjR3Z1TzkxOTd5Yk0wR0lQZ3lJakVRd3AwcjZFWk5EaG1GS3NrVXVQNg?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 23:27:00 GMT",
-      "summary": "GPUs alone won't carry enterprise AI pilots into production &nbsp;&nbsp; SiliconANGLE",
-      "outlet": "SiliconANGLE",
-      "outletUrl": "https://siliconangle.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "실증·조달"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-18T03:40:23.097Z",
-      "lastSeenAt": "2026-11-19T12:54:22.713Z"
     }
   ]
 }

@@ -1,7 +1,231 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-01T16:28:35.218Z",
+  "updatedAt": "2026-12-02T00:21:45.931Z",
   "articles": [
+    {
+      "title": "GCP us-central1-b Outage Hits 15 Services in 4h08m [2026] - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PcVhnVjNMS2tXSjJMWWYycWNZZ3lmSzNjTkR1dV9nTVNYa3U2V1JGcmg5MEVtVHAyeHRDaXBlVEpzLWxYdmw1R3kyX2NmRm5GMWxDQnozVTZnRlpvcUxGX1psRUd1WHRIY2ZCM0tMVks?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:42:36 GMT",
+      "summary": "GCP us-central1-b Outage Hits 15 Services in 4h08m [2026] &nbsp;&nbsp; shattered.io",
+      "outlet": "shattered.io",
+      "outletUrl": "https://shattered.io",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 6,
+      "firstSeenAt": "2026-11-15T23:10:49.428Z",
+      "lastSeenAt": "2026-11-16T07:03:04.450Z"
+    },
+    {
+      "title": "Nvidia Leadership Shock Tests Thailand’s $27B AI Infrastructure Ambitions - Thailand Business News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUjlZWG1xNVJCdmN4R05LQXFhNHpyWTctN3cxbHFlNVJXNV9HQ0p5N1JjOWRvV3lRZmhXR1hEMXliejl1eVh5NmtpdFZ0SzZ1ZzBNZy1Uam1qdDZ1U0pxV2h5eG1Tako0bmN4UllPZncxSGY4ZDNMbVJqTGtUdEFqUk5OVWMtQ0l2bTQ3bWdWVXZZSnBLWXZ6ZlV0UENxY2s0dTlwVjJuNmU4ejRseXk4aHdoS25HaG9LWEpsaGR0a0FfaE9iY3c?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:42:22 GMT",
+      "summary": "Nvidia Leadership Shock Tests Thailand’s $27B AI Infrastructure Ambitions &nbsp;&nbsp; Thailand Business News",
+      "outlet": "Thailand Business News",
+      "outletUrl": "https://www.thailand-business-news.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 21,
+      "firstSeenAt": "2026-11-15T17:59:38.310Z",
+      "lastSeenAt": "2026-11-16T01:56:15.305Z"
+    },
+    {
+      "title": "The Chinese Internet is mourning the loss of Nvidia’s ‘soul,’ its former CEO Jensen Huang - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWE04cWJkWFpoUXRQcFE3VGdTcE5oRnlxMHBWNS05NHl3S01PSmpzY1ZYNndvR2tidHFGNGN2YlRWenFidmduOEkteGFneU0zNWxPMzItLS1iN0s4ejR4Ti1lYVVxS0FyZ2tMRXZOdTdzTlVfMGYxVTJpdEFXOGEwVnVIWk5uWEd3LXVvZVNlc1R4Z0lSTE4ybTlwUQ?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:42:00 GMT",
+      "summary": "The Chinese Internet is mourning the loss of Nvidia’s ‘soul,’ its former CEO Jensen Huang &nbsp;&nbsp; Business Insider",
+      "outlet": "Business Insider",
+      "outletUrl": "https://www.businessinsider.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-13T09:59:36.232Z"
+    },
+    {
+      "title": "IMF closely monitors sharp swings in AI market values and wider impact - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbkphQVJMUWlnb0lmM0c2NFVLNE9CQXphaVlmT0hsX1Rwc2JKdk5qQk9OOFV0SFZRU3JUWl9VcTBMbXRpMnhQUWFFLXVIaWwwUk1PNk01cHZNS19GeVpZV29HLWI0N2tOcXVqSHUxeGI4VFo1T3pKVUM4X3hXT3JCQ0gwMU1TTk1pbHhQLUFfMFpYWWI3ZmxNZlE3REVHaVhPdFNSaGxmTHE3alk?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:40:57 GMT",
+      "summary": "IMF closely monitors sharp swings in AI market values and wider impact &nbsp;&nbsp; 联合早报",
+      "outlet": "联合早报",
+      "outletUrl": "https://www.zaobao.com.sg",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-13T09:59:36.232Z"
+    },
+    {
+      "title": "알파고에서 제미나이까지…AI의 탄생과 진화, 그 중심에 선 허사비스[북스&] - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zeVlFdTNYcDMxNjhZTFYwVVNtSjJ6Z3I5cnN4c1hKNDk1eTdjOEJYLWJ6Zk9XSEtoVkpNRkxpTlBZQjFzUnpGUndNWV84T0FnNUHSAVNBVV95cUxQaGVSRVhnWXhlV1J2MWg3SnJuZlBSN21UaEZlcFZTSndyMzNuT0VzeFFqazJzRGpMeEVmWHZTbGZjLTAweThIaVhidGZvOGJLMnNISQ?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:40:21 GMT",
+      "summary": "알파고에서 제미나이까지…AI의 탄생과 진화, 그 중심에 선 허사비스[북스&] &nbsp;&nbsp; 서울경제",
+      "outlet": "서울경제",
+      "outletUrl": "https://www.sedaily.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-13T09:59:36.232Z"
+    },
+    {
+      "title": "용인 철도 3개 사업 국가계획 반영 요구…반도체 산단 초기 교통대책 과제 - 광교신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sTUZIdGRBVTRZVkhXQnExclRUaFJTalJKS05tdFJPYXFQOC1laFNIVTNJZGpvMUV5dE9SbW9Hd1lSMmR1cUFMaFc3TzNRUzg3Q19BcWhPUFJuakc3UHNzYlQweGJQN1FD?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:39:41 GMT",
+      "summary": "용인 철도 3개 사업 국가계획 반영 요구…반도체 산단 초기 교통대책 과제 &nbsp;&nbsp; 광교신문",
+      "outlet": "광교신문",
+      "outletUrl": "https://www.kgnews.net",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-13T18:03:56.124Z",
+      "lastSeenAt": "2026-11-15T23:10:49.428Z"
+    },
+    {
+      "title": "‍‍‍AI SEX Best SEX AI APP in 2026 {SxC-00} - 日本取引所グループ",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQY0I0NjVRekRuRmFYUDAtQnlwQnZ2SFJRZS1nb19sUDM1alA1UjZGLXBrUEZmTjZWc1ppd2pXa0Y1UmZWTHB0RnJzRHZZdndzSF83bXRUQzl2U3ZoODhPYXh4WExLb1RfUjFwYjVWOHg5UWg4UllrUkx4cjlNdnhFZjJZdW5ocU9LUmZQQ2dBU2tvU2tYTTNhbEZEdVd2VDZQRE5FMllSWDY3NFJMa1k1cEsxclpCTldBMFZfM3VIVzFudE83amk4bFVJQVpLTkRudmYzb0dwWk04eC1lNXBwV29jSm1JNy15cmJSandhMTM3d1ZudmlKc2xzbm95bERxQnNoUlllUUxSU0xnTm5QVlV3UTJNcHB1TDRSTXlvcnhfbG1ncVRMRXd6dS1IYkxKU2kyS1MxSm56NTRxcDVRcg?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:38:28 GMT",
+      "summary": "‍‍‍AI SEX Best SEX AI APP in 2026 {SxC-00} &nbsp;&nbsp; 日本取引所グループ",
+      "outlet": "日本取引所グループ",
+      "outletUrl": "https://www.jpx.co.jp",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-13T12:06:19.034Z",
+      "lastSeenAt": "2026-11-16T07:03:04.450Z"
+    },
+    {
+      "title": "What is an AI Marketplace? AWS, Hugging Face & OpenRouter - AI Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRENsSjdMQVl4QjJLVWhmbnFsM21iM1hRcE85QXdVMk40M0pXdUhOdUNkdklGSkJxaW0wWkc1cG52QThoaGVkdkNwSmtNSjUxOFdxRkx5V3VIeTYtcTAwSXhHMFBzMjNINHdBRG11dTJUOUJGc3RCRFhkWnpza3o4b284YzZ4VU1h?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:38:22 GMT",
+      "summary": "What is an AI Marketplace? AWS, Hugging Face & OpenRouter &nbsp;&nbsp; AI Magazine",
+      "outlet": "AI Magazine",
+      "outletUrl": "https://aimagazine.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-13T12:06:19.034Z"
+    },
+    {
+      "title": "삼성, 美 데이터센터 냉각업체 인수 추진 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yV0ZVaEZYbm1QLXFOMmlZZlVRN3VFZFFkbHl0ZFhKeEs4OWd3cWpGc05PSnZrcjViVGQ0NnBjdUtzaXFERWxFemtVS2NMaTkwaHFmbkdHRUU2UQ?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:37:33 GMT",
+      "summary": "삼성, 美 데이터센터 냉각업체 인수 추진 &nbsp;&nbsp; 한국경제",
+      "outlet": "한국경제",
+      "outletUrl": "https://www.hankyung.com",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 14,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-15T23:10:49.428Z"
+    },
+    {
+      "title": "Moving From Drex Max to Gemini Decision 1: What Changes - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lUkM2dVZYc0t4NTU2OEdsM2pLbFgwV3M0LWZJVWFJSWcxUGdINlZtV04zMmtUTU56VjJtMElBY3pIV2pmZTI1T01obnhqSE9lMW14ZUxuQjBVYnY5OGV6LTBXSWlVbHZ4ZkE?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:37:14 GMT",
+      "summary": "Moving From Drex Max to Gemini Decision 1: What Changes &nbsp;&nbsp; OrcaRouter",
+      "outlet": "OrcaRouter",
+      "outletUrl": "https://www.orcarouter.ai",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-11-13T09:59:36.232Z",
+      "lastSeenAt": "2026-11-13T12:06:19.034Z"
+    },
     {
       "title": "국내 통신3사, 美 데이터센터 규제로 훈풍? - MTN 머니투데이방송",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNVJsa2Z6QXNOYXM5bG9vcEFiTTFYQjdNbXczaEQ0Y1hrSXAybUJ6eWhQSW5XQzdWc1B2b3ZMcmFOVW9Ba0lkenc1U2VvN0NZRGl1YUw0ZlNBR054c2hr?oc=5",
@@ -2059,234 +2283,6 @@
       "score": 15,
       "firstSeenAt": "2026-11-14T23:23:46.758Z",
       "lastSeenAt": "2026-11-16T07:03:04.450Z"
-    },
-    {
-      "title": "Gemini 4 Hydrogen: What free users and Google AI Plus get - Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRU1CMVJYR0NPRTFZdFFYN2JoTWY0YkZQeDlDT0liNmpabUV2TGxkazBxbDdXSlBHT0p0bFdLZXdoTzlNS05Uck0yYm01dlZGbmpBTjRucWZTOUxNMGVUOGllYUlLaEpSQy1TV0YzampqNExJbE9SNlQ0MUNTbjJlOS1Jc1Q3Z1lZLTBwcDNxYkFUMkV0ZVFxUTA4SE5uWUpPRnpj?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:37:00 GMT",
-      "summary": "Gemini 4 Hydrogen: What free users and Google AI Plus get &nbsp;&nbsp; Notebookcheck",
-      "outlet": "Notebookcheck",
-      "outletUrl": "https://www.notebookcheck.net",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-16T07:03:04.450Z"
-    },
-    {
-      "title": "노타, AI 최적화 사업 성장에 매출 51% 급증…적자 13% 축소 - MTN 머니투데이방송",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CdjZERVdqaDhGZm5abEhieXY5VVUyVms2cE02d0pUTHJDaUVFNE13c1k3Z19jTWxhNTFfSjlRSXA3OWQ2TzQ2YWx5dS1tVFRMSEVZazJlSTdqcU1sV2JJ?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:36:23 GMT",
-      "summary": "노타, AI 최적화 사업 성장에 매출 51% 급증…적자 13% 축소 &nbsp;&nbsp; MTN 머니투데이방송",
-      "outlet": "MTN 머니투데이방송",
-      "outletUrl": "https://news.mtn.co.kr",
-      "source": "모빌린트",
-      "sourceIds": [
-        "mobilint",
-        "furiosa"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-16T07:03:04.450Z"
-    },
-    {
-      "title": "삼성, 온양사업장에 HBM 기지 세우는 내막 - 주간현대",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5oTFQ2MmxxcUo3cVh3N0JBYWxvMG9hV1MwdGszemZRdUtIdkM2ajMyeFVQbnBOUG1kQ04xalNCUXJQNTA?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:36:00 GMT",
-      "summary": "삼성, 온양사업장에 HBM 기지 세우는 내막 &nbsp;&nbsp; 주간현대",
-      "outlet": "주간현대",
-      "outletUrl": "http://hyundaenews.com",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-16T07:03:04.450Z"
-    },
-    {
-      "title": "[이주의 ETF] 한화자산운용 'PLUS AI반도체소부장액티브' 32%대 올라 상승률 1위, 반도체 테마 강세 - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56ekhNdEwwUkRvZ1RNME9vQVNqWUZhX3dMVFpQVE85SDV2SnB6a0laWU5UMGZEMExteS1xbkRlOVpIc2ZoU0ExTGdLQ05Uc0dYc2c0MklwaXZzNVk0UkFIS1U4bldRdkxXY1B5UTBaVnhESHc?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:35:09 GMT",
-      "summary": "[이주의 ETF] 한화자산운용 'PLUS AI반도체소부장액티브' 32%대 올라 상승률 1위, 반도체 테마 강세 &nbsp;&nbsp; 비즈니스포스트",
-      "outlet": "비즈니스포스트",
-      "outletUrl": "https://www.businesspost.co.kr",
-      "source": "AI반도체 정책금융·집행",
-      "sourceIds": [
-        "ai-chip-policy-finance",
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "NPU"
-      ],
-      "issueCategory": "NPU",
-      "score": 16,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-16T07:03:04.450Z"
-    },
-    {
-      "title": "강광석 의원 \"기후테크 육성 8억 4,000만 원...왜 강진군만 부담하나\" - KBC광주방송",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QX1ppVmhmTkFNdC02ZUtmWmFpT3F0UW5Cb1gxeTV3Z3p2Y19uTE96aW5EX2JUcXJoT3RPcF9NVDF0NEJzMkF5MUJCQjhQTjJrbzlmcXRwcmtoT2loMElLMQ?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:35:01 GMT",
-      "summary": "강광석 의원 \"기후테크 육성 8억 4,000만 원...왜 강진군만 부담하나\" &nbsp;&nbsp; KBC광주방송",
-      "outlet": "KBC광주방송",
-      "outletUrl": "https://www.ikbc.co.kr",
-      "source": "지자체 NPU 정책·사업",
-      "sourceIds": [
-        "local-government-npu"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 7,
-      "firstSeenAt": "2026-11-15T03:04:38.906Z",
-      "lastSeenAt": "2026-11-15T03:04:38.906Z"
-    },
-    {
-      "title": "Don't Hand Your Bank Account to an AI Agent: Banks Tighten Blocking, Experts Urge Permission Reviews - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSVFhUC1XSGdFOUpUeTBhbGRYc0dhb0NrM1RoYmd6UnJNRzFxOUcwSy1DY2RaVTNhdnQxbC1rTlZIX3kxbkJvdUhGRUdXdzJIUG9nQVpNenFGaWItR2pFUTJXT1EtWEhTWEJrQ2dlRlRpVDN4Znc?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:35:00 GMT",
-      "summary": "Don't Hand Your Bank Account to an AI Agent: Banks Tighten Blocking, Experts Urge Permission Reviews &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-16T01:56:15.305Z"
-    },
-    {
-      "title": "젠슨 황 사임 여진…엔비디아 17일 실적이 반도체株 분수령 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkWmVPaTlFNUtRemIzRFBwbzZXakQ4em5NNjlDS3BTYWhGZXRzaUc5N1pueG1LQ2Rram5CWG90T1pFSkhINEF3SjZ2MTljU0VzdmxtNw?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:34:48 GMT",
-      "summary": "젠슨 황 사임 여진…엔비디아 17일 실적이 반도체株 분수령 &nbsp;&nbsp; 매일경제",
-      "outlet": "매일경제",
-      "outletUrl": "https://www.mk.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-13T12:06:19.034Z"
-    },
-    {
-      "title": "노타, 적자 줄이며 분기 최대 매출… 데이터센터·로봇으로 고객 넓혀 - 플래텀(Platum)",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlRFFzYmZOMm4zczNva3UtRktaUDRLTTRtaEpJank2MFkzTU5WRUNrVUhSTVM3NU1lTWZWeFVEakVpbFdaT3hJMQ?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:34:29 GMT",
-      "summary": "노타, 적자 줄이며 분기 최대 매출… 데이터센터·로봇으로 고객 넓혀 &nbsp;&nbsp; 플래텀(Platum)",
-      "outlet": "플래텀(Platum)",
-      "outletUrl": "https://platum.kr",
-      "source": "모빌린트",
-      "sourceIds": [
-        "mobilint",
-        "furiosa",
-        "hyperaccel",
-        "mobilint-broad"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-16T07:03:04.450Z"
-    },
-    {
-      "title": "AMD, 양자컴퓨터 오류 수정에 GPU·SW 투입…엔비디아와 경쟁 - AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00VTV0VWM1RFZtcjI2a0RrWnA5UzlWdlJxSWhudmxhOFREbkVMSGE0SkZSOGhCNjRWcG5RWkZBMm96X1RNTllSLXNpYmZLaHJLNm1EVko3Nms0Q1BzaXJ5SHZ3X2E0aklYLXc?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:34:23 GMT",
-      "summary": "AMD, 양자컴퓨터 오류 수정에 GPU·SW 투입…엔비디아와 경쟁 &nbsp;&nbsp; AI타임스",
-      "outlet": "AI타임스",
-      "outletUrl": "https://www.aitimes.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA",
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 24,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-13T20:27:34.641Z"
-    },
-    {
-      "title": "Databricks launches second-generation Genie as autonomous enterprise AI agent - Manufacturing Today India",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WRTBjZ3JHbE9pcDhWMGNoRExjUGhpYllHTHVaQ3JYckZSV3FOSkJrZWdEZ1ZZd1puUmUtZEtLVTVxanE5MjdfOW1BVlc5bmVlczRpbVJwUTJ1ek1fTF9Mb2Q1OWdYVWw1ZDFGT0tfdkxtMVk?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 07:32:30 GMT",
-      "summary": "Databricks launches second-generation Genie as autonomous enterprise AI agent &nbsp;&nbsp; Manufacturing Today India",
-      "outlet": "Manufacturing Today India",
-      "outletUrl": "https://www.manufacturingtodayindia.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-13T09:59:36.232Z",
-      "lastSeenAt": "2026-11-15T17:59:38.310Z"
     }
   ]
 }
