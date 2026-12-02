@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-02",
+  "cutoff_at": "2026-12-02T09:30:00+09:00",
+  "window_start": "2026-12-01T09:30:00+09:00",
+  "created_at": "2026-12-02T09:50:22+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "KB국민은행이 9개 그룹사가 공동 활용할 AI 인프라 입찰을 내고 기존 GPU 팜에 NPU 서버와 자원을 추가하는 이기종 연산 구성을 추진한다.",
+        "국산 NPU가 단일 실증을 넘어 금융그룹의 폐쇄망·다중 모델 운영환경에서 GPU 대체 가능성과 업무 적용성을 검증받는 고객 도입 단계로 이동했다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "휴리엇 로보틱스는 한국중부발전 과제에서 발전소 순찰로봇의 CPU를 딥엑스 DX-M1으로 전환해 평균 10배, 특정 계기판 판독에서 최대 16배의 추론 속도 향상을 확인했다.",
+        "재학습 없이 다섯 개 모델을 변환한 사례는 국산 NPU의 경쟁력이 칩 성능뿐 아니라 모델 이식 도구와 산업 현장 통합 역량에 달려 있음을 보여준다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "세미파이브는 해외 팹리스와 286억5천만원 규모의 데이터센터용 고성능 ASIC 설계·개발 계약을 체결했으며 계약기간은 2028년 11월 말까지다.",
+        "국내 디자인솔루션 기업이 데이터센터 AI칩 개발의 장기 수주를 확보하면서 칩 설계 서비스가 반복 가능한 수출·매출 모델로 전환될 가능성이 커졌다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "인공지능산업융합사업단은 국산 NPU 중심 컴퓨팅센터를 20MW로 시작해 수요와 열부하에 따라 40MW로 확대하고, 리벨리온·퓨리오사AI·하이퍼엑셀 제품의 호환성과 안정성을 검증할 계획을 공개했다.",
+        "단일 칩 벤치마크보다 운영 안정성·확장성·사용성을 함께 검증하는 공공 인프라 구상은 국산 가속기의 실제 배정과 활용률을 확인하는 수요 기반으로 기능할 수 있다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "웨이모는 AMD의 고성능 x86 임베디드 프로세서를 자율주행 플랫폼의 인지·경로계획·실시간 제어에 사용하는 다년 전략적 협력을 발표했다.",
+        "글로벌 가속기 경쟁이 데이터센터를 넘어 차량 내 물리 AI의 전력효율·실시간성·안전 검증과 장기 공급 레퍼런스로 확장되고 있다."
+      ]
+    },
+    {
+      "article_numbers": [6],
+      "bullets": [
+        "엔비디아와 세레브라스는 GB300 NVL72의 프리필과 CS-3의 디코드를 NVIDIA Dynamo로 연결하는 다년 협력을 발표하고 2027년 Vera Rubin·CS-4·CS-5 조합까지 제시했다.",
+        "프리필과 디코드를 서로 다른 가속기에 배치하는 구조가 상용 로드맵으로 구체화되면서 인터커넥트·KV 캐시 이동·오케스트레이션 SW가 시스템 경쟁력의 핵심으로 부상했다."
+      ]
+    },
+    {
+      "article_numbers": [7],
+      "bullets": [
+        "미국의 대중국 AI칩 수출통제가 강화된 뒤 일부 서버 주문이 취소되며 GPU 서버 재고가 늘고, 장기 임대료가 2주 사이 30~40% 낮아졌다는 시장 관측이 나왔다.",
+        "가속기 부족이 일률적으로 지속된다는 가정보다 지역·고객·규제에 따라 공급과 임대가격이 빠르게 갈라지는 시장 구조를 함께 봐야 한다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "KB금융, 9개 그룹사 공동 AI 인프라에 NPU 도입 추진",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-02T01:15:44.587+09:00",
+      "original_published_at": "2026-12-01T15:25:44+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UbHY4WmxjS3RSalJyX05oUUMzbmp4eDNtT2wzNFExMVJnZzQ5RmVWQlpCdU9Ga2NaQkFzX0RLdEhEQ0xxcHo3c3R3eENHQmhyVFHSAVNBVV95cUxPSGFpS1doTEVZcHZGc0tlUXVURjUzZ0NpWGJJSzlXOFBtNVYtT2xLSVhYTHJwblpYM1QzaFVZNm9DQ0p1a3hVbnZsMmFlZF9EdE1wTQ?oc=5",
+      "event_id": "kb-financial-shared-ai-infra-npu-2026-12",
+      "event_first_published_at": "2026-12-01T15:25:57+09:00",
+      "event_evidence_url": "https://en.sedaily.com/finance/2026/12/01/kb-financial-builds-shared-ai-infrastructure-for-nine",
+      "selection_tier": "primary",
+      "main_points": [
+        "KB국민은행은 KB금융 9개 계열사가 공동 활용할 그룹 공용 AI 인프라 구축 입찰을 냈다. 기존 GPU 팜에 NPU 서버와 연산자원을 추가해 특정 공급자 의존을 낮추고, 그룹사가 공통 인프라 위에서 자체 AI 서비스를 개발하도록 하는 구상이다.",
+        "검증 환경은 외부 인터넷과 분리된 내부망에서 오픈AI·구글·알리바바 계열 모델을 동시에 시험하고 48시간 연속 운전으로 안정성을 확인하도록 설계됐다. 금융권의 보안 요구와 다중 모델 운영을 함께 다루는 기업용 도입 시험이라는 점이 특징이다.",
+        "KB국민은행은 2026년 5월 리벨리온과 국산 NPU 기반 금융 특화 AI 인프라 구축 협력을 맺은 바 있다. 이번 입찰은 그 협력 방향을 9개 그룹사가 공유하는 실제 인프라 조달·검증 절차로 구체화한 단계다."
+      ],
+      "importance": [
+        "국내 NPU의 수요 검증이 공급사 주도의 PoC에서 대형 금융그룹의 조달·운영 기준으로 이동했다. 성능뿐 아니라 폐쇄망 보안, 장시간 안정성, 여러 LLM의 동시 운용, 기존 GPU 자원과의 통합이 고객 선택을 좌우하는 조건으로 드러났다.",
+        "금융그룹 공용 인프라는 한 번의 서버 공급보다 여러 계열사의 반복 사용과 서비스 확장으로 이어질 가능성이 있다. 실제 사업화 성과는 입찰 결과, NPU 배정 규모, 운영 워크로드와 계열사별 사용량에서 확인될 것이다."
+      ],
+      "implications": [
+        "NPU 기업에는 칩 단품 성능보다 GPU와 함께 배치되는 스케줄링, 모델 변환, 모니터링, 장애 대응까지 포함한 운영 패키지가 요구된다. 금융권은 모델과 업무가 자주 바뀌므로 이식 비용과 운영 자동화가 총소유비용을 좌우할 수 있다.",
+        "수요기관이 직접 제시한 48시간 운전과 다중 모델 시험조건은 향후 금융·공공 분야 검증항목을 설계할 때 참고할 수 있는 현장 기준이다. 벤치마크 점수와 실제 서비스 품질 사이의 간극을 줄이려면 처리량·지연시간뿐 아니라 안정성·전력·모델별 호환성을 함께 측정해야 한다.",
+        "이번 절차의 후속 판단에서는 낙찰 장비와 공급사, 상용 업무 전환 여부, 계열사 확산, 반복 구매가 핵심 지표다. 단일 입찰을 금융권 전체의 NPU 채택으로 일반화하기보다 고객 운영 데이터가 쌓이는지를 추적할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "KB Financial Builds Shared AI Infrastructure for Nine Affiliates",
+          "publisher": "서울경제",
+          "published_at": "2026-12-01T15:25:57+09:00",
+          "url": "https://en.sedaily.com/finance/2026/12/01/kb-financial-builds-shared-ai-infrastructure-for-nine",
+          "verification": "full_text",
+          "verified_at": "2026-12-02T09:47:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "발전소 순찰로봇, 딥엑스 NPU 전환으로 추론 최대 16배 향상",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-01T14:05:22.292+09:00",
+      "original_published_at": "2026-12-01T13:28:56+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XdURxa3B6S3A5U3JMOVpZY1N6NkdBM0xzdmN0UWJFNHVRRC1GQ1Qza3o2Mm9DQkNYNEtpSFR6TTBzS2d2Ym5pV0VQb3czMEVuZzNmT2x6RWVTTWRLcVpPNjFyUlpTLVk?oc=5",
+      "event_id": "huriot-deepx-power-plant-patrol-robot-2026",
+      "event_first_published_at": "2026-12-01T13:28:56+09:00",
+      "event_evidence_url": "https://www.aitimes.kr/news/articleView.html?idxno=42972",
+      "selection_tier": "primary",
+      "main_points": [
+        "휴리엇 로보틱스는 한국중부발전의 2026년 중소기업 혁신 파트너십 과제에서 발전소 순찰로봇의 CPU 기반 추론 장치를 딥엑스 DX-M1 NPU로 교체했다. 로봇은 아날로그 계기판 판독, 화재·연기 감지 등 다섯 개 AI 모델을 현장에서 운용한다.",
+        "딥엑스의 DX-COM을 이용해 기존 모델을 재학습하지 않고 변환했으며, 평균 추론 속도는 CPU 대비 약 10배 빨라졌다. 두 단계 처리가 필요한 계기판 판독은 최대 16배 향상됐고 발전소 이미지 기준 판독 성공률은 99.67%로 제시됐다.",
+        "해당 순찰로봇은 한국남동발전 제품 등록과 중소기업 기술마켓 공동인증을 확보한 상태다. 휴리엇은 이번 결과를 토대로 발전 현장과 다른 산업 안전 영역으로 적용 범위를 넓힐 계획이다."
+      ],
+      "importance": [
+        "국산 NPU가 데이터센터형 추론을 넘어 먼지·진동·통신 제약이 있는 발전소 이동로봇에서 기존 CPU를 대체한 현장 사례다. 모델 재학습 없이 변환했다는 점은 고객의 전환비용을 낮추는 SW 도구가 칩 채택의 중요한 조건임을 보여준다.",
+        "과제 수행 결과가 공기업 제품 등록·공동인증과 연결돼 있어 실증 이후 조달 경로를 확인할 수 있는 사례이기도 하다. 다만 확산 규모는 후속 구매 수량과 다른 발전소 적용 실적을 통해 판단해야 한다."
+      ],
+      "implications": [
+        "엣지 NPU의 경쟁력은 최대 연산량보다 전력 제약 안에서 여러 비전 모델을 안정적으로 동시에 돌리고 기존 모델을 빠르게 이식하는 능력에서 드러난다. 로봇 제작사와 칩 기업이 변환·통합·현장 튜닝을 함께 제공하는 협업 구조가 중요해질 수 있다.",
+        "산업 실증은 시험실 정확도와 현장 영상 조건을 구분하고, 처리속도·전력·오탐·가동시간·유지보수까지 일관된 방식으로 기록해야 반복 구매 근거가 된다. 이번 99.67% 수치는 기사에 제시된 발전소 이미지 기준이므로 다른 현장으로 자동 확장해 해석하지 않아야 한다.",
+        "후속 관찰점은 공기업 조달 전환, 운영 중 장애율, 모델 업데이트 비용, 다른 설비·현장으로의 복제 속도다. 이 지표가 확인되면 국산 NPU의 산업안전·로봇 시장 매출 가능성을 더 구체적으로 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "휴리엇 로보틱스, 발전소 순찰로봇에 국산 AI 반도체 적용…처리 속도 최대 16배 향상",
+          "publisher": "인공지능신문",
+          "published_at": "2026-12-01T13:28:56+09:00",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42972",
+          "verification": "full_text",
+          "verified_at": "2026-12-02T09:47:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "세미파이브, 286억원 데이터센터용 고성능 ASIC 개발 계약",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-01T14:05:22.292+09:00",
+      "original_published_at": "2026-12-01T10:15:12+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZFZFaDlOV1oxdF9oaTVzUTh3U29aVS15TjIxbmtqcXJEMGJoVVNMbHh4Wm9SZ0kxbFlEb0NzSHl2eGZGZF9zNnpJYjMxNUFJclR0ZS1B?oc=5",
+      "event_id": "semifive-datacenter-asic-design-contract-2026-11",
+      "event_first_published_at": "2026-12-01T09:39:24+09:00",
+      "event_evidence_url": "https://samara.kr/disclosure/20261201900212",
+      "selection_tier": "primary",
+      "main_points": [
+        "세미파이브는 해외 팹리스와 데이터센터용 고성능 ASIC 설계·개발 계약을 체결했다고 공시했다. 계약금액은 286억5,260만원으로 최근 매출액 1,209억5,206만원의 23.69%에 해당한다.",
+        "계약기간은 2026년 10월 15일부터 2028년 11월 30일까지이며 계약 상대방은 영업기밀을 이유로 공개되지 않았다. 대금은 계약금 40%, 세 차례 중도금 15%·25%·10%, 잔금 10% 구조로 나뉜다.",
+        "세미파이브는 고객의 AI·데이터센터용 시스템반도체 설계를 지원하는 플랫폼 기반 디자인솔루션 기업이다. 이번 계약은 단기 시제품이 아니라 2년 넘게 이어지는 설계·개발 매출로 잡히는 해외 고객 프로젝트다."
+      ],
+      "importance": [
+        "국내 AI반도체 생태계의 사업화가 자체 칩 판매뿐 아니라 해외 팹리스의 고성능 ASIC 개발을 수주하는 설계 서비스로 확장됐다는 점이 중요하다. 계약 규모가 최근 매출의 약 4분의 1이어서 고객 프로젝트가 실적과 인력 배치에 미치는 영향도 크다.",
+        "데이터센터용 칩은 IP 통합, 검증, 파운드리 연계와 패키징까지 긴 개발주기를 요구한다. 계약의 단계별 대금 구조는 설계 마일스톤을 매출로 전환하는 사업모델을 보여주지만 최종 성과는 개발 일정과 고객 제품 양산으로 확인해야 한다."
+      ],
+      "implications": [
+        "국내 팹리스 지원체계는 자체 제품 기업뿐 아니라 글로벌 고객을 확보하는 디자인하우스·IP·검증 기업의 수주와 반복 계약도 사업화 지표로 볼 필요가 있다. 이런 기업은 국내 파운드리와 해외 팹리스 사이에서 생태계 매출을 만드는 연결점이 될 수 있다.",
+        "장기 ASIC 계약은 선행 설계인력과 검증 인프라를 안정적으로 확보해야 이행할 수 있다. 인력 가동률, IP 재사용률, 테이프아웃 성공, 후속 양산지원 계약이 수익성을 좌우하므로 계약금액만으로 이익 규모를 추정하기는 어렵다.",
+        "향후에는 고객 공개 여부, 설계 마일스톤 달성, 파운드리·패키징 파트너, 후속 생산물량이 핵심 관찰지표다. 반복 가능한 해외 수주로 이어지면 국내 AI칩 생태계의 매출 경로가 제품 판매 외에도 넓어질 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "세미파이브 단일판매·공급계약체결 공시 재배포",
+          "publisher": "Samara 공시정보",
+          "published_at": "2026-12-01T09:39:24+09:00",
+          "url": "https://samara.kr/disclosure/20261201900212",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-02T09:47:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "AICA, 20MW에서 40MW로 확장하는 국산 NPU 컴퓨팅센터 구상",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-01T14:05:22.292+09:00",
+      "original_published_at": "2026-12-01T12:00:00+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXMldwVGd4ZXJKSU4ydHktQlBiUFB3QmdCRDBlZWlGXzFQNEdsTjh2WHZNSWNrOVFxRjZWa05wSC1VdU1YV0NZbnlXcllVUQ?oc=5",
+      "event_id": "aica-domestic-npu-computing-center-20mw-40mw-plan-2026-12",
+      "event_first_published_at": "2026-12-01T12:00:00+09:00",
+      "event_evidence_url": "https://m.etnews.com/20261201000181",
+      "selection_tier": "primary",
+      "main_points": [
+        "인공지능산업융합사업단은 국산 NPU를 중심으로 한 대규모 컴퓨팅센터 구상을 공개했다. 1단계로 20MW급 전력·냉각 인프라를 구축하고 이용률, 수요 증가, 열부하를 반영해 40MW까지 단계적으로 확대하는 계획이다.",
+        "센터는 리벨리온, 퓨리오사AI, 하이퍼엑셀 제품을 대상으로 호환성·안정성·사용성·확장성·성능을 검증하고, 2027년까지 22건의 검증 사례를 지원하는 방향을 제시했다. 기존 국가 AI 데이터센터 운영 경험을 국산 가속기 검증과 서비스 실증으로 연결한다는 구상이다.",
+        "기사에 따르면 기존 국가 AI 데이터센터는 2026년 10월까지 2,479개 과제를 지원했고 모델 개발·고도화, 사업화, 고용 성과를 집계했다. 새 NPU 센터는 이러한 운영 기반을 활용하되 구체적 부지·재원·조달 일정은 앞으로 구체화될 단계다."
+      ],
+      "importance": [
+        "국산 NPU 정책의 초점이 칩별 성능시험에서 여러 공급자의 장비를 실제 규모로 운영하며 호환성과 활용률을 검증하는 공공형 인프라로 확장되고 있다. 20MW에서 40MW로 가는 단계적 설계는 초기 수요와 열관리 불확실성을 반영한 투자 구조다.",
+        "센터가 의미를 가지려면 설치 용량보다 어떤 수요기관이 얼마만큼 자원을 배정받고 어떤 모델을 운영했는지가 공개돼야 한다. 22건 검증 계획은 출발점이며 도입·조달·반복 사용으로 이어지는 전환율이 산업적 성과를 가를 것이다."
+      ],
+      "implications": [
+        "이기종 국산 NPU를 공통 인프라에서 운용하려면 모델 포맷, 런타임, 모니터링, 자원 스케줄링과 장애 대응을 표준화해야 한다. 칩별 SDK 차이를 흡수하는 운영 계층이 부족하면 센터 규모가 커져도 수요기관의 전환비용은 낮아지지 않는다.",
+        "단계적 확장은 전력·냉각 설비를 한 번에 과대 구축하는 위험을 줄일 수 있지만, 확장 판단기준을 사전에 명확히 해야 한다. 이용률, 서비스별 성능·전력, 대기 수요, 장애율, 상용 전환 건수를 함께 공개하면 공공 인프라 투자의 효과를 비교하기 쉬워진다.",
+        "향후 확인할 사항은 ISP와 예산·부지의 확정, 운영주체와 조달방식, 공급사별 장비 규모, 수요기관 배정 결과다. 계획 단계와 실제 구축·운영 단계를 구분하면서 기존 검증센터 및 국가 AI 컴퓨팅센터와의 역할 중복도 점검할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "[데이터센터 서밋 in 충청] AICA, 국산 NPU 기반 대규모 컴퓨팅센터 구축한다",
+          "publisher": "전자신문",
+          "published_at": "2026-12-01T12:00:00+09:00",
+          "url": "https://m.etnews.com/20261201000181",
+          "verification": "full_text",
+          "verified_at": "2026-12-02T09:47:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "웨이모, 자율주행 온보드 컴퓨팅에 AMD 임베디드 프로세서 채택",
+      "category": "AI반도체 시장·수급",
+      "collected_at": "2026-12-02T09:21:45.931+09:00",
+      "original_published_at": "2026-12-02T08:03:46+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlR2hBTkpBMVRaRXk1MmxZYTZLY0d5TEdQazA3ZXJfWHA5eW5LcERqWWxRdWxqaUdCTEJZLWpEUTZIbEEwQWlJQ1hZWjA2bDU3VDljT0xHVktKeWYxSXR0bUIyOWF1a1E1eXU4ZUlNelktQQ?oc=5",
+      "event_id": "waymo-amd-embedded-autonomous-driving-partnership-2026-12",
+      "event_first_published_at": "2026-12-02T03:59:00+09:00",
+      "event_evidence_url": "https://runtimewire.com/article/waymo-selects-amd-embedded-x86-processors-autonomous-driving",
+      "selection_tier": "primary",
+      "main_points": [
+        "웨이모와 AMD는 자율주행 컴퓨팅 플랫폼을 위한 다년 전략적 협력을 발표했다. 웨이모는 AMD의 고성능·고효율 x86 임베디드 프로세서를 포함한 컴퓨팅 기술을 차량 내 인지, 경로계획, 실시간 제어 워크로드에 사용한다.",
+        "웨이모 차량은 센서 데이터를 차량 안에서 밀리초 단위로 처리해 도로 상황을 행동으로 전환한다. AMD 프로세서는 웨이모의 자체 소프트웨어 스택과 함께 이 온보드 워크로드를 지원하며, 서비스가 운영되는 차량과 도시가 늘어날 때 효율적인 확장을 목표로 한다.",
+        "웨이모는 완전자율주행 호출 서비스를 미국 15개 도시에서 운영하고 있다고 밝혔다. 양사는 구체적인 칩 모델, 공급 물량, 계약금액과 차량별 도입 일정은 공개하지 않았다."
+      ],
+      "importance": [
+        "AMD가 데이터센터 GPU·CPU를 넘어 상용 자율주행 서비스의 온보드 컴퓨팅 공급망에 장기 레퍼런스를 확보한 사건이다. 피지컬 AI 시장에서는 지연시간과 전력효율뿐 아니라 안전 검증, 차량 수명주기, 공급 안정성이 반도체 선택의 핵심 조건이 된다.",
+        "웨이모가 자체 기술과 복수 파트너 생태계를 결합한다고 설명한 만큼 특정 칩이 전체 스택을 대체했다고 볼 수는 없다. 다만 인지·계획·제어라는 핵심 워크로드에 명시적으로 포함된 설계 채택은 엣지 컴퓨팅 시장의 실수요를 보여준다."
+      ],
+      "implications": [
+        "자율주행·로봇용 가속기는 최고 연산성능보다 실시간 결정성, 기능안전, 열·전력 제약, 장기 공급과 SW 통합이 함께 평가된다. 국내 AI반도체 기업도 수요기업의 제품주기 초기에 들어가 하드웨어와 런타임을 공동검증하는 역량이 중요해진다.",
+        "글로벌 고객의 다년 설계 채택은 반복 공급으로 이어질 가능성이 있지만 물량과 단가가 공개되지 않아 매출 효과를 바로 산정할 수 없다. 실제 차량 탑재 시점, 적용 모델, 도시 확장과 공급 규모를 후속 확인해야 한다.",
+        "피지컬 AI 생태계에서는 반도체 기업, 로봇·차량 제조사, 센서·제어 SW 기업 사이의 공동개발 체계가 경쟁력을 좌우한다. 산업 실증도 단일 모델 정확도보다 시스템 지연, 안전상태 전환, 환경 내구성과 업데이트 관리까지 포함하는 방향으로 고도화될 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
+          "publisher": "Waymo",
+          "published_at": "2026-12-01",
+          "url": "https://waymo.com/blog/2026/12/waymoxamd/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-02T09:47:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "Daily Desk 아카이브가 웨이모 발표를 인용한 KB Think 보도를 2026-12-02 08:03:46 KST 발행, 09:21:45 KST 최초 수집으로 기록했다. 웨이모 원문과 공개 재배포본의 핵심 사실을 대조했으며 09:30 마감 뒤 추가된 핵심 사실은 사용하지 않았다."
+        },
+        {
+          "title": "Waymo selects AMD embedded x86 processors for its autonomous driving platform",
+          "publisher": "RuntimeWire",
+          "published_at": "2026-12-02T03:59:00+09:00",
+          "url": "https://runtimewire.com/article/waymo-selects-amd-embedded-x86-processors-autonomous-driving",
+          "verification": "full_text",
+          "verified_at": "2026-12-02T09:47:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "엔비디아·세레브라스, 프리필·디코드 분리형 추론 시스템 협력",
+      "category": "NVIDIA 공식 보도자료",
+      "collected_at": "2026-12-01T19:46:43.265+09:00",
+      "original_published_at": "2026-12-01T19:00:00+09:00",
+      "original_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "event_id": "nvidia-cerebras-disaggregated-agentic-inference-2026-12",
+      "event_first_published_at": "2026-12-01T19:00:00+09:00",
+      "event_evidence_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "selection_tier": "primary",
+      "main_points": [
+        "엔비디아와 세레브라스는 에이전틱 AI 추론을 가속하기 위한 다년 협력을 발표했다. 초기 배치는 NVIDIA GB300 NVL72가 긴 입력 프롬프트의 프리필을 처리하고 세레브라스 CS-3가 토큰 디코드를 맡는 분리형 구조다.",
+        "두 시스템은 NVIDIA Dynamo로 오케스트레이션되며, 프리필에서 생성된 KV 캐시는 세레브라스 KVPortal을 통해 RoCE 기반 RDMA로 이동한다. 세레브라스 클라우드에서 연내 제공하고 고객 데이터센터 배치도 시작했다고 밝혔다.",
+        "2027년 로드맵에는 NVIDIA Vera Rubin과 세레브라스 CS-4·CS-5 조합이 포함됐다. 양사는 NVLink Fusion과 MGX를 활용한 통합 가능성도 검토한다."
+      ],
+      "importance": [
+        "추론 시스템 경쟁이 단일 가속기의 성능 비교에서 프리필·디코드의 특성에 맞춰 서로 다른 칩을 조합하는 구조로 이동했다. 이때 KV 캐시 전송, 네트워크 지연, 자원 스케줄링을 다루는 운영 SW가 전체 처리량과 비용을 좌우한다.",
+        "엔비디아가 경쟁 가속기 기업과 상호운용을 택한 것은 고객이 워크로드별 최적 하드웨어를 혼합하려는 수요를 반영한다. 칩 전환 역량과 개발자 생태계를 확보하는 제휴가 독립 칩 성능만큼 중요해지고 있다."
+      ],
+      "implications": [
+        "국산 NPU도 GPU를 전면 대체하는 접근만이 아니라 프리필·디코드·임베딩·비전 등 강점 워크로드를 맡고 기존 GPU와 연결되는 이기종 구성을 준비할 필요가 있다. 이를 위해 KV 캐시 교환, 표준 네트워크, 공통 스케줄러와 관측도구가 핵심 개발과제가 된다.",
+        "분리형 추론은 각 단계의 자원 활용률을 높일 수 있지만 네트워크 전송과 장애 복구가 새로운 병목이 될 수 있다. 실제 효율은 모델 크기, 프롬프트 길이, 동시 사용자, 서비스 수준 목표에 따라 달라지므로 종단 간 기준으로 검증해야 한다.",
+        "2027년 차세대 제품까지 명시한 로드맵은 단기 데모보다 지속적인 공동개발 의지를 보여준다. 향후 고객 배치 규모, 실제 지연시간·비용, Dynamo와 KVPortal의 개방 범위, NVLink Fusion 통합이 상용 파급을 결정할 것이다."
+      ],
+      "sources": [
+        {
+          "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+          "publisher": "NVIDIA Newsroom",
+          "published_at": "2026-12-01T19:00:00+09:00",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+          "verification": "public_primary",
+          "verified_at": "2026-12-02T09:47:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "대중국 수출통제 여파로 일부 GPU 서버 재고 증가·임대료 하락",
+      "category": "해외 빅테크 국내 보도",
+      "collected_at": "2026-12-01T14:05:22.292+09:00",
+      "original_published_at": "2026-12-01T13:37:53+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BamhNTmhVbVJsMFVZTk5sU3hkb1YxYzNGU3c1Xy1xemhGRTJKTWJjTGRTVHV4UHRsMUxJZGM2UjBXSzlfbU93M1ZBUGdSMUJ6M0dHamp3ZHo4M3RfTUFicHVpWGg5LWdEQmc?oc=5",
+      "event_id": "gpu-server-inventory-rental-price-export-control-2026-12",
+      "event_first_published_at": "2026-12-01T10:11:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/amp/view/AKR20261201061500009",
+      "selection_tier": "primary",
+      "main_points": [
+        "미국의 대중국 AI칩 수출통제가 강화된 뒤 중국 고객을 겨냥했던 일부 주문이 보류·취소되며 GPU 서버 재고가 늘고 있다는 시장 관측이 제기됐다. 11월 19일부터 비중국 데이터센터가 일정 규모 이상의 H200·Blackwell 자원을 중국 고객에게 제공할 때 승인받도록 한 규정이 영향을 준 것으로 보도됐다.",
+        "보도에 따르면 서버업체들은 할인과 단축된 납기를 제시하기 시작했고, 일부 장기 GPU 임대료는 2주 사이 30~40% 하락했다. Featherless는 B200·B300 장기 계약을 10월 평균보다 최대 20% 낮게 제시했고, B200 온디맨드 가격은 11월 8일부터 24일까지 8.8% 낮아졌다는 사례가 포함됐다.",
+        "다만 엔비디아나 서버 제조사가 생산을 줄였다는 증거는 확인되지 않았고, 거래 정보가 불투명해 일부 공급자·지역의 가격을 전체 GPU 시장의 공급과잉으로 일반화하기 어렵다. 규제로 특정 최종수요가 막히면서 지역별 재고와 가격이 재배치되는 초기 신호로 보는 편이 타당하다."
+      ],
+      "importance": [
+        "AI 가속기 시장의 핵심 변수가 생산량만이 아니라 수출규제와 최종사용자 확인, 클라우드 임대계약 구조로 확대됐다. 세계적 수요 증가와 동시에 특정 지역·고객군에서는 재고와 가격이 빠르게 조정될 수 있음을 보여준다.",
+        "연산자원 지원사업과 민간 AIDC의 경제성도 장비 구매가격뿐 아니라 임대료, 계약기간, 지역별 접근성에 영향을 받는다. 가격 하락이 일시적 규제 충격인지 공급구조 변화인지에 따라 구매·임대 판단이 달라질 수 있다."
+      ],
+      "implications": [
+        "GPU 부족을 전제로 한 장기 조달계획은 실제 지역별 임대가격과 가용재고를 주기적으로 갱신할 필요가 있다. 단기 임대, 장기 예약, 직접구매를 조합하면 수요 변동과 가격 하락 위험을 분산할 수 있다.",
+        "수출통제는 해외 데이터센터의 고객확인과 장비 이용 제한을 강화하므로 국내 사업자도 최종사용자 관리와 계약상 규제책임을 점검해야 한다. 동시에 중국 수요와 분리된 장비가 다른 시장으로 이동하면 국내 연산자원 가격과 공급기회에도 영향을 줄 수 있다.",
+        "향후에는 제조사의 출하조정, 서버 재고기간, B200·B300 임대지수, 중국 관련 승인 사례를 함께 봐야 한다. 복수 사업자의 실제 가격과 이용률이 같은 방향으로 움직일 때 구조적 공급변화로 판단할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "엔비디아 GPU 공급과잉 조짐…서버 재고 늘고 임대료 하락",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-01T10:11:00+09:00",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261201061500009",
+          "verification": "full_text",
+          "verified_at": "2026-12-02T09:47:00+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "2026-12-01 09:30 이후 아카이브의 KB금융 NPU 조달, 딥엑스 발전소 로봇, 세미파이브 ASIC 계약, AICA NPU센터 후보를 원문으로 확인했다. 국내 NPU 기업·수요기업의 고객 도입, 유상 계약, 모델 전환 SW, 공공 검증 인프라를 비교해 네 건을 선정했다. 최신 수집은 2026-12-02 09:21:42 KST였고 mobilint-global과 nipa-ai-chip은 empty였으므로 기업·기관 원문 검색으로 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP 사업 페이지, 중앙정부의 AI컴퓨팅·NPU 실증 의제, 광주 AICA 계획, 포항·신안 데이터센터와 지역기관 후보를 확인했다. AICA의 20MW→40MW 단계 확대와 22건 검증 계획은 정책·수요 연결성이 높아 선정했다. NIPA의 2026년 AX 실증지원 160억원과 AI반도체 응용실증 46억8,500만원은 기존 사업 배경으로만 대조했으며 당일 신규 사건으로 쓰지 않았다. 09:27 수집 실행은 collection 기록에 없어 최종 공개검색을 별도로 수행했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "AMD·웨이모 다년 공급협력, NVIDIA·Cerebras 이기종 추론 협력, GPU 임대시장 조정, 최근 글로벌 가속기 계약과 인수 후보를 비교했다. 실제 고객 워크로드와 칩 역할이 확인된 웨이모 협력, 차세대 제품까지 이어지는 분리형 추론 로드맵, 규제발 가격 변화를 서로 다른 사건으로 선정했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "NVIDIA Dynamo·Cerebras KVPortal, 딥엑스 DX-COM, AMD ROCm 10.2와 vLLM·SGLang 최신 릴리스, 국내 NPU 모델변환·운영SW 후보를 확인했다. 당일 새 사건 중에서는 Dynamo 기반 프리필·디코드 오케스트레이션과 DX-COM의 무재학습 모델변환이 하드웨어 채택과 직접 연결돼 관련 기사에 반영됐다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·인터커넥트, 포항 260MW·3조2천억원 데이터센터 MOU, 액체냉각·수냉식 부품, 전력·부지·인허가 후보를 확인했다. 포항 건은 투자협약 단계이며 전일 신안 500MW MOU를 다룬 직후여서 상대적 우선순위를 낮췄고, 이번에는 AICA의 국산 NPU 운영수요 및 Semifive의 데이터센터 ASIC 계약을 선정했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국내 대형 금융그룹이 폐쇄망·다중모델·48시간 운전 조건으로 NPU 조달을 직접 추진해 고객 도입과 반복사용 가능성을 확인할 수 있는 사건이다."
+      },
+      {
+        "article_number": 2,
+        "reason": "국산 NPU가 발전소 로봇의 기존 CPU를 대체했고 모델 재학습 없이 평균 10배·최대 16배 향상과 조달 연계 인증까지 확인돼 현장 실증의 구체성이 높다."
+      },
+      {
+        "article_number": 3,
+        "reason": "최근 매출의 23.69%에 해당하는 해외 데이터센터 ASIC 장기 계약으로 국내 디자인솔루션 기업의 실제 수주·매출 경로가 확인됐다."
+      },
+      {
+        "article_number": 4,
+        "reason": "국산 NPU를 20MW에서 40MW까지 단계 확장하고 공급사별 호환성·안정성·활용성을 검증한다는 공공 인프라 구상이 구체적 수치와 운영 방향으로 공개됐다."
+      },
+      {
+        "article_number": 5,
+        "reason": "웨이모의 실제 자율주행 서비스에 AMD 임베디드 프로세서가 다년 공급되는 설계 채택으로 피지컬 AI 수요와 고객 검증의 변화를 보여준다."
+      },
+      {
+        "article_number": 6,
+        "reason": "프리필과 디코드를 서로 다른 가속기에 배치하고 Dynamo·KVPortal로 연결하는 상용 협력은 이기종 가속기와 운영SW 경쟁의 구조적 변화를 보여준다."
+      },
+      {
+        "article_number": 7,
+        "reason": "수출통제가 주문·재고·임대료에 미친 구체적 수치가 공개돼 가속기 조달·금융구조와 연산자원 가격을 판단할 시장 신호로 가치가 있다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
+        "url": "https://www.yna.co.kr/view/AKR20261201171800053?section=industry%2Fall",
+        "reason": "260MW급 2단계 데이터센터 투자협약은 산업기반 변화로 검토했으나 전일 원고가 신안 500MW 데이터센터 MOU를 다룬 직후이고, 이번 회차에는 국산 NPU의 실제 고객·현장·계약과 직접 연결된 후보가 더 강해 제외했다."
+      },
+      {
+        "title": "AWS, 200만개 이상 GPU 확보 계획 재보도",
+        "url": "https://aws.amazon.com/blogs/aws/aws-to-add-1-3-gigawatts-of-ai-compute-capacity-by-end-of-2026/",
+        "reason": "핵심 증설 수치가 2026년 8월 공식 발표를 12월 기사에서 다시 인용한 내용으로 확인돼 이번 48시간 내 신규 사건으로 보지 않았다."
+      },
+      {
+        "title": "KH바텍, AI 데이터센터 수냉식 냉각부품 사업 확대",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yN2xkQjRKcWhYYk1MdTNjeTROOGdoS25CWnNaalVJVWFBdm9tdEJiWk9ZaHVqeHNKOUthc1M2VTRUMnRkRXBwMkp4SUpZSm82bzBidnQ1UWxTTUc3LXNDMXU4ckJ0cDNHNmZiUmRQeC1uWHMw?oc=5",
+        "reason": "냉각부품 사업 확대 가능성은 확인했으나 구체적인 데이터센터 고객·수량·매출과 납품 단계가 공개되지 않아 국산 NPU 도입·장기 계약 후보보다 우선하지 않았다."
+      },
+      {
+        "title": "대구 AI반도체 R&D·검증센터 구축 후속 보도",
+        "url": "https://www.daegu.go.kr/index.do?menu_id=00000854",
+        "reason": "12월 1일 원고에서 같은 센터의 예비타당성조사 통과와 구축 계획을 이미 다뤘고, 이번 검색에서 별도의 예산 확정·계약·운영 성과가 추가로 확인되지 않았다."
+      }
+    ],
+    "count_reason": "기본 6건에 더해 웨이모·AMD의 피지컬 AI 고객 설계 채택이 국내 네 건, 이기종 추론 협력, GPU 임대시장 변화와 중복되지 않는 수요산업·글로벌 공급망 변화를 제공해 7건으로 확장했다.",
+    "company_overlap_review": "NVIDIA가 기사 6의 기술제휴와 기사 7의 시장가격 변화에 각각 등장하지만 전자는 Cerebras와의 이기종 추론 시스템·운영SW 사건이고 후자는 수출통제에 따른 서버 재고·임대시장 사건이다. 주체·사건·판단용도가 독립적이며 같은 원문이나 사실을 재사용하지 않았다. 그 밖에는 같은 기업집단 중심의 반복 선정이 없다.",
+    "candidate_counts": {
+      "discovered": 4402,
+      "time_eligible": 3355,
+      "independent_events": 11,
+      "verified": 8,
+      "selected": 7,
+      "basis": "python mail/candidates.py가 11월·12월 영구 아카이브 전체에서 마감 전 72시간부터 작성시점까지 4,402건을 발견하고 48시간 발행조건 적합 3,355건을 집계했다. 제목·URL·동일사건 중복을 제거해 업무 관련성이 높은 11개 독립 사건을 비교했고, 공개 원문 검증을 마친 8개 가운데 7개를 선정했다. 직접 보완검색은 다섯 영역의 기업·기관 원문과 보도 원문을 확인했으며 아카이브 기사 수에 중복 가산하지 않았다."
+    },
+    "history_review": {
+      "start_date": "2026-11-18",
+      "end_date": "2026-12-01",
+      "checked_dates": [
+        "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"
+      ],
+      "note": "최근 14일 briefings/ready의 14개 원고를 모두 읽고 제목·URL뿐 아니라 주요 사실·출처·event_id를 사건 단위로 비교했다. 전일 K-Perf, 정책펀드, NVIDIA 부지 점검, 신안 데이터센터 MOU, 대구 검증센터와 중복되는 후속 사실은 제외했으며 최종 7건은 이전 회차에 게재되지 않은 신규 사건으로 확인했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 KB금융 9개 계열사 공동 인프라 입찰과 NPU 조달·48시간 운전조건을 다룬 사건이 없다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 딥엑스 DX-M1 기반 발전소 순찰로봇의 현장 성능과 모델변환 결과가 게재되지 않았다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 세미파이브의 해당 해외 팹리스 데이터센터 ASIC 계약 공시가 없다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "광주 NPU센터 논의 배경은 있었지만 최근 14일 원고에 20MW→40MW 단계 확대와 22건 검증 계획을 기사로 선정한 적이 없다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 웨이모와 AMD의 다년 임베디드 프로세서 공급협력이 없다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 NVIDIA·Cerebras의 프리필·디코드 분리형 추론 협력과 2027년 로드맵이 없다."
+      },
+      {
+        "article_number": 7,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 11월 19일 수출규정 이후 GPU 서버 재고와 임대료 변화를 수치로 다룬 사건이 없다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "국산 NPU 고객 도입 공동개발 실증 매출 2026-12-01; KB금융 NPU 공동 AI 인프라; 딥엑스 발전소 순찰로봇; 세미파이브 데이터센터 ASIC 공시",
+          "official_sources": "서울경제 원문 https://en.sedaily.com/finance/2026/12/01/kb-financial-builds-shared-ai-infrastructure-for-nine, 딥엑스 뉴스룸 https://newsroom.deepx.ai/news/dx-m1-powers-patrol-robot, DART 공시 https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900212 및 공개 재배포본을 대조했다.",
+          "result": "금융그룹 조달, 발전소 로봇 현장검증, 해외 ASIC 유상계약을 서로 다른 고객·사업화 단계의 신규 사건으로 선정했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr NPU AI반도체 실증 조달 2026-12-01; 정부 지자체 NPU 국비 예산 실증 도입 조달 2026-12-01; 광주 AICA 국가 NPU 컴퓨팅센터",
+          "official_sources": "NIPA AX 실증지원 https://www.nipa.kr/home/bsnsAll/3/detail?bsnsDtlsIemNo=816, AI반도체 응용실증지원 https://www.nipa.kr/home/bsnsAll/1/detail?bsnsDtlsIemNo=638, AI반도체 검증장비 인프라 https://www.nipa.kr/home/bsnsAll/7/detail?bsnsDtlsIemNo=822, 전자신문 AICA 원문을 확인했다.",
+          "result": "기존 사업예산과 일정을 당일 신규 사실로 재사용하지 않고, 20MW→40MW 확장 및 22건 검증이라는 새 운영계획이 공개된 AICA 후보를 선정했다. 중앙부처·지자체·지역기관의 예산·조달·센터 후보도 비교했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "AMD Waymo multiyear agreement December 1 2026 official; NVIDIA Cerebras December 1 2026 official; GPU server inventory rental price export controls December 1 2026",
+          "official_sources": "Waymo 공식 발표 https://waymo.com/blog/2026/12/waymoxamd/, AMD 뉴스룸 https://newsroom.amd.com/, NVIDIA 공식 발표 https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference 및 연합뉴스 공개 원문을 확인했다.",
+          "result": "피지컬 AI 고객 설계 채택, 이기종 추론 시스템 협력, 규제에 따른 GPU 임대시장 변화를 독립적인 글로벌 경쟁 변화로 선정했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "ROCm vLLM SGLang runtime accelerator December 1 2026 release official; NVIDIA Dynamo Cerebras KVPortal; 국내 NPU 런타임 모델 변환 운영 SW 2026-12-01",
+          "official_sources": "AMD ROCm 10.2 공식 블로그 https://rocm.blogs.amd.com/ecosystems-and-partners/rocm-10.2-blog/README.html, SGLang 릴리스 https://github.com/sgl-project/sglang/releases, NVIDIA·Cerebras 공식자료, 딥엑스 뉴스룸을 확인했다.",
+          "result": "ROCm 10.2는 11월 18일 공개라 신규 후보에서 제외했다. 당일 사건인 Dynamo 기반 분리형 추론과 DX-COM 모델변환은 각각 기사 6과 2의 핵심 변화로 반영했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "HBM advanced packaging interconnect AI datacenter power December 1 2026 official; 한국 데이터센터 전력 부지 인허가 2026-12-01; 포항 260MW 3조2천억 AI 데이터센터; AI 데이터센터 냉각부품",
+          "official_sources": "포항 데이터센터 연합뉴스 https://www.yna.co.kr/view/AKR20261201171800053?section=industry%2Fall, Intel 패키징 설명 https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intels-us-advanced-packaging-enables-next-generation-ai-semiconductors.html, SK하이닉스 iHBM 자료 https://news.skhynix.com/en/ihbm-solution/ 를 확인했다.",
+          "result": "당일 신규 포항 MOU는 전일 신안 MOU와 함께 비교했으나 7건의 고객·실증·계약·기술·시장 사건보다 우선하지 않았다. 오래된 패키징·HBM 공식자료는 배경 확인에만 사용했다."
+        }
+      },
+      "alternative_sources": "세미파이브 DART 공시는 공개 재배포본 Samara와 언론 원문으로 교차확인했고, 웨이모 공식자료의 시각 미표시는 마감 전 Daily Desk 수집기록과 시각이 명시된 공개 재배포본으로 보완했다. 유료벽인 The Information의 GPU 시장 보도는 연합뉴스 공개 원문에 인용된 구체적 수치와 한계만 사용했다. 그 밖의 최종 기사 원문은 공개 접근 가능한 본문 또는 기업 공식자료로 확인했다."
+    },
+    "shared_original_reviews": []
+  }
+}
