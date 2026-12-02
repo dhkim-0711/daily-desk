@@ -1,7 +1,104 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T11:45:35.670Z",
+  "updatedAt": "2026-12-02T21:43:02.380Z",
   "articles": [
+    {
+      "title": "고양시, 퓨리오사AI·엑스페릭스와 글로벌 AI 허브 유치 맞손 - 뉴스파노라마",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8ycWZSM1AtNEM3dmd6c2VtajVmWnpxVlc0SFRsMHpMb0h2SFRKQ3ZsVVdzVVhMMklZcnVCSVlkU3UtWU9JMlJGSDA3bjFXVlFibGtpbC1QeWUzR1hwU1Rlbnk1ZmxaQmZXdE9DQjVZNA?oc=5",
+      "publishedAt": "Sun, 01 Nov 2026 08:42:59 GMT",
+      "summary": "고양시, 퓨리오사AI·엑스페릭스와 글로벌 AI 허브 유치 맞손 &nbsp;&nbsp; 뉴스파노라마",
+      "outlet": "뉴스파노라마",
+      "outletUrl": "https://www.newspanorama.kr",
+      "source": "AI반도체 공공사업",
+      "sourceIds": [
+        "ai-chip-public-program",
+        "npu-commercialization",
+        "korea-npu",
+        "furiosa"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "퓨리오사AI"
+      ],
+      "taxonomyHits": [
+        "퓨리오사AI"
+      ],
+      "issueCategory": "NPU",
+      "score": 20,
+      "firstSeenAt": "2026-11-01T16:27:12.706Z",
+      "lastSeenAt": "2026-11-06T12:00:32.429Z"
+    },
+    {
+      "title": "Google's TPU Generates First AI Response in Orbit, Igniting Space Data Center Race - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zQ1VjR3BnMmN5cGt2ajNuSXJrYTFZemQycmZ5dzBHRUE5aVVSRGhEbkJoZFp3cEpqVU9uUFBqRXJrUmZ1cGxrcVozaHVzOVktYllTcFcxbk1qZGt6N2JkNGgwNXRUNVpzd1FlNGgyblJMdVpfa1E?oc=5",
+      "publishedAt": "Sun, 01 Nov 2026 08:41:21 GMT",
+      "summary": "Google's TPU Generates First AI Response in Orbit, Igniting Space Data Center Race &nbsp;&nbsp; BigGo Finance",
+      "outlet": "BigGo Finance",
+      "outletUrl": "https://finance.biggo.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "Google"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 23,
+      "firstSeenAt": "2026-11-01T16:27:12.706Z",
+      "lastSeenAt": "2026-11-02T01:28:59.868Z"
+    },
+    {
+      "title": "오픈AI·구글·MS, 웹사이트 콘텐츠 AI 학습 거부 통합 표준 도입 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSEVMbG44b3Uwa0pocDJ5cTg3YVpMY2JlZW1rUDR6VHZ0UEMwRklsal9tUWZKcm9JQk56cHNta2Z4aHdsSk4zX2lUQzVKN25jUDMxUUVmdXlvdEg4RVd3REFaWHo2VHRlZkZmT3U5YnMxXzQwQm9LRHNIdFJEUWZOMnNR?oc=5",
+      "publishedAt": "Sun, 01 Nov 2026 08:41:00 GMT",
+      "summary": "오픈AI·구글·MS, 웹사이트 콘텐츠 AI 학습 거부 통합 표준 도입 &nbsp;&nbsp; Chosunbiz",
+      "outlet": "Chosunbiz",
+      "outletUrl": "https://biz.chosun.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-01T16:27:12.706Z",
+      "lastSeenAt": "2026-11-02T06:22:37.395Z"
+    },
+    {
+      "title": "광주특별시의회 첫 ‘행감 레이스’, 주요 쟁점은? - 무등일보",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NRTRreWRiWDhENU9sNERUQndrR1hOcG9FWGluUzlqa1FZdW5LMmROZlRJSGZoZ2Myczh2M0dxR1ZIVW9fdXJiamFrYnE?oc=5",
+      "publishedAt": "Sun, 01 Nov 2026 08:40:00 GMT",
+      "summary": "광주특별시의회 첫 ‘행감 레이스’, 주요 쟁점은? &nbsp;&nbsp; 무등일보",
+      "outlet": "무등일보",
+      "outletUrl": "https://www.mdilbo.com",
+      "source": "정부 NPU 정책·예산",
+      "sourceIds": [
+        "government-npu-policy",
+        "local-government-npu"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-01T16:27:12.706Z",
+      "lastSeenAt": "2026-11-04T06:51:37.030Z"
+    },
     {
       "title": "대전이노베이션아카데미 개소…AI 인재 연간 250명 양성 - 통일경제뉴스",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WR1BGZG5pOGFNZGlkbEtDUFE1ekgzM2YtbmhpMGh1RkpDY3l5WGdLcVZpX21SaFhZQW9FSTRIQVdNX19RblQ5WWpYRlBuM1ZVMnJBMUtHSmtiYWx5czVMOUJ3dHBTYnVNMnBMUlJn?oc=5",
@@ -2137,97 +2234,6 @@
       "score": 13,
       "firstSeenAt": "2026-11-01T07:27:17.206Z",
       "lastSeenAt": "2026-11-01T16:27:12.706Z"
-    },
-    {
-      "title": "이재용, 日서 AI 반도체 패키징 점검…현지 소부장 협력 확대 - 서울신문",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWU3J4aGo0ZGY3czFGSEpzREFMUjJEU2Ftd1liRzFzeHpDYjR6UExtVUlYU0drZzY3emxtWllaRjNQYU9LSzlUSFVhTkZzeWhvdzZ1SkpBeVU2VFZzdzVMU0pjV1QyMTFvbTdxTU55VWp3N0p5akk4UW40cw?oc=5",
-      "publishedAt": "Sun, 01 Nov 2026 07:01:43 GMT",
-      "summary": "이재용, 日서 AI 반도체 패키징 점검…현지 소부장 협력 확대 &nbsp;&nbsp; 서울신문",
-      "outlet": "서울신문",
-      "outletUrl": "https://www.seoul.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure",
-        "ai-chip-policy-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 16,
-      "firstSeenAt": "2026-11-01T07:27:17.206Z",
-      "lastSeenAt": "2026-11-04T06:51:37.030Z"
-    },
-    {
-      "title": "Samsung chairman highlights chip packaging, visits Japanese unit - The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVjhVbG9sU2lWcG52WkVmX2hVc1BOMmhPa3djMndhVGRDTXA2OWpKQmNJQkhzNjVZNE5tdHFMaXBETl9TbXdNQXM0SHhXRHl5c3o3ZWMzejNsN3FCamljSnNTdzlPSUJ6YUhDWDVoZ2VvVXBoLWRiRU9Fay01cjNqbkdCeHM5Z3RZWDJIMW9mdDIyd3I5cGVDbVJIdjQxU2tGajFGTUVvaEs0TkY2Z0s4N2dBN3k3aTNKYjM1dNIBwgFBVV95cUxQaEVJSTF5bXJ1aHZNQXEwOEROT1dvSEtLVC1fbTVUSFYwejBlajVPLW5BYUczcEJOb29sUUxLR3hRU3RPZENBZmxnNkdWVnpnMXd0VUVXRV9mUGRKam1tZnN6YjBiT3Viang4Zm41dUJZWUo5SFQzRUplZWM2S1hENnpTTnFVYkNvZ1paYzVaTlVDZFc5NXgwMlU1Q2toOGxjb0Y5LVBOSlBTclg2UTBYeFY3a2p2X1kxemRYaXBIeXNCZw?oc=5",
-      "publishedAt": "Sun, 01 Nov 2026 07:01:04 GMT",
-      "summary": "Samsung chairman highlights chip packaging, visits Japanese unit &nbsp;&nbsp; The Korea Times",
-      "outlet": "The Korea Times",
-      "outletUrl": "https://www.koreatimes.co.kr",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Samsung"
-      ],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 15,
-      "firstSeenAt": "2026-11-01T07:27:17.206Z",
-      "lastSeenAt": "2026-11-04T06:51:37.030Z"
-    },
-    {
-      "title": "이재용, 日 요코하마 패키징 연구거점 방문⋯ 소부장 협력 강화 - 브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sWlliMGxnZjhkSVlvU3VfTGRqV0xPUlRBTFhyUXcyWmtjSVBzaS1ObUJVeXV2Zzk3dWtFUTdOczdMV29Ka0NOR2lreExoZjNwaFlJOTVrT1RCdw?oc=5",
-      "publishedAt": "Sun, 01 Nov 2026 07:01:00 GMT",
-      "summary": "이재용, 日 요코하마 패키징 연구거점 방문⋯ 소부장 협력 강화 &nbsp;&nbsp; 브릿지경제",
-      "outlet": "브릿지경제",
-      "outletUrl": "https://www.viva100.com",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 11,
-      "firstSeenAt": "2026-11-01T16:47:22.064Z",
-      "lastSeenAt": "2026-11-03T23:41:01.738Z"
-    },
-    {
-      "title": "이재용 회장, 삼성 日 요코하마랩 찾아 “첨단 패키징 기술 확보” 강조 - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhRGpDTVBQTmlOZGhMUklTY3VibGNlbDFxckp1anBGLWZuS2NCbFZYckhLLXpta1RvYmJMMnA1YnZzRnFPd3FwdWFPNXQ0V1FrNHfSAVNBVV95cUxNMENQaVdLNmlYQk96Szl1RHd6alpmaGlsYmc3U0RyQU9fekh1cm1FWkZzMVQxaDdRX1h6U1JlalZGZ0FsR3J5NWtGRzlsY0JZbEg1NA?oc=5",
-      "publishedAt": "Sun, 01 Nov 2026 07:00:52 GMT",
-      "summary": "이재용 회장, 삼성 日 요코하마랩 찾아 “첨단 패키징 기술 확보” 강조 &nbsp;&nbsp; 서울경제",
-      "outlet": "서울경제",
-      "outletUrl": "https://www.sedaily.com",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 11,
-      "firstSeenAt": "2026-11-01T07:27:17.206Z",
-      "lastSeenAt": "2026-11-03T23:41:01.738Z"
     }
   ]
 }

@@ -1,7 +1,104 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T11:45:35.670Z",
+  "updatedAt": "2026-12-02T21:43:02.380Z",
   "articles": [
+    {
+      "title": "[뉴욕증시] 엔비디아 약세 속 기술주 후퇴…앤스로픽, 공모가 붕괴 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lc0dEZjJJSlNxOHo4VUpIMHVsNkRKYTE3T2h3d2I2aHVnUU0tYll1eGdzdzl3a0VwZTNzU1BKRGR3bFRSbWx3Y2MtcHlRVUNvREJwM3RKeVpKZw?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 21:29:38 GMT",
+      "summary": "[뉴욕증시] 엔비디아 약세 속 기술주 후퇴…앤스로픽, 공모가 붕괴 &nbsp;&nbsp; 파이낸셜뉴스",
+      "outlet": "파이낸셜뉴스",
+      "outletUrl": "https://www.fnnews.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "정책",
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 28,
+      "firstSeenAt": "2026-11-25T01:05:14.291Z",
+      "lastSeenAt": "2026-11-25T04:53:03.618Z"
+    },
+    {
+      "title": "Nvidia, Anthropic end sharply lower as AI selloff resumes - KMVU FOX 26 Medford",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMW5kMXQ2eUR4My1vWXZHem0yRkMzTWlfcjZ1UVFSMUREQVpNV3FIckR3MU5sZnhlSDNvbGd6OURsQUFzcFJ4M2MwQ3FkeG1nNnhnVW1EQjNaanc1YnZybDdqaFVaOHZSUHN6azhwVFI3TGRIdzYteUZnS1dOV1RoZklBS1ZyT2hrbHpzRExjXzFFTFFtcWtieVVFcWZ4X0JvNkVYTU01MEVtU1dtX0xSS0dudEtpaHZfVTZIenBlTmZFU1pYQmNKZXhFTXR0WnVpODB3ZXhMbVYwdGhlNlctMjVuSQ?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 21:29:25 GMT",
+      "summary": "Nvidia, Anthropic end sharply lower as AI selloff resumes &nbsp;&nbsp; KMVU FOX 26 Medford",
+      "outlet": "KMVU FOX 26 Medford",
+      "outletUrl": "https://www.fox26medford.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T01:05:14.291Z",
+      "lastSeenAt": "2026-11-25T10:29:12.133Z"
+    },
+    {
+      "title": "Truth or Fake - Jensen Huang's Nvidia comeback sends AI videos into overdrive - France 24",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb09POWpYU1U3SU5jdWlXZHNqaFNNblBrTmFvNEtqV3JMYnBiSGFUUUtaSEp2N201TW1jbDU4R01OREVJaXRWTE9iOC1yNDF2cTB4SlRyTjF1T3pxcWVpanlGTHlEblJHMy1mX0ZYSVRrM3dXdmF0Z2NBX0lvN3BwT25JV3U4LUU0ODM4aUw3RmJULWhYSGdVSnlvYUFoaWNwYkdOd0pDeE50T1ZUNk5SOHlnM0czZWpxVEhSRXZR?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 21:28:36 GMT",
+      "summary": "Truth or Fake - Jensen Huang's Nvidia comeback sends AI videos into overdrive &nbsp;&nbsp; France 24",
+      "outlet": "France 24",
+      "outletUrl": "https://www.france24.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T01:05:14.291Z",
+      "lastSeenAt": "2026-11-25T04:53:03.618Z"
+    },
+    {
+      "title": "Watch Krugman on AI Boom, Nvidia's Huang - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1ZTZ2Z6QjRyd1ZZWUF2Z2pwNnhoTlRsS29DdGQtQTA1T09nY2s4dmVhdmlZRlR0Z25OeXR6eVdmVTJDRjNIXzNVemdaOU5IOGVjR3lLb2d3SXloMVpaMXFxaFd3dWRaWXppU09RbURqcHN0TTk1N3dDOTYzTHNERUgwTC05ZTJTbjNsWklYeTdiWExZRnVIcC1feEVXcWlBYTgyM0JuYjVuTUk?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 21:25:57 GMT",
+      "summary": "Watch Krugman on AI Boom, Nvidia's Huang &nbsp;&nbsp; Bloomberg.com",
+      "outlet": "Bloomberg.com",
+      "outletUrl": "https://www.bloomberg.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-11-25T01:05:14.291Z",
+      "lastSeenAt": "2026-11-25T01:05:14.291Z"
+    },
     {
       "title": "US Equity Markets Mixed Amid Decline in AI Stocks, US Proposed Tariff Increase - marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXVHSHdvSUZmYXBLT3J5ejJpMi1XVXZWci1XWlNPU0toSkRFYnNTV1BDSGE4VmVDbXVCSjFOREVFaTdXM19lTzRWZXJENW1CQnNYUW5WdFNTaWxTdEVQd3JOUkdQUFNUdkFFSmpGS3ZUZDFrLU1ZcGxNcHRqbnc3bUNGT3JzbzJXVUJ0clNneERMOUo4TFc5Vk5xdEQ0OUNKRV9vTElDY0R6UHRxZzlNMmRQTlhzNGV0NXQzRjdZLTJoVEdQZ1Jnak1R?oc=5",
@@ -2199,96 +2296,6 @@
       "score": 16,
       "firstSeenAt": "2026-11-25T01:05:14.291Z",
       "lastSeenAt": "2026-11-27T13:48:52.958Z"
-    },
-    {
-      "title": "AMD, 400달러 하회하며 5일 연속 하락세 지속, 30% 이상 하락 위험 직면 - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSURmcV9nTnpKLW9ycmdwUXBDcGtTWUlMX0ZqY0NRVmFHTkh0aEtGUGZPbnphajF1ck55MjJPbHNxbGRqdzY4YnRmbnRGR295a1h3dGsyTzBONS12VjFYVUUxWklQQnNlNGIwS1NzblRURjAtUEc3T2lRUWtmOExiUGRwdkZRMHpsNGZLS0RrZkpTczdLbEgyN0FtdEx0eWZHbkkxQ19FZFNEbFhlR0RvWm9EbFR1QnEwdlFiaXN0ako0LWtETUE?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 19:29:00 GMT",
-      "summary": "AMD, 400달러 하회하며 5일 연속 하락세 지속, 30% 이상 하락 위험 직면 &nbsp;&nbsp; TradingKey",
-      "outlet": "TradingKey",
-      "outletUrl": "https://www.tradingkey.com",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 12,
-      "firstSeenAt": "2026-11-25T17:56:40.780Z",
-      "lastSeenAt": "2026-11-27T13:48:52.958Z"
-    },
-    {
-      "title": "한화, 10조원 투자해 국방 AI 데이터센터 구축…민간 주도 국방 AI 인프라 시대 연다 - 뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JVEJYd0RCcTd1aTJxeFBMbGhjeHhQTmdkVEIxZWZXZDJnY0ZFSWNpdnpfWHhoODVNQmVJbU1NVGwtcTNKSW1zcjZhUHB6MUNQdDRpbF9wekIzQmN1cGc?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 19:28:00 GMT",
-      "summary": "한화, 10조원 투자해 국방 AI 데이터센터 구축…민간 주도 국방 AI 인프라 시대 연다 &nbsp;&nbsp; 뉴스투데이",
-      "outlet": "뉴스투데이",
-      "outletUrl": "https://www.news2day.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-25T01:05:14.291Z",
-      "lastSeenAt": "2026-11-25T01:05:14.291Z"
-    },
-    {
-      "title": "한화에어로, 10조원 투자해 국방 AI 데이터센터 구축…민간 주도 국방 AI 인프라 시대 연다 - 뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JVEJYd0RCcTd1aTJxeFBMbGhjeHhQTmdkVEIxZWZXZDJnY0ZFSWNpdnpfWHhoODVNQmVJbU1NVGwtcTNKSW1zcjZhUHB6MUNQdDRpbF9wekIzQmN1cGc?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 19:28:00 GMT",
-      "summary": "한화에어로, 10조원 투자해 국방 AI 데이터센터 구축…민간 주도 국방 AI 인프라 시대 연다 &nbsp;&nbsp; 뉴스투데이",
-      "outlet": "뉴스투데이",
-      "outletUrl": "https://www.news2day.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-11-25T04:53:03.618Z",
-      "lastSeenAt": "2026-11-25T10:29:12.133Z"
-    },
-    {
-      "title": "Walmart Opens Its Storefront to Meta's Muse AI Agent for Black Friday Shopping - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BcWxzNjF6RGk2SzBsWGdZNWFCNm4yMVhEcWdrLVZPNlNESWc1T2V5QWtxWDlkNTVZNkZUWkcxU0dhbHpsS0hiVldGeTdQOWs2MUV4dDhzVHlZbVNyMjlhT2h2QWhDMDhlV2ZCeUs4RWlQMkh0a0E?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 19:25:00 GMT",
-      "summary": "Walmart Opens Its Storefront to Meta's Muse AI Agent for Black Friday Shopping &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-25T01:05:14.291Z",
-      "lastSeenAt": "2026-11-25T10:29:12.133Z"
     }
   ]
 }

@@ -1,7 +1,103 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T11:45:35.670Z",
+  "updatedAt": "2026-12-02T21:43:02.380Z",
   "articles": [
+    {
+      "title": "모빌린트, 자사 NPU 글로벌 분산 AI 프레임워크 Ray 공식 코드 탑재 성공 - 보안뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPb1N4QU5sdDNDdDVYbnFHWlZoNVVxdFVNQVBTakdmQnB0Q2laVGNVaGVCYWVTd3ZmQVJJeGFEcFFhVXBxRW1UQ2dYaXpsZ05HampwMV9vVVExaE56VDdZRkRmY3RGSUFtSE00?oc=5",
+      "publishedAt": "Wed, 04 Nov 2026 01:17:45 GMT",
+      "summary": "모빌린트, 자사 NPU 글로벌 분산 AI 프레임워크 Ray 공식 코드 탑재 성공 &nbsp;&nbsp; 보안뉴스",
+      "outlet": "보안뉴스",
+      "outletUrl": "https://www.boannews.com",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "mobilint",
+        "mobilint-broad",
+        "accelerator-software-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "모빌린트"
+      ],
+      "taxonomyHits": [
+        "NPU",
+        "모빌린트"
+      ],
+      "issueCategory": "NPU",
+      "score": 23,
+      "firstSeenAt": "2026-11-04T02:13:28.707Z",
+      "lastSeenAt": "2026-11-06T23:30:51.629Z"
+    },
+    {
+      "title": "구글, 최첨단 AI 14종 실제 공학 설계 시험했더니…최고점 48.3%, 필수 검사 통과 41.3% - 인공지능신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LRVBFb0k1enU1Y1MwcUtsbVRoUXp6a0RTSDZXc0RBNWN1ck1MT0F0akxMaGRyTG94b3k5emRzWkdCZFhRcTVnOG1BV1k0dUF0Q0o5YTdCR2hEZTJjTHVycnhReGRvZ3M?oc=5",
+      "publishedAt": "Wed, 04 Nov 2026 01:16:39 GMT",
+      "summary": "구글, 최첨단 AI 14종 실제 공학 설계 시험했더니…최고점 48.3%, 필수 검사 통과 41.3% &nbsp;&nbsp; 인공지능신문",
+      "outlet": "인공지능신문",
+      "outletUrl": "https://www.aitimes.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-04T02:13:28.707Z",
+      "lastSeenAt": "2026-11-05T00:31:58.670Z"
+    },
+    {
+      "title": "창신대, 지역업체 주도 방산 AIDC 데이터센터 협의체 추진 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZaV90cndkTzB5UUgwTTRLQTk0akNLbFdDMEZ0enJIS0lXU1JJcXg2akxGY1F2b2R2NGdvVjJKUUU5TGwxYlRSM3gwVFMzZkpFMjEtSkNzWFB3b0d5LWc3TGRwNUUtS1lhTGtvRnlBcElzeW0wRDVnQtIBeEFVX3lxTFBZaV90cndkTzB5UUgwTTRLQTk0akNLbFdDMEZ0enJIS0lXU1JJcXg2akxGY1F2b2R2NGdvVjJKUUU5TGwxYlRSM3gwVFMzZkpFMjEtSkNzWFB3b0d5LWc3TGRwNUUtS1lhTGtvRnlBcElzeW0wRDVnQg?oc=5",
+      "publishedAt": "Wed, 04 Nov 2026 01:16:22 GMT",
+      "summary": "창신대, 지역업체 주도 방산 AIDC 데이터센터 협의체 추진 &nbsp;&nbsp; 뉴시스",
+      "outlet": "뉴시스",
+      "outletUrl": "https://mobile.newsis.com",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 11,
+      "firstSeenAt": "2026-11-04T06:39:19.576Z",
+      "lastSeenAt": "2026-11-04T06:39:19.576Z"
+    },
+    {
+      "title": "Nov. 3, 2026 AMD Third Quarter 2026 Financial Results Prepared Remarks - AMD",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXg1QWR3dHRka2kzM3F2ZXRoSThaS2U4MEZKVFlGR2szdXNjWEdTVGdsZUh2ck94R0swWmxwSDNRZ1JvMXdCc2V2MzRVOUtuQ214Y294aTdTdERCY1hqRG9aQmt3SmdCVGRpcEVCd2tMX0NTWjV3YzZtRE5HbkM3dVpDdU82WXhMS0VHOGV1dWpOT0lYT0V3WXdR?oc=5",
+      "publishedAt": "Wed, 04 Nov 2026 01:15:47 GMT",
+      "summary": "Nov. 3, 2026 AMD Third Quarter 2026 Financial Results Prepared Remarks &nbsp;&nbsp; AMD",
+      "outlet": "AMD",
+      "outletUrl": "https://newsroom.amd.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 12,
+      "firstSeenAt": "2026-11-04T06:39:19.576Z",
+      "lastSeenAt": "2026-11-07T06:22:45.745Z"
+    },
     {
       "title": "SKT, 3분기 영업익 5523억…통신·AI 성장에 실적 회복(상보) - 뉴스투데이",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81OFlCREVuU2pYck82RzJlTnJmTjNidmxBQ0g3YTZqaGJPWkYzak05UEJBT01NelA3YzhPWDI3eTRqZVBsN1RlTmdIM0FXMjVSOTF4UDZPQUhQUXBvdnc?oc=5",
@@ -2204,96 +2300,6 @@
       "score": 30,
       "firstSeenAt": "2026-11-04T02:13:28.707Z",
       "lastSeenAt": "2026-11-06T23:30:51.629Z"
-    },
-    {
-      "title": "2026년 11월 4일 미국 AI 관련주, AMD 데이터센터 매출 97% 증가 - AI 매터스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ha1U0VWVYbUZSX3drZGg3MTkyc3phM3BSTGdtZlpxclRnRTFHQjZHQThRd2hiVXNBTDJwdDRydWJsTlZiTlFySm52a3hJR1NRS3RoSg?oc=5",
-      "publishedAt": "Wed, 04 Nov 2026 00:24:25 GMT",
-      "summary": "2026년 11월 4일 미국 AI 관련주, AMD 데이터센터 매출 97% 증가 &nbsp;&nbsp; AI 매터스",
-      "outlet": "AI 매터스",
-      "outletUrl": "https://aimatters.co.kr",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-11-04T06:39:19.576Z",
-      "lastSeenAt": "2026-11-05T22:17:44.367Z"
-    },
-    {
-      "title": "구글 “AI 거부하면 검색도 못 쓴다”…학교 선택권 흔드는 기술 독점 논란 - OBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xZVJsT1BndF9WcTF0czRCRk1QSGE1YlkxSzJMV3lCb2pyZ3JTMzhMTno1bEVzeGxFMGFLYnRFV3puQVNWR2hOSXZnYkdjQTBZMHZzbjFiZ0V0QzVYTjlLa3lwa1VZbE9OOHc?oc=5",
-      "publishedAt": "Wed, 04 Nov 2026 00:23:55 GMT",
-      "summary": "구글 “AI 거부하면 검색도 못 쓴다”…학교 선택권 흔드는 기술 독점 논란 &nbsp;&nbsp; OBC 뉴스",
-      "outlet": "OBC 뉴스",
-      "outletUrl": "https://www.theonetv.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-04T18:52:34.831Z",
-      "lastSeenAt": "2026-11-05T12:12:36.441Z"
-    },
-    {
-      "title": "\"밤사이 미국서 무슨 일이?\"…'삼전닉스' 주가 급등에 '들썩' - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGaUFXaUdUVExtd0htVTM4SEhQYU9VSURmUDg3dE1ocTIzSXIxUWxmY2Zja2I0RnIzekZIV0lzUXB5S0k0bHRyUTZLSWpRNmZYRl9INEZSTW5oZw?oc=5",
-      "publishedAt": "Wed, 04 Nov 2026 00:22:05 GMT",
-      "summary": "\"밤사이 미국서 무슨 일이?\"…'삼전닉스' 주가 급등에 '들썩' &nbsp;&nbsp; 한국경제",
-      "outlet": "한국경제",
-      "outletUrl": "https://www.hankyung.com",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 8,
-      "firstSeenAt": "2026-11-04T02:13:28.707Z",
-      "lastSeenAt": "2026-11-06T23:30:51.629Z"
-    },
-    {
-      "title": "AI 데이터센터가 불붙인 전선주…가온전선·대원전선 뜨겁다 - 핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xR3FxYXUtMVZlTjRkOVhmN2h1bGlhSTZNSTY2NzAtMTlacm1MTTlfYk9fWHlXTWVYYUJsY280bjg5UVJPcDJLTkVhU3VDczFwQ3NTSUlkRGd4NHZHUlh2RUUtcTlqZmZTVl9hQ0ZrenhyeDVVU1Jr0gF3QVVfeXFMTnFHcXFhdS0xVmVONGQ5WGY3aHVsaWFJNk1JNjY3MC0xOVpybUxNOV9iT19YeVdNZVhhQmxjbzRuODlRUk9wMktORWFTdUNzMXBDc1NJSWREZ3g0dkdSWHZFRS1xOWpmZlNWX2FDRmt6eHJ4NVVTUms?oc=5",
-      "publishedAt": "Wed, 04 Nov 2026 00:20:27 GMT",
-      "summary": "AI 데이터센터가 불붙인 전선주…가온전선·대원전선 뜨겁다 &nbsp;&nbsp; 핀포인트뉴스",
-      "outlet": "핀포인트뉴스",
-      "outletUrl": "https://www.pinpointnews.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 16,
-      "firstSeenAt": "2026-11-04T02:13:28.707Z",
-      "lastSeenAt": "2026-11-04T02:13:28.707Z"
     }
   ]
 }

@@ -1,7 +1,101 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T11:45:35.670Z",
+  "updatedAt": "2026-12-02T21:43:02.380Z",
   "articles": [
+    {
+      "title": "Running an AI Agent on a Local LLM: What I Measured on One GPU - SitePoint",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2dKR3NFVTNzNWduVDNLNnhpSDA1UEVZNVhpdFBHeFpZLXJyMW1aSWhSWFZYN1hra01NZ0V4a3A0anFSQktrRnRUNm5qX2NvTi00bk82aWFuWTh4d2ZUTUdMOWVYVVFpOThkU3VwQkFLLWx6ZUEzX3htdTZ1UVdFU09xNENHREZXTHEzUFZvUk5rdw?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 08:00:07 GMT",
+      "summary": "Running an AI Agent on a Local LLM: What I Measured on One GPU &nbsp;&nbsp; SitePoint",
+      "outlet": "SitePoint",
+      "outletUrl": "https://www.sitepoint.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-11-14T11:24:08.395Z",
+      "lastSeenAt": "2026-11-16T12:39:32.411Z"
+    },
+    {
+      "title": "Key facts: NVIDIA hit; HSBC cuts target; Senate seeks Huang testimony - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWVpzbENoQWZhdmt1dlNuLWpISThGT1ZaNl9kUHByNUZ1Q2tIaHJ4YU5oMUw2cVp0UzRxM2w4RHFudjEzY2hVb1diWThlU1lGNlBYNXkxY2l2eUEya1lTOUxhbVJQa0daU0RGd0ZCMlVGaFpIWHp1RzJ0QVFjMGxXWXdyT3AzUVBjRXd5OGJXcS1LaXV1S1lMUkl1emV6NmRyVkRqX3MtZXB3S0dvYXBRX1poWVhXRjdPVldLRmlhX1JIbkdmXzNZ?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "summary": "Key facts: NVIDIA hit; HSBC cuts target; Senate seeks Huang testimony &nbsp;&nbsp; TradingView",
+      "outlet": "TradingView",
+      "outletUrl": "https://www.tradingview.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-11-14T11:24:08.395Z",
+      "lastSeenAt": "2026-11-14T11:24:08.395Z"
+    },
+    {
+      "title": "[AI제국의 위기 ⑧] 젠슨 황 없는 AI시대···삼성·SK·현대차 '기술 자립' 시험대(終) - 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hNkZ6aGRnTGkyMC1vZ3A1TlJ4OFREYUVLdlVwZWpsZkNURDdVWDd3WWxBUDNpdnROeTkzTXZGeEtvNW5pdlRhWUJqTFJWS3Raa0Fib3g3UV9zS3l6eFRHdjR6d0VKWWxmNHc?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "summary": "[AI제국의 위기 ⑧] 젠슨 황 없는 AI시대···삼성·SK·현대차 '기술 자립' 시험대(終) &nbsp;&nbsp; 서울파이낸스",
+      "outlet": "서울파이낸스",
+      "outletUrl": "https://www.seoulfn.com",
+      "source": "퓨리오사AI",
+      "sourceIds": [
+        "furiosa",
+        "accelerator-strategic-deals-ko",
+        "korea-global-ai-companies",
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-11-14T11:24:08.395Z",
+      "lastSeenAt": "2026-11-17T04:47:39.118Z"
+    },
+    {
+      "title": "젠슨 황 투자에 제동 걸었던 CFO가 후임으로…엔비디아 전략 바뀌나 - AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14Qmp4Qmdxc3hQQ1h3ZkJjS2FFTTRxQk4zdm5MLTFIVEY3Y3lRLXlDeG9QWkNSV1B4SXlNNF94WDRDa1l0Q1pza0dDci1JYlZ3ZHhMelFFZ1V4bERlVFFLR2FjVVJfbTVhSmc?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 07:49:31 GMT",
+      "summary": "젠슨 황 투자에 제동 걸었던 CFO가 후임으로…엔비디아 전략 바뀌나 &nbsp;&nbsp; AI타임스",
+      "outlet": "AI타임스",
+      "outletUrl": "https://www.aitimes.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-11-14T11:24:08.395Z",
+      "lastSeenAt": "2026-11-14T23:23:46.758Z"
+    },
     {
       "title": "SGLang Consortium: founders and governance - CASRAI",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55WlhkbldwZ0Q3VDBWRUFRTXFQM1czUUJqR0ppOGdCanRUcmdidXRORFYyZHJvc2lWZ25mYUlrTHdYM3dBU3VnbWtlV0RrZ3Q1QmNvZnVfcXdDMkU2N21Xbml3SHBnUnUyMUxkaXpGOE1ra3ZqNFE?oc=5",
@@ -2246,100 +2340,6 @@
         "Google"
       ],
       "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-11-14T06:53:20.023Z",
-      "lastSeenAt": "2026-11-14T11:24:08.395Z"
-    },
-    {
-      "title": "'젠슨 황 복귀' 엔비디아 임원들 서명?…오픈AI 서한과 '닮은꼴' - 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkd0ZSZGxUNGlJQ09LeXdOYXhYYzJnbzlRZklmMkVPUDk0a01HQURSVkFQZjRIRmYwVUo4c1BzbW82Nmh1X1VKZEpxMlNUT0Y1dGhvMUJ6LVBGdw?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 02:30:00 GMT",
-      "summary": "'젠슨 황 복귀' 엔비디아 임원들 서명?…오픈AI 서한과 '닮은꼴' &nbsp;&nbsp; 파이낸셜뉴스",
-      "outlet": "파이낸셜뉴스",
-      "outletUrl": "https://www.fnnews.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-11-14T06:53:20.023Z",
-      "lastSeenAt": "2026-11-14T06:53:20.023Z"
-    },
-    {
-      "title": "LG유플러스, AI 코딩 운영 비용 90% 절감·처리 효율 4배 향상…토큰 절감 기술 공개 - 금융계",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MUjJnSlkxNmdVZGtVQi1QdEM0bmFtei16SWlydEs1R3pRdXFRTHB2WXRxbDJOT0FBb2lkcEhGaVBJN1RDZkNPTS1nYWpvRUlHdzB3WmdxNlRrX0dwQXdPRmltbjNiN0lTWjNJ0gFrQVVfeXFMTkxSMmdKWTE2Z1Vka1VCLVB0QzRuYW16LXpJaXJ0SzVHelF1cVFMcHZZdHFsMk5PQUFvaWRwSEZpUEk3VENmQ09NLWdham9FSUd3MHdaZ3E2VGtfR3BBd09GaW1uM2I3SVNaM0k?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 02:29:33 GMT",
-      "summary": "LG유플러스, AI 코딩 운영 비용 90% 절감·처리 효율 4배 향상…토큰 절감 기술 공개 &nbsp;&nbsp; 금융계",
-      "outlet": "금융계",
-      "outletUrl": "https://www.fn1966.com",
-      "source": "퓨리오사AI",
-      "sourceIds": [
-        "furiosa"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 11,
-      "firstSeenAt": "2026-11-16T06:45:13.562Z",
-      "lastSeenAt": "2026-11-16T22:51:57.682Z"
-    },
-    {
-      "title": "Nvidia scandal looms over US-China AI talks - France 24",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX2tLbjNPWlltQUF6MWIxWWJweEdRZ1dKZFNaWFN6bnBUNGpwcWltUzdLajdHUkNSQlpNcHlub0VhNnV2WGNncE9UX0dhTmVWX25sSDVNc0NiRG5adjlObVlZWnhZVS1OMDZ0OGhhUlpIZGJ2VzI5cHc2TGctYjltRUxPS0VRY3R4MDFIeDFTVHZZR01L?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 02:29:23 GMT",
-      "summary": "Nvidia scandal looms over US-China AI talks &nbsp;&nbsp; France 24",
-      "outlet": "France 24",
-      "outletUrl": "https://www.france24.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 23,
-      "firstSeenAt": "2026-11-14T06:53:20.023Z",
-      "lastSeenAt": "2026-11-14T11:24:08.395Z"
-    },
-    {
-      "title": "美 수출 규제에도 中 엔비디아 칩 관련 AI 사업 4.6조원 - 서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LUkhtS0dRNzgwMWtnMEY3a2xHemtSUlc4N0pWZHpoYy12RlRJZWdCWWhRWjhLT0Z2VENUMnNlclRSbkJXY3lwLVg2Z3luUzNROTdYSTNCckpXTlRUSFUxbGhMOUQ?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 02:27:48 GMT",
-      "summary": "美 수출 규제에도 中 엔비디아 칩 관련 AI 사업 4.6조원 &nbsp;&nbsp; 서울경제TV",
-      "outlet": "서울경제TV",
-      "outletUrl": "https://www.sentv.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies",
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
       "score": 20,
       "firstSeenAt": "2026-11-14T06:53:20.023Z",
       "lastSeenAt": "2026-11-14T11:24:08.395Z"

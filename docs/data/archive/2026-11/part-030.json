@@ -1,7 +1,98 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T11:45:35.670Z",
+  "updatedAt": "2026-12-02T21:43:02.380Z",
   "articles": [
+    {
+      "title": "대신증권 \"중국 화웨이까지 HBM 개발 속도전…한국 반도체 투톱에 드리운 그림자\" - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrbV9MNXBObElUZGtzWXF5WGotcFAtZXRndGtjcmE0cWtiTEpwMGp1TW5ycFNJZ2trVEJDVVItTEtlTjRmOWpLdUF1cjZWNFZ2MW5zbnFOUW1RTTh3Q0NFVlpvblItZ3huUGVLYXkzdUZuWWs?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 01:54:40 GMT",
+      "summary": "대신증권 \"중국 화웨이까지 HBM 개발 속도전…한국 반도체 투톱에 드리운 그림자\" &nbsp;&nbsp; 핀포인트뉴스",
+      "outlet": "핀포인트뉴스",
+      "outletUrl": "https://www.pinpointnews.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure",
+        "korea-global-chip-cooperation",
+        "ai-chip-public-program"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-11-28T03:51:56.710Z",
+      "lastSeenAt": "2026-11-30T15:15:02.722Z"
+    },
+    {
+      "title": "중국 데이터센터서 엔비디아 최첨단 AI 칩 '블랙웰' 발견 : 국제 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKQ0tVR0tMb2d0aVdoU05kVDdudlQ1RndPOXFsUy1HZVU0dFMxZWV0TlF2bjRJRXNrZko0b2dDQURBOVY3WExGQWg2bw?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 01:50:51 GMT",
+      "summary": "중국 데이터센터서 엔비디아 최첨단 AI 칩 '블랙웰' 발견 : 국제 &nbsp;&nbsp; 재경일보",
+      "outlet": "재경일보",
+      "outletUrl": "https://news.jkn.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 23,
+      "firstSeenAt": "2026-11-28T03:51:56.710Z",
+      "lastSeenAt": "2026-11-28T08:00:39.933Z"
+    },
+    {
+      "title": "Wall Street closes higher as battered AI stocks gain - Starts at 60",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMngtbVFKUHdKYVhpbGh0eDYxeGhycldFNGRBa1N6M0V3c0FMT2VZUlZCQ0thX2NpWGhTcHk2dWZKYnhCODcwS1NRWnFmS1lHNEtGWmZURlJVUFhXTE1QREZhUVE4NjVDUmNRTDQxMmh2NGw0dnZBV1g5dm5sblBWVjBpTHFGR0NVcEtFMjA0dzY?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 01:45:26 GMT",
+      "summary": "Wall Street closes higher as battered AI stocks gain &nbsp;&nbsp; Starts at 60",
+      "outlet": "Starts at 60",
+      "outletUrl": "https://startsat60.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 11,
+      "firstSeenAt": "2026-11-30T14:28:44.925Z",
+      "lastSeenAt": "2026-11-30T14:28:44.925Z"
+    },
+    {
+      "title": "학생 AI 사용 놓고 구글과 학교 충돌…검색엔진 교체도 검토 - 진일보 | 전남일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BMzZiVmUyQ0JuWm40dENwaHpqT1Y3c3ZqSWxablRnaEF2cnFPNXRjQTA4SGNDb3gwN1l2YmRoaVhfODlNaVM2c00weFo0VTJWTzBkWDE1WVBqWXV3TWxDVkgzdU9sbWRJeDU1RUxfVQ?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 01:44:49 GMT",
+      "summary": "학생 AI 사용 놓고 구글과 학교 충돌…검색엔진 교체도 검토 &nbsp;&nbsp; 진일보 | 전남일보",
+      "outlet": "진일보 | 전남일보",
+      "outletUrl": "https://www.jnilbo.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-11-28T03:51:56.710Z",
+      "lastSeenAt": "2026-11-29T07:51:15.003Z"
+    },
     {
       "title": "엔비디아 칩 대중 우회 차단, 임대 업체 공급망 흔들린다 - 기독일보",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWbjU3eVRFdFhUMFJsRjBEMktIZlgyMk9SRU9Lb0lLQzJ4VldOVUpPeDlKMXlVSzR4eW9WN0V5QUhUT01uUnBZenBfVzVOTmdOYTUwOEhxZ9IBXEFVX3lxTE9hMFdWdGs1Q2VyLVZ3VU44VmE4dmhoOWdoUmVBeHUxUWxvQjRZSHd0TlBITDBndWVZSmRORjdBR1BPaWpMQWdiM2luUUI1eU8ySDFYblVxVGU2QkxD?oc=5",
@@ -2178,96 +2269,6 @@
       "score": 20,
       "firstSeenAt": "2026-11-28T03:51:56.710Z",
       "lastSeenAt": "2026-11-28T20:53:35.504Z"
-    },
-    {
-      "title": "젠슨 황 불륜녀, 무슨 짓을 한거야…중국 시설서 발견된 물건 ‘충격’ - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iTk8wZ1pSdDJRNGIxRUFjVmhFM25sWFREVnJXMUdBTGJqSVU4UktqR3VHaG14dFlyQ3NOaURjUndSWjRQWGc?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 22:25:38 GMT",
-      "summary": "젠슨 황 불륜녀, 무슨 짓을 한거야…중국 시설서 발견된 물건 ‘충격’ &nbsp;&nbsp; 매일경제",
-      "outlet": "매일경제",
-      "outletUrl": "https://m.mk.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-28T03:51:56.710Z",
-      "lastSeenAt": "2026-11-28T03:51:56.710Z"
-    },
-    {
-      "title": "Anthropic Shares Surge 11% as AI Stocks Rally — A Sharp Reversal From Below IPO Price - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUdzZfMUxJMGpiazllVEEtQUNDc19RT1BKamNycHBBaG54UzJ6c3VMZmQ1Ums4NjJheEZjTmtHQWRla05OWnljNkNNRTUwRjB0UksxNkNSYUtiUEM4bkRFOE9zaC1KTl92RHo0R0NtYTBPVmJYckE?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 22:25:00 GMT",
-      "summary": "Anthropic Shares Surge 11% as AI Stocks Rally — A Sharp Reversal From Below IPO Price &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-28T03:51:56.710Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "中 화웨이, HBM 기술 SK하이닉스·삼성전자 턱밑 추격 - 엠투데이",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85cTlvcmR3eUdsSUI2M3E0NWZsVEUtSDFIMTh0VERoUVNtS0owZDlvUVJxbEdlRFR6Z0x0VFpUYllpZ3BTWWJlb0NhaUd1NnhUYWdqXzZxZWxwWTRhVDFzR0Y1WUxIdk5naE53c0xVYw?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 22:22:48 GMT",
-      "summary": "中 화웨이, HBM 기술 SK하이닉스·삼성전자 턱밑 추격 &nbsp;&nbsp; 엠투데이",
-      "outlet": "엠투데이",
-      "outletUrl": "https://www.autodaily.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-11-27T22:57:12.928Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
-    },
-    {
-      "title": "엔비디아 반도체 공급 경고가 불러온 파장…AI 규제 칼날, 한국 서비스 요금까지 겨눈다 - 한국공공정책신문",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NLUxUSlY5R1VTZzFYNDVjRnhLWTl1UnF1bU9nVVJnTkVaZzBQbnA5NHUwUVhjOHpWOE95eFJNMGVBTjQ?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 22:22:15 GMT",
-      "summary": "엔비디아 반도체 공급 경고가 불러온 파장…AI 규제 칼날, 한국 서비스 요금까지 겨눈다 &nbsp;&nbsp; 한국공공정책신문",
-      "outlet": "한국공공정책신문",
-      "outletUrl": "http://knpp.co.kr",
-      "source": "국내 AI 시장",
-      "sourceIds": [
-        "korea-ai-market",
-        "korea-global-ai-companies",
-        "korea-global-chip-cooperation",
-        "government-npu-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "정책",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-27T22:57:12.928Z",
-      "lastSeenAt": "2026-11-30T15:15:02.722Z"
     }
   ]
 }

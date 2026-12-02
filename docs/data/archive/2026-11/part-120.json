@@ -1,7 +1,102 @@
 {
   "month": "2026-11",
-  "updatedAt": "2026-12-02T11:45:35.670Z",
+  "updatedAt": "2026-12-02T21:43:02.380Z",
   "articles": [
+    {
+      "title": "October export orders hit record US$123.82 billion on AI demand - Focus Taiwan",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGUlNVWFVkYy03WnVwSHhDeGpPR1BYYkJYNWtydFJNZEpyQ0pjUkw4TTIzM2tLZXVxNDVFSEZzeUFiNENfcVNCaC13M2l3QUw3TjNSbWU5QQ?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 12:26:00 GMT",
+      "summary": "October export orders hit record US$123.82 billion on AI demand &nbsp;&nbsp; Focus Taiwan",
+      "outlet": "Focus Taiwan",
+      "outletUrl": "https://focustaiwan.tw",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-11-20T18:50:11.817Z",
+      "lastSeenAt": "2026-11-23T07:59:55.056Z"
+    },
+    {
+      "title": "Anthropic stock slips after record IPO as AI selloff drags down Nvidia and AMD - Quartz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZk9ZZ2dzYUd0dmpmNUIzRk44aVhsUmxfM0xKaklybFhCWW4wNTVjdm9qYkRvVHAzdC1CWDFIU1U4aXNMOHpXNm9qMUh6d1Z6N0FKS0s2N1NoQUg5QS16U3ZKY2huRnZpNWItNjk1WGQ0SXZmZTEyYncweVNlN1RucEVn?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 12:23:32 GMT",
+      "summary": "Anthropic stock slips after record IPO as AI selloff drags down Nvidia and AMD &nbsp;&nbsp; Quartz",
+      "outlet": "Quartz",
+      "outletUrl": "https://qz.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA",
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 27,
+      "firstSeenAt": "2026-11-20T12:46:26.120Z",
+      "lastSeenAt": "2026-11-20T21:02:10.373Z"
+    },
+    {
+      "title": "AI Agent Runtime Governance Explained | Kovrr - Security Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSkRyN3ZONTY4R2tYNEU5cHF6Q1pmVGdUNGZvc1FCaUM5cTd2ZzM5d0dCYlZJZF9sZVFIY0NKc2xNbnNNY2lCS0Y1aF9LS2JIczFfUkU4ZnZmMklyTFNWMWNjZEFhR2haUmJsdHpxYVJoRnBLcnM2S2hQZUdnT0prMUloRWtNUWlvVlE?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 12:22:30 GMT",
+      "summary": "AI Agent Runtime Governance Explained | Kovrr &nbsp;&nbsp; Security Boulevard",
+      "outlet": "Security Boulevard",
+      "outletUrl": "https://securityboulevard.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-11-20T12:46:26.120Z",
+      "lastSeenAt": "2026-11-20T21:02:10.373Z"
+    },
+    {
+      "title": "NVDA - NVIDIA: AI infrastructure growth with execution and policy risk - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjRDQVE1SWpidHFrN19hQWpjQndoNlhlVjdvZkZJTUZ2NkdnLUNyODQ5MVFsQUNaajM3SC1wbUlzSnVWUmQxYmlOZ214aXZsNnZMUjJWREJDM0tkX2VpRDRRcUJ2d0x3NGN3ZjkxNmF5Ul9XaEZDc0dsUTEtUWZXbGhjejhBcWRrOUh5R0QtSDBtb2xkblgtSHNLNWhRb0ZqMHRKdDhXR3pKWWc4MlJ6TFQxdFdGSjhOQzZPWG1EdVpXSVZxWHVuUVRoSGlVZ0NLdE5RY1doQkkzTkduOHNxcHkyTmt3dw?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 12:21:01 GMT",
+      "summary": "NVDA - NVIDIA: AI infrastructure growth with execution and policy risk &nbsp;&nbsp; Simply Wall St",
+      "outlet": "Simply Wall St",
+      "outletUrl": "https://simplywall.st",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 23,
+      "firstSeenAt": "2026-11-20T18:50:11.817Z",
+      "lastSeenAt": "2026-11-23T02:38:09.063Z"
+    },
     {
       "title": "Nvidia Turmoil Leaves Few Stock Market Winners in Sea of Losers - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXZlRzF4RUlhY2F3dTJTajZOaUtDN19fS2dGc2VXd3pSQnZuanp0MnkySi1WQ3R1dnJSOEFZUXFQSEVlYVd5aXhnY2lWQVZlMHRkR1k0MGRhNTE3WW9lbVpuRUFGckhXSGRpNERhR1g5LW05X1VaRGV5RTVzWFJXdVJxaVpUWlRjRnV6aDRia3ZuOVpRRDhHWW5zNm1qT0Nldm45cVlGdC1CZDdlb2xnbTk3dHI?oc=5",
@@ -2180,101 +2275,6 @@
       "score": 8,
       "firstSeenAt": "2026-11-20T12:46:26.120Z",
       "lastSeenAt": "2026-11-23T02:38:09.063Z"
-    },
-    {
-      "title": "Walmart’s AI Agent Use Just Doubled. Now It Wants to Control Everyone Else’s. - AIM Media House",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa19JQ1BLYjQzaGxqcUFVMVdSVVJxd041M3ZNRFdBNG13YUhqdVBzM1hnOWpMMHM4RDE4bzR2dlZKenZWblBRamJnQTlob2dqRDN0Z1dpLW50RHJ1MFRyTmphaTVadU1tQUxWOThSRlVVWU5TR0YxZWxPRWZHN2NxUHpZOHZraEgzZ3F0eXpvVVlMdVZCcVpjSlB2MUFTdGF2VVFkNThjUjhGQQ?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 10:44:01 GMT",
-      "summary": "Walmart’s AI Agent Use Just Doubled. Now It Wants to Control Everyone Else’s. &nbsp;&nbsp; AIM Media House",
-      "outlet": "AIM Media House",
-      "outletUrl": "https://aimmediahouse.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-11-20T12:46:26.120Z",
-      "lastSeenAt": "2026-11-21T07:34:55.438Z"
-    },
-    {
-      "title": "Report: Nvidia in advanced talks to acquire Stanford-led diffusion AI startup Inception for $500M+ - Tech Funding News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelhTc2k2eDFkMjdJam9mM2d1RHRMWlcxZThvMU5PYXl2QkRZT2tHQ1Q4dXNlenllN0ZRcXB2TXVjc25vdkgyZ0wweGlzb09kTUdGUHRVT245OVpjRk82aTdLaF9oOW5oT2xuREdoM0ZuWnJ1ZVhJTnNIQ2xVY1Iyb3daeEg5a3N5ODhpVlZrRmU2QklYYXJWTjdUMzNxTzRvc3V4NWlfQzhUcmF3QWFtTnREcjhxX29YOUVDSklSWEV0Zw?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 10:42:47 GMT",
-      "summary": "Report: Nvidia in advanced talks to acquire Stanford-led diffusion AI startup Inception for $500M+ &nbsp;&nbsp; Tech Funding News",
-      "outlet": "Tech Funding News",
-      "outletUrl": "https://techfundingnews.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI시장",
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 26,
-      "firstSeenAt": "2026-11-20T12:46:26.120Z",
-      "lastSeenAt": "2026-11-23T07:59:55.056Z"
-    },
-    {
-      "title": "Unlimit tests AI agent payments with Visa across 180 markets - FinTech Global",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGRfUDdkWkpWeHVZNUsyWkk3ZnNTYTE2bjNtWDkyWXVSeHRBSWpDRWVVczBWMklxQnlVWC1aLUxNeE8tbElsY01oLThISk1ONU16LWwwMTJySkVNZGJXT0NJZ2U2MGEtOW9OWWFxcW1UV2VFVDZyb0dzY0xubHNnREFNZy1remtadFg5ZEVrZHd2OGVCeGZGd2R6MA?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 10:41:49 GMT",
-      "summary": "Unlimit tests AI agent payments with Visa across 180 markets &nbsp;&nbsp; FinTech Global",
-      "outlet": "FinTech Global",
-      "outletUrl": "https://fintech.global",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-11-20T12:46:26.120Z",
-      "lastSeenAt": "2026-11-23T07:59:55.056Z"
-    },
-    {
-      "title": "AM Need to Know: Alibaba faces Megaspeed lawsuit, Nvidia eyes AI acquisition & more (SPX:) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXFZZkFvWFFIbGluS3pPMjU1WFBIZzNFeEpQTGJYa1NmM2tPX09Ub2Ywek52MFQtZlFaRlZDY2p5QXFzUmNtbzNfZmFUZ200SjRaalZMa2U1TGNUS0gyZE9ndXpYSE0yaHMtV18zcWs5U3ZLZDI4RTAzczhFaUJ6Tm5hWXNBVG5ZUHRfLU5QR0tvMks2dFBIeEtvMXpJa2d0RW5hZEFJaGhleS1ycUlKcVlzckFyTVVo?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 10:40:29 GMT",
-      "summary": "AM Need to Know: Alibaba faces Megaspeed lawsuit, Nvidia eyes AI acquisition & more (SPX:) &nbsp;&nbsp; Seeking Alpha",
-      "outlet": "Seeking Alpha",
-      "outletUrl": "https://seekingalpha.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-11-20T12:46:26.120Z",
-      "lastSeenAt": "2026-11-21T07:34:55.438Z"
     }
   ]
 }
