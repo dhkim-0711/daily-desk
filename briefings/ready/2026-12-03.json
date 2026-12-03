@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-03",
+  "cutoff_at": "2026-12-03T09:30:00+09:00",
+  "window_start": "2026-12-02T09:30:00+09:00",
+  "created_at": "2026-12-03T09:54:49+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "에이프리카는 AI 플랫폼 치타에 리벨리온 ATOM-Max를 인식·할당·모니터링하는 NPU 자원 관리 기능을 추가하고 GPU와 NPU를 한 화면에서 운영하도록 했다.",
+        "국산 NPU 도입 경쟁이 칩 성능 비교를 넘어 사용자별 할당, 사용 한도, 전력·온도 관측과 vLLM 기반 서비스 배포를 포함한 운영 SW 단계로 확장됐다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "모레는 도쿄 AMD 행사에서 MoAI Inference Framework를 시연하고 AMD와 공동 연구·사업을 확대해 일본과 동남아 추론 시장을 공략하겠다고 밝혔다.",
+        "데이터센터 경쟁 기준이 GPU 보유량에서 토큰 처리량과 비용으로 이동하면서 여러 가속기를 통합 운용하는 소프트웨어가 해외 판로의 핵심 제품으로 부상했다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "한·대만 경제계 인사 60여명이 참석한 제50차 경제협력위원회에서 퓨리오사AI와 리벨리온이 대만 제조·패키징 기업과의 협력 방향을 제시했다.",
+        "국내 NPU의 해외 협력이 단순 판매 제안을 넘어 한국의 설계·메모리와 대만의 제조·패키징, 데이터센터·에너지까지 연결하는 밸류체인 논의로 넓어졌다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "SK하이닉스는 구글·샌디스크·텐스토렌트와 개발 중인 HBF 후속 규격을 2027년 1월 공개하고, 메타 등 약 25개사가 규격 개발에 의견을 내고 있다고 밝혔다.",
+        "HBF 상용화의 관건이 낸드 적층 자체보다 GPU 설계 변경 부담을 줄이는 연결 방식과 컨트롤러·소프트웨어 생태계 구축으로 이동하고 있다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "구글은 미국 조지아주 컬럼비아 카운티 데이터센터 캠퍼스에 170억달러를 투자하고 에너지 지원기금 1,500만달러와 전기기술자 양성 지원을 함께 제시했다.",
+        "대형 AI 인프라 투자가 서버·건물 증설만이 아니라 전력요금 부담 완화, 전력망 보강과 숙련인력 공급을 묶는 지역 수용성 구조로 전환되고 있다."
+      ]
+    },
+    {
+      "article_numbers": [6],
+      "bullets": [
+        "Groq는 구글 클라우드 인프라 총괄 출신 사친 굽타를 CEO로 선임했으며, 현재 13개 데이터센터에서 약 54MW를 운영하고 2027년 엔비디아 Groq 3 LPX·Vera Rubin 시스템을 추가한다.",
+        "자체 LPU를 앞세운 가속기 기업이 엔비디아 클라우드 파트너로서 복수 하드웨어를 제공하면서 칩 경쟁과 클라우드 용량 판매의 경계가 빠르게 재편되고 있다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "에이프리카, 치타 플랫폼에 리벨리온 NPU 자원 관리 통합",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-02T20:45:35.670+09:00",
+      "original_published_at": "2026-12-02T13:58:06+09:00",
+      "original_url": "https://www.datanet.co.kr/news/articleView.html?idxno=300807",
+      "event_id": "aprica-cheetah-rebellions-atom-max-resource-management-2026-12",
+      "event_first_published_at": "2026-12-02T13:58:06+09:00",
+      "event_evidence_url": "https://www.datanet.co.kr/news/articleView.html?idxno=300807",
+      "selection_tier": "primary",
+      "main_points": [
+        "브레인즈컴퍼니 자회사 에이프리카는 AI 통합 플랫폼 치타에 NPU 자원 관리 기능을 추가했다. 이번 업데이트는 리벨리온의 ATOM-Max 장치 정보를 자동으로 인식하고 가용 수량을 파악해 관리자와 사용자가 필요한 자원을 할당받도록 지원한다.",
+        "관리자는 그룹·사용자별 NPU 사용 한도를 정하고 GPU와 NPU의 사용 현황을 한 화면에서 확인할 수 있다. 모니터링 화면은 NPU 사용률과 메모리, 전력, 온도를 보여주고 시스템 화면에서는 노드 구성, 자원 할당, 장치 상태를 GPU와 구분해 관리한다.",
+        "사용자는 할당받은 NPU로 워크스페이스를 구성해 추론 작업을 수행하고, NPU용 SDK와 런타임으로 컴파일한 모델을 vLLM 기반으로 배포해 API 형태로 결과를 제공할 수 있다. 치타가 담당하던 데이터 파이프라인, 학습·파인튜닝·평가·배포 기능에 국산 NPU 운영 계층이 추가된 것이다."
+      ],
+      "importance": [
+        "국산 NPU의 사업화 병목이 칩 확보에서 다중 사용자 운영과 서비스 배포로 이동하고 있음을 보여주는 사례다. 고객은 장비를 설치하는 것만으로는 부족하며 기존 GPU 자원과 함께 할당하고 상태를 관찰하며 장애와 사용량을 관리할 수 있어야 실제 서비스에 투입할 수 있다.",
+        "특정 NPU의 SDK·런타임을 범용 AI 플랫폼과 연결한 점은 칩 기업과 운영 SW 기업의 공동 제품화 가능성을 높인다. 다만 현재 확인된 단계는 기능 추가이며 실제 고객 수, 유료 배포와 반복 사용량이 사업 성과를 판단할 다음 지표다."
+      ],
+      "implications": [
+        "국산 가속기 확산에는 모델 변환 도구뿐 아니라 자원 탐색, 격리, 할당량 관리, 전력·온도 관측, API 배포까지 이어지는 운영 기능이 필요하다. 여러 NPU 기업의 장치를 같은 관리 계층에서 지원할 수 있는지가 데이터센터와 기업 고객의 전환비용을 좌우할 수 있다.",
+        "K-Perf 같은 성능 검증과 실제 도입을 연결할 때는 처리량과 지연시간 외에 장치 인식률, 작업 실패율, 자원 활용률, 사용자별 격리, 운영 자동화 수준도 함께 볼 필요가 있다. 운영 SW가 이러한 지표를 표준 형식으로 축적하면 수요기관의 비교와 조달 판단이 쉬워진다.",
+        "후속 관찰점은 ATOM-Max 이외 국산 NPU 지원 확대, 상용 고객 환경에서의 가동률, GPU·NPU 혼합 스케줄링 성능과 과금 기능이다. 이들이 확인되면 플랫폼 통합이 단순 호환성 발표를 넘어 반복 가능한 매출 구조로 전환되는지를 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "에이프리카, AI 통합 플랫폼 ‘치타’에 NPU 자원 관리 기능 추가",
+          "publisher": "데이터넷",
+          "published_at": "2026-12-02T13:58:06+09:00",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300807",
+          "verification": "full_text",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "모레, AMD와 일본 추론시장서 이기종 가속기 운영 SW 확대",
+      "category": "가속기 운영 SW",
+      "collected_at": "2026-12-02T20:45:35.670+09:00",
+      "original_published_at": "2026-12-02T17:43:00+09:00",
+      "original_url": "https://www.inews24.com/view/2033133",
+      "event_id": "moreh-amd-japan-moai-inference-framework-2026-12",
+      "event_first_published_at": "2026-12-02T17:43:00+09:00",
+      "event_evidence_url": "https://www.inews24.com/view/2033133",
+      "selection_tier": "primary",
+      "main_points": [
+        "모레는 일본 도쿄에서 열린 AMD 어드밴싱 AI 월드 투어 재팬 2026에 참가해 AMD와 공동 부스를 운영하고 MoAI Inference Framework를 시연했다. 회사는 특정 반도체 제조사에 종속되지 않고 여러 가속기를 하나의 자원처럼 활용하는 토큰 팩토리 운영체제 구상을 일본 시장에 제시했다.",
+        "모레는 AIDC 경쟁의 기준이 GPU 용량 판매에서 실제 추론 처리량, 즉 토큰 생산과 판매로 이동하고 있다고 설명했다. MoAI Inference Framework는 AMD GPU를 포함한 이기종 가속기 클러스터에서 모델 서빙과 자원 배분을 통합해 같은 비용으로 더 많은 추론을 처리하는 데 초점을 둔다.",
+        "조강원 대표는 AMD와 공동 연구와 사업을 확대하고 일본·동남아 시장 공략을 강화하겠다고 밝혔다. 이번 발표는 새로운 계약 체결보다 기존 협력 기술의 해외 고객 접점과 사업 범위를 넓히는 단계로 볼 수 있다."
+      ],
+      "importance": [
+        "국내 AI 인프라 기업의 수출 제품이 서버나 가속기 단품이 아니라 이기종 하드웨어를 묶어 토큰 단가를 낮추는 운영 소프트웨어로 구체화되고 있다. 엔비디아 외 가속기의 성능을 실제 서비스 처리량으로 전환하려면 컴파일러, 런타임, 스케줄러와 서빙 계층이 함께 작동해야 한다.",
+        "AMD의 일본 행사에서 공동 부스를 운영했다는 점은 글로벌 칩 기업의 판매 채널과 국내 SW 기업의 최적화 역량을 결합한 판로 모델이다. 향후 상용 고객과 계약, 설치 규모, 추론 비용 절감 수치가 공개돼야 해외 사업의 실질성을 판단할 수 있다."
+      ],
+      "implications": [
+        "이기종 가속기 생태계에서는 특정 칩의 최대 성능보다 모델별로 어떤 장치를 배치하고 장애·부하 변화에 어떻게 대응하는지가 중요해진다. 국산 NPU도 이러한 운영 계층에 연결되면 GPU를 완전히 대체하지 않고도 워크로드별 역할을 확보할 수 있다.",
+        "국내 정책·사업 기획에서는 하드웨어 도입 수량과 함께 토큰당 비용, 처리량, 서비스 수준 목표 충족률, 기존 CUDA 워크로드의 전환시간을 검증 지표로 볼 필요가 있다. 해외 전시와 공동 시연은 고객 발굴 단계이므로 후속 PoC와 유상 운영으로 이어지는 전환율을 별도로 추적하는 것이 적절하다.",
+        "다음 단계는 AMD 외 가속기와 국산 NPU 지원 범위, 일본 데이터센터·클라우드 사업자와의 실증, 실제 다중 모델 환경의 운영 성과다. 이 지표가 쌓이면 운영 SW가 국내 칩 기업의 해외 진출을 함께 끌어가는 수출 기반이 될 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "모레, 도쿄 AMD 행사서 추론 운영 기술 공개",
+          "publisher": "아이뉴스24",
+          "published_at": "2026-12-02T17:43:00+09:00",
+          "url": "https://www.inews24.com/view/2033133",
+          "verification": "full_text",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        },
+        {
+          "title": "MoAI Inference Framework",
+          "publisher": "Moreh",
+          "published_at": "2026-10-01",
+          "url": "https://moreh.io/inference-framework/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "한·대만 경제계, 국내 NPU 설계와 대만 제조·패키징 연계 논의",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-02T20:45:35.670+09:00",
+      "original_published_at": "2026-12-02T09:30:00+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261201174900003",
+      "event_id": "korea-taiwan-50th-ai-semiconductor-supply-chain-cooperation-2026",
+      "event_first_published_at": "2026-12-02T09:30:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261201174900003",
+      "selection_tier": "supplement",
+      "main_points": [
+        "한국경제인협회와 대만국제경제합작협회는 서울에서 제50차 한·대만 경제협력위원회를 열었다. 양측 경제계 인사 60여명이 참석해 AI·반도체 공급망과 AI 시대 미래산업 협력을 두 개 세션으로 나눠 논의했다.",
+        "회의에서는 한국의 메모리·설계 역량과 대만의 첨단 제조·패키징 역량을 밸류체인 단계별로 결합하는 방향이 제시됐다. 퓨리오사AI는 차세대 AI 컴퓨팅 플랫폼과 글로벌 사업 확대를 위해 대만 기업과 협력을 강화하겠다고 밝혔고, 리벨리온은 자사 설계 역량과 대만 제조 역량을 결합해 글로벌 AI 인프라 시장의 대안을 만들겠다고 설명했다.",
+        "논의 범위는 칩 설계·제조에 그치지 않고 에너지, 데이터센터와 클라우드 인프라로 확장됐다. 다만 이번 회의에서 구체적인 계약 상대, 물량, 투자금액이나 공동개발 일정은 공개되지 않았으며 협력 방향을 제시한 단계다."
+      ],
+      "importance": [
+        "국내 NPU 기업이 해외 판로를 단순 제품 수출이 아니라 대만의 파운드리·패키징 생태계와 연결한 공급망 전략으로 제시했다는 점이 중요하다. 설계, 메모리, 제조와 패키징을 함께 묶으면 제품 개발기간과 양산 위험, 해외 고객의 공급 안정성 요구를 동시에 다룰 수 있다.",
+        "50차 정례 협의체의 의제가 AI 반도체에서 데이터센터·에너지까지 넓어진 것은 가속기 사업이 칩 단품이 아니라 전력과 클라우드 운영을 포함한 시스템 사업으로 전환되고 있음을 반영한다. 실제 산업적 성과는 후속 기업 매칭과 공동개발·양산 계약에서 확인될 것이다."
+      ],
+      "implications": [
+        "국내 팹리스의 대만 협력은 제조 위탁을 넘어 패키징, 보드·서버 통합, 현지 고객 검증과 유지보수까지 포함하는 사업 구조로 구체화할 필요가 있다. 어느 단계에서 국내 기업이 부가가치와 고객 관계를 확보하는지가 장기 수익성을 좌우한다.",
+        "공공 지원이나 해외진출 프로그램은 행사 참가 건수보다 현지 파트너 발굴, 테이프아웃·패키징 검증, 유상 PoC, 반복 주문으로 이어지는 전환단계를 추적하는 편이 유용하다. 대만 공급망 의존에 따른 지정학·생산집중 위험과 국내 제조·패키징 기반의 역할도 함께 비교해야 한다.",
+        "향후에는 퓨리오사AI·리벨리온의 구체적 협력사, 제품별 제조·패키징 계획, 대만 데이터센터 고객과의 실증, 양국 기관의 후속 프로그램을 확인할 필요가 있다. 기업 발표가 계약과 생산 일정으로 연결될 때 이번 회의의 사업적 의미가 분명해질 것이다."
+      ],
+      "sources": [
+        {
+          "title": "한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-02T09:30:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261201174900003",
+          "verification": "full_text",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        },
+        {
+          "title": "제50차 한-대만 경제협력위원회",
+          "publisher": "한국경제인협회",
+          "published_at": "2026-12-02",
+          "url": "https://www.fki.or.kr/kor/news/statement.do?bbs_id=6309",
+          "verification": "public_primary",
+          "verified_at": "2026-12-03T09:48:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "연합뉴스 원문이 2026-12-02 09:30 KST에 같은 행사와 핵심 협력 내용을 공개했고 한경협 자료는 2026-12-02자로 게시됐다. 두 원문의 제목·참여 주체·협력 범위를 2026-12-03 09:30 KST 마감 전에 대조했으며 이후 수정으로 추가된 핵심 사실은 사용하지 않았다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "SK하이닉스, HBF 후속 규격·연결 방식과 SW 생태계 확장",
+      "category": "메모리·패키징·인프라",
+      "collected_at": "2026-12-03T06:43:02.380+09:00",
+      "original_published_at": "2026-12-02T19:32:39+09:00",
+      "original_url": "https://www.inews24.com/view/2033187",
+      "event_id": "sk-hynix-hbf-january-spec-software-integration-2026-12",
+      "event_first_published_at": "2026-12-02T19:32:39+09:00",
+      "event_evidence_url": "https://www.inews24.com/view/2033187",
+      "selection_tier": "primary",
+      "main_points": [
+        "SK하이닉스는 판교에서 열린 Memory-Centric 컴퓨팅 워크숍에서 2027년 1월 HBF 후속 규격을 공개할 계획이라고 밝혔다. SK하이닉스·샌디스크·구글·텐스토렌트가 OCP 산하에서 규격을 개발하고 있으며 메타 등 약 25개 기업도 의견을 내고 있다.",
+        "HBF는 낸드플래시를 적층해 HBM에 가까운 대역폭과 SSD 수준의 용량을 함께 구현하려는 차세대 메모리다. 회사는 HBM보다 10배 이상 큰 용량과 SSD보다 100배 이상 높은 대역폭을 목표로 제시했으며 HBF 2개를 탑재한 워크스테이션에서 640GB 용량과 초당 3.2TB 대역폭을 구현하는 구상을 공개했다.",
+        "실제 적용 과정에서는 고객이 HBF 사용을 위해 GPU 구조를 바꾸는 데 부담을 느끼는 문제가 제기됐다. SK하이닉스는 GPU와 직접 결합하는 방식 외에 별도 고속 연결망이나 AI 가속기 카드 탑재를 검토하고, 컨트롤러와 소프트웨어 생태계를 함께 구축해 초기 AI 데이터센터 적용을 추진하고 있다."
+      ],
+      "importance": [
+        "이번 발표의 새 의미는 HBF의 성능 목표보다 후속 규격 일정, 참여 기업 확대와 실제 시스템 적용 장애물이 함께 공개됐다는 데 있다. 메모리 혁신이 가속기 설계와 인터커넥트, 컨트롤러, 데이터 배치 소프트웨어의 공동 설계 문제로 이동하고 있다.",
+        "HBM과 SSD 사이에 새로운 계층을 만들려는 시도는 AI 추론에서 장기 문맥과 에이전트 메모리 수요가 커지는 흐름과 연결된다. 다만 목표 수치는 개발 구상이며 낸드의 접근 지연과 쓰기 수명, GPU 통합 부담을 해결하는 제품·표준 검증이 필요하다."
+      ],
+      "implications": [
+        "국내 메모리 기업과 팹리스·가속기 기업에는 HBF를 단순 부품이 아니라 메모리 계층화와 데이터 이동을 최적화하는 시스템 기술로 검토할 기회가 있다. UCIe나 별도 고속 링크, 가속기 카드 방식 가운데 어떤 구조가 기존 소프트웨어 수정과 고객 전환비용을 줄이는지가 핵심이다.",
+        "차세대 메모리 지원은 소자 연구뿐 아니라 컨트롤러, 컴파일러·런타임, 캐시·프리페치 정책과 실제 LLM 워크로드 검증을 함께 다뤄야 한다. 국산 NPU와의 연계 시험은 메모리 용량과 대역폭이 추론 처리량·전력·총소유비용에 미치는 효과를 측정하는 계기가 될 수 있다.",
+        "다음 관찰점은 2027년 1월 후속 규격의 공개 범위, 25개 참여사의 실제 채택, 시제품 성능과 양산 일정이다. GPU 설계를 바꾸지 않는 연결 방식과 소프트웨어 지원이 구체화되는지가 HBF 생태계의 확장성을 좌우할 것이다."
+      ],
+      "sources": [
+        {
+          "title": "SK하이닉스 \"내년 1월 HBF 규격 공개…구글과 협력 확대\"[현장]",
+          "publisher": "아이뉴스24",
+          "published_at": "2026-12-02T19:32:39+09:00",
+          "url": "https://www.inews24.com/view/2033187",
+          "verification": "full_text",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        },
+        {
+          "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at FMS 2026",
+          "publisher": "SK hynix Newsroom",
+          "published_at": "2026-08-04",
+          "url": "https://news.skhynix.com/en/hbf-at-fms-2026/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "구글, 170억달러 데이터센터 투자에 전력·인력 지원 결합",
+      "category": "메모리·패키징·인프라",
+      "collected_at": "2026-12-03T06:43:02.380+09:00",
+      "original_published_at": "2026-12-02",
+      "original_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "event_id": "google-georgia-columbia-county-17b-datacenter-energy-workforce-2026",
+      "event_first_published_at": "2026-12-03T01:07:43+09:00",
+      "event_evidence_url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
+      "selection_tier": "primary",
+      "main_points": [
+        "구글은 미국 조지아주 컬럼비아 카운티에 새 데이터센터 캠퍼스를 개발하기 위해 170억달러를 투자한다고 발표했다. 회사는 건설 과정에서 수천 개 일자리와 장기 운영직 약 450개가 만들어질 것으로 설명했다.",
+        "투자안에는 데이터센터 건설 외에 지역 에너지 부담과 숙련인력 문제를 다루는 항목이 포함됐다. 구글은 조지아주의 에너지 영향 지원기금을 1,500만달러로 늘려 주택 에너지 효율 개선과 전기요금 절감 프로그램을 지원하고, 주 전역의 IBEW·NECA 견습훈련센터에 각각 100만달러를 제공하겠다고 밝혔다.",
+        "인력 프로그램은 2030년까지 신규 견습생 2,700명 이상을 양성하고 조지아주의 예상 전기기술자 공급을 120% 이상 늘리는 것을 목표로 한다. 구글은 신규 청정전원, 전력망 강화와 지역 에너지 비용 완화를 데이터센터 투자와 함께 추진한다는 구조를 제시했다."
+      ],
+      "importance": [
+        "AI 데이터센터의 투자 구조가 부지와 서버 확보를 넘어 전력망, 주민 전기요금과 전기기술자 인력까지 묶는 단계로 발전하고 있다. 대규모 시설의 지역 수용성을 확보하려면 기업이 전력계통과 노동 공급에 미치는 비용을 일부 분담하는 방식이 중요해지고 있다.",
+        "170억달러라는 규모뿐 아니라 1,500만달러 에너지 지원과 견습훈련 투자가 함께 제시된 점은 인프라 금융의 범위를 보여준다. 지역사회 지원액은 전체 투자에 비해 작지만 인허가와 운영인력 확보를 별도 비용으로 다루는 구조적 변화로 볼 수 있다."
+      ],
+      "implications": [
+        "국내 AIDC와 반도체 클러스터 투자도 총 투자액만 제시하기보다 전력망 보강 주체, 계통접속 비용, 지역 전기요금 영향, 용수와 숙련인력 공급을 사업구조에 포함할 필요가 있다. 이 비용을 기업·전력사업자·정부가 어떻게 분담하는지가 투자 실행 가능성을 좌우한다.",
+        "정책금융이나 인허가 지원을 검토할 때는 시설 가동률과 고용 규모뿐 아니라 전력효율, 신규 전원 조달, 지역 인력 양성, 주민 편익의 이행조건을 함께 설계할 수 있다. 구글 사례는 지역사회 기금과 인력투자를 대규모 시설투자의 부속 홍보가 아니라 실행 위험을 낮추는 요소로 본다는 점에서 참고할 만하다.",
+        "향후에는 실제 건설 일정, 전력계통 접속과 신규 발전원 계약, 지역지원금 집행, 450개 운영직의 채용 결과를 확인해야 한다. 발표된 총액과 목표가 계획대로 집행되는지가 인프라 투자 모델의 실효성을 결정할 것이다."
+      ],
+      "sources": [
+        {
+          "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+          "publisher": "Google",
+          "published_at": "2026-12-02",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-03T09:48:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "Google 공식 원문은 2026-12-02자로 게시됐고 Reuters가 2026-12-02 16:07:43 UTC, 즉 2026-12-03 01:07:43 KST에 동일한 170억달러 투자와 에너지 지원 내용을 보도했다. Daily Desk는 2026-12-03 06:43:02 KST에 이를 수집해 09:30 KST 마감 전에 원문과 대조했으며 이후 수정으로 추가된 핵심 사실은 사용하지 않았다."
+        },
+        {
+          "title": "Google to invest $17 billion in new Georgia data center campus",
+          "publisher": "Reuters",
+          "published_at": "2026-12-03T01:07:43+09:00",
+          "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Groq, 자체 LPU와 엔비디아 시스템을 함께 파는 AI 클라우드로 전환",
+      "category": "글로벌 가속기",
+      "collected_at": "2026-12-03T06:43:02.380+09:00",
+      "original_published_at": "2026-12-02T23:00:00+09:00",
+      "original_url": "https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html",
+      "event_id": "groq-sachin-gupta-ceo-nvidia-cloud-mixed-infrastructure-2026",
+      "event_first_published_at": "2026-12-02T23:00:00+09:00",
+      "event_evidence_url": "https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html",
+      "selection_tier": "primary",
+      "main_points": [
+        "Groq는 구글 클라우드의 인프라·솔루션 그룹 총괄을 지낸 사친 굽타를 신임 CEO로 선임했다. 굽타는 구글에서 네트워킹, 스토리지, 분산·규제 클라우드와 신뢰성 조직을 이끌고 20개 이상의 클라우드 리전 확대와 Google Distributed Cloud 구축을 담당했다.",
+        "Groq는 현재 전 세계 13개 데이터센터에서 약 54MW의 가동 용량을 운영한다고 밝혔다. 회사는 자체 LPU 기반 AI 클라우드와 함께 엔비디아 클라우드 파트너로서 엔비디아 참조 아키텍처를 충족하는 가속 컴퓨팅을 배치·운영하고 있다.",
+        "회사는 2027년에 최신 NVIDIA Groq 3 LPX와 Vera Rubin 시스템으로 인프라를 확대할 계획이다. 자체 LPU를 고속 추론의 핵심으로 유지하면서 베어메탈, 모델 서비스와 장·단기 오프테이크를 제공하고 엔비디아 시스템까지 선택지에 넣는 클라우드 사업 구조다."
+      ],
+      "importance": [
+        "자체 AI칩 기업이 경쟁 가속기를 배제하는 전략에서 고객이 원하는 하드웨어를 조합해 제공하는 클라우드 사업자로 이동한 사례다. 가속기 경쟁의 승부가 칩 판매량만이 아니라 전력·데이터센터 용량, 모델 서비스와 장기 구매계약을 묶는 운영 플랫폼으로 확장되고 있다.",
+        "Groq의 자체 LPU와 엔비디아 시스템 병행은 기술 차별화와 고객 범용성 사이의 절충을 보여준다. 이는 특정 가속기 기업이 독자 생태계를 유지하면서도 시장 지배적 소프트웨어·하드웨어와 연결해야 하는 현실을 반영한다."
+      ],
+      "implications": [
+        "국내 NPU 기업도 자체 칩만을 전제로 한 전용 클라우드와 GPU·타 가속기를 함께 제공하는 혼합형 서비스 중 어떤 구조가 고객 확보에 유리한지 검토할 필요가 있다. 칩 차별화는 유지하되 모델·워크로드별 선택과 오프테이크 계약을 제공하면 초기 수요의 변동성을 줄일 수 있다.",
+        "가속기 사업화 성과는 장치 출하량뿐 아니라 가동 MW, 데이터센터 수, 예약용량, 유료 토큰 처리량과 고객 유지율로 평가하는 방향으로 넓어질 수 있다. 반대로 자체 칩의 사용 비중과 수익성이 공개되지 않으면 클라우드 확장이 독자 하드웨어의 시장 검증으로 이어지는지 판단하기 어렵다.",
+        "후속 관찰점은 2027년 엔비디아 시스템 배치 규모, LPU와 GPU의 워크로드 분담, 고객 계약과 자본지출 구조다. Groq의 혼합 전략이 다른 AI칩 스타트업의 유통·클라우드 제휴 모델로 확산되는지도 글로벌 경쟁 구도에 영향을 줄 것이다."
+      ],
+      "sources": [
+        {
+          "title": "Groq Names Sachin Gupta as CEO",
+          "publisher": "Groq / PR Newswire",
+          "published_at": "2026-12-02T23:00:00+09:00",
+          "url": "https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-03T09:48:00+09:00"
+        },
+        {
+          "title": "Letter from the CEO: Building the new Groq as the fast AI cloud",
+          "publisher": "Groq",
+          "published_at": "2026-12-02",
+          "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud",
+          "verification": "public_primary",
+          "verified_at": "2026-12-03T09:48:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "PR Newswire 원문이 2026-12-02 09:00 ET, 즉 2026-12-02 23:00 KST에 CEO 선임과 54MW·13개 데이터센터·2027년 엔비디아 시스템 계획을 공개했다. Groq 블로그는 같은 날짜에 같은 핵심 사실을 게시했으며 두 원문을 2026-12-03 09:30 KST 마감 전에 대조했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 아카이브 32개 part 전체와 11월 경계월 아카이브, 국내 NPU 기업·협력사 보도를 확인했다. 에이프리카의 리벨리온 ATOM-Max 운영 통합과 한·대만 경협위의 퓨리오사AI·리벨리온 협력 방향을 선정했다. 리벨리온·딥엑스 특허 보도와 접근 가능한 본문이 부족한 리벨리온 손익 분석은 상대적 검증성과 사업 단계가 낮아 제외했다. 09:20·09:27 수집 기록은 없고 최신 실제 수집은 2026-12-03 06:53:45 KST였으며 nipa-ai-chip은 empty여서 기업·협력기관 공개 원문 검색으로 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP, 중앙정부·지자체·공공기관의 NPU 실증·조달·예산·도입 후보를 검색했다. NIPA AX실증 160억원, AI반도체 응용실증 46억8,500만원, 사업화 적시지원 300억원은 기존 2026년 사업으로 확인돼 당일 신규 사건으로 쓰지 않았다. 12월 2일 공공조달 활성화 제목은 2월 4일 과기정통부 발표가 재노출된 것으로 확인해 제외했다. 지역 예산·센터 후보 중 마감 전 새 집행·계약·운영 성과는 확인되지 않았고 regional-npu-budget은 수집 상태 ok이나 최근 건수 0으로 기록됐다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "Groq의 CEO 선임과 자체 LPU·엔비디아 시스템 병행, 구글 TPU 외부판매·Meta 임대협상, 아마존·구글 자체칩 판매, 엔비디아 수출통제 보도를 비교했다. 공식자료로 54MW·13개 데이터센터와 2027년 엔비디아 배치가 확인된 Groq의 전략 전환을 선정했다. Meta·Crux AI·Google Cloud 거래는 협상 중이고 기존 TPU 협력의 후속 보도여서 이번 회차에서는 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "에이프리카 치타의 NPU 자원 관리, 모레 MoAI Inference Framework, ROCm·vLLM·SGLang 릴리스와 국내 NPU 런타임 후보를 확인했다. 하드웨어 인식·할당·모니터링·API 배포가 구체화된 치타와 AMD 공동 해외 시연·사업확대가 확인된 모레를 각각 선정했다. ROCm 10.2는 11월 18일 공개 자료라 신규 사건에서 제외했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBF·HBM·첨단패키징·인터커넥트, 데이터센터 전력·용수·인허가·금융구조 후보를 확인했다. SK하이닉스 HBF의 2027년 1월 후속 규격, 약 25개사 참여와 적용 장애물, 구글 조지아 170억달러 투자와 에너지·인력 지원을 서로 다른 메모리 시스템·산업기반 변화로 선정했다. 제주 데이터센터 공론화와 통상적인 HBM 가격 전망은 구체적 실행 단계와 AI반도체 업무 관련성이 낮아 제외했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국산 NPU를 실제 AI 플랫폼에서 사용자별로 할당하고 상태·전력·온도를 관찰하며 vLLM API로 배포하는 운영 기능이 공개돼 칩 도입과 서비스 운영을 연결하는 변화가 구체적이다."
+      },
+      {
+        "article_number": 2,
+        "reason": "국내 운영 SW 기업이 AMD와 공동으로 일본 시장에서 이기종 가속기 추론을 시연하고 해외 사업 확대 방향을 제시해 SW 생태계와 판로 기회를 함께 보여준다."
+      },
+      {
+        "article_number": 3,
+        "reason": "퓨리오사AI·리벨리온이 대만 제조·패키징 역량과의 결합 방향을 직접 제시했고 논의가 데이터센터·에너지까지 확장돼 국내 NPU 공급망과 글로벌 사업 기회에 직접 연결된다."
+      },
+      {
+        "article_number": 4,
+        "reason": "HBF 후속 규격 일정, 참여기업 확대, GPU 설계변경 부담과 대체 연결 방식이 함께 공개돼 차세대 메모리의 실제 시스템 적용 조건을 판단할 수 있다."
+      },
+      {
+        "article_number": 5,
+        "reason": "170억달러 시설투자와 전력요금·전력망·전기기술자 지원을 묶은 구체적 구조가 공개돼 AIDC 산업기반 투자와 지역 수용성의 변화를 보여준다."
+      },
+      {
+        "article_number": 6,
+        "reason": "자체 LPU 기업이 엔비디아 시스템까지 제공하는 클라우드로 전환했고 54MW·13개 데이터센터·2027년 확장 계획이 공식자료로 확인돼 글로벌 가속기 경쟁의 전략적 변화를 보여준다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "과기정통부, 국산 인공지능 반도체 공공 조달 활성화 나선다",
+        "url": "https://www.hknu.ac.kr/bbs/sanhak/352/108149/download.do#page=1",
+        "reason": "12월 2일 검색·수집에 다시 나타났지만 핵심 사실은 2026년 2월 4일 과기정통부 혁신조달 간담회와 7개사 13개 제품 등록 발표로 확인돼 신규 사건이 아니다."
+      },
+      {
+        "title": "NIPA·현대차그룹, 자동차·로봇 오픈소스 검증 협력",
+        "url": "https://www.mt.co.kr/tech/2026/12/02/2026120212143162377",
+        "reason": "오픈소스 컴플라이언스와 공급망 관리 협약은 의미가 있으나 이번 회차의 NPU 운영 통합과 이기종 추론 해외 사업 후보보다 AI반도체 도입·사업화 연결이 간접적이라 제외했다."
+      },
+      {
+        "title": "Meta, Crux AI·Google Cloud TPU 용량 임대 협상",
+        "url": "https://ca.investing.com/news/stock-market-news/meta-nears-ai-chip-deals-worth-tens-of-billions-with-crux-ai-google--report-4991383",
+        "reason": "375MW와 5년 임대 논의는 규모가 크지만 조건이 협상 중이고 기존 Google TPU 협력의 연장선이어서 확정된 Groq 전략 전환과 구글 데이터센터 투자보다 우선하지 않았다."
+      },
+      {
+        "title": "리벨리온, 미국 부동소수점 NPU 특허 확보",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5semNJYmZJMFZzSEotdTZ3enZjQVVXSzZyYVZQS2tKT3FqQ3NtOF90bm1Bd0tEZVZNV0V6VHVIRjVYVDBhVWx6cFcwaXptbUg3V2E0R2tPZHhvSFE0YVBXYTFXemdQb1dnT0hr?oc=5",
+        "reason": "특허 등록은 확인했으나 고객 도입·성능 검증·제품 통합이나 매출 변화가 함께 공개되지 않아 운영 SW와 공급망 협력 후보보다 우선순위를 낮췄다."
+      },
+      {
+        "title": "제주 AI데이터센터 유치 공론화",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTWZySDBTMVVrUkJCRzQ3SDNSNkVvdUFyenFUcTVnREUxTU1UaElSdVpicWQxQjVCVnNVWDFTdXYxUzFsRlBNbEdpZmJkWU9tVjJZRHZDYS1ORlZzb0daczJxNS1rLWloM0E?oc=5",
+        "reason": "전력·용수와 지역경제 효과를 논의하는 초기 공론화 단계로 구체적 사업자·투자액·전력계통 계약이 확인되지 않아 집행 구조가 공개된 구글 사례보다 뒤로 뒀다."
+      }
+    ],
+    "count_reason": "마감 전 아카이브와 다섯 영역 보완검색에서 공개 원문과 사건 신규성을 확인한 6개 독립 이슈를 선정했다. 국내 NPU 운영·해외 협력, 운영 SW, 차세대 메모리, 데이터센터 투자금융과 글로벌 가속기 전략을 포괄하며 추가 후보는 오래된 재노출·협상 단계·간접 관련성 때문에 7건 확장 요건을 충족하지 않았다.",
+    "company_overlap_review": "리벨리온은 기사 1의 플랫폼 통합과 기사 3의 대만 공급망 협력에 등장하지만 전자는 ATOM-Max의 실제 운영 SW 기능, 후자는 제조·패키징 해외 협력 방향으로 주체·사건·판단용도가 독립적이다. Google은 기사 4의 HBF 표준 참여와 기사 5의 데이터센터 투자, 기사 6 CEO의 이전 경력에 나타나지만 각각 메모리 표준, 인프라 투자, 인물 경력이며 동일 사실이나 원문을 반복하지 않았다.",
+    "candidate_counts": {
+      "discovered": 5163,
+      "time_eligible": 3046,
+      "independent_events": 12,
+      "verified": 9,
+      "selected": 6,
+      "basis": "python mail/candidates.py가 docs/data/archive/index.json과 2026-11·2026-12 전체 월 아카이브에서 마감 전 72시간부터 작성시점까지 5,163건을 발견하고 48시간 발행조건에 맞는 3,046건을 집계했다. 제목·URL·동일사건 중복을 제거해 업무 관련성이 높은 12개 독립 사건을 비교했고 공개 원문을 충분히 확인한 9개 가운데 6개를 선정했다. 직접 보완검색은 09:20·09:27 수집 공백을 메우기 위해 다섯 영역의 정부·기관·기업 원문과 보도 원문을 확인했으며 아카이브 집계에 중복 가산하지 않았다."
+    },
+    "history_review": {
+      "start_date": "2026-11-19",
+      "end_date": "2026-12-02",
+      "checked_dates": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "note": "최근 14일 briefings/ready 원고 14개를 제목·주요 사실·출처·event_id까지 읽고 사건 단위로 비교했다. 전일 KB금융 NPU 입찰, 발전소 딥엑스 로봇, 세미파이브 ASIC 계약, AICA NPU센터, 웨이모·AMD, NVIDIA·Cerebras, GPU 임대시장 사건과 겹치지 않으며 최종 6건은 이전 회차에 게재되지 않은 신규 사건으로 확인했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 에이프리카 치타가 ATOM-Max 자원 인식·할당·모니터링과 vLLM 배포를 지원한 사건이 없다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "모레의 이기종 추론 기술 배경은 있었지만 12월 2일 도쿄 AMD 행사 공동 시연과 일본·동남아 사업 확대는 최근 14일 원고에 게재되지 않은 새 사실이다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 제50차 한·대만 경협위의 퓨리오사AI·리벨리온 참여와 AI 밸류체인 협력 논의가 없다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "HBF 첫 규격과 컨소시엄은 과거 발표됐지만 2027년 1월 후속 규격, 약 25개사 의견 참여와 GPU 통합 장애물은 12월 2일 현장에서 새로 공개된 사실이다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 구글의 조지아 컬럼비아 카운티 170억달러 캠퍼스와 에너지·전기기술자 지원 구조가 없다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 Groq CEO 선임과 54MW·13개 데이터센터, 2027년 엔비디아 시스템 병행 계획이 없다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "국산 NPU 고객 도입 공동개발 실증 매출 2026-12-02; 에이프리카 치타 NPU ATOM-Max; 한 대만 AI 반도체 퓨리오사AI 리벨리온 공식",
+          "official_sources": "에이프리카 보도 공개 원문 https://www.datanet.co.kr/news/articleView.html?idxno=300807, 한경협 공식자료 https://www.fki.or.kr/kor/news/statement.do?bbs_id=6309, 연합뉴스 공개 원문을 대조했다.",
+          "result": "NPU 운영기능과 해외 제조·패키징 협력 방향을 서로 다른 신규 사건으로 선정했다. 특허·손익 해설 후보는 고객·매출 검증이나 공개본문이 충분하지 않아 제외했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr 2026-12-02 NPU AI반도체 실증 조달 사업공고; 지자체 공공기관 NPU AI반도체 국비 예산 실증 도입 조달 2026-12-02",
+          "official_sources": "NIPA AX실증 https://nipa.kr/home/bsnsAll/0/detail?bsnsDtlsIemNo=816, AI반도체 응용실증 https://nipa.kr/home/bsnsAll/0/detail?bsnsDtlsIemNo=638, AI반도체 사업화 적시지원 https://www.nipa.kr/home/bsnsAll/00/detail?bsnsDtlsIemNo=858 및 과기정통부 공개자료를 확인했다.",
+          "result": "당일 새 공고·선정·집행·조달 사건은 확인되지 않았다. 12월 2일 재노출된 공공조달 제목은 2월 발표로 검증해 제외했고 기존 NIPA 예산·일정은 배경 대조에만 사용했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 2 2026 Groq Google Cloud CEO Nvidia systems official; Meta Crux AI Google TPU lease 2026; Amazon Google AI chips external sales",
+          "official_sources": "Groq/PR Newswire https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html, Groq CEO 서신 https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud, Alphabet Q3 자료 https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx 를 확인했다.",
+          "result": "공식 수치와 2027년 배치계획이 확인된 Groq 전략 전환을 선정했다. Meta TPU 임대는 협상 중이고 기존 협력의 연장선이라 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "2026-12-02 ROCm CUDA vLLM runtime accelerator software official release; Moreh AMD Japan MoAI Inference Framework; 에이프리카 NPU 자원 관리",
+          "official_sources": "Moreh 제품자료 https://moreh.io/inference-framework/, vLLM 지원문서 https://docs.vllm.ai/en/stable/getting_started/installation/gpu/index.html?device=cuda, ROCm 10.2 공식자료 https://rocm.blogs.amd.com/ecosystems-and-partners/rocm-10.2-blog/README.html 및 국내 공개 보도 원문을 확인했다.",
+          "result": "당일 신규인 치타 NPU 운영기능과 모레의 AMD 공동 해외 시연을 선정했다. 11월 18일 공개된 ROCm 10.2는 신규 사건에서 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026-12-02 HBF HBM advanced packaging interconnect AI data center power official; Google Georgia 17 billion data center energy workforce; 한국 데이터센터 전력 용수 인허가 2026-12-02",
+          "official_sources": "SK하이닉스 HBF 공식 배경 https://news.skhynix.com/en/hbf-at-fms-2026/, 구글 공식 발표 https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/, Reuters 공개 보도와 아이뉴스24 현장 원문을 확인했다.",
+          "result": "HBF 규격·적용 장애물과 구글의 전력·인력 결합 투자구조를 선정했다. 통상적 HBM 가격 전망과 구체 사업자가 없는 지역 공론화는 제외했다."
+        }
+      },
+      "alternative_sources": "매일경제와 일부 아이뉴스24 원문은 검색 도구에서 직접 열리지 않아 동일 사실을 공개 확인할 수 있는 데이터넷·파이낸셜뉴스·검색 색인 본문과 기업 제품자료로 대조했다. 구글 공식자료는 게시시각이 날짜만 표시돼 시각이 명시된 Reuters 보도와 06:43 KST 아카이브 수집기록으로 마감 전 공개를 확인했다. 유료벽 Bloomberg 후보는 구글 공식 발표와 Reuters 원문으로 대체했으며 확인되지 않은 수치나 원문 전문은 사용하지 않았다."
+    },
+    "shared_original_reviews": []
+  }
+}
