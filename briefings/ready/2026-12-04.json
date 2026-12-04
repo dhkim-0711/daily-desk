@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-04",
+  "cutoff_at": "2026-12-04T09:30:00+09:00",
+  "window_start": "2026-12-03T09:30:00+09:00",
+  "created_at": "2026-12-04T09:48:20+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "모빌린트는 4개 ARIES NPU로 최대 640TOPS를 내는 MLA400 서버를 도로공사 약 4,000개 CCTV 채널에 공급한 데 이어 6개 MLA100과 96GB 메모리를 탑재한 MLS-H106을 혁신장터에 등록했다.",
+        "국산 NPU 사업화가 현장 관제 적용과 공공조달 제품군 확장을 함께 보여주면서 설치 대수보다 운영 성과와 후속 구매를 검증할 단계로 이동했다."
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "과기정통부가 총 120억원을 투입한 광주 AI반도체 검증센터가 8종의 핵심 장비를 갖추고 개소했으며, 올해 국산 AI반도체 제품 10종의 시험을 추진한다.",
+        "성능 측정에 머물던 지원이 호환성·안정성·사용성·확장성과 국제인증 연계까지 넓어져 국산 칩의 고객 검증과 해외 진출을 잇는 공용 기반이 마련됐다."
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "2027년 국가 NPU 전용 컴퓨팅센터 광주 설립 예산은 정부안 19억7,000만원에 국회 증액 70억원이 더해져 89억7,000만원으로 확정됐다.",
+        "본센터 규모와 예비타당성 절차가 남아 있는 가운데 증액분을 파일럿 설비에 활용하려는 구상이 제시돼 2030년 전후 본센터 운영 전 국산 NPU 수요 공백을 줄이는 방안이 쟁점이 됐다."
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "DGIST 창업기업 에스이노베이션스는 DGIST·포스텍·램쉽과 함께 총 72억원 규모 엣지 AI 첨단센서 설계·시스템반도체 생산 플랫폼 실증사업에 참여한다.",
+        "AMR 운영 플랫폼 경험을 센서·시스템반도체 설계와 산업현장 검증으로 연결해 수요산업의 제품통합 역량을 공용 플랫폼에서 사업화하려는 시도가 구체화됐다."
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "ST마이크로일렉트로닉스는 포르투갈 PICadvanced 인수 계약을 맺고 2026년 말까지 거래를 마쳐 광집적회로·전자집적회로 설계와 광학 검증·패키징 역량을 확보할 계획이다.",
+        "AI 데이터센터 인터커넥트 경쟁이 실리콘 포토닉스 공정에서 광엔진 설계·검증·패키징을 묶은 일괄 공급 역량으로 확대되는 전략적 인수다."
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "Baseten은 샌즈캐피털과 알티미터가 공동 주도한 30억달러 규모 시리즈G 투자를 유치했으며 엔비디아도 참여했고, 회사는 20개 이상 클라우드와 100개 이상 클러스터를 운영한다고 밝혔다.",
+        "추론 경쟁의 자본 조달 단위가 칩 구매를 넘어 모델 라우팅·후처리 학습·격리형 에이전트를 제공하는 다중 클라우드 운영 플랫폼으로 커지고 있다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "모빌린트, NPU 서버 공공조달 등록과 고속도로 현장 공급 확대",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-04T00:49:24.955+09:00",
+      "original_published_at": "2026-12-03T09:45:02+09:00",
+      "original_url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02279606645674912",
+      "event_id": "mobilint-mls-h106-public-procurement-listing-2026-12",
+      "event_first_published_at": "2026-12-03T09:45:02+09:00",
+      "event_evidence_url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02279606645674912",
+      "selection_tier": "primary",
+      "main_points": [
+        "모빌린트는 인텔리빅스와 함께 한국도로공사의 약 4,000개 CCTV 채널 지능화에 자사 NPU 서버를 공급했다고 밝혔다. 현장에는 ARIES 기반 MLA400 카드 4개를 탑재해 최대 640TOPS의 추론 성능을 제공하는 구성이 적용됐으며, 기존 카메라를 교체하지 않고 객체 인식과 영상 분석 기능을 추가하는 방식이다.",
+        "회사는 엣지용 MLA100과 서버용 MLA400에 이어 6개 MLA100, 총 960TOPS와 96GB 가속기 메모리를 갖춘 MLS-H106 서버를 조달청 혁신장터에 등록했다. 자체 SDK와 런타임을 포함한 풀스택을 공공 관제와 온프레미스 추론 시장으로 넓히겠다는 제품 전략이다.",
+        "고속도로 적용 자체는 2026년 9월 회사 고객사례에서 먼저 공개됐고, 이번 보도의 새 사실은 서버 제품군과 공공조달 등록을 함께 제시한 점이다. 따라서 현장 적용 실적은 기존 배경으로, MLS-H106의 조달 채널 진입은 이번 사업화 진전으로 구분했다."
+      ],
+      "importance": [
+        "국산 NPU가 단품 성능 시연을 넘어 공공기관의 기존 CCTV 인프라에 통합되고, 후속 서버가 조달 가능한 제품으로 등록된 사례다. 현장 통합과 구매 채널이 동시에 갖춰지면 수요기관이 별도 계약 구조를 만들지 않고도 후속 도입을 검토할 수 있다.",
+        "다만 현장 공급 규모가 곧 반복 매출이나 운영 품질을 뜻하지는 않는다. 실제 판단에는 채널당 처리량, 오탐·미탐, 장애율, 전력소비, 유지보수 비용과 혁신장터를 통한 후속 구매 실적이 필요하다."
+      ],
+      "implications": [
+        "공공 관제는 카메라 교체보다 기존 영상망과 VMS, 분석 소프트웨어에 NPU 서버를 연결하는 통합 역량이 중요하다. 국산 NPU의 경쟁력도 TOPS뿐 아니라 기존 장비 호환성, 모델 업데이트, 원격 운영과 장애 대응에서 검증될 가능성이 크다.",
+        "유사 실증·조달 사업은 설치 대수와 장비 납품액 외에 실제 처리 채널 수, 가동률, 탐지 정확도, GPU·CPU 대비 전력과 총소유비용을 공통 지표로 남기면 제품 간 비교와 후속 구매 판단에 도움이 된다.",
+        "MLS-H106이 고속도로 사례와 같은 대규모 영상 워크로드를 넘어 다른 공공·산업 고객으로 확산되는지, 혁신장터 등록이 유상 구매와 유지보수 계약으로 이어지는지가 다음 사업화 지표다."
+      ],
+      "sources": [
+        {
+          "title": "고속도로 CCTV 4000대에 국산 AI 반도체…모빌린트, AI 추론 시장 공략",
+          "publisher": "이데일리",
+          "published_at": "2026-12-03T09:45:02+09:00",
+          "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02279606645674912",
+          "verification": "full_text",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "원문 발행시각은 2026-12-03 09:45:02 KST로 이번 회차 마감 전이며, 2026-12-04 00:49:24 KST 아카이브 수집기록과 공개 본문을 대조했다. 09:30 마감 뒤 본문 수정으로 추가된 사실은 사용하지 않았다."
+        },
+        {
+          "title": "4,000 Highway Camera Channels Nationwide—Now AI Sees It First: Intellivix × Mobilint",
+          "publisher": "Mobilint",
+          "published_at": "2026-09-16",
+          "url": "https://mobilint.com/resources/success-stories/4000-highway-camera-channels-nationwide-now-ai-sees-it-first-intellivix-x-mobilint",
+          "verification": "public_primary",
+          "verified_at": "2026-12-04T09:42:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "광주 AI반도체 검증센터 개소, 국제인증 연계 시험 기반 구축",
+      "category": "국내 정책·사업화·수요처",
+      "collected_at": "2026-12-04T00:49:24.955+09:00",
+      "original_published_at": "2026-12-03T15:56:02+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261203149800054?section=industry%2Ftechnology-science",
+      "event_id": "gwangju-ai-semiconductor-validation-center-opening-2026-12",
+      "event_first_published_at": "2026-12-03T15:37:00+09:00",
+      "event_evidence_url": "https://www.etnews.com/20261203000368",
+      "selection_tier": "primary",
+      "main_points": [
+        "과학기술정보통신부와 광주시, 정보통신산업진흥원, 인공지능산업융합사업단이 추진한 AI반도체 검증센터가 3일 광주 AI집적단지에 문을 열었다. 2025년부터 2027년까지 총 120억원을 투입하는 사업으로, 347.1㎡ 규모의 보안 검증 공간과 8종의 핵심 시험장비를 갖췄다.",
+        "센터는 국제표준을 바탕으로 국산 AI반도체의 호환성, 안정성, 성능, 사용성, 확장성을 평가하고 시험 결과를 국제인증과 연계할 계획이다. 올해 10종의 국내 AI반도체 제품 검증을 추진하고 2027년까지 장비와 시험 항목을 고도화한다.",
+        "칩 기업이 개별 고객마다 반복하던 시험을 공용 장비와 절차로 수행하고, 수요기업이 도입 전에 비교 가능한 결과를 확보하도록 지원하는 구조다. 개소식에는 정부·지자체·NIPA와 국내 AI반도체 기업 관계자들이 참석했다."
+      ],
+      "importance": [
+        "국산 AI반도체 지원이 시제품 제작과 최고 성능 측정에서 실제 도입에 필요한 호환성·안정성·사용성 검증으로 확장됐다는 점이 중요하다. 고객이 요구하는 재현 가능한 시험과 국제인증 연결은 영업·PoC 기간과 중복 시험비용을 줄일 수 있다.",
+        "검증센터가 산업적 기반으로 자리 잡으려면 시험 통과 건수보다 검증 결과가 구매·실증·수출 인증에 얼마나 활용됐는지가 핵심이다. 10종 검증 계획은 출발점이며 고객 채택과 반복 시험 데이터가 후속 성과를 가른다."
+      ],
+      "implications": [
+        "K-Perf 같은 성능평가와 고객 도입을 연결하려면 처리량·지연시간뿐 아니라 모델 변환 성공률, 장시간 안정성, 전력효율, 서버·운영 SW 호환성과 장애 복구를 함께 다뤄야 한다. 센터의 시험항목이 이러한 운영 지표까지 포괄하면 공공·민간 수요기관의 비교 기준이 선명해질 수 있다.",
+        "기업별 SDK와 런타임 차이를 감안해 시험환경, 모델 버전, 배치 크기와 정밀도 조건을 공개 가능한 범위에서 표준화하는 것이 필요하다. 국제인증 연계는 국내 시험 결과를 해외 고객이 재사용할 수 있을 때 수출 지원 효과가 커진다.",
+        "향후에는 검증 제품 수, 시험 소요기간, 인증 획득률, 검증 후 PoC·조달·수출 전환율을 함께 관찰할 필요가 있다. 광주 내 데이터센터와 실증사업이 센터 결과를 실제 워크로드에 연결하는지도 중요한 생태계 지표다."
+      ],
+      "sources": [
+        {
+          "title": "전남광주 AI반도체 검증센터 개소…국산 반도체 해외 진출 지원",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-03T15:56:02+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261203149800054?section=industry%2Ftechnology-science",
+          "verification": "full_text",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "연합뉴스 원문은 2026-12-03 15:56:02 KST에 개소 사실과 장비·검증계획을 공개했고 2026-12-04 00:49:24 KST 아카이브에 수집됐다. 같은 날 15:37 KST 전자신문 공개 원문과 핵심 수치·주체를 대조해 마감 전 공개를 확인했다."
+        },
+        {
+          "title": "광주 AI반도체 검증센터 문 열어…국산 칩 국제인증 지원",
+          "publisher": "전자신문",
+          "published_at": "2026-12-03T15:37:00+09:00",
+          "url": "https://www.etnews.com/20261203000368",
+          "verification": "full_text",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "전자신문 원문이 2026-12-03 15:37 KST에 2025~2027년 사업기간, 총 120억원과 센터 개소를 공개했다. 연합뉴스와 파이낸셜뉴스 동시 보도의 주체·수치와 대조했으며 마감 뒤 추가 사실은 사용하지 않았다."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "광주 국가 NPU 컴퓨팅센터 예산 89억7,000만원 확정",
+      "category": "국내 정책·사업화·수요처",
+      "collected_at": "2026-12-04T00:49:24.955+09:00",
+      "original_published_at": "2026-12-03T16:15:10+09:00",
+      "original_url": "https://www.nocutnews.co.kr/news/6616721",
+      "event_id": "gwangju-national-npu-computing-center-2027-budget-pilot-2026-12",
+      "event_first_published_at": "2026-12-03T16:15:10+09:00",
+      "event_evidence_url": "https://www.nocutnews.co.kr/news/6616721",
+      "selection_tier": "primary",
+      "main_points": [
+        "국회가 2일 확정한 2027년도 예산에서 국가 NPU 전용 컴퓨팅센터 광주 설립 관련 예산은 정부안 19억7,000만원에 70억원이 증액돼 총 89억7,000만원이 반영됐다. 정부안의 19억7,000만원은 정보화전략계획 수립 성격이며, 본센터의 최종 규모와 예비타당성조사 절차는 아직 정해지지 않았다.",
+        "광주 지역은 본센터가 2030년 전후 가동될 경우 국산 NPU 상용화 시기를 놓칠 수 있다는 이유로 2027년과 2028년 각각 140억원, 총 280억원의 파일럿 사업을 제안했다. 이번 증액 70억원은 첫해 요구액의 절반이며, 인공지능산업융합사업단 데이터센터의 유휴 부지에 모듈형 장비를 설치한 뒤 본센터로 이전하는 방안이 논의되고 있다.",
+        "확정 예산서에는 증액분이 별도의 파일럿 항목으로 분리 표기되지 않아 과기정통부와 광주시가 구체 집행계획과 장비 규모를 조정해야 한다. 예산 확정과 파일럿 운영계획, 본센터 타당성 검토는 서로 다른 단계로 봐야 한다."
+      ],
+      "importance": [
+        "국산 NPU 정책이 장기 대형센터 구상과 단기 수요 창출 사이의 시간차를 어떻게 줄일지 보여주는 예산 변화다. 70억원 증액은 실제 컴퓨팅 자원을 조기에 제공할 가능성을 높였지만, 장비·운영기관·사용자 배정 방식은 후속 설계가 필요하다.",
+        "파일럿이 본센터 이전을 전제로 한 모듈형 구조로 구체화되면 초기 투자 중복을 줄이면서 기업·기관의 추론 워크로드를 먼저 검증할 수 있다. 반대로 집행계획이 늦어지면 예산 반영이 곧바로 연산자원 이용으로 이어지지 않을 수 있다."
+      ],
+      "implications": [
+        "파일럿 센터는 장비 수량보다 어떤 국산 NPU와 운영 SW를 탑재하고 누가 어떤 기준으로 이용하는지가 중요하다. 수요기관의 실제 모델, 데이터 보안, 전력·냉각, 장애 대응과 사용료 구조를 설계해야 실증이 반복 가능한 서비스로 이어진다.",
+        "기획 단계에서는 본센터 ISP와 파일럿 구축을 분리하되 장비 이전성, API·모니터링 표준, 성능·가동률 기록을 연결할 필요가 있다. 이용기업 수와 신청 건수뿐 아니라 자원 배정률, 미충족 수요, 유료 전환과 고객 워크로드의 장기 유지 여부가 정책 효과를 판단하는 지표가 될 수 있다.",
+        "향후 관찰점은 과기정통부와 광주시의 집행계획, 조달 품목과 운영주체, 2027년 실제 서비스 개시 시점이다. 본센터 예타·부지·전력 계획과 파일럿 장비 이전 방안이 함께 정리돼야 단계 간 공백과 중복투자를 줄일 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "국가 NPU 컴퓨팅센터 광주 설립, 국회 증액에도 갈 길 멀어",
+          "publisher": "노컷뉴스",
+          "published_at": "2026-12-03T16:15:10+09:00",
+          "url": "https://www.nocutnews.co.kr/news/6616721",
+          "verification": "full_text",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "노컷뉴스 원문은 2026-12-03 16:15:10 KST에 예산 증액과 파일럿 구상의 단계·한계를 공개했다. 2026-12-04 00:49 KST 수집기록, 12월 3일 11:32 KST 연합뉴스의 정부안 19억7,000만원 보도와 공개 입찰자료를 대조해 마감 전 공개 사실만 사용했다."
+        },
+        {
+          "title": "전남광주시, 내년 국비 14조 확보…전년 대비 6.8％ 증가",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-03T11:32:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261203077800054",
+          "verification": "full_text",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "연합뉴스가 2026-12-03 11:32 KST에 광주시 국비 확정 결과와 국가 NPU 전용 컴퓨팅센터 19억7,000만원을 공개했다. 증액분과 파일럿 해석은 노컷뉴스의 후속 취재와 구분해 사용했다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "DGIST 창업기업, 72억원 엣지 AI 센서·반도체 플랫폼 실증 참여",
+      "category": "국내 정책·사업화·수요처",
+      "collected_at": "2026-12-04T00:49:24.955+09:00",
+      "original_published_at": "2026-12-03T16:03:02+09:00",
+      "original_url": "https://www.imaeil.com/page/view/2026120316023787948",
+      "event_id": "dgist-sinnovations-edge-ai-sensor-semiconductor-platform-2026",
+      "event_first_published_at": "2026-12-03T16:03:02+09:00",
+      "event_evidence_url": "https://www.imaeil.com/page/view/2026120316023787948",
+      "selection_tier": "primary",
+      "main_points": [
+        "DGIST 창업기업 에스이노베이션스가 총 72억원 규모의 엣지 AI 첨단센서 설계·시스템반도체 생산 플랫폼 실증사업에 참여한다. DGIST와 포스텍, 램쉽, 에스이노베이션스가 센서와 시스템반도체의 설계·제작·검증을 지원하는 플랫폼을 구축하고 기술이전과 사업화를 추진한다.",
+        "에스이노베이션스는 자율이동로봇 운영 플랫폼 SynK를 개발해 온 경험을 바탕으로 엣지 AI 센서와 시스템반도체를 AMR에 적용하고 산업현장에서 검증할 계획이다. 연구기관의 설계 역량과 기업의 로봇 운영 데이터를 연결하는 역할을 맡는다.",
+        "공개된 단계는 사업 참여와 실증 계획이며 개별 기업에 배정되는 예산, 반도체 사양과 고객 구매물량은 제시되지 않았다. 72억원은 전체 플랫폼 사업 규모로, 에스이노베이션스 단독 투자액이나 매출로 해석하지 않았다."
+      ],
+      "importance": [
+        "국산 반도체 지원이 칩 개발 자체에서 센서·로봇·운영 소프트웨어를 묶은 산업현장 제품통합으로 이동하는 사례다. AMR처럼 지연시간과 전력, 네트워크 단절 대응이 중요한 분야는 엣지 AI 반도체의 장점을 실제 운용데이터로 검증하기 적합하다.",
+        "공용 설계·생산 플랫폼이 연구기관의 시제품과 수요기업의 제품 요구를 연결하면 소규모 기업의 제작·검증 비용을 낮출 수 있다. 성과는 플랫폼 구축보다 현장 시험을 통과한 제품과 기술이전·유상 구매에서 확인될 것이다."
+      ],
+      "implications": [
+        "엣지 AI 실증은 모델 정확도 외에 로봇의 주행·작업 주기, 센서 융합 지연, 소비전력, 발열과 장시간 가동 안정성을 함께 측정해야 한다. 기존 CPU·GPU 또는 외산 모듈 대비 교체 효과를 동일 작업조건에서 비교할 필요가 있다.",
+        "설계·생산 플랫폼은 특정 시제품 제작에 그치지 않고 IP 재사용, 패키징·보드 통합, SDK와 현장 데이터 피드백을 반복하는 구조를 갖출 때 기업 지원 효과가 커진다. 수요기업이 요구사항 정의와 성능 검수에 참여하는 정도도 사업화 가능성을 좌우한다.",
+        "후속 확인 대상은 적용할 반도체와 센서 사양, 실증 현장과 일정, 기술이전·구매 계약이다. AMR 적용 결과가 다른 제조·물류 장비로 재사용되는지까지 확인하면 플랫폼의 확장성을 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "DGIST 창업기업 에스이노베이션스, 72억원 규모 AI 반도체 사업 참여",
+          "publisher": "매일신문",
+          "published_at": "2026-12-03T16:03:02+09:00",
+          "url": "https://www.imaeil.com/page/view/2026120316023787948",
+          "verification": "full_text",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "매일신문 원문은 2026-12-03 16:03:02 KST에 참여기관, 전체 사업비 72억원과 AMR 현장 적용 계획을 공개했고 2026-12-04 00:49:24 KST 아카이브에 수집됐다. 제목·본문의 사업단계와 금액 범위를 대조해 마감 전 공개 사실만 사용했다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "ST마이크로, PICadvanced 인수로 AI 광인터커넥트 역량 확대",
+      "category": "메모리·패키징·인프라",
+      "collected_at": "2026-12-04T00:49:24.955+09:00",
+      "original_published_at": "2026-12-03T16:19:00+09:00",
+      "original_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html",
+      "event_id": "stmicroelectronics-picadvanced-acquisition-2026",
+      "event_first_published_at": "2026-12-03T16:19:00+09:00",
+      "event_evidence_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html",
+      "selection_tier": "primary",
+      "main_points": [
+        "ST마이크로일렉트로닉스는 포르투갈의 실리콘 포토닉스 설계기업 PICadvanced를 인수하는 계약을 체결했다. 거래는 통상적인 조건을 거쳐 2026년 말까지 완료될 예정이며 인수금액은 공개되지 않았다.",
+        "PICadvanced는 광집적회로와 전자집적회로 설계, 전기·광학 검증, 광학 실험실, 시제품 제작과 패키징 개발 역량을 보유하고 있다. ST는 이를 자사의 실리콘 포토닉스, BiCMOS, 첨단패키징과 대량생산 역량에 결합해 플러거블 광모듈, 근접패키지광학과 공동패키지광학용 광엔진을 일괄 제공할 계획이다.",
+        "양사는 인수 전에 이미 협업해 왔으며, ST는 이번 거래로 포르투갈에 처음 거점을 둔다. 인수의 중심 수요는 AI 인프라와 데이터센터에서 늘어나는 고대역폭·저전력 광연결이다."
+      ],
+      "importance": [
+        "AI 가속기 확장에 필요한 인터커넥트 경쟁이 광소자 제조만으로 끝나지 않고 회로 공동설계, 검증, 패키징과 양산을 묶는 수직 통합으로 진행되고 있음을 보여준다. 고객은 광엔진 성능뿐 아니라 패키지 통합과 대량생산 수율을 함께 요구한다.",
+        "전략적 인수를 통해 부족한 설계·검증 인력을 확보한 점도 중요하다. 플러거블에서 CPO로 이동할수록 파운드리, 패키징, 스위치·가속기 설계사의 공동개발 관계가 더 긴밀해질 가능성이 크다."
+      ],
+      "implications": [
+        "국내 AI반도체와 패키징 생태계에서도 광인터커넥트는 부품 조달 문제가 아니라 시스템 공동설계 역량으로 접근할 필요가 있다. 실리콘 포토닉스 공정, EIC/PIC 설계, 광섬유 결합, 열관리와 시험장비를 한 개발 흐름으로 연결해야 한다.",
+        "CPO와 NPO는 대역폭·전력 이점이 있지만 수리성, 수율, 열간섭과 표준 호환성에 따른 위험도 크다. 기술개발과 실증에서는 링크당 전력, 비트 오류율, 패키지 수율, 교체 비용과 장시간 신뢰성을 함께 비교하는 것이 유용하다.",
+        "향후 인수 완료 여부와 ST의 첫 광엔진 제품, 고객 채택 및 생산 일정이 핵심 관찰점이다. 대형 종합반도체 기업의 수직 통합이 독립 광부품·패키징 기업의 제휴와 인수 경쟁을 촉진할 수도 있다."
+      ],
+      "sources": [
+        {
+          "title": "STMicroelectronics to expand silicon photonics design and development capabilities with the acquisition of PICadvanced",
+          "publisher": "STMicroelectronics",
+          "published_at": "2026-12-03",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "ST 공식자료는 2026-12-03자로 게시됐고 Reuters가 2026-12-03 07:19 UTC, 즉 16:19 KST에 같은 인수계약과 핵심 역량을 보도했다. 아카이브는 2026-12-04 00:49:24 KST에 Reuters 보도를 수집했으며 두 공개 원문을 대조했다."
+        },
+        {
+          "title": "STMicroelectronics to acquire PICadvanced",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "published_at": "2026-12-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001078/ss7129141_6k.htm",
+          "verification": "public_primary",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "SEC 제출자료와 ST 공식자료의 거래상태·완료예정·기술범위를 대조했고, 16:19 KST Reuters 공개시각과 00:49 KST 수집기록으로 09:30 마감 전 이용 가능성을 확인했다."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Baseten, 30억달러 조달해 다중 클라우드 추론 플랫폼 확장",
+      "category": "가속기 운영 SW",
+      "collected_at": "2026-12-04T00:49:24.955+09:00",
+      "original_published_at": "2026-12-04T00:00:23+09:00",
+      "original_url": "https://news.bloomberglaw.com/financial-accounting/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+      "event_id": "baseten-series-g-three-billion-inference-platform-2026",
+      "event_first_published_at": "2026-12-04T00:00:23+09:00",
+      "event_evidence_url": "https://news.bloomberglaw.com/financial-accounting/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+      "selection_tier": "primary",
+      "main_points": [
+        "AI 추론 플랫폼 기업 Baseten은 샌즈캐피털과 알티미터가 공동 주도한 30억달러 규모 시리즈G 투자를 유치했다. 투자는 두 차례로 나뉘어 각각 260억달러와 300억달러의 기업가치를 적용했으며 엔비디아와 기존·신규 투자자들이 참여했다.",
+        "회사는 모델 라우팅, 후처리 학습, 격리형 에이전트와 추론을 하나의 플랫폼에서 제공하고 20개 이상 클라우드와 100개 이상 클러스터에서 운영한다고 밝혔다. 지난 자금조달 이후 연환산 반복매출이 3배, 최근 12개월 순매출유지율이 400%를 넘었고 기업고객 사업이 전분기 대비 6배 성장했다는 수치는 회사 발표에 기반한다.",
+        "조달자금은 대규모 고객의 전용 인프라, 다중 클라우드 라우팅과 모델 최적화 역량을 확대하는 데 쓰일 예정이다. 투자 규모와 운영지표는 공개됐지만 매출액, 고객별 계약규모와 하드웨어 조달 약정은 공개되지 않았다."
+      ],
+      "importance": [
+        "AI 인프라 자금이 GPU 보유 기업뿐 아니라 여러 클라우드와 가속기 위에서 추론 서비스를 운영하는 소프트웨어 계층으로 대규모 유입된 사례다. 모델별 성능·비용과 지역·가용성을 기준으로 트래픽을 분산하는 능력이 독립적인 인프라 사업으로 평가받고 있다.",
+        "엔비디아의 투자 참여는 하드웨어 공급자와 추론 운영 플랫폼의 이해관계가 경쟁과 협력을 동시에 띠는 구조를 보여준다. 다만 회사가 제시한 성장률은 외부감사된 매출액이 아니므로 실제 수익성과 자본효율은 별도로 확인해야 한다."
+      ],
+      "implications": [
+        "이기종 가속기 생태계에서는 컴파일러와 런타임 지원만큼 워크로드 라우팅, 자동 확장, 장애회피, 격리와 비용 관측이 중요해지고 있다. 국산 NPU가 글로벌 추론 플랫폼에 연결되려면 표준 API와 모델 호환성 외에 서비스수준 목표와 운영데이터를 제공할 수 있어야 한다.",
+        "가속기·클라우드 지원사업도 장비 대수보다 유료 토큰 처리량, 가동률, 모델 전환시간, 고객 유지율과 단위경제성을 살펴볼 필요가 있다. 장기 예약용량이나 전용 인프라 계약이 자산·전력 비용을 어떻게 분담하는지도 금융구조의 핵심이다.",
+        "향후에는 Baseten의 하드웨어 다변화, 전용 클러스터 투자와 고객 계약, 반복매출 대비 현금소진을 확인해야 한다. 대규모 자금이 운영 SW의 시장 집중을 높이는지, 반대로 새로운 가속기의 고객 접근 경로를 넓히는지도 관찰할 쟁점이다."
+      ],
+      "sources": [
+        {
+          "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
+          "publisher": "Bloomberg Law",
+          "published_at": "2026-12-04T00:00:23+09:00",
+          "url": "https://news.bloomberglaw.com/financial-accounting/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+          "verification": "full_text",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "Bloomberg 보도는 2026-12-03 15:00:23 UTC, 즉 2026-12-04 00:00:23 KST에 공개됐고 00:49:24 KST 아카이브에 수집됐다. 01:00 KST에 배포된 Baseten 공식 발표와 투자규모·주도기관·운영지표를 대조했다."
+        },
+        {
+          "title": "Baseten Raises $3 Billion to Help Companies Build Durable Intelligence",
+          "publisher": "Baseten / GlobeNewswire",
+          "published_at": "2026-12-04T01:00:00+09:00",
+          "url": "https://www.globenewswire.com/de/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-04T09:42:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "공식 보도자료는 2026-12-03 11:00 ET, 즉 2026-12-04 01:00 KST에 공개됐다. 마감 전 공개된 Bloomberg 보도와 금액·투자자·플랫폼 범위를 대조했으며 회사 제시 운영지표는 회사 주장으로 구분했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 전체 아카이브와 국내 NPU 기업·협력사 공개자료를 확인했다. 모빌린트의 조달 등록과 고속도로 관제 적용을 선정하고 리벨리온·퓨리오사AI·딥엑스·하이퍼엑셀 공식 채널을 보완 검색했다. 딥엑스 발전소 로봇은 12월 1일 이전 회차에서 검토된 사건이고 당일 새 공식 발표는 없었다. 09:20·09:27 수집 기록은 없고 최신 실제 수집은 2026-12-04 00:49:21 KST였으며 nipa-ai-chip은 empty라 공개 원문 검색으로 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP와 중앙정부·지자체·공공기관의 NPU 예산, 조달, 실증센터, 데이터센터와 기업지원 공고를 확인했다. 광주 AI반도체 검증센터 개소, 국가 NPU 전용 컴퓨팅센터 2027년 예산 증액, DGIST 엣지 AI 플랫폼 실증을 각각 운영 개시·예산 확정 및 집행계획 조정·사업 참여 단계로 구분해 선정했다. NIPA 12월 3일 신규 게시물은 일반 행사 안내로 확인했으며 지역 전체 국비 규모를 NPU 개별 예산으로 사용하지 않았다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "엔비디아 상원 청문회·중국 수출통제, AWS Trainium·Vera Rubin, 글로벌 AI칩 기업과 인수 후보를 비교했다. 12월 3일 청문회는 최근 14일 원고의 수출통제·Megaspeed 사건과 중복성이 높고 새 규칙 확정이 없어 제외했다. 12월 1일 AWS·Trainium 공개는 48시간 기준 밖이어서 제외했으며, PICadvanced 인수와 Baseten 추론 플랫폼 조달을 각각 인터커넥트 전략과 운영 생태계 변화로 선정했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "ROCm, vLLM, SGLang, 국내 NPU SDK·런타임과 다중 클라우드 추론 플랫폼을 검색했다. 12월 3~4일 새 독립 릴리스는 확인되지 않았고 ROCm 10.2는 11월 18일 공개라 신규 사건에서 제외했다. 모빌린트의 풀스택·조달 진입과 Baseten의 모델 라우팅·추론 운영 플랫폼 확장을 운영 SW 관점에서 비교해 선정했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·실리콘 포토닉스·인터커넥트와 AIDC 전력·용수·인허가·금융 후보를 확인했다. ST의 PICadvanced 인수는 설계·검증·패키징·양산을 결합하는 AI 광인터커넥트 변화로 선정했다. 통상적인 HBM 가격·소재장비 기사와 12월 1일 AWS 시스템 공개는 신규성·상대적 업무 관련성이 낮아 제외했다. 광주 NPU 파일럿은 장비·전력·운영계획이 후속 확정 대상임을 별도로 기록했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국산 NPU가 공공 CCTV 현장에 통합된 기존 적용을 바탕으로 새 서버를 혁신장터에 등록해 고객 검증과 조달 채널을 함께 보여주는 사업화 진전이다."
+      },
+      {
+        "article_number": 2,
+        "reason": "국산 AI반도체의 호환성·안정성·사용성·확장성과 국제인증을 공용 시설에서 검증하는 체계가 실제 운영 단계에 들어가 도입·수출 연결성을 판단할 수 있다."
+      },
+      {
+        "article_number": 3,
+        "reason": "장기 본센터 계획과 별도로 2027년 예산이 89억7,000만원으로 확정돼 국산 NPU 연산자원의 조기 파일럿 구축과 집행 설계가 구체적인 정책 과제가 됐다."
+      },
+      {
+        "article_number": 4,
+        "reason": "센서·시스템반도체 생산 플랫폼과 AMR 운영기업의 산업현장 검증을 결합해 국산 엣지 AI의 수요기업 제품통합·사업화 경로를 보여준다."
+      },
+      {
+        "article_number": 5,
+        "reason": "실리콘 포토닉스 설계·검증·패키징 역량을 인수해 AI 광엔진을 일괄 공급하려는 전략으로 글로벌 인터커넥트 경쟁의 구조적 변화를 보여준다."
+      },
+      {
+        "article_number": 6,
+        "reason": "30억달러 조달과 20개 이상 클라우드·100개 이상 클러스터 운영이 공개돼 추론 운영 SW와 인프라 금융이 결합하는 시장 변화를 확인할 수 있다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
+        "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/",
+        "reason": "상원 청문회에서 수출허가 집행과 준법감시 쟁점이 추가됐으나 최근 14일 원고가 엔비디아 수출통제·GPU 추적·Megaspeed를 연속 다뤘고 이번에 새 규정이나 허가 취소가 확정되지 않아 반복도를 낮췄다."
+      },
+      {
+        "title": "Amazon EC2 P7 instances powered by NVIDIA Vera Rubin are now generally available",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+        "reason": "공식 공개일이 12월 1일로 이번 회차의 48시간 보완 범위보다 앞서며 12월 3일 후속 보도에서 독립적인 새 가용지역·계약 사실이 확인되지 않았다."
+      },
+      {
+        "title": "DEEPX DX-M1 Powers Korea's First NPU-Based Power Plant Patrol Robot",
+        "url": "https://newsroom.deepx.ai/",
+        "reason": "12월 1일 공식 발표와 발전소 현장 수치는 최근 회차에서 이미 검토된 사건이며 12월 3일 검색에서 추가 고객·구매·운영 성과가 확인되지 않았다."
+      },
+      {
+        "title": "ROCm 10.2.0: Advancing Performance, Stability, and Developer Experience",
+        "url": "https://rocm.blogs.amd.com/ecosystems-and-partners/rocm-10.2-blog/README.html",
+        "reason": "vLLM·SGLang·PyTorch 업데이트는 운영 SW 측면에서 중요하지만 11월 18일 공개된 릴리스로 이번 48시간 기준에 맞지 않고 당일 새 채택 사례도 확인되지 않았다."
+      },
+      {
+        "title": "전남광주시, 내년 국비 14조 확보…전년 대비 6.8％ 증가",
+        "url": "https://www.yna.co.kr/view/AKR20261203077800054",
+        "reason": "지역 전체 국비 기사 자체는 범위가 넓어 독립 선정하지 않았다. 본문의 NPU 센터 19억7,000만원은 증액 70억원과 파일럿 쟁점을 검증한 노컷뉴스 원문과 결합해 기사 3의 교차출처로만 사용했다."
+      }
+    ],
+    "count_reason": "마감 전 72시간 아카이브와 다섯 영역 보완검색에서 공개 본문·시의성·사건 독립성을 확인한 6개 이슈를 선정했다. 국내 NPU 현장·조달, 검증 인프라, 정책 예산, 수요산업 제품통합, 광인터커넥트 인수와 추론 운영 SW·금융을 포괄하며 엔비디아 청문회와 이전 릴리스는 중복·기간 기준 때문에 7건 확장 요건을 충족하지 않았다.",
+    "company_overlap_review": "같은 중심기업이 두 기사 이상 반복되지 않는다. 광주 지역은 기사 2와 3에 공통으로 등장하지만 기사 2는 이미 개소한 제품 시험·국제인증 시설이고 기사 3은 2027년 NPU 컴퓨팅 자원 예산과 파일럿 집행계획으로 시설·예산·정책 단계와 판단용도가 독립적이다.",
+    "candidate_counts": {
+      "discovered": 4066,
+      "time_eligible": 2155,
+      "independent_events": 13,
+      "verified": 10,
+      "selected": 6,
+      "basis": "python mail/candidates.py가 docs/data/archive/index.json과 2026-11·2026-12 전체 아카이브에서 마감 전 72시간부터 작성시점까지 4,066건을 발견하고 48시간 발행조건에 맞는 2,155건을 집계했다. 업무 관련성이 높은 13개 독립 사건을 비교해 공개 본문을 충분히 확인한 10개 중 6개를 선정했다. 직접 보완검색은 09:20·09:27 수집 공백을 메우기 위해 다섯 영역의 정부·기관·기업·공개 보도 원문을 확인했으며 아카이브 수치에 중복 가산하지 않았다."
+    },
+    "history_review": {
+      "start_date": "2026-11-20",
+      "end_date": "2026-12-03",
+      "checked_dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "note": "최근 14일 briefings/ready 원고 14개를 제목·주요 사실·출처·event_id와 selection_audit까지 읽고 사건 단위로 비교했다. 12월 2일 원고가 광주 NPU센터를 계획 단계 후보로 검토했으나 12월 3일 국회 증액·확정은 실질적 새 사실이다. 엔비디아 수출통제와 딥엑스 발전소 로봇은 최근 회차와 중복돼 제외했고 나머지 5건은 이전 원고에 게재되지 않은 사건으로 확인했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "고속도로 현장 적용은 9월 공개 사실로 배경에 한정했고, 이번 중심인 MLS-H106 혁신장터 등록과 서버 제품군 확장은 최근 14일 원고에 게재되지 않은 신규 사건이다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 광주 AI반도체 검증센터의 실제 개소, 8종 장비와 올해 10종 제품 검증계획이 없다."
+      },
+      {
+        "article_number": 3,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-02"
+        ],
+        "new_fact": "국회 확정 과정에서 정부안 19억7,000만원에 70억원이 증액돼 2027년 관련 예산이 89억7,000만원이 됐고 파일럿 설비 활용 구상이 구체화됐다.",
+        "evidence_url": "https://www.nocutnews.co.kr/news/6616721",
+        "note": "12월 2일 원고의 감사기록은 AICA NPU센터를 계획 단계 후보로만 검토했다. 12월 3일 예산 확정·증액은 규모와 집행 가능성을 바꾼 실질적 후속 사실이다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 DGIST·포스텍·램쉽·에스이노베이션스의 엣지 AI 센서·시스템반도체 플랫폼과 AMR 현장 실증 참여가 없다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 ST의 PICadvanced 인수계약과 광엔진 설계·검증·패키징 수직통합 사건이 없다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 Baseten의 30억달러 시리즈G, 다중 클라우드·클러스터 운영규모와 추론 플랫폼 확장 사건이 없다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "국산 NPU 고객 도입 공동개발 실증 매출 2026-12-03; site:rebellions.ai OR site:furiosa.ai OR site:deepx.ai OR site:hyperaccel.ai December 3 2026 NPU announcement; 모빌린트 혁신장터 MLA400 MLS-H106",
+          "official_sources": "모빌린트 고객사례 https://mobilint.com/resources/success-stories/4000-highway-camera-channels-nationwide-now-ai-sees-it-first-intellivix-x-mobilint, 딥엑스 뉴스룸 https://newsroom.deepx.ai/, 리벨리온·퓨리오사AI·하이퍼엑셀 공식 채널과 이데일리 공개본문을 확인했다.",
+          "result": "모빌린트의 새 조달 등록과 서버 제품군 확장을 선정했다. 다른 국내 NPU 공식 채널에서는 마감 전 새로운 고객·계약·운영성과를 확인하지 못했고, 딥엑스 발전소 로봇은 최근 회차와 중복됐다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr 2026년 12월 3일 AI반도체 NPU 보도자료 공고; 2026년 12월 3일 지자체 NPU AI반도체 예산 실증 조달 광주 대구 부산 경기; 국가 NPU 컴퓨팅센터 광주 예산 파일럿",
+          "official_sources": "NIPA 전체 사업·공지 https://www.nipa.kr/home/bsnsAll/00/nttList?bbsNo=1&bsnsDtlsIemNo=&curPage=1&tab=3, 조달청 기본계획 용역 공개자료 https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01473344&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03#page=1, 연합뉴스·전자신문·노컷뉴스 공개본문을 확인했다.",
+          "result": "검증센터 개소, NPU센터 예산 증액, DGIST 엣지 AI 실증을 선정했다. NIPA 12월 3일 게시물은 일반 행사 안내였고 다른 지역에서 마감 전 확정된 신규 NPU 조달·예산 사건은 확인되지 않았다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 3 2026 AI accelerator acquisition silicon photonics official; Nvidia Senate China chip export hearing December 3 2026; AWS Trainium Vera Rubin official availability",
+          "official_sources": "ST 공식자료 https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html, SEC 6-K https://www.sec.gov/Archives/edgar/data/932787/000094787126001078/ss7129141_6k.htm, AWS 공식자료와 Reuters·AP 공개보도를 확인했다.",
+          "result": "ST의 PICadvanced 인수를 선정했다. 엔비디아 청문회는 최근 수출통제 보도와 반복되고 새 규칙 확정이 없어 제외했으며 AWS·Trainium 사건은 48시간 기준 밖이었다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 3 2026 ROCm vLLM runtime compiler AI accelerator official release; Baseten inference platform Series G; 국내 NPU SDK 런타임 운영 SW 2026-12-03",
+          "official_sources": "vLLM 문서 https://docs.vllm.ai/en/latest/getting_started/installation/gpu/, ROCm 10.2 공식자료 https://rocm.blogs.amd.com/ecosystems-and-partners/rocm-10.2-blog/README.html, Baseten 공식 발표 https://www.globenewswire.com/de/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html 를 확인했다.",
+          "result": "Baseten의 다중 클라우드 추론 플랫폼 확장을 선정했다. ROCm·vLLM에서 이번 마감 전 새 독립 릴리스는 확인되지 않았고 11월 18일 ROCm 10.2는 기간 밖이었다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026-12-03 HBM advanced packaging interconnect silicon photonics AI data center official; ST PICadvanced acquisition; 한국 AIDC 전력 용수 인허가 NPU 센터 2026-12-03",
+          "official_sources": "ST 공식자료와 SEC 제출자료, 광주 NPU센터 공개 입찰자료, 연합뉴스·노컷뉴스 공개본문을 대조했다.",
+          "result": "광인터커넥트 설계·패키징 수직통합을 보여주는 PICadvanced 인수를 선정했다. 통상적 HBM 가격·소재장비 기사는 고객·공급망 구조의 중대한 새 변화가 없어 제외했다."
+        }
+      },
+      "alternative_sources": "09:20·09:27 수집 기록이 없고 최신 실제 수집이 00:49 KST여서 다섯 영역을 웹과 공식 채널로 직접 보완했다. 전자신문·매일신문·이데일리 원문은 공개본문으로 확인했고, 날짜만 표시된 ST·Baseten 공식자료는 시각이 있는 Reuters·Bloomberg 보도와 00:49 KST 아카이브 수집기록으로 마감 전 공개를 입증했다. 일부 해외 유료벽 후보는 SEC·기업 보도자료와 공개 재배포본으로 대조했으며 확인되지 않은 수치나 원문 전문은 사용하지 않았다."
+    },
+    "shared_original_reviews": []
+  }
+}
