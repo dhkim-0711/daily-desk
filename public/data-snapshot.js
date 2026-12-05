@@ -1,5 +1,5 @@
 window.__DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-05T08:00:39.453Z",
+  "generatedAt": "2026-12-05T08:14:40.014Z",
   "news": {
     "articles": [
       {
@@ -1000,6 +1000,26 @@ window.__DASHBOARD_DATA__ = {
         "score": 26
       },
       {
+        "title": "2026년 AI바우처 지원사업 최종선정 과제 대상 안내 - 정보통신산업진흥원",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd3B3QXlwUTlhT1h1QzhpX091UTlOenZPTGxpSUZmM0Jad1Azb1BNUU5nWUhnY0pvQnpEaGRiMXBSbU10cmNBWWxjYkxVUkpZYjAtckFYYzVYNEJ5Vk5KNVJFaG1fLVlZcWFDcE1XZmtnWTZ0MWJTelNtd1FTazdfWWI4RWFZUFlWZFdRLXB4NDhHeHdtVjlxSzgxNlN1endkTXc1UkdtcE9GQ2lZQzNJdC1YT21LZGlpZlAzRk1R?oc=5",
+        "publishedAt": "Fri, 04 Dec 2026 20:20:17 GMT",
+        "summary": "2026년 AI바우처 지원사업 최종선정 과제 대상 안내 &nbsp;&nbsp; 정보통신산업진흥원",
+        "outlet": "정보통신산업진흥원",
+        "outletUrl": "https://nipa.kr",
+        "source": "정부·공공기관 공식자료",
+        "sourceIds": [
+          "official-korea-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "정책",
+        "score": 26
+      },
+      {
         "title": "AI training and KV Cache inference on GKE with Managed Lustre - Google Cloud",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEwxa1hxdkN1aEl4UjRUcEZnRmphZWppQW13Wkl1SWFXRVNZNTdlY21OSWV4WkswNjRWU1pkcExjZEQ0RkxkT1VwZ2JaUjlQR0xaLUlnMnZZZnhjTEhvODhOTnV3cFh5MTRqUVhvRTRFSGxkVVRKQzBnb3owbUw1ckxUbkZXMkZybEF0ck1PbHVnLXVjVDhYd0FzSklsNWtyNGoyUXBBLWpRSVFYdElCanlxdTNyb2MwMjM4a1Vzbw?oc=5",
         "publishedAt": "Fri, 04 Dec 2026 17:19:03 GMT",
@@ -1481,7 +1501,8 @@ window.__DASHBOARD_DATA__ = {
           "korea-npu",
           "deepx",
           "ai-chip-public-program",
-          "npu-commercialization"
+          "npu-commercialization",
+          "korea-global-chip-cooperation"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -2540,7 +2561,7 @@ window.__DASHBOARD_DATA__ = {
       },
       {
         "title": "NIPA·현대차, 오픈소스 협력 로봇·AI로 확대 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xa3h4UnNybnc2eWUwampuSTBZRHJ1WVRsYmp0LUJOaWZJZ2p5cEgwUHU2WmR0WTZiZzNVZHFlcG5VNU43dWt0U29EMWtvSm8yZlk5NGUwQXNQd2PSAWBBVV95cUxNSWNrWUZYeURpUHo4dmVZbno5czA5UWZLUGwxQ0VaSUtBN0dSUmE3MEZ1TGUyWG5pMjk4bDRwWjJndXZfTFhwSWRVczFMQzZmZjlaaWxsNERWVWFGeVE1VXI?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JY2tZRlh5RGlQejh2ZVluejlzMDlRZktQbDFDRVpJS0E3R1JSYTcwRnVMZTJYbmkyOThsNHBaMmd1dl9MWHBJZFVzMUxDNmZmOVppbGw0RFZVYUZ5UTVVctIBYEFVX3lxTE1JY2tZRlh5RGlQejh2ZVluejlzMDlRZktQbDFDRVpJS0E3R1JSYTcwRnVMZTJYbmkyOThsNHBaMmd1dl9MWHBJZFVzMUxDNmZmOVppbGw0RFZVYUZ5UTVVcg?oc=5",
         "publishedAt": "Thu, 03 Dec 2026 04:47:39 GMT",
         "summary": "NIPA·현대차, 오픈소스 협력 로봇·AI로 확대 &nbsp;&nbsp; 연합뉴스",
         "outlet": "연합뉴스",
@@ -3127,6 +3148,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
+        "title": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWQ3aDc3T3JlWTQwNDFzUjd2SG1jRHR5S0VORzBGb25qU0VmLWpWNzZmNmlMejF1ZjRiRl8zUHV3SUJub29fNEY3VS1lNGRkaGZveWdsNUlTMGdyMkV2Q2ktM0p0TkQzaXNjaTlOYmJ1VlVST2dHM0I5V0dhZFNud1VXV0FCMFEtZXVIaEpIVDg3LVNoeF9GcGxIYnRCZXNtRWc?oc=5",
+        "publishedAt": "Sat, 05 Dec 2026 07:14:00 GMT",
+        "summary": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock &nbsp;&nbsp; Yahoo Finance",
+        "outlet": "Yahoo Finance",
+        "outletUrl": "https://finance.yahoo.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "AI인프라",
+          "NVIDIA"
+        ],
+        "issueCategory": "AI시장",
+        "score": 23
+      },
+      {
         "title": "Meta Muse Charm Launches as $299 USD Pocket AI Agent - https://jamonline.ph/",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LZW5pWHUtZnlkWWI0MlNpN1FhdEcyU2VXbzhfWFJrRk9iZTlHczQ2RG1FMTBVRTZZc3VYM0lBbm5xRk10NVJJS2VEdllTaEpPQzJ3RjBaV1hNTGJnRWdsQVdiYjFzZVhOalpzZ1RfZzIyR19aMDhr?oc=5",
         "publishedAt": "Sat, 05 Dec 2026 06:37:37 GMT",
@@ -3353,29 +3397,6 @@ window.__DASHBOARD_DATA__ = {
         "taxonomyHits": [
           "NVIDIA",
           "투자·M&A"
-        ],
-        "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
-        "title": "Palantir and Armada Partner to Accelerate Sovereign AI Infrastructure - HPCwire",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYktRdTFhUFAtcWVJM21GOHkxVmsxcFFnYVBrTzlkX1dfajBWLWFkeEg1elc4Nzk3LVk5cmlWOWlpNUQtUUkyX0Z3NUVxS0RCNHA2YkhKYmk2d1FQQ0s3blhNcjRCaWxrSzFRNkxQQ1VxWHFuYXZWb0YtVjV4ZDVJMlU1S0VzWENfbXRoeTRhckJpRm02QVJjcEFQRmNLRFR3akJKd0JTUkVLZEctZVJTcHdqRkNVWjNqaGRN?oc=5",
-        "publishedAt": "Fri, 04 Dec 2026 22:42:22 GMT",
-        "summary": "Palantir and Armada Partner to Accelerate Sovereign AI Infrastructure &nbsp;&nbsp; HPCwire",
-        "outlet": "HPCwire",
-        "outletUrl": "https://www.hpcwire.com",
-        "source": "해외 정책·투자",
-        "sourceIds": [
-          "global-policy"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Arm"
-        ],
-        "taxonomyHits": [
-          "AI인프라",
-          "수출통제·공급망"
         ],
         "issueCategory": "AI시장",
         "score": 23
@@ -3869,6 +3890,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
+        "title": "알고리즘 발견 AI 하이버지, 4천만 달러 투자유치…엔비디아 참여 - 와우테일",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KcV9RWjByaHBuRXZmYmF0Y2s2ekRNVXdLUFZnd1lqc3VuSzVqX2d2Ry1hc05iYWl6eTJldTB6WXk5WHZ3QldQcGx2NGVyWWc?oc=5",
+        "publishedAt": "Fri, 04 Dec 2026 09:05:21 GMT",
+        "summary": "알고리즘 발견 AI 하이버지, 4천만 달러 투자유치…엔비디아 참여 &nbsp;&nbsp; 와우테일",
+        "outlet": "와우테일",
+        "outletUrl": "https://wowtale.net",
+        "source": "해외 빅테크 국내 보도",
+        "sourceIds": [
+          "korea-global-ai-companies"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 23
+      },
+      {
         "title": "Parents Sue Google to Remove Gemini AI From Schools, Citing Harm to Children - Law Commentary",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUV4NWFoanFkajJzWWstalpmRWx2QlFRdVBIVnZGQ0dFb1l1emlvMTFiOGg3ZGNVTkExRVZ2NmNoRkZ0eXA0dDA3YnNYc2pjd0pnUmU3cnBxaDM2ODZieWw5UExFMzA5dm1pd3R4TWtGczJTV2tKcFdObVJrcVB4VjhseGRBMFRzYWRvaHJWb3dhUQ?oc=5",
         "publishedAt": "Thu, 03 Dec 2026 21:36:00 GMT",
@@ -3978,54 +4022,6 @@ window.__DASHBOARD_DATA__ = {
         "taxonomyHits": [
           "NVIDIA",
           "파운드리·패키징"
-        ],
-        "issueCategory": "AI시장",
-        "score": 22
-      },
-      {
-        "title": "딥엑스, NPU 기업 첫 ‘수출의 탑’…국산 AI 반도체 해외 판로 확대 - 쿠키뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mLUlMRUlMNW5DTEw4YTNsaUJfLWViR3dvTHk4M0NIaG91QXA4eDc4UTJTLU9NWmFfOElyOU9uenNKOG5TNUJuZU5ocExkSTkxZjhCWGZGcTIxVXZMWjFpeXp3NA?oc=5",
-        "publishedAt": "Fri, 04 Dec 2026 04:58:13 GMT",
-        "summary": "딥엑스, NPU 기업 첫 ‘수출의 탑’…국산 AI 반도체 해외 판로 확대 &nbsp;&nbsp; 쿠키뉴스",
-        "outlet": "쿠키뉴스",
-        "outletUrl": "https://www.kukinews.com",
-        "source": "국내 NPU 기업",
-        "sourceIds": [
-          "korea-npu",
-          "deepx",
-          "npu-commercialization"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "딥엑스"
-        ],
-        "taxonomyHits": [
-          "NPU",
-          "딥엑스"
-        ],
-        "issueCategory": "NPU",
-        "score": 22
-      },
-      {
-        "title": "South Korean Substrate Stocks Surge as AI Investment Fears Ease: Samsung Electro-Mechanics Up 7.6%, Daeduck Electronics Up 8.4% - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFV29aaVVwREtmdjFvYUZ3SVlxNWZ6bHdjZkI3MjFKOXFsMHlSWXZtYUR6TVNZem52VGxGd1hGeWZ5aEJYOE9RWGZoUVBMM1dhcFZOLU5BUVJGbVluZUJ6cWJ0LS1mSlRlUDdBcENYU214Sno5X2c?oc=5",
-        "publishedAt": "Fri, 04 Dec 2026 00:36:00 GMT",
-        "summary": "South Korean Substrate Stocks Surge as AI Investment Fears Ease: Samsung Electro-Mechanics Up 7.6%, Daeduck Electronics Up 8.4% &nbsp;&nbsp; BigGo Finance",
-        "outlet": "BigGo Finance",
-        "outletUrl": "https://finance.biggo.com",
-        "source": "해외 정책·투자",
-        "sourceIds": [
-          "global-policy"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Samsung"
-        ],
-        "taxonomyHits": [
-          "AI시장",
-          "투자·M&A"
         ],
         "issueCategory": "AI시장",
         "score": 22
@@ -6258,7 +6254,7 @@ window.__DASHBOARD_DATA__ = {
         "currency": "USD",
         "changePct": -5.092591388311559,
         "previousClose": 7688.62,
-        "marketTime": "2026-12-04T21:45:25.000Z",
+        "marketTime": "2026-12-04T21:00:00.000Z",
         "closes": [
           7353.72998046875,
           7376.85986328125,
@@ -6827,14 +6823,14 @@ window.__DASHBOARD_DATA__ = {
         ]
       }
     ],
-    "generatedAt": "2026-12-05T08:00:36.641Z"
+    "generatedAt": "2026-12-05T08:14:37.917Z"
   },
   "briefing": {
     "date": "2026년 12월 5일 토요일",
     "summary": [
       "오늘의 최상위 이슈: 엔비디아 7.8%·AMD 8% 급락…AI 투자 회의론에 뉴욕증시 ‘휘청’ - 전남일보|진일보",
-      "강한 기술·시장 신호: NPU 24, AI인프라 10, 데이터센터 9, 온디바이스AI 6, 추론 8",
-      "주요 기업 신호: 딥엑스 18, 모빌린트 7, 퓨리오사AI 1, 리벨리온 1, 하이퍼엑셀 0"
+      "강한 기술·시장 신호: NPU 23, AI인프라 10, 데이터센터 9, 온디바이스AI 6, 추론 8",
+      "주요 기업 신호: 딥엑스 17, 모빌린트 7, 퓨리오사AI 1, 리벨리온 1, 하이퍼엑셀 0"
     ],
     "leadArticles": [
       {
@@ -7075,7 +7071,7 @@ window.__DASHBOARD_DATA__ = {
       "technologies": [
         [
           "NPU",
-          24
+          23
         ],
         [
           "AI인프라",
@@ -7105,7 +7101,7 @@ window.__DASHBOARD_DATA__ = {
       "companies": [
         [
           "딥엑스",
-          18
+          17
         ],
         [
           "모빌린트",
@@ -7125,7 +7121,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "NVIDIA",
-          50
+          52
         ],
         [
           "Google",
@@ -7133,7 +7129,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "Arm",
-          7
+          6
         ],
         [
           "AMD",
@@ -7144,11 +7140,11 @@ window.__DASHBOARD_DATA__ = {
           4
         ],
         [
-          "Samsung",
-          2
+          "Broadcom",
+          1
         ],
         [
-          "Broadcom",
+          "Samsung",
           1
         ]
       ]
@@ -7244,19 +7240,19 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "NPU",
-          26
+          25
         ],
         [
           "정책",
-          32
+          33
         ],
         [
           "국내 기사",
-          130
+          131
         ],
         [
           "해외 기사",
-          50
+          49
         ]
       ],
       "sections": [
