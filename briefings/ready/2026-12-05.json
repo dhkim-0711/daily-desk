@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-05",
+  "cutoff_at": "2026-12-05T09:30:00+09:00",
+  "window_start": "2026-12-04T09:30:00+09:00",
+  "created_at": "2026-12-05T09:59:06+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "딥엑스는 2025년 7월~2026년 6월 수출액 233만달러를 기록해 직전 1년 39만달러보다 약 6배 성장했고, 국내 NPU 전문기업 최초로 200만달러 수출의 탑을 받았다.",
+        "국산 NPU의 성과가 구매주문과 제품통합을 넘어 실제 통관 수출액으로 확인되면서 시장 다변화와 반복 매출을 검증할 수 있는 단계로 이동했다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "노타는 1조1,000억 매개변수 아마존 에르고를 100만 토큰 문맥 환경에서 최적화해 필요한 엔비디아 B200 GPU를 자체 평가 기준 8장에서 4장으로 줄였다고 밝혔다.",
+        "모델 경량화와 양자화, vLLM 패치, GPU 커널을 묶는 운영 SW가 가속기 투자비와 서비스 원가를 좌우하는 독립적인 경쟁 계층으로 부상했다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "나주시는 3조원 규모 첨단패키징 투자계획과 연계해 후공정 기업 21곳에 투자 제안을 보내고 47만평 규모 산업용지 조성과 현장 유치 활동을 추진한다.",
+        "대형 후공정 공장 구상을 공급기업 집적과 부지·인센티브 실행으로 연결하려는 지역 산업기반 경쟁이 구체적인 기업 유치 단계로 들어갔다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "인텔 파운드리는 삼성전자·SK하이닉스·마이크론 HBM을 9배 레티클 크기 EMIB-T AI 패키지에 탑재하는 검증을 마치고 120×120㎜급 패키지 양산에 착수했다.",
+        "AI 가속기의 병목이 웨이퍼 공정뿐 아니라 초대형 패키징 수율과 HBM 공급자 선택권으로 옮겨가면서 TSMC CoWoS 외 대안의 상용성이 시험받게 됐다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "아마존은 2027년 하반기 출시할 Trainium4에 HBM4·HBM4E를 적용하기 위해 삼성전자·SK하이닉스와 기술·공급 협의를 진행하고 있으며 아직 공급계약은 체결되지 않았다.",
+        "하이퍼스케일러 자체 가속기가 차세대 HBM의 주요 수요처로 확대되면서 국내 메모리 기업의 고객 맞춤 설계와 장기 공급 협상 범위가 넓어지고 있다."
+      ]
+    },
+    {
+      "article_numbers": [6],
+      "bullets": [
+        "미국의 AI칩 원격접속 규제 이후 바이트댄스용 브라질 300MW 데이터센터의 12억달러 신디케이트론이 목표 시점을 넘겨 재검토되고 있다.",
+        "수출통제가 장비 조달을 넘어 데이터센터의 대출 심사와 자본비용에 반영되면서 가속기 구성과 접근 통제가 프로젝트 금융의 핵심 조건이 됐다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "딥엑스, 국내 NPU 기업 첫 200만달러 수출의 탑…수출 6배 성장",
+      "category": "국내 NPU·수출 사업화",
+      "collected_at": "2026-12-04T20:01:19.839+09:00",
+      "original_published_at": "2026-12-04T11:36:00+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261204078000017?section=industry%2Ftechnology-science",
+      "main_points": [
+        "딥엑스는 4일 제63회 무역의 날 기념식에서 국내 NPU 전문기업 최초로 200만달러 수출의 탑을 받았다. 수상 기준기간인 2025년 7월부터 2026년 6월까지 수출액은 약 233만달러로, 직전 1년의 약 39만달러보다 6배 늘었다.",
+        "회사는 2025년 8월 삼성전자 파운드리 5나노 공정으로 1세대 엣지 AI 반도체 DX-M1 양산을 시작한 뒤 수출이 확대됐다고 설명했다. DX-M1은 로봇·산업용 PC 등에서 1~5W 수준으로 비전 AI와 소형언어모델 추론을 처리하도록 설계됐다.",
+        "수출 지역도 중국·홍콩 비중이 79.6%에서 45.4%로 낮아지고 미국 19.0%, 벨기에 15.9%, 싱가포르 8.7%로 다변화됐다. 딥엑스가 10월 14일 기준 공개한 10여개국 88건, 1,330만달러 규모 구매주문은 향후 납품 후보로, 이번 수출의 탑 집계에 반영된 실제 수출액과 구분된다."
+      ],
+      "importance": [
+        "국산 NPU의 해외 사업화 성과가 협약·시제품·구매의향을 넘어 일정 기간의 실제 수출액으로 확인됐다는 점이 중요하다. 양산 개시 뒤 1년 만에 수출액이 6배 늘고 특정 지역 의존도가 낮아진 것은 제품 공급과 현지 기술지원 체계가 초기 매출로 연결되기 시작했음을 보여준다.",
+        "다만 233만달러는 초기 시장 검증 규모이며 구매주문 1,330만달러 전부가 매출로 전환된 것은 아니다. 주문의 납품 전환율, 고객별 반복구매와 지역별 수익성이 다음 사업화 수준을 가를 지표다."
+      ],
+      "implications": [
+        "엣지 NPU 시장에서는 최고 성능보다 고객 장비에 들어가는 보드·드라이버·모델 변환도구와 장기 공급능력이 수출 확대를 결정한다. 수출국 다변화가 이어지면 산업용 PC, 로봇, 카메라 등 제품군별로 표준화된 통합 패키지를 축적할 수 있다.",
+        "국내 파운드리에서 양산한 칩의 해외 매출이 늘면 팹리스 지원의 평가 기준도 샘플 공급 건수에서 납품·재구매·총마진으로 구체화될 수 있다. 해외 유통사 주문과 최종 수요기업의 채택을 구분해 추적하는 것이 필요하다.",
+        "차세대 2나노 DX-M2 개발은 성능 향상과 함께 기존 DX-M1 고객의 소프트웨어 자산을 얼마나 이어받는지가 중요하다. 세대 전환 과정에서 호환성과 공급 안정성을 유지해야 초기 수출 고객이 반복 매출 기반으로 남을 수 있다."
+      ],
+      "event_id": "deepx-two-million-export-tower-sixfold-growth-2026",
+      "event_first_published_at": "2026-12-04T11:36:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261204078000017?section=industry%2Ftechnology-science",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "AI 반도체 딥엑스, 200만달러 수출의 탑…전년보다 6배 성장",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-04T11:36:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261204078000017?section=industry%2Ftechnology-science",
+          "verification": "full_text",
+          "verified_at": "2026-12-05T09:56:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "노타, 아마존 에르고 최적화로 B200 GPU 필요량 절반 감축",
+      "category": "가속기 운영 SW·추론 최적화",
+      "collected_at": "2026-12-04T20:01:19.839+09:00",
+      "original_published_at": "2026-12-04T10:55:00+09:00",
+      "original_url": "https://www.newspim.com/news/view/20261204000447",
+      "main_points": [
+        "노타는 아마존이 1일 공개한 1조1,000억 매개변수 오픈웨이트 모델 에르고에 자체 최적화 기술을 적용했다고 밝혔다. 100만 토큰 문맥과 답변 생성용 보조 모델 DSpark를 함께 구동하는 자체 평가에서 필요한 엔비디아 B200 GPU를 8장에서 4장으로 줄였다.",
+        "회사는 아마존이 MXFP4 형식으로 공개한 모델에 레이어별 제거 비율을 달리하는 비균일 프루닝을 적용했고, 엔비디아 GPU용 NVFP4 양자화 모델도 공개했다. 모델 변환뿐 아니라 vLLM 실행 패치와 B200 맞춤형 GPU 커널 최적화를 함께 제공했다.",
+        "이번 수치는 노타가 구성한 시험환경의 자체 평가 결과다. 공개 기사에는 최적화 전후의 처리량·지연시간·정확도와 제3자 재현 결과, 아마존과의 유상 공급계약 여부는 제시되지 않았다."
+      ],
+      "importance": [
+        "대형 모델의 경제성이 칩 수량만이 아니라 프루닝·양자화·서빙엔진·커널을 함께 조정하는 운영 SW에 의해 크게 달라질 수 있음을 보여준다. 동일 모델을 절반의 GPU로 구동할 수 있다면 고객의 초기 장비비와 전력·상면 부담을 줄이는 직접적인 사업가치가 생긴다.",
+        "특정 모델 공개 직후 하드웨어별 실행 패키지를 제공한 속도도 의미가 있다. 가속기 시장이 다변화될수록 모델 개발사와 칩 기업 사이에서 포팅과 성능 검증을 담당하는 독립 최적화 계층의 역할이 커진다."
+      ],
+      "implications": [
+        "추론 최적화 기업의 경쟁력은 압축률보다 품질 손실, 토큰 처리량, 지연시간과 운영 안정성을 함께 공개할 때 검증된다. 후속 비교에서는 동일한 에르고 워크로드를 B200, Trainium과 다른 GPU·NPU에서 실행한 결과가 필요하다.",
+        "국산 NPU 기업도 모델 변환도구만 제공하기보다 vLLM 같은 공통 서빙 계층, 커널 라이브러리와 관제도구를 연결해야 고객의 전환비용을 낮출 수 있다. 노타와 같은 최적화 SW 기업과의 협업은 칩별 포팅 인력을 반복 투입하는 부담을 줄일 수 있다.",
+        "자체 평가가 실제 고객 계약으로 이어지려면 서비스 수준과 유지보수 범위가 명확해야 한다. 오픈소스 패치와 상용 최적화 기술을 어떻게 나누고, 새 모델·드라이버 버전에 얼마나 빠르게 대응하는지가 반복 매출의 기반이 된다."
+      ],
+      "event_id": "nota-amazon-ergo-b200-gpu-half-optimization-2026",
+      "event_first_published_at": "2026-12-04T10:55:00+09:00",
+      "event_evidence_url": "https://www.newspim.com/news/view/20261204000447",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "노타, 아마존 1.1조 매개변수 AI 모델 '에르고' 최적화",
+          "publisher": "뉴스핌",
+          "published_at": "2026-12-04T10:55:00+09:00",
+          "url": "https://www.newspim.com/news/view/20261204000447",
+          "verification": "full_text",
+          "verified_at": "2026-12-05T09:56:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "나주시, 3조원 첨단패키징 투자 연계 21개사 유치·47만평 용지 추진",
+      "category": "반도체 산업기반·첨단패키징",
+      "collected_at": "2026-12-04T00:49:24.955+09:00",
+      "original_published_at": "2026-12-03T15:44:00+09:00",
+      "original_url": "https://www.etnews.com/20261203000377",
+      "main_points": [
+        "전남광주통합특별시 나주시는 글로벌 후공정 기업 A사가 2031년까지 AI·고성능컴퓨팅용 첨단패키징 공장 4개 동에 3조원을 투자하고 약 2,000명을 고용한다는 계획과 연계해 공급기업 유치에 나섰다. 투자기업 명칭과 세부 계약조건은 공개되지 않았다.",
+        "시는 11월 25일 A사를 포함한 후공정 관련 기업 21곳에 투자 제안서를 보냈고, 12월부터 A사 납품 이력이 있는 기업을 우선 방문해 협력 가능성을 논의할 계획이다. 노안 지역의 경제자유구역 편입 가능성과 투자 인센티브·행정지원 체계도 검토한다.",
+        "입지 확보를 위해 에너지국가산업단지 24만평, 노안일반산업단지 18만평, 노안2농공단지 3만평, 남평농공단지 2만평 등 총 47만평의 산업용지 조성을 추진한다. 에너지국가산업단지는 실시협약을 체결했고 12월 8일 시의회 동의안 상정을 앞두고 있다."
+      ],
+      "importance": [
+        "대형 첨단패키징 공장 계획을 단일 투자에 머물지 않고 후공정·소부장 공급망과 산업용지 조성으로 연결하려는 실행 단계가 구체화됐다. AI칩 경쟁에서 패키징은 HBM과 연산칩을 통합하는 핵심 기반이므로 앵커 공장 주변의 설계·검사·소재 기업 집적이 투자 효과를 좌우한다.",
+        "3조원과 2,000명은 기업의 장기 계획이며 지역에 확정 집행된 금액이나 고용 실적은 아니다. 산업용지별 인허가, 전력·용수 공급과 실제 기업 계약이 계획대로 맞물리는지가 산업기반 변화의 실질성을 결정한다."
+      ],
+      "implications": [
+        "첨단패키징 투자는 넓은 부지뿐 아니라 전력 품질, 공업용수, 폐수처리, 물류와 숙련인력이 동시에 필요하다. 47만평 공급계획은 기업 선택지를 넓히지만 공장 가동 일정과 기반시설 준공이 어긋나면 유치 경쟁력이 낮아질 수 있다.",
+        "후공정 기업 21곳에 대한 일괄 제안은 초기 수요조사의 출발점이다. 후속 평가는 투자 의향서, 부지 계약, 공급계약과 착공으로 단계를 나누고, A사 납품 이력 기업의 실제 이전·증설 여부를 확인해야 한다.",
+        "국내 AI반도체 생태계에는 HBM·칩렛 통합과 열·신뢰성 검증을 수행할 생산거점이 늘어나는 효과가 있다. 지역 지원은 특정 대기업의 계획에만 의존하기보다 공용 검증·인력·설계 인프라를 여러 고객이 활용하도록 만드는 방향이 중요하다."
+      ],
+      "event_id": "naju-three-trillion-advanced-packaging-cluster-land-supplier-recruitment-2026",
+      "event_first_published_at": "2026-12-03T15:44:00+09:00",
+      "event_evidence_url": "https://www.etnews.com/20261203000377",
+      "selection_tier": "supplement",
+      "sources": [
+        {
+          "title": "3조 원 반도체 투자 본격화…나주시, 연관기업 유치 선제 대응",
+          "publisher": "전자신문",
+          "published_at": "2026-12-03T15:44:00+09:00",
+          "url": "https://www.etnews.com/20261203000377",
+          "verification": "full_text",
+          "verified_at": "2026-12-05T09:56:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "인텔, HBM 3사 인증 완료한 9배 레티클 EMIB-T AI 패키지 양산",
+      "category": "첨단패키징·HBM 공급망",
+      "collected_at": "2026-12-04T20:01:19.839+09:00",
+      "original_published_at": "2026-12-04T17:00:00+09:00",
+      "original_url": "https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/?outputType=amp",
+      "main_points": [
+        "인텔 파운드리는 삼성전자·SK하이닉스·마이크론의 HBM을 자사 EMIB-T 초대형 AI 패키지에 탑재하는 검증을 완료했다고 밝혔다. 대상 패키지는 단일 노광 한계 면적의 9배에 해당하며, 업계에서 널리 쓰이는 4배 레티클급보다 약 두 배 크다.",
+        "120×120㎜ 패키지 중앙에 연산칩을 두고 주변에 입출력 칩과 HBM을 배치하며 20개가 넘는 EMIB-T 브리지로 연결하는 구조다. 인텔은 이 규격의 양산을 시작했고 고객 채택 확대에 맞춰 메모리 업체와 더 이른 단계부터 공동 검증하고 있다고 설명했다.",
+        "공개된 내용은 세 HBM 공급자의 호환 검증과 패키지 양산 단계다. 개별 AI칩 고객, 생산물량, 수율과 공급사별 HBM 비중은 공개되지 않았다."
+      ],
+      "importance": [
+        "AI 가속기 규모가 커지면서 연산칩 제조공정과 별개로 다수 칩렛과 HBM을 높은 수율로 연결하는 패키징이 공급 병목이 되고 있다. 인텔이 세 HBM 공급자를 모두 검증한 것은 고객의 메모리 선택권과 공급망 유연성을 갖춘 초대형 패키징 대안을 상용 단계로 끌어올렸다는 의미가 있다.",
+        "TSMC CoWoS 중심의 첨단패키징 시장에서 인텔 EMIB-T가 실제 대형 고객과 물량을 확보하면 파운드리 경쟁의 범위가 웨이퍼 공정에서 패키지 설계·검증·양산까지 넓어진다. 검증 완료와 안정적인 대량생산 수율은 별도의 과제다."
+      ],
+      "implications": [
+        "HBM 공급기업은 범용 메모리를 납품하는 데서 벗어나 패키지 설계 초기부터 신호·전력·열 특성을 공동 최적화해야 한다. 삼성전자와 SK하이닉스에는 엔비디아·TSMC 조합 외 고객과 패키징 경로가 늘어날 수 있다.",
+        "국내 패키징·검사 생태계도 9배 레티클급에서 요구되는 인터포저 대체 구조, 기판, 열관리와 수율 분석 기술을 준비할 필요가 있다. 특히 여러 HBM 공급자를 교체 가능한 구조로 만드는 검증 방법은 국내 AI칩의 공급 안정성에도 참고할 수 있다.",
+        "후속 관전점은 실제 고객칩의 양산 물량과 패키지 수율, HBM 세대·스택 수, 전력밀도다. 초대형 패키지가 성능 확장에는 유리해도 제조비와 열설계 부담을 감당하지 못하면 채택 범위가 제한될 수 있다."
+      ],
+      "event_id": "intel-emib-t-nine-reticle-three-hbm-vendor-validation-production-2026",
+      "event_first_published_at": "2026-12-04T17:00:00+09:00",
+      "event_evidence_url": "https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/?outputType=amp",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Intel certifies 3 HBM suppliers and starts advanced package production",
+          "publisher": "ChosunBiz",
+          "published_at": "2026-12-04T17:00:00+09:00",
+          "url": "https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/?outputType=amp",
+          "verification": "full_text",
+          "verified_at": "2026-12-05T09:56:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "아마존, Trainium4용 HBM4·HBM4E 두고 삼성·SK하이닉스와 협의",
+      "category": "글로벌 가속기·메모리 협력",
+      "collected_at": "2026-12-04T20:01:19.839+09:00",
+      "original_published_at": "2026-12-04T11:53:14+08:00",
+      "original_url": "https://apps.digitimes.com/news/a20261204VL222.html?chid=10",
+      "main_points": [
+        "아마존의 안나푸르나랩스 공동창업자이자 반도체 설계 책임자인 나피아 비샤라는 AWS re:Invent 현장에서 차세대 Trainium4에 HBM4와 HBM4E를 적용하기 위해 삼성전자·SK하이닉스 경영진과 협의하고 있다고 밝혔다. 공개 보도 기준으로 두 회사와의 공급계약은 아직 체결되지 않았다.",
+        "아마존이 공개한 Trainium4 목표는 Trainium3 대비 연산성능 10배, 메모리 대역폭 5배, 메모리 용량 2배이며 출시는 2027년 하반기로 예정돼 있다. 학습과 범용 추론을 맡는 Trainium4와 별도로, 아마존은 HBM 대신 고속 SRAM 보조칩을 결합한 추론용 Trainium3SR도 공개했다.",
+        "이번 새 사실은 Trainium4의 차세대 HBM 적용 방향과 국내 두 메모리 기업이 기술 협의 대상이라는 점이다. 공급물량, 가격, 인증 완료 여부와 공급사별 배분은 공개되지 않았다."
+      ],
+      "importance": [
+        "차세대 HBM 수요가 엔비디아 GPU에 집중된 구조에서 구글 TPU와 아마존 Trainium 같은 하이퍼스케일러 자체 가속기로 넓어지고 있다. Trainium4의 대역폭 목표가 높아질수록 HBM의 속도·용량을 칩 설계와 함께 조정하는 고객 맞춤형 공동개발의 중요성이 커진다.",
+        "삼성전자와 SK하이닉스가 동시에 협의 대상에 오른 것은 공급망 복수화 가능성을 보여주지만 확정 수주로 볼 단계는 아니다. 실제 인증과 장기계약이 이뤄질 경우 국내 메모리 기업의 고객 포트폴리오와 차세대 HBM 양산계획에 영향을 줄 수 있다."
+      ],
+      "implications": [
+        "자체 가속기를 개발하는 클라우드 기업은 모델·칩·메모리·서빙서비스를 함께 최적화해 엔비디아 의존도와 추론 원가를 낮추려 한다. HBM 공급기업은 표준 제품뿐 아니라 고객별 로직 베이스다이와 스택 구성을 빠르게 검증하는 역량이 필요하다.",
+        "국내 AI반도체 기업에도 메모리 사양을 칩 개발 후반에 선택하기보다 초기 아키텍처 단계부터 공동 설계해야 한다는 시사점이 있다. 대형 클라우드 사업자와의 협력은 칩 납품뿐 아니라 컴파일러·런타임과 모델 최적화까지 묶인 생태계 경쟁으로 이어진다.",
+        "후속 판단에서는 HBM4·HBM4E의 인증 시점, 공급사별 물량과 장기 가격, Trainium4의 실제 성능·전력 효율을 확인해야 한다. 협의가 계약과 양산으로 전환되는 속도가 2027년 가속기 공급 일정의 핵심 변수가 된다."
+      ],
+      "event_id": "amazon-trainium4-samsung-sk-hynix-hbm4-hbm4e-talks-2026",
+      "event_first_published_at": "2026-12-03T18:21:00+09:00",
+      "event_evidence_url": "https://intelwire.uk/alerts/2026-12-04/1008-amazon-in-talks-with-samsung-and-sk-hynix-on-hbm4-hbm4e-for/",
+      "selection_tier": "supplement",
+      "sources": [
+        {
+          "title": "Amazon in Talks with Samsung and SK Hynix on HBM4/HBM4E for Trainium4; No Supply Deal Signed Yet",
+          "publisher": "INTELWIRE",
+          "published_at": "2026-12-04T10:08:00+00:00",
+          "url": "https://intelwire.uk/alerts/2026-12-04/1008-amazon-in-talks-with-samsung-and-sk-hynix-on-hbm4-hbm4e-for/",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-05T09:56:00+09:00"
+        },
+        {
+          "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+          "publisher": "Amazon",
+          "published_at": "2026-12-01",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "verification": "public_primary",
+          "verified_at": "2026-12-05T09:56:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "미 AI칩 규제, 바이트댄스 브라질 300MW 데이터센터 대출 심사로 확산",
+      "category": "AI 인프라 금융·수출통제",
+      "collected_at": "2026-12-04T20:01:19.839+09:00",
+      "original_published_at": "2026-12-04T10:33:30+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261204029600009?section=international%2Fchina",
+      "main_points": [
+        "브라질 데이터센터 개발사 옴니아가 페셈 산업항에 건설 중인 300MW급 데이터센터의 12억달러 신디케이트론이 미국의 새 AI칩 수출통제 이후 재검토되고 있다. 이 시설은 완공되면 중국 바이트댄스가 중국 밖에서 사용하는 최대 데이터센터가 될 예정인 것으로 보도됐다.",
+        "BNP파리바, 중국은행, 씨티그룹, 중국공상은행과 산탄데르가 9월부터 브라질·아시아에서 대출을 모집해 11월 완료를 목표로 했지만 정식 인수약정에 이르지 못했다. 대출 자체가 취소된 것은 아니며 은행들은 규제 적용과 장비 구성을 다시 살피고 있다.",
+        "11월 19일 발효된 미국 규정은 브라질·인도네시아·말레이시아·싱가포르·태국으로 첨단 AI칩을 수출할 때 허가를 요구하고 중국 기업의 원격 접근 위험을 심사한다. 소셜미디어 서비스에 흔히 쓰이는 상대적으로 낮은 등급의 칩에는 예외 가능성이 있어 최종 장비 구성에 따라 프로젝트 영향이 달라질 수 있다."
+      ],
+      "importance": [
+        "AI칩 수출통제가 장비 반출 여부를 넘어 데이터센터 프로젝트의 대출 인수심사와 자본 조달 일정에 직접 반영된 사례다. 300MW·12억달러 규모 프로젝트에서 규제 불확실성이 커지면 대주단은 가속기 사양, 최종 이용자와 원격접속 구조를 금융조건으로 요구하게 된다.",
+        "동남아시아에 이어 브라질에서도 같은 규제가 프로젝트 금융에 영향을 주면서 데이터센터 입지 다변화만으로 중국계 수요자의 첨단 연산 접근 규제를 우회하기 어려워졌다. 규제 준수 비용이 금리·약정·완공 일정에 반영될 가능성이 커졌다."
+      ],
+      "implications": [
+        "데이터센터 사업자는 전력·부지 계약과 함께 칩의 수출허가 가능성, 이용자 접근권한과 교체 가능한 장비 구성을 금융기관에 입증해야 한다. 장기 대출을 먼저 확정하고 뒤에 가속기를 선택하던 구조가 바뀔 수 있다.",
+        "가속기 공급기업에는 규제 대상 여부와 원격 운영 통제를 설명할 수 있는 하드웨어·소프트웨어 설계가 시장 접근성의 일부가 된다. 성능이 낮은 대체칩이나 현지·비미국산 가속기의 채택이 늘 수 있지만 워크로드 성능과 생태계 전환비용이 함께 발생한다.",
+        "국내 기업이 해외 AIDC나 연산자원 금융에 참여할 때도 최종 이용자, 장비 교체권, 수출허가 중단 시 책임을 대출약정과 공급계약에 반영해야 한다. 이번 사례의 후속 판단은 대출 재개 조건과 실제 칩 구성, 규제 예외 적용 여부에서 확인될 것이다."
+      ],
+      "event_id": "bytedance-brazil-pecem-datacenter-loan-delay-us-chip-controls-2026",
+      "event_first_published_at": "2026-12-04T10:33:30+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261204029600009?section=international%2Fchina",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "브라질로 번진 美 칩 규제…바이트댄스 데이터센터 대출 차질",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-04T10:33:30+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261204029600009?section=international%2Fchina",
+          "verification": "full_text",
+          "verified_at": "2026-12-05T09:56:00+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 아카이브 전체와 리벨리온·퓨리오사AI·딥엑스·모빌린트·하이퍼엑셀의 고객도입·수출·양산·공동개발·실증·매출 후보를 확인했다. 딥엑스의 233만달러 실제 수출과 시장 다변화를 선정했다. 셀리업의 리벨리온 NPU 적용은 향후 계획 단계, 모빌린트 고속도로·조달 보도와 광주 검증센터는 12월 4일 원고의 동일 사건이어서 제외했다. 최신 collection 저장은 06:28:13 KST였고 09:20·09:27 실행은 없었으며 nipa-ai-chip 소스의 empty 결과는 공개 원문 검색으로 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP와 중앙부처·지자체·공공기관·테크노파크의 NPU 예산·조달·실증·데이터센터·반도체 산단 후보를 확인했다. 12월 5일 노컷뉴스의 지역 AI 예산 분석은 광주 NPU센터 70억원 증액을 전날 원고에서 이미 다뤄 중복으로 제외했다. 나주시의 첨단패키징 연관기업 21곳 유치와 47만평 산업용지 추진은 부지·산단·기업유치의 구체적 실행 단계가 확인돼 선정했다. 과기정통부 2027년 전체 예산과 익산시 국비 총액은 개별 NPU 사업의 신규 집행사실이 부족해 제외했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "Amazon Trainium4, NVIDIA·Cerebras, 중국 가속기 전환, Intel 패키징과 전략적 인수·제휴 후보를 확인했다. NVIDIA·Cerebras는 12월 2일 원고의 동일 이기종 추론 협력이라 제외했다. Trainium4의 HBM4·HBM4E 협의와 바이트댄스 브라질 데이터센터의 규제·금융 변화는 각각 자체칩 공급망과 가속기 접근구조를 바꾸는 독립 사건으로 선정했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "ROCm·vLLM·SGLang·PyTorch·커널·양자화·컴파일러·서빙 최적화와 국내 NPU 운영도구를 확인했다. 노타가 아마존 에르고의 B200 필요량을 자체 평가 기준 절반으로 낮추고 vLLM 패치·커널을 공개한 사건을 선정했다. PyTorch Foundation 분기 정리는 여러 시점의 개선을 묶은 종합자료이고 ROCm 10.2는 11월 18일 공개돼 신규 사건으로 사용하지 않았다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·EMIB-T·CoWoS·CXL·광인터커넥트·AIDC 전력·용수·대출과 산업단지 실행 후보를 확인했다. 인텔의 9배 레티클 패키지와 HBM 3사 검증, 나주의 첨단패키징 입지 실행, 아마존의 차세대 HBM 협의와 브라질 데이터센터 대출 재심사를 선정했다. ST의 PICadvanced 인수는 12월 4일 원고, 동남아 대출 재심사는 11월 26일 원고의 동일 사건이라 중복 제외하고 브라질 프로젝트는 별도 차주·지역·대출규모가 확인된 신규 사건으로 구분했다."
+      }
+    },
+    "selected": [
+      {"article_number": 1, "reason": "국산 NPU의 양산 뒤 실제 수출액과 6배 성장, 국가별 매출구성이 확인돼 고객·매출 검증에 직접 참고할 수 있다."},
+      {"article_number": 2, "reason": "모델 경량화부터 서빙엔진·커널까지 묶은 국내 운영 SW가 가속기 필요량과 추론 원가를 바꾼 구체적 시험 결과다."},
+      {"article_number": 3, "reason": "AI·HPC 첨단패키징 앵커 투자계획을 연관기업 유치와 47만평 산업용지 조성으로 연결하는 산업기반 실행 변화다."},
+      {"article_number": 4, "reason": "세 HBM 공급자 검증과 9배 레티클 패키지 양산은 AI칩 공급망 병목인 첨단패키징의 경쟁구도를 바꿀 수 있다."},
+      {"article_number": 5, "reason": "하이퍼스케일러 자체 가속기의 HBM4·HBM4E 수요가 국내 메모리 두 회사와의 구체적 기술·공급 협의로 이어졌다."},
+      {"article_number": 6, "reason": "AI칩 수출통제가 300MW 데이터센터의 12억달러 대출 심사에 반영돼 가속기 규제와 인프라 금융의 연결을 보여준다."}
+    ],
+    "excluded": [
+      {"title": "[단독] 과기부 국회 증액 절반가량은 'AI 간판' 지역 예산", "url": "https://www.nocutnews.co.kr/news/6617497", "reason": "지역 AI 예산의 전체 분포라는 새 분석은 있으나 핵심 사례인 광주 NPU센터 70억원 증액을 12월 4일 원고에서 이미 다뤄 사건 반복 비중이 높았다."},
+      {"title": "셀리업, 생성형 AI·국산 NPU 결합 ‘크로스보더 커머스’ 솔루션 고도화", "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300885", "reason": "리벨리온 NPU 기반 인프라 적용은 향후 계획으로 제시됐고 실제 배포·성능·유상계약이 확인된 딥엑스 수출과 노타 최적화보다 단계가 낮았다."},
+      {"title": "전남광주시, 반도체 산단 추진 18개 '체크 리스트' 상시 점검", "url": "https://www.yna.co.kr/view/AKR20261204097700054", "reason": "부지·전력·용수 18개 과제의 관리체계는 확인했지만 사업별 새 인허가·투자 집행이 구체화되지 않아 기업유치와 산업용지 일정이 확인된 나주 후보를 우선했다."},
+      {"title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference", "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference", "reason": "12월 2일 원고에 이미 프리필·디코드 분리형 추론 협력과 2027년 로드맵을 게재했으며 후속 보도에 별도 계약·제품출시가 없었다."},
+      {"title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects", "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/", "reason": "분기 동안 여러 프로젝트에서 일어난 개선을 묶은 종합자료로 당일 새 릴리스나 단일 사건의 최초 공개시점을 구분하기 어려웠다."},
+      {"title": "과기정통부 2027년 예산 29조7290억원 확정", "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148957937", "reason": "전체 AI·R&D 예산 규모는 확인했지만 전날 광주 NPU 예산을 제외하면 이번 회차에서 새로 확정된 NPU 도입·조달·집행 사실이 구체적이지 않았다."},
+      {"title": "국민성장펀드, SK바이오·퓨리오사 투자 확정", "url": "https://www.motir.go.kr/attach/down/e258a4a9a6760923ac9cd310f7a71e4c/eb5b9cb4df20f39249ccfa315d54b9ce", "reason": "퓨리오사AI 투자 승인은 2026년 5월 공식 발표된 과거 사건의 재노출로 최근 48시간의 신규 승인·납입 사실이 아니었다."},
+      {"title": "STMicroelectronics to expand silicon-photonics design and development capabilities with the acquisition of PICadvanced", "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html", "reason": "12월 4일 원고에 인수계약과 광엔진 설계·검증·패키징 수직통합을 이미 게재해 제외했다."}
+    ],
+    "count_reason": "python mail/candidates.py --date 2026-12-05에서 마감 전 72시간부터 작성시점까지 3,962건을 발견하고 2,415건이 48시간 조건에 들어왔다. 09:20·09:27 수집 공백을 다섯 영역의 공개 원문·공식자료 검색으로 보완해 17개 독립 사건을 비교하고 12개의 공개 본문과 공개시각을 검증했다. 전날 광주 NPU센터 예산과 검증센터, NVIDIA·Cerebras, ST 인수 등 중복을 제외한 뒤 국내 NPU 매출, 운영 SW, 첨단패키징 기반, 자체 가속기 메모리 협력, 인프라 금융의 서로 다른 6건을 선정했다.",
+    "company_overlap_review": "최종 기사에서 같은 기업집단이 중심인 기사는 없다. 삼성전자·SK하이닉스는 기사 4의 인텔 패키지 호환검증과 기사 5의 아마존 HBM 협의에 함께 등장하지만 각각 패키징 플랫폼의 공급자 선택권과 Trainium4 고객 공동개발이라는 다른 사건이며, 인텔과 아마존이 직접 주체다. 두 사건은 원문·계약단계·정책 판단 지점이 달라 독립적으로 선정했다.",
+    "candidate_counts": {
+      "discovered": 3962,
+      "time_eligible": 2415,
+      "independent_events": 17,
+      "verified": 12,
+      "selected": 6,
+      "basis": "최신 전체 아카이브와 docs/data/collection/2026-12-05.json의 4회 실행기록을 읽었다. 실제 최신 저장은 06:28:13 KST였고 09:20·09:27 실행은 없었다. candidates.py의 3,962건 발견·2,415건 시간조건 집계에 직접 공개 검색에서 비교한 사건을 중복 없이 더해 17개 독립 사건을 검토했고, 공개 전문·공식자료로 핵심 사실과 마감 전 공개시각을 확인한 12개 중 6개를 선정했다."
+    },
+    "history_review": {
+      "start_date": "2026-11-21",
+      "end_date": "2026-12-04",
+      "checked_dates": ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"],
+      "note": "최근 14일 ready 원고 14개를 제목·주요 내용·importance·event_id·원문과 선정·제외 기록까지 읽었다. 딥엑스 수출, 노타 에르고 최적화, 나주 후공정 유치, 인텔 EMIB-T, Amazon Trainium4 HBM 협의와 바이트댄스 브라질 대출은 동일 사건의 게재 이력이 없다. 광주 NPU센터 예산, NVIDIA·Cerebras, ST PICadvanced와 동남아 데이터센터 대출 규제는 과거 원고와 대조해 반복 후보를 제외하거나 별도 사건임을 확인했다."
+    },
+    "event_reviews": [
+      {"article_number": 1, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 딥엑스의 수출의 탑 기준 실제 수출액 233만달러, 6배 성장과 국가별 수출구성은 없다."},
+      {"article_number": 2, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 노타가 아마존 에르고를 최적화해 B200 필요량을 8장에서 4장으로 줄이고 vLLM 패치·커널을 공개한 사건은 없다."},
+      {"article_number": 3, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 나주시가 3조원 후공정 투자계획과 연계해 21개 기업에 제안하고 47만평 산업용지를 추진한 사건은 없다."},
+      {"article_number": 4, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 인텔이 HBM 3사의 9배 레티클 EMIB-T 탑재를 검증하고 초대형 AI 패키지 양산을 시작한 사건은 없다."},
+      {"article_number": 5, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 아마존이 Trainium4용 HBM4·HBM4E를 두고 삼성전자·SK하이닉스와 협의한 사건은 없다."},
+      {"article_number": 6, "result": "new_event", "previous_editions": [], "note": "11월 26일 원고는 동남아 복수 데이터센터 대출의 규제 재심사였고, 이번 300MW 브라질 페셈 프로젝트의 차주·12억달러 대출·은행 구성은 최근 14일에 없는 별도 사건이다."}
+    ],
+    "shared_original_reviews": [],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 4~5일 딥엑스·리벨리온·퓨리오사AI·모빌린트·하이퍼엑셀 NPU 고객 도입 수출 매출 양산 반복구매 공동개발 실증; 딥엑스 200만불 수출의 탑 공식·공개 원문",
+          "official_sources": "연합뉴스 딥엑스 수출 전문 https://www.yna.co.kr/view/AKR20261204078000017, 데이터넷 셀리업·리벨리온 계획 https://www.datanet.co.kr/news/articleView.html?idxno=300885 및 기업 공개자료를 확인했다.",
+          "result": "딥엑스의 실제 수출액과 국가별 구성을 선정했다. 셀리업은 적용 계획, 모빌린트·광주 검증센터는 전날 동일 사건이라 제외했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "2026년 12월 4~5일 과기정통부 NIPA IITP NPU AI반도체 국비 예산 실증 도입 조달; 지자체 공공기관 테크노파크 반도체 산단 부지 전력 용수 인허가; 광주 NPU센터 후속·나주 첨단패키징",
+          "official_sources": "전자신문 나주 공개 전문 https://www.etnews.com/20261203000377, 노컷뉴스 지역 AI 예산 https://www.nocutnews.co.kr/news/6617497, 연합뉴스 전남광주 18개 과제 https://www.yna.co.kr/view/AKR20261204097700054 및 과기정통부 2027년 예산 자료를 대조했다.",
+          "result": "나주의 기업유치·산업용지 실행을 선정했다. 전날 다룬 광주 NPU센터 증액의 확대 보도와 개별 집행사실이 없는 전체 예산 보도는 제외했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 3-5 2026 Amazon Trainium4 HBM4 HBM4E Samsung SK hynix; NVIDIA Cerebras; global AI accelerator acquisition partnership; ByteDance Brazil data center chip controls",
+          "official_sources": "Amazon Trainium4 공식 사양 https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip, Trainium4 공급협의 공개 재검증 https://intelwire.uk/alerts/2026-12-04/1008-amazon-in-talks-with-samsung-and-sk-hynix-on-hbm4-hbm4e-for/, 연합뉴스 브라질 대출 전문을 확인했다.",
+          "result": "Trainium4 메모리 협의와 브라질 데이터센터 금융 사건을 선정했다. NVIDIA·Cerebras는 12월 2일 동일 사건이라 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 4 2026 ROCm vLLM SGLang PyTorch compiler runtime kernel serving optimization official; 노타 Amazon Ergo B200 최적화; 국내 NPU 모델변환 운영 SW",
+          "official_sources": "뉴스핌 노타 공개 전문 https://www.newspim.com/news/view/20261204000447, PyTorch Foundation 분기 정리 https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/, ROCm 10.2 공식 블로그를 확인했다.",
+          "result": "노타의 프루닝·양자화·vLLM·커널 통합 최적화를 선정했다. PyTorch는 분기 종합, ROCm 10.2는 시의성 범위 밖으로 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "December 4 2026 HBM EMIB-T CoWoS CXL advanced packaging silicon photonics data center power financing; Intel 9-reticle HBM validation; Trainium4 HBM; Brazil data center loan",
+          "official_sources": "ChosunBiz 인텔 공개 전문 https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/?outputType=amp, 전자신문 나주 기사, Amazon 공식자료, 연합뉴스 브라질 대출 기사를 확인했다.",
+          "result": "인텔 패키징, 나주 산업기반, 아마존 HBM 협의와 브라질 대출을 선정했다. 통상적 HBM 가격·장비주 보도와 전날 ST 광인터커넥트 인수는 제외했다."
+        }
+      },
+      "alternative_sources": "Digitimes의 Trainium4 기사는 공개 범위가 제한돼 최초 보도시각과 협의단계를 명시한 INTELWIRE 공개 재검증본과 Amazon 공식 사양자료로 대조했다. 바이트댄스 브라질 대출은 블룸버그 원보도의 핵심 사실을 공개 전문인 연합뉴스 재보도로 확인했다. 나머지 선정 기사는 공개 전문을 직접 확인했으며 검색결과 요약만으로 본문을 작성하지 않았다."
+    }
+  }
+}
