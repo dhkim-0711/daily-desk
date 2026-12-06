@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-06",
+  "cutoff_at": "2026-12-06T09:30:00+09:00",
+  "window_start": "2026-12-05T09:30:00+09:00",
+  "created_at": "2026-12-06T09:52:00+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "삼성전자는 미국 데이터센터 냉각기업 모덱서스 솔루션스를 약 150억달러에 전액 현금으로 인수하는 막바지 협상을 진행 중이며, 협상 결과는 이르면 다음 주 발표될 수 있다.",
+        "AI 데이터센터 경쟁이 반도체 공급을 넘어 액체냉각과 공조설비를 아우르는 열관리 역량 확보전으로 확장되고 있다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "한화에어로스페이스의 미국 투자 계열사 트랜스그리드에너지는 자체·계열사·협력사 부지를 활용한 AI 추론 데이터센터 개발과 외부자본 기반 합작법인 설립을 추진한다.",
+        "국내 기업의 미국 AI 인프라 진출 방식이 단순 장비 공급에서 부지·전력·건설·금융을 묶는 개발사업으로 넓어지고 있다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "폭스콘의 11월 매출은 1조2,608억대만달러로 전년 동월보다 49.3% 늘어 역대 11월 최고치를 기록했고, 클라우드·네트워크 제품이 성장을 이끌었다.",
+        "AI 서버 수요가 부품 주문을 넘어 대형 전자제조서비스 기업의 월간 매출로 확인되면서 가속기 랙 공급망의 실적 가시성이 높아졌다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "엔비디아는 재무보고 내부통제의 중대한 취약점을 확인해 10-Q 제출을 늦췄고, 2026 회계연도 연차보고서와 두 차례 분기보고서의 통제 유효성 결론을 더는 신뢰할 수 없다고 공시했다.",
+        "AI 가속기 시장의 최대 공급자에서 회계·준법 통제가 동시에 재검토되면서 고객·투자자·협력사가 매출의 질과 공급망 위험을 평가할 기준이 강화되고 있다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "NVDRIVER 개발진은 CUDA·데스크톱·게임을 지원하는 100% 러스트 기반의 클린룸 방식 오픈소스 엔비디아 윈도 드라이버 개발을 시작했다.",
+        "가속기 운영 소프트웨어의 개방 범위가 리눅스 커널을 넘어 윈도 사용자 공간과 CUDA 실행환경으로 넓어질 가능성이 제기됐지만 아직 설치 가능한 제품 단계는 아니다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "삼성전자, 미 데이터센터 냉각기업 모덱서스 150억달러 인수 막바지 협상",
+      "category": "AI 데이터센터·전략적 인수",
+      "collected_at": "2026-12-05T11:41:01.597+09:00",
+      "original_published_at": "2026-12-05T07:16:00+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261205012700009",
+      "main_points": [
+        "삼성전자가 미국 데이터센터 냉각 시스템 기업 모덱서스 솔루션스를 약 150억달러, 약 19조8,000억원에 전액 현금으로 인수하는 막바지 협상을 진행 중이라고 블룸버그 인용 보도가 나왔다. 협상 결과는 이르면 다음 주 발표될 수 있지만 최종 결정은 내려지지 않았고 일정 변경이나 결렬 가능성도 남아 있다.",
+        "모덱서스는 지난달 모딘 매뉴팩처링에서 사명을 바꿨으며 하이퍼스케일 데이터센터용 열관리와 액체냉각 사업을 확대하고 있다. 7~9월 데이터센터 부문 매출은 전년 동기보다 95% 늘어난 4억3,970만달러였고, 회사는 2027~2029 회계연도 해당 부문의 연평균 매출 증가율을 60~80%로 전망했다.",
+        "보도 직전 모덱서스의 시가총액은 약 76억달러였고 인수설 뒤 시간외 거래에서 주가가 약 65% 상승했다. 거래가 보도된 조건으로 체결되면 2017년 하만 인수 80억달러를 넘어 삼성전자의 최대 인수합병이 된다."
+      ],
+      "importance": [
+        "이번 협상은 삼성전자가 AI 데이터센터 가치사슬에서 메모리·파운드리뿐 아니라 냉각설비와 열관리 운영까지 사업 범위를 확장하려는 전략적 움직임이다. 가속기 전력밀도 상승으로 냉각이 데이터센터의 설계·가동률·전력비를 좌우하면서 공조기업이 AI 인프라 경쟁의 핵심 공급자로 이동하고 있다.",
+        "거래 규모는 대상회사의 보도 직전 시가총액을 크게 웃돈다. 성사 여부와 인수가격뿐 아니라 기존 플랙트그룹 사업과의 통합, 하이퍼스케일러 계약 유지, 현금 투입 대비 수익성이 삼성의 인프라 사업 확장 성과를 가를 변수다."
+      ],
+      "implications": [
+        "고밀도 AI 랙은 칩 성능만으로 도입되지 않고 전력변환, 냉각, 배관, 제어 소프트웨어가 함께 최적화돼야 한다. 반도체·서버·냉각을 묶은 공급 역량이 커지면 고객이 데이터센터를 구축할 때 단일 기업집단과 통합 설계·조달을 협의하는 범위도 넓어질 수 있다.",
+        "국내 AI반도체 생태계에는 가속기 성능평가와 함께 랙 단위 전력·열관리 검증의 중요성이 커진다. 국산 NPU를 실제 데이터센터에 배치할 때 공조·액체냉각 사업자와 공동으로 총소유비용과 가동 안정성을 입증하는 방식이 고객 채택을 좌우할 수 있다.",
+        "향후에는 인수계약 체결 여부, 규제 승인, 데이터센터 고객 계약의 승계와 냉각사업 매출의 수익성을 구분해 볼 필요가 있다. 대형 인수가 성사되더라도 반도체와 냉각사업 사이의 교차판매가 실제 주문과 반복 매출로 이어지는지가 핵심이다."
+      ],
+      "event_id": "samsung-modexus-fifteen-billion-acquisition-talks-2026",
+      "event_first_published_at": "2026-12-05T07:16:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261205012700009",
+      "selection_tier": "supplement",
+      "sources": [
+        {
+          "title": "삼성전자, 美 데이터센터 냉각업체 20조원에 인수 추진",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-05T07:16:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261205012700009",
+          "verification": "full_text",
+          "verified_at": "2026-12-06T09:50:30+09:00"
+        },
+        {
+          "title": "Samsung nears $15 billion Modexus takeover",
+          "publisher": "Aju Press",
+          "published_at": "2026-12-05T09:45:00+09:00",
+          "url": "https://www.ajupress.com/view/20261205094045649",
+          "verification": "full_text",
+          "verified_at": "2026-12-06T09:50:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "한화, 미국 AI 추론 데이터센터 합작법인·외부자본 조달 추진",
+      "category": "AI 데이터센터·사업개발 금융",
+      "collected_at": "2026-12-05T20:12:18.043+09:00",
+      "original_published_at": "2026-12-05T16:38:04+09:00",
+      "original_url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904615",
+      "main_points": [
+        "한화에어로스페이스의 미국 투자 계열사인 트랜스그리드에너지는 미국에서 AI 추론 데이터센터 캠퍼스를 개발하고 합작법인을 설립하는 방안을 추진한다. 11월 11일 공개한 채용공고에는 자체·계열사·협력사 보유 부지를 활용해 사업부지 개발, 전력 공급과 시설 건설을 총괄한다는 방향이 제시됐다.",
+        "회사는 전략적 파트너와 인프라 펀드 등 외부자본을 유치하고 지분·자산·공동투자를 조합해 합작법인의 지배구조와 수익구조를 설계할 계획이다. 개발 대상 부지, 투자 규모, 파트너와 착공 일정은 공개되지 않았다.",
+        "한화는 앞서 미국 프라임그룹이 마이크로소프트 등과 추진한 AI 추론용 엣지 데이터센터 사업에 에너지 인프라 협력사로 참여했다. 엔비디아와의 기존 관계 및 마이크로소프트와의 추가 협력 가능성도 거론됐지만 이번 보도에서 신규 공급계약이나 공동투자가 확정된 것은 아니다."
+      ],
+      "importance": [
+        "국내 기업의 미국 AI 인프라 진출이 태양광·에너지저장장치 같은 개별 설비 공급에서 부지·전력·건설·자본조달을 함께 책임지는 개발사업으로 넓어지는 변화다. 추론 수요가 분산형 데이터센터로 확대될 경우 전력과 부지를 확보한 사업자의 역할이 하드웨어 공급자만큼 중요해진다.",
+        "외부자본과 합작법인을 활용하는 구조는 대규모 데이터센터 투자를 기업 단독 재무제표 밖에서 분담할 수 있지만, 수익은 장기 전력계약과 연산수요 계약에 달려 있다. 파트너와 규모가 공개되지 않은 현재 단계에서는 사업모델 설계와 경영진 확보가 확인된 수준이다."
+      ],
+      "implications": [
+        "추론 데이터센터는 학습용 초대형 시설보다 고객과 가까운 지역에 분산될 가능성이 있어 부지 포트폴리오, 전력계통 접속과 운영 표준이 경쟁요소가 된다. 에너지·방산·건설 계열 역량을 묶는 방식은 국내 대기업이 AI 인프라 시장에 진입하는 한 모델이 될 수 있다.",
+        "합작법인이 실제로 조성되면 가속기 선택과 랙 설계가 전력·냉각 조건에 맞춰 결정된다. 국산 NPU 기업도 미국 현지 인프라 개발사와 성능검증, 운영 소프트웨어, 유지보수를 묶어 제안할 통로를 탐색할 수 있지만 구체적 칩 채택은 별도로 확인해야 한다.",
+        "향후 비교할 지점은 부지·전력 권리의 확보, 장기 고객계약, 자본구조와 착공 일정이다. 특히 엔비디아·마이크로소프트와의 관계는 기존 협력과 신규 확정계약을 구분해 사업의 실제 단계와 수익성을 판단할 필요가 있다."
+      ],
+      "event_id": "hanwha-transgrid-us-ai-inference-datacenter-jv-plan-2026",
+      "event_first_published_at": "2026-12-05T16:38:04+09:00",
+      "event_evidence_url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904615",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "[단독] 한화, 美 AI 추론 데이터센터 합작법인 설립 추진…엔비디아·MS 협력 확대",
+          "publisher": "이코노미트리뷴",
+          "published_at": "2026-12-05T16:38:04+09:00",
+          "url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904615",
+          "verification": "full_text",
+          "verified_at": "2026-12-06T09:50:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "폭스콘 11월 매출 49.3% 증가…AI 서버 수요로 역대 11월 최고",
+      "category": "AI 하드웨어·수요 실적",
+      "collected_at": "2026-12-05T20:12:18.043+09:00",
+      "original_published_at": "2026-12-05T20:04:00+09:00",
+      "original_url": "https://www.taiwannews.com.tw/news/6485181",
+      "main_points": [
+        "폭스콘의 2026년 11월 매출은 1조2,608억대만달러, 약 380억달러로 전년 동월보다 49.3% 늘어 역대 11월 최고치를 기록했다. 10월보다는 3.4% 감소했지만 1~11월 누적 매출은 10조2,400억대만달러로 전년 동기보다 41.4% 증가했다.",
+        "회사 설명에 따르면 클라우드·네트워크 제품군은 AI 관련 선행 주문에 힘입어 전월과 전년 동월 대비 모두 성장했다. 스마트 소비자 전자와 컴퓨팅 제품은 10월보다 감소했으나 전년 동월보다는 늘었고, 부품·기타 제품은 전월과 비슷한 수준이었다.",
+        "폭스콘은 4분기 매출이 전분기와 전년 동기보다 강하게 증가하고 시장 기대에 대체로 부합할 것으로 봤다. 다만 월간 공시에서는 AI 서버 제품군의 별도 매출액과 고객별 주문, 가속기·메모리별 출하량을 공개하지 않았다."
+      ],
+      "importance": [
+        "AI 서버 수요가 전망이나 수주 발표를 넘어 세계 최대 전자제조서비스 기업의 월간 매출로 확인됐다는 점이 중요하다. 클라우드·네트워크 제품이 성장을 이끌고 누적 매출도 40% 넘게 늘면서 가속기 서버와 랙 조립 공급망의 높은 가동 수준이 이어지고 있음을 보여준다.",
+        "동시에 회사가 AI 부문 매출을 별도 공개하지 않아 전체 증가분을 AI 서버로 환산할 수는 없다. 선행 주문이 향후 수요를 앞당긴 효과인지, 신규 데이터센터 증설에 따른 구조적 증가인지 구분하려면 다음 분기의 제품군 매출과 마진을 함께 봐야 한다."
+      ],
+      "implications": [
+        "AI 서버 생산이 빠르게 늘면 GPU·NPU뿐 아니라 HBM, 네트워크 스위치, 기판, 전원·냉각 부품의 동시 조달 능력이 납기와 수익성을 좌우한다. 대형 제조사의 매출 증가는 개별 부품 공급자의 수요 전망을 검증하는 선행지표가 될 수 있다.",
+        "국내 공급망에는 가속기 자체 성능과 별개로 랙 통합, 품질관리와 대량생산 체계를 고객 기준에 맞추는 역량이 중요해진다. 국산 NPU가 하이퍼스케일러나 서버 제조사에 진입하려면 카드 단위 납품을 넘어 서버·네트워크·전력 구성과 함께 검증되는 절차가 필요하다.",
+        "향후에는 폭스콘의 AI 서버 매출 비중, 고객 집중도, 원가 상승을 반영한 영업이익률과 신규 생산능력의 실제 가동률을 확인해야 한다. 매출 성장과 수익성 개선이 함께 이어지는지가 AI 하드웨어 수요의 지속성을 판단할 핵심이다."
+      ],
+      "event_id": "foxconn-november-record-revenue-ai-server-demand-2026",
+      "event_first_published_at": "2026-12-05T20:04:00+09:00",
+      "event_evidence_url": "https://www.taiwannews.com.tw/news/6485181",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Taiwan’s Foxconn Technology posts record November revenue",
+          "publisher": "Taiwan News",
+          "published_at": "2026-12-05T20:04:00+09:00",
+          "url": "https://www.taiwannews.com.tw/news/6485181",
+          "verification": "full_text",
+          "verified_at": "2026-12-06T09:50:30+09:00"
+        },
+        {
+          "title": "Hon Hai Precision Industry Co., Ltd. announced unaudited consolidated revenue for November 2026",
+          "publisher": "Hon Hai Technology Group",
+          "published_at": "2026-12-05",
+          "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/2169",
+          "verification": "public_primary",
+          "verified_at": "2026-12-06T09:50:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "폭스콘 공식 월간매출 일정과 자료는 2026-12-05에 공개됐고, 같은 수치를 인용한 Taiwan News 공개 전문이 2026-12-05 20:04 KST에 게시됐다. 2026-12-05 20:12 KST 아카이브 수집 기록으로 당일 09:30 KST 마감 전에 공식자료와 핵심 수치가 공개됐음을 확인했으며 이후 수정으로 새 사실이 추가된 정황은 확인되지 않았다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "엔비디아, 내부통제 취약점으로 10-Q 제출 지연…과거 통제 결론도 철회",
+      "category": "글로벌 가속기·기업 거버넌스",
+      "collected_at": "2026-12-05T11:41:01.597+09:00",
+      "original_published_at": "2026-12-05T09:13:05+09:00",
+      "original_url": "https://www.unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/",
+      "main_points": [
+        "엔비디아는 10월 25일 종료 분기의 Form 10-Q를 기한 안에 제출하지 못한다고 미국 증권거래위원회에 통지했다. 회사는 재무보고 내부통제의 중대한 취약점을 확인했으며 5일의 연장기간 안에 보고서를 제출할 계획이라고 밝혔다.",
+        "회사는 2026 회계연도 연차보고서와 4월 26일·7월 26일 종료 분기보고서에 담긴 경영진의 공시통제 유효성 결론을 더는 신뢰해서는 안 된다고 설명했다. 외부감사인 프라이스워터하우스쿠퍼스가 연차보고서에 제시한 관련 의견도 재검토 대상에 포함됐다.",
+        "이사회 독립위원이 감독하는 조사와 내부통제 평가가 계속되고 있어 추가 취약점, 제재와 공시 지연 가능성이 남아 있다. 이번 공시는 11월 20일 공개된 SEC의 잠재적 회계 문제 조사 보도에서 한 단계 나아가 회사가 구체적인 통제 취약점과 과거 결론의 철회를 공식 문서로 확인한 후속 변화다."
+      ],
+      "importance": [
+        "엔비디아는 AI 가속기 공급뿐 아니라 고객·클라우드 사업자에 대한 투자와 보증, 장기 인프라 계약의 중심에 있어 재무통제 신뢰가 시장 전체의 자본조달과 거래평가에 영향을 준다. 공식 지연신고와 과거 결론 철회는 단순 조사 보도보다 기업의 공시 신뢰와 재무 위험을 직접 평가해야 하는 단계로 사건이 전환됐음을 뜻한다.",
+        "AI 인프라 시장이 대규모 선구매·보증·프로젝트금융에 의존할수록 매출 인식, 고객 신용과 관련자 거래의 투명성이 중요해진다. 통제 취약점의 범위와 수정 재무정보 여부가 확정되기 전까지는 매출 전망과 공급계약을 운영 실적과 분리해 볼 필요가 있다."
+      ],
+      "implications": [
+        "가속기 고객과 데이터센터 금융기관은 성능·공급일정뿐 아니라 공급자의 공시와 준법 통제를 거래조건에 반영할 가능성이 크다. 특정 공급자 의존도가 높은 사업자는 계약상 감사권, 대체 공급과 일정 지연 대응을 점검할 유인이 커진다.",
+        "국내 기업이 엔비디아 플랫폼과 공동개발하거나 관련 인프라를 조달할 때도 기술 협력과 재무·규제 위험을 별도 축으로 관리할 필요가 있다. 다만 현재 공시는 내부통제 취약점과 조사 진행을 확인한 것이며 재무제표 수정 범위나 제재 결과는 아직 정해지지 않았다.",
+        "다음 판단 지점은 연장기간 내 10-Q 제출 여부, 독립조사 결과, 외부감사인의 의견과 통제개선 계획이다. 실제 매출·현금흐름 수정과 고객 계약 영향이 확인될 때 시장구조에 미치는 파급을 다시 평가해야 한다."
+      ],
+      "event_id": "nvidia-10q-delay-material-control-weaknesses-2026-12",
+      "event_first_published_at": "2026-12-05T09:13:05+09:00",
+      "event_evidence_url": "https://www.unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/",
+      "selection_tier": "supplement",
+      "sources": [
+        {
+          "title": "NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses",
+          "publisher": "Unite.AI",
+          "published_at": "2026-12-05T09:13:05+09:00",
+          "url": "https://www.unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/",
+          "verification": "full_text",
+          "verified_at": "2026-12-06T09:50:30+09:00"
+        },
+        {
+          "title": "Form NT 10-Q for NVIDIA Corporation",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "published_at": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "verification": "public_primary",
+          "verified_at": "2026-12-06T09:50:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "SEC 지연신고 원문은 미국 현지 2026-12-04에 공개됐고, 이를 확인한 공개 보도가 2026-12-05 09:13:05 KST에 게시됐다. 같은 보도가 11:41 KST에 아카이브에 수집돼 2026-12-06 09:30 KST 마감 전에 신고 내용이 공개돼 있었음을 확인했으며, 작성 시점의 SEC 원문과 핵심 사실이 일치했다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "러스트 기반 오픈소스 엔비디아 윈도 드라이버 개발 착수",
+      "category": "가속기 운영 소프트웨어·오픈소스",
+      "collected_at": "2026-12-05T22:13:58.282+09:00",
+      "original_published_at": "2026-12-05T21:00:41+09:00",
+      "original_url": "https://videocardz.com/newz/open-source-nvidia-gpu-driver-in-rust-is-now-in-development-for-windows",
+      "main_points": [
+        "NVDRIVER 개발진은 엔비디아 GPU용 윈도 드라이버를 러스트로 새로 작성하는 NVDRIVER-Windows 프로젝트를 공개했다. 프로젝트는 엔비디아의 폐쇄형 코드를 사용하지 않는 클린룸 방식으로 CUDA, 윈도 데스크톱과 게임 워크로드를 지원하는 오픈소스 드라이버를 목표로 한다.",
+        "개발진은 앞서 리눅스용 NVDRIVER를 공개했으며 이번에는 별도 저장소에서 윈도 드라이버 아키텍처와 하드웨어 연구를 이어간다. 저장소 설명과 초기 보도에 따르면 프로젝트는 개발 초기 단계이고 설치 가능한 배포판이나 독립 성능검증 결과는 아직 제공되지 않았다.",
+        "개발 목표에는 테슬라 P40·P6·P4 등 파스칼 계열부터 최신 아키텍처까지의 지원이 포함되지만 기능별 지원 현황은 대부분 미완성이다. 엔비디아나 마이크로소프트가 주도하는 공식 프로젝트가 아니라는 점도 구분해야 한다."
+      ],
+      "importance": [
+        "GPU 드라이버는 CUDA 실행, 메모리 관리와 운영체제 자원배분을 연결하는 핵심 계층이어서 개방형 대안의 등장은 가속기 활용 생태계의 선택권과 유지보수 방식에 영향을 줄 수 있다. 특히 윈도 환경까지 범위를 넓히면 연구·엣지·워크스테이션에서 폐쇄형 드라이버 의존을 줄이려는 시도가 확대된다.",
+        "다만 초기 저장소 공개만으로 호환성이나 성능이 입증된 것은 아니다. 보안, 서명, 장애복구와 세대별 하드웨어 지원을 갖춘 안정적 드라이버로 발전하려면 장기간의 검증과 개발자 참여가 필요하다."
+      ],
+      "implications": [
+        "가속기 경쟁에서 드라이버와 런타임은 칩 교체비용을 결정한다. 오픈소스 드라이버가 성숙하면 기존 GPU의 수명 연장, 특수 워크로드 최적화와 운영 투명성을 높일 수 있지만 공식 CUDA와의 호환 범위가 제한되면 별도 생태계로 머물 가능성도 있다.",
+        "국내 NPU 기업에는 드라이버·컴파일러·런타임을 공개 가능한 계층과 독점 최적화 계층으로 나누는 전략을 비교할 사례다. 외부 개발자가 오류를 수정하고 새로운 운영체제·프레임워크를 지원할 수 있는 구조가 장기 고객지원 비용과 생태계 확장에 어떤 영향을 주는지 지켜볼 필요가 있다.",
+        "향후에는 실제 설치 이미지, CUDA 워크로드 실행, GPU 세대별 기능표, 보안감사와 독립 벤치마크 공개 여부가 핵심이다. 초기 프로젝트의 목표와 상용 운영 가능성을 구분하면서 개발자 참여와 릴리스 속도를 확인해야 한다."
+      ],
+      "event_id": "nvdriver-windows-rust-open-source-project-2026",
+      "event_first_published_at": "2026-12-05T21:00:41+09:00",
+      "event_evidence_url": "https://videocardz.com/newz/open-source-nvidia-gpu-driver-in-rust-is-now-in-development-for-windows",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Open-source NVIDIA GPU driver in Rust is now in development for Windows",
+          "publisher": "VideoCardz",
+          "published_at": "2026-12-05T21:00:41+09:00",
+          "url": "https://videocardz.com/newz/open-source-nvidia-gpu-driver-in-rust-is-now-in-development-for-windows",
+          "verification": "full_text",
+          "verified_at": "2026-12-06T09:50:30+09:00"
+        },
+        {
+          "title": "nvdriver-windows: The Official Unofficial NVIDIA Windows Driver",
+          "publisher": "NVDRIVER developers on GitHub",
+          "published_at": "2026-12-05",
+          "url": "https://github.com/nvdriver/nvdriver-windows",
+          "verification": "public_primary",
+          "verified_at": "2026-12-06T09:50:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "프로젝트 저장소 공개 사실과 개발 착수 내용은 2026-12-05 21:00:41 KST에 게시된 VideoCardz 공개 전문에서 확인했고, 22:13 KST 아카이브 수집 기록에도 남아 있다. 2026-12-06 09:30 KST 마감 전에 저장소와 핵심 설명이 공개됐으며 작성 시점의 저장소 설명과 기사 내용이 일치했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 전체 아카이브와 리벨리온·퓨리오사AI·딥엑스·모빌린트·하이퍼엑셀의 고객도입·공동개발·수출·양산·실증·매출 후보를 확인했다. 12월 5일 딥엑스 수출은 전날 원고, 광주 NPU 검증·컴퓨팅센터는 12월 4일 원고와 같은 사건이었고, 마감 전 새 유상계약·현장도입·반복매출 사건은 확인되지 않았다. 12월 6일 collection 파일과 09:20·09:27 실행기록이 없어 12월 5일 22:13 KST 이후 공백은 기업·언론 공개검색으로 보완했으나 신규 적격 후보는 없었다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP와 중앙부처·지자체·공공기관·테크노파크의 NPU 예산·조달·실증·데이터센터·산업단지 후보를 확인했다. 광주 NPU센터 70억원 증액과 검증센터는 최근 원고에 게재됐고, 과기정통부 2027년 전체 예산·익산시 국비 총액은 이번 회차의 새 NPU 집행사실이 아니었다. 한화의 미국 AI 추론 데이터센터 개발·합작법인 추진은 국내 기업의 인프라 사업화와 금융구조 변화로 선정했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "엔비디아·AMD·인텔·화웨이·알리바바와 글로벌 가속기 공급·수출통제·전략제휴·인수 후보를 확인했다. 중국 빅테크의 국산칩 예산 전환은 12월 2일 로이터 최초 보도로 시의성 밖이었고 화웨이 로드맵은 9월 발표의 재서술이었다. 엔비디아의 10-Q 지연과 과거 통제결론 철회는 11월 22일 SEC 조사 보도 이후 회사가 공식 확인한 중대한 후속 사실로 선정했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "ROCm·CUDA·vLLM·SGLang·PyTorch·커널·드라이버와 국내 NPU 운영도구를 확인했다. SGLang 1.0의 공식 최초 공개는 12월 5일 08:50 KST로 48시간 보완 범위를 약 40분 벗어났고, CUDA 13.5 Tile/SIMT 상호운용은 12월 3일 공개돼 제외했다. 12월 5일 새로 공개된 러스트 기반 NVDRIVER-Windows는 초기 단계라는 한계를 본문에 밝히고 운영 SW 생태계 변화로 선정했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·기판·데이터센터 전력·냉각·금융구조와 공급망을 확인했다. 삼성의 모덱서스 인수 협상과 한화의 미국 추론 데이터센터 합작법인 추진, 폭스콘의 AI 서버 수요 연계 월간 실적을 선정했다. 코어위브 43억달러 대출의 주문·가격조정은 12월 4일 04:23 KST 최초 공개로 48시간 범위 밖이었고, 이비덴 증설은 11월 30일 발표의 반복이라 제외했다."
+      }
+    },
+    "selected": [
+      {"article_number": 1, "reason": "국내 반도체 기업집단이 150억달러 규모 냉각기업 인수 협상을 통해 AI 데이터센터의 열관리 가치사슬로 진입하려는 전략적 변화다."},
+      {"article_number": 2, "reason": "국내 기업의 미국 AI 추론 인프라 진출이 부지·전력·건설·외부자본을 결합한 합작법인 개발모델로 구체화됐다."},
+      {"article_number": 3, "reason": "AI 서버 수요가 세계 최대 전자제조서비스 기업의 역대 11월 최고 매출과 49.3% 성장으로 확인된 공급망 실적이다."},
+      {"article_number": 4, "reason": "가속기 시장 최대 공급자가 내부통제 취약점과 과거 통제결론 철회를 공식 신고해 조사 보도에서 재무·거버넌스 후속사건으로 전환됐다."},
+      {"article_number": 5, "reason": "가속기 운영 생태계의 개방 범위를 윈도와 CUDA까지 넓히려는 새 드라이버 프로젝트로, 초기 개발단계라는 한계를 포함해 비교할 가치가 있다."}
+    ],
+    "excluded": [
+      {"title": "Announcing SGLang v1.0", "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1/", "reason": "공식 최초 공개시각이 2026-12-05 08:50 KST로 이번 마감의 48시간 보완 범위를 약 40분 벗어났다."},
+      {"title": "CoreWeave Cuts $4.3 Billion Loan Cost as Orders Top $10 Billion", "url": "https://uk.finance.yahoo.com/news/coreweave-cuts-4-3-billion-192309013.html", "reason": "대출 가격조정과 주문 100억달러 초과 사실은 2026-12-04 04:23 KST에 처음 공개돼 48시간 범위 밖이며 12월 5일 국내 보도는 새 사건이 아니었다."},
+      {"title": "Public pensions have $578 billion riding on AI stocks, and Nvidia is their biggest bet", "url": "https://fortune.com/2026/12/05/public-pensions-nvidia-ai-stock-exposure-equable/", "reason": "기사의 핵심 5,781억~7,066억달러 노출액은 11월 4일 공개된 기존 분석에 기반해 이번 회차의 신규 수치나 자금이동으로 볼 수 없었다."},
+      {"title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs", "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309", "reason": "핵심 예산전환 사실은 로이터가 12월 2일 처음 보도했고 12월 5일 후속 기사에 별도 금액·확정 주문이 추가되지 않았다."},
+      {"title": "삼성·SK에 소재 공급하는 이비덴, 2조엔 투입해 4개동 증설", "url": "https://www.mk.co.kr/news/business/11893023", "reason": "4개 공장과 총 2조엔 투자계획은 11월 30일 공개된 사건의 재서술로 최근 48시간의 신규 집행 변화가 아니었다."},
+      {"title": "내년 과기정통부 예산 29.7조 확정…AI 대전환 확대", "url": "https://www.yna.co.kr/view/AKR20261203060800017", "reason": "12월 3일 공개된 전체 예산 보도로, 광주 NPU센터 증액은 최근 원고에서 이미 다뤘고 이번 회차의 새 NPU 도입·조달·집행 사실이 없었다."},
+      {"title": "HD현대 AI 조선소 2단계 추진…엔비디아·지멘스와 협력", "url": "https://www.capitalmarketnews.kr/news/articleView.html?idxno=10911", "reason": "기사의 핵심 협력·실증 내용은 수개월 전 발표를 종합한 것으로 12월 5일 새 계약·제품통합·현장성과가 확인되지 않았다."},
+      {"title": "Huawei outlines three-year AI chip roadmap", "url": "https://www.huawei.com/en/news/2026/9/full-stack-ai-compute", "reason": "공식 로드맵은 9월 17일 공개된 과거 사건이며 최근 기사에 실질적인 새 출시나 공급일정이 추가되지 않았다."}
+    ],
+    "count_reason": "python mail/candidates.py --date 2026-12-06에서 전체 아카이브 기준 3,253건을 발견하고 1,532건이 시간조건에 들어왔다. 당일 collection 파일과 09:20·09:27 수집기록이 없고 아카이브 최신 수집이 12월 5일 22:13 KST에 그쳐, 다섯 영역별 공개 원문·공식자료 검색으로 마감 전 공백을 보완했다. 15개 독립 사건을 비교해 11개의 공개본문과 최초 공개시점을 검증했으나, SGLang·코어위브·중국칩 전환·이비덴 등은 시의성 밖이거나 최근 회차와 중복이었다. 신규성을 충족한 5건만 선정하고 오래된 보도나 범용 AI 기사로 6건을 채우지 않았다.",
+    "company_overlap_review": "최종 기사 4와 5에 엔비디아가 함께 등장한다. 기사 4는 엔비디아 회사의 공식 재무통제 공시이고, 기사 5는 엔비디아와 무관한 독립 개발진이 시작한 오픈소스 드라이버 프로젝트로 주체·원문·사건·판단지점이 다르다. 기사 1과 2는 각각 냉각기업 인수 협상과 미국 데이터센터 개발·금융구조여서 AI 인프라라는 공통 분야에도 불구하고 독립적으로 선정했다.",
+    "candidate_counts": {
+      "discovered": 3253,
+      "time_eligible": 1532,
+      "independent_events": 15,
+      "verified": 11,
+      "selected": 5,
+      "basis": "최신 docs/data/archive/index.json과 2026-12 월 전체 6,354건, candidates.py의 최근 72시간 후보와 최근 14일 ready 이력을 읽었다. docs/data/collection/2026-12-06.json은 없었고 09:20·09:27 실행 및 저장 완료를 확인할 수 없었다. 아카이브 직접 집계 3,253건 발견·1,532건 시간조건에 다섯 영역의 직접 공개검색으로 확인한 후보를 사건 단위로 중복 제거해 15개를 비교했으며, 공개 전문·공식자료로 핵심 사실과 최초 공개시점을 확인한 11개 중 5개를 선정했다."
+    },
+    "history_review": {
+      "start_date": "2026-11-22",
+      "end_date": "2026-12-05",
+      "checked_dates": ["2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"],
+      "note": "최근 14일 ready 원고 14개를 제목·주요 내용·importance·event_id·원문까지 대조했다. 삼성 모덱서스, 한화 트랜스그리드, 폭스콘 11월 실적과 NVDRIVER-Windows는 동일 사건의 게재 이력이 없다. 엔비디아 10-Q 지연은 11월 22일 SEC 조사 보도 이후 내부통제 취약점과 과거 결론 철회를 회사가 공식 확인한 실질적 후속사건으로 구분했다. 광주 NPU센터, 딥엑스 수출, 노타 최적화, 엔비디아 위치검증, 엔비디아·세레브라스 등 반복 후보는 제외했다."
+    },
+    "event_reviews": [
+      {"article_number": 1, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 삼성전자의 모덱서스 150억달러 인수 막바지 협상은 없다."},
+      {"article_number": 2, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 한화 트랜스그리드의 미국 AI 추론 데이터센터 개발과 외부자본 기반 합작법인 추진은 없다."},
+      {"article_number": 3, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 폭스콘의 11월 매출 49.3% 증가와 AI 관련 선행주문에 따른 클라우드·네트워크 성장 수치는 없다."},
+      {"article_number": 4, "result": "material_update", "previous_editions": ["2026-11-22"], "new_fact": "엔비디아가 10-Q 지연신고에서 재무보고 내부통제의 중대한 취약점과 과거 연차·분기보고서의 통제 유효성 결론 철회를 공식 확인했다.", "evidence_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm", "note": "11월 22일 원고는 SEC의 잠재적 회계 문제 조사 보도였고, 이번에는 회사의 공식 신고와 구체적 통제결론 철회가 추가됐다."},
+      {"article_number": 5, "result": "new_event", "previous_editions": [], "note": "최근 14일 원고에 러스트 기반 엔비디아 윈도 드라이버 프로젝트의 공개와 개발 착수는 없다."}
+    ],
+    "shared_original_reviews": [],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 5일 오후~6일 09:30 리벨리온·퓨리오사AI·딥엑스·모빌린트·하이퍼엑셀 NPU 고객 도입 수출 매출 양산 공동개발 실증; 과기정통부 AI반도체 기업 공식 발표",
+          "official_sources": "과기정통부·NIPA 사업공고와 국내 NPU 기업 공개자료, 최근 아카이브를 확인했다. NIPA 국산 AI반도체 활용·확산 및 최적화 지원 사업 페이지와 최근 14일 원고를 대조했다.",
+          "result": "마감 전 새 유상계약·현장도입·반복구매·매출 사건은 확인되지 않았다. 딥엑스 수출과 광주 검증센터 등은 최근 원고의 동일 사건이었다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "2026년 12월 5일 오후~6일 09:30 과기정통부 NIPA IITP NPU AI반도체 국비 예산 조달 실증 도입; 지자체 공공기관 테크노파크 데이터센터 전력 부지 인허가",
+          "official_sources": "과기정통부 2027년 예산 공개자료, NIPA 사업공고, 연합뉴스·노컷뉴스의 광주 NPU센터 예산 공개본문과 이코노미트리뷴 한화 데이터센터 전문을 확인했다.",
+          "result": "최근 회차와 겹치지 않는 신규 NPU 예산·조달 사건은 없었다. 한화의 미국 추론 데이터센터 합작법인·외부자본 추진을 국내 기업의 새 인프라 사업화 변화로 선정했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 5-6 2026 AI accelerator chip Nvidia AMD Intel Huawei acquisition partnership export controls filing; domestic chips budget shift; GPU tracking and 10-Q",
+          "official_sources": "미 SEC 엔비디아 NT 10-Q 원문 https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm, Unite.AI 공개 전문과 로이터 재배포본을 확인했다.",
+          "result": "엔비디아의 내부통제 취약점 공식 신고를 11월 조사 보도의 material_update로 선정했다. 중국 빅테크 예산전환, 화웨이 로드맵과 중국 GPU 주문은 시의성 밖 재보도로 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 5-6 2026 ROCm CUDA vLLM SGLang PyTorch kernel runtime driver open source official; Windows Rust NVIDIA driver; 국내 NPU 운영 SW",
+          "official_sources": "NVDRIVER-Windows 공개 저장소 https://github.com/nvdriver/nvdriver-windows, VideoCardz 공개 전문, LMSYS SGLang 1.0 공식 블로그와 NVIDIA CUDA 13.5 기술 블로그를 확인했다.",
+          "result": "NVDRIVER-Windows 개발 착수를 선정했다. SGLang 1.0은 48시간 범위를 40분 벗어났고 CUDA 13.5 상호운용은 12월 3일 공개라 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "December 5-6 2026 HBM packaging substrate data center power cooling financing acquisition joint venture; 삼성 모덱서스 한화 AI 데이터센터 폭스콘 AI 서버 실적",
+          "official_sources": "연합뉴스 삼성·모덱서스 전문 https://www.yna.co.kr/view/AKR20261205012700009, 이코노미트리뷴 한화 전문, Hon Hai 공식 11월 매출자료 https://www.honhai.com/en-us/press-center/press-releases/latest-news/2169와 Taiwan News 공개 전문을 확인했다.",
+          "result": "삼성 인수 협상, 한화 개발·금융구조와 폭스콘 실적을 선정했다. 코어위브 대출과 이비덴 증설은 최초 공개시점이 범위 밖이라 제외했다."
+        }
+      },
+      "alternative_sources": "블룸버그 원보도가 제한된 삼성·모덱서스 후보는 연합뉴스와 Aju Press 공개 전문으로 핵심 조건과 협상단계를 대조했다. 폭스콘 월간자료는 회사 공식 페이지의 날짜만 공개돼 20:04 KST Taiwan News 전문과 아카이브 수집시각으로 마감 전 공개를 확인했다. 엔비디아 사건은 SEC 원문과 공개 전문, NVDRIVER는 공개 저장소와 VideoCardz 전문을 각각 교차확인했다."
+    }
+  }
+}
