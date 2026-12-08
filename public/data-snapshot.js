@@ -1,5 +1,5 @@
 window.__DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-08T20:52:39.267Z",
+  "generatedAt": "2026-12-08T21:55:32.714Z",
   "news": {
     "articles": [
       {
@@ -605,30 +605,6 @@ window.__DASHBOARD_DATA__ = {
         ],
         "issueCategory": "온디바이스AI",
         "score": 29
-      },
-      {
-        "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - Coinpaper",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZG5LeDItNkJnVVZhaS1KSUt0UTh2Z0h0TEJ6bEJQbV9BTDNXcXlYQnNaNUpXem9QS0RsSklQSEh0bzVTeFFVMU9PbjJPVDBuRk5IZ2VNS1RtMlQ4SjJwTTFIUUlzbUcwSGVHMmctcWZoMllkX0o4TFZBUU92eUE4ejFNTUJHT3lhWTMzRnBaQ3VYY2psX2xId1JDSXRlUQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:02:57 GMT",
-        "summary": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff &nbsp;&nbsp; Coinpaper",
-        "outlet": "Coinpaper",
-        "outletUrl": "https://coinpaper.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA",
-          "AMD",
-          "Broadcom"
-        ],
-        "taxonomyHits": [
-          "NVIDIA"
-        ],
-        "issueCategory": "AI시장",
-        "score": 28
       },
       {
         "title": "양해각서 체결하는 과기정통부와 엔비디아 - 뉴스1",
@@ -1278,26 +1254,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 26
       },
       {
-        "title": "과기정통부, '6G 비전 페스트 2026' 개최…AI-RAN·피지컬 AI 기술 전시 - 뉴스후플러스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tTkJhZkhoaHdiZjZjVDVoTWhzUlFTLTE1RmZsb0tUSEp5eGtuRzJsTHVyYkdTaUlqVlVTRW5oTUF2bE94WWF6M1A1TlcxZHFmay1kTXp5TzJmNWZOQzNwUjRHM1ZHSFo3UEN2bXd3?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 04:44:34 GMT",
-        "summary": "과기정통부, '6G 비전 페스트 2026' 개최…AI-RAN·피지컬 AI 기술 전시 &nbsp;&nbsp; 뉴스후플러스",
-        "outlet": "뉴스후플러스",
-        "outletUrl": "https://www.newswhoplus.com",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
-        "score": 26
-      },
-      {
         "title": "[통신 풍향계] SKT 국산 NPU '리벨서버' 도입-한국의경영대상 CX 대상·KT 엔비디아와 AI 기반 6G 기술 협력-'냅냅' 출시·LGU+ '영 프레임즈' 개최·RAPA 'KRS' 공동홍보관 운영 - 뉴스웍스",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xcGxOUFBZNEZhVTNzOUVqRmdOdUtOVm5PNnhpZnAzUXZDTDAwZXNoTi1sb3hDRzJDbFNTVUlLekRaMjlVVmxjWHVRdUlvRUJjRF9zUUE4eHhjMFlXcExOTWZJX1Z0ZlBHVGRwNE5uTdIBc0FVX3lxTFBnZkpHcmVFaElYSXJyWDQ0RUYyTmFtS1g4cHV5d2pOYW9KSEZWREJEOHhpSTN2ODBJZUNNN3d1alk5a3dOX1c2R1FtT2NQZFVtMzlCcVBWeG5ZaEJVeTI4ZW1TQ2VQclAxeXgxV2xpMlNhRFk?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 04:00:00 GMT",
@@ -1696,7 +1652,6 @@ window.__DASHBOARD_DATA__ = {
         "sourceIds": [
           "korea-npu",
           "rebellions",
-          "korea-ai-market",
           "government-npu-policy"
         ],
         "sourceLang": "ko",
@@ -2034,6 +1989,30 @@ window.__DASHBOARD_DATA__ = {
         "taxonomyHits": [
           "NPU",
           "파운드리·패키징",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 25
+      },
+      {
+        "title": "손정의는 왜 엔비디아를 팔고 오픈AI에 650억달러를 걸었나[한눈에 보는 AI 투자지도] - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2Qy1ZN29YQkg1LWVnbnNaSGJ5Nk1qUDF5dkZGN0NRaVR6ZmpmNDkwc3BGNnBEU2ppY29Rd3BGYXdGTHRRSEpTdExfdXN6dw?oc=5",
+        "publishedAt": "Mon, 07 Dec 2026 08:31:26 GMT",
+        "summary": "손정의는 왜 엔비디아를 팔고 오픈AI에 650억달러를 걸었나[한눈에 보는 AI 투자지도] &nbsp;&nbsp; 매일경제",
+        "outlet": "매일경제",
+        "outletUrl": "https://www.mk.co.kr",
+        "source": "글로벌 기업·한국 반도체 협력",
+        "sourceIds": [
+          "korea-global-chip-cooperation"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "AI시장",
+          "NVIDIA",
           "투자·M&A"
         ],
         "issueCategory": "AI시장",
@@ -2628,7 +2607,7 @@ window.__DASHBOARD_DATA__ = {
       {
         "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Castanet",
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTjluOVBULTMxczVuY25ram9yXzdGbzhwdy13bTRjRmxXa280ZEdIRVBzaVVnVGVzSThUb2dQUEpDV0VFVXlZT0NDaXpCVnN6eUQ3cnk2cWNjUkJxZlYtZHBJaUlYcXA4TlNLblZ4STlNbXBvdjNQalVzYVNReGZGSmtYWThYY0RKYmY1Mm9DdmtuVHpPaVpQcUtzVU5hVllUX183MzZ4a2JQX0MydXF5Zy1ib3pzdUZpbmw5MGg3bUVvWkU0Y1ZmMXdER1BHTFJiMlhBbjg1UGFWcWZI?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 20:48:34 GMT",
+        "publishedAt": "Tue, 08 Dec 2026 20:53:48 GMT",
         "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; Castanet",
         "outlet": "Castanet",
         "outletUrl": "https://www.castanet.net",
@@ -2646,6 +2625,52 @@ window.__DASHBOARD_DATA__ = {
           "수출통제·공급망"
         ],
         "issueCategory": "수출통제·공급망",
+        "score": 23
+      },
+      {
+        "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - The Northern Virginia Daily",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQa09TaV9kRXIyMGpVbEdzQlhQVzFjVHZjX2NrWGZsRG16dWR4U2FEbXZjOHJ3ZEluN29JQjE4UzlCRlZzQkM5NEtPMDZCSDdOYVpZZ2pyRlRYT2ptMjlkTmF1SDdIVG03bnAxQlcyemJ2NUoza01YNC1lUklGSnRHT183V0tJSWJYekdEVktENXllVF9DRTFjX3psNEZZMFY4Wmk1ZDA4eU5DbldpVFVwTDZLaTFtd0ZwUThCYzhJZjFoN3RIOUc1M1BCNzh1X2Y1LVdlaHlQWTZ1U0dwQ1FWQXNSa2ltaVlSWThCQkliSVYxQjNyY2M0OXowNUwybmc1OUR3VEU2YzE1SG5oN0k0dE12TUhWMkoyRXF2UHgxZDdudw?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 20:33:06 GMT",
+        "summary": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China &nbsp;&nbsp; The Northern Virginia Daily",
+        "outlet": "The Northern Virginia Daily",
+        "outletUrl": "https://www.nvdaily.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
+        "score": 23
+      },
+      {
+        "title": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process - CNET",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNXy1nWUpEM0tfUmhQNjRfZG1NY0Z2Mk1udGxwMzdpaHlhS1NkNnFuMDBuZUVRQXlPcldaZGNoWWhQZHdnTEoyOFBnXzZFaFA4Y0xDRTdKS0VQdlVmN2wyQVFhZnVPYnpfUXFQdlQyaHk4V2tKY1l1aFF3VDBhVmt6M0x2WVdNb0pxamF0MldDVXoyM1pHeGVXem9aOUVYQ2NHZ29Gd29zV1BORG5vNmgxanI2WGJjUGhqM3RpcU9pNjBiQQ?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 20:25:23 GMT",
+        "summary": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process &nbsp;&nbsp; CNET",
+        "outlet": "CNET",
+        "outletUrl": "https://www.cnet.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "Google",
+          "파운드리·패키징"
+        ],
+        "issueCategory": "파운드리·패키징",
         "score": 23
       },
       {
@@ -2743,7 +2768,7 @@ window.__DASHBOARD_DATA__ = {
       },
       {
         "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - Audacy",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb0VqT2htSlhJWllCY1JZUlBzNm5KaF93cmZTT29zQ2RMbXZTZjdxcDcxTjZjTUYtd3FQaU1xQXNNTHhvTWM1NWhmTmF5MGhRWlFsWHVrMEdRUS1WX09odnVWUDNFeFRZNXRHZVpxd3V3VG1rM1lrck14aHk5WW5Ha1RXSkhfb2JFWVUwaEFjaWhMN0t3RmtfR0VhSVh1YTJ6c2hENUdVQzgycVJSZS1PcGVTeTR1RGgxVUVPTQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmdtbnBZM3BHT1ZpX3N3c2dTUjkxQ1ZDTkRZWWNtTHAzUVhtT1ljV3kwUTJnN0pGV3ZiTmJ3Rm5mUFkwMWllN0xPXzZ0U3g3X3hFdTM4YkVOTFk0WWEtaEc0alViVnVMREo0Vkt5RkhRU1Nab2JNd0k5OVFVU1JWWjZhSDNFVGd1S2RDWUJuZVJadW1fSndsR2thM0ZrSmFVZjAtZjVQZ3hlQ0ptY2NJUTY3M29NQjlDeHppS0ZLN0wwQQ?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 19:42:00 GMT",
         "summary": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China &nbsp;&nbsp; Audacy",
         "outlet": "Audacy",
@@ -2762,6 +2787,29 @@ window.__DASHBOARD_DATA__ = {
           "수출통제·공급망"
         ],
         "issueCategory": "수출통제·공급망",
+        "score": 23
+      },
+      {
+        "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeE1YMG5pSEdncDlNWTBDb1ZicUtrbXYxR1J3ODVNMlE4MnJEX1VxQ3l5Z0RJeFcwcEhJeEp5UmgzT1I4SE9Ranp2N1ZGZTNyOXVjS0hEcmlRYkZ5QXgwVnZZZ09nVDBZNThKTnRkN3RpWlpjWTlkMEpLZmhyOGk4cUlQWUIyRmhMa1U5VHpmbG9md2VrdmRjOUVwMmFydTJhWjFXbi1rajh6TF9TdlRIMGQwSkNyMXlKUmk3UUtJSm1PbjlHcTRPNVkxOFJJY1hMQjYwbjlUMXl6RUtkRkQ1Z0kta2FNcGJvaHN2UXUyRDZpRXlqaTRQOVBiS3BXOWZGRXZmUzRvbGp1NWJUM1Nn?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 19:35:38 GMT",
+        "summary": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO &nbsp;&nbsp; The Globe and Mail",
+        "outlet": "The Globe and Mail",
+        "outletUrl": "https://www.theglobeandmail.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
         "score": 23
       },
       {
@@ -2831,6 +2879,29 @@ window.__DASHBOARD_DATA__ = {
           "투자·M&A"
         ],
         "issueCategory": "AI시장",
+        "score": 23
+      },
+      {
+        "title": "Chinese CEO diverted Nvidia AI chips to China, US indictment alleges - Scripps News",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFVNSWJzVGlhTlE3ZU54dUp2QzBkcVRqcmQzT0U2ZUx2d0c1bWt5cEpveDhCUXNBTFAwMmhEaEtrdUVtYUJFdkl0TlBUYl9nYXVpSkZaMVpBdjVDazRkTDNnd2tnXzg3bTNwbUJLVTdGLVN2cGtudTZGTGxDaUJ3TTJQV1NGQk94Z3V5aGdSM1NfeE40LTZ6b0V2N0tsNHJGdmpEM0tkcE9heVA5U0F5bDZFam83akk?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 18:52:20 GMT",
+        "summary": "Chinese CEO diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; Scripps News",
+        "outlet": "Scripps News",
+        "outletUrl": "https://www.scrippsnews.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
         "score": 23
       },
       {
@@ -2950,12 +3021,35 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Capital Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHB1YUFxS1Q2U3I0ZzhhY2VZNGxpQ2NZZXRRa05YT1VwUk5COEk4Y09fd0pQRUthN3RCQzgzbFNtR2c3cE1FUC1XNjVJZE5tRnk1dTNLRlo1SWRHMFBhbTY2djZpV1l0dzB3MVFBcUxFQ2Y3NWtWaTYtRXYzVHhPQm9zUjMydzhfUmo0dm1IaDlHZGlOV19KVElVXzJlaXZlQTU5aXA4VFRoMzdONFdhUjl1c2MzUHpsMkFHZkhEazdGMlVfeEtvYjhQX2RZeXpjd2hSNzRtbXQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 18:32:50 GMT",
-        "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; Capital Gazette",
-        "outlet": "Capital Gazette",
-        "outletUrl": "https://www.capitalgazette.com",
+        "title": "Chinese CEO diverted Nvidia AI chips to China, US indictment alleges - KKCO 11 News",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQTl6MkJFSTlTZ2ROek9YRHBIVWVZQWY3ckdZb0FuaDZKZ3JJV0ZKcFhzRXFJUXhYcFB5blcySWxDYVhJTVh1V0xPSnJnbFZFc3ZfRXJpaW9BdmItS0RGNlZLM1dUR0hjLXFQc2lXSkNaQVJVUzVISWhZRzZScm9XUm1TdHJhb1FwWDVlOUhsRXF1N3pWX1dIbGhVVDNUSTJmdFI5T3hPNDVqWnc?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 18:28:10 GMT",
+        "summary": "Chinese CEO diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; KKCO 11 News",
+        "outlet": "KKCO 11 News",
+        "outletUrl": "https://www.kkco11news.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
+        "score": 23
+      },
+      {
+        "title": "Chinese CEO diverted Nvidia AI chips to China, US indictment alleges - KPAX News",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0NYd09WQWFUdHFWaEplb2pkalRQdEVjU3VpS3BNd00xSXFXd2s0OWhNZTlpbFpaa2JNbU5BSmI3TG5zWjRxSE9EYzhfcXZsWG9WWmVmZ0VhbUNXUEQzdG5mTUFRXzQwRGVTcGRFN1d5ZDI3LUNnVHJMYTNfbHB6Q1Y5R2t2b01LdU1sRXFla3ZTeldfVjAzN09vM2g5VHJsSE1Z?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 18:28:10 GMT",
+        "summary": "Chinese CEO diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; KPAX News",
+        "outlet": "KPAX News",
+        "outletUrl": "https://www.kpax.com",
         "source": "NVIDIA 이슈",
         "sourceIds": [
           "nvidia-ai"
@@ -3065,6 +3159,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
+        "title": "Nvidia and the AI trade: The Investment Committee's Nvidia strategy - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUU3QjV4YzUzQ1J5Q013M2JKRklsZ251d0c5amxjbV91N01aeFVZcF9iTDJVWHdKQVB0VC0xWjkwdERtODdUMHJLT1BNRDgxcmVjWHZDNnAwNXJlelBrYXg4UWRoUGhGZlJiLWZZeldRV0JiRGswQzdwMlAxbzFOZGZtdXJhZmRUSTkwZFB1LXpqV1p3QjBaanZKWmxtM2RnU1J0SW1LTjZhZ2Zl?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 18:05:20 GMT",
+        "summary": "Nvidia and the AI trade: The Investment Committee's Nvidia strategy &nbsp;&nbsp; CNBC",
+        "outlet": "CNBC",
+        "outletUrl": "https://www.cnbc.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 23
+      },
+      {
         "title": "Hackers used Nvidia GPU driver exploit in NHN Cloud malware hit - TechRadar",
         "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbG9MYnl0RmlkOHhUaEx3anZjeVByY0NVVmNKZTFxa3VHSUxTZHNEZVZQT2tINzNsaUE1cXBDNXYxdkVYYTRzRFl6dHdOUjBYMk5aZ0hIYVdZc2QtMmZaTVdZXzFORzFJMGR1V2MxN3B0WjY5anR0NzV4NHNnOUx5bUFNMGh2UllkMEt6Sy1XaktORy0tVDVWTFpnNGlXM0NBZUdnVTRhR2JxSXU5SlBzdjZfeUl2ekQwN1ZVNUxYZnkwanRXTlBXdHM4dm1YVVVna0g5d2FvQkFGUGpBYXg0RzE1V0k2d3h1ak13VGRzYw?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 17:55:00 GMT",
@@ -3088,29 +3205,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "Nvidia and the AI trade: The Investment Committee's Nvidia strategy - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUU3QjV4YzUzQ1J5Q013M2JKRklsZ251d0c5amxjbV91N01aeFVZcF9iTDJVWHdKQVB0VC0xWjkwdERtODdUMHJLT1BNRDgxcmVjWHZDNnAwNXJlelBrYXg4UWRoUGhGZlJiLWZZeldRV0JiRGswQzdwMlAxbzFOZGZtdXJhZmRUSTkwZFB1LXpqV1p3QjBaanZKWmxtM2RnU1J0SW1LTjZhZ2Zl?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 17:41:39 GMT",
-        "summary": "Nvidia and the AI trade: The Investment Committee's Nvidia strategy &nbsp;&nbsp; CNBC",
-        "outlet": "CNBC",
-        "outletUrl": "https://www.cnbc.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "투자·M&A"
-        ],
-        "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
         "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Times Union",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFFOLWJjY3BWN0FHcXdhSl8xSVM5MHFDRUxRLXZFU1ZRSWc0clFkUHFxT1ZtZ0EwdTZXdlhLMG9rb1Z0cUQtdDliZlZpY3FSY0ltUkRVcktUbU9NTkZEWUhPako5Z1VSSVducnl3dko3QnhHZTBsNzhZanY0M2RZQkFzTUI4S2VpNjFWNm1jY0VDbHdXb3FNNVdteHdtclpsZkJKXw?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 17:37:57 GMT",
@@ -3131,29 +3225,6 @@ window.__DASHBOARD_DATA__ = {
           "수출통제·공급망"
         ],
         "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process - CNET",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNXy1nWUpEM0tfUmhQNjRfZG1NY0Z2Mk1udGxwMzdpaHlhS1NkNnFuMDBuZUVRQXlPcldaZGNoWWhQZHdnTEoyOFBnXzZFaFA4Y0xDRTdKS0VQdlVmN2wyQVFhZnVPYnpfUXFQdlQyaHk4V2tKY1l1aFF3VDBhVmt6M0x2WVdNb0pxamF0MldDVXoyM1pHeGVXem9aOUVYQ2NHZ29Gd29zV1BORG5vNmgxanI2WGJjUGhqM3RpcU9pNjBiQQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 17:32:33 GMT",
-        "summary": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process &nbsp;&nbsp; CNET",
-        "outlet": "CNET",
-        "outletUrl": "https://www.cnet.com",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "Google",
-          "파운드리·패키징"
-        ],
-        "issueCategory": "파운드리·패키징",
         "score": 23
       },
       {
@@ -3249,29 +3320,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - The Northern Virginia Daily",
-        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQa09TaV9kRXIyMGpVbEdzQlhQVzFjVHZjX2NrWGZsRG16dWR4U2FEbXZjOHJ3ZEluN29JQjE4UzlCRlZzQkM5NEtPMDZCSDdOYVpZZ2pyRlRYT2ptMjlkTmF1SDdIVG03bnAxQlcyemJ2NUoza01YNC1lUklGSnRHT183V0tJSWJYekdEVktENXllVF9DRTFjX3psNEZZMFY4Wmk1ZDA4eU5DbldpVFVwTDZLaTFtd0ZwUThCYzhJZjFoN3RIOUc1M1BCNzh1X2Y1LVdlaHlQWTZ1U0dwQ1FWQXNSa2ltaVlSWThCQkliSVYxQjNyY2M0OXowNUwybmc1OUR3VEU2YzE1SG5oN0k0dE12TUhWMkoyRXF2UHgxZDdudw?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:46:10 GMT",
-        "summary": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China &nbsp;&nbsp; The Northern Virginia Daily",
-        "outlet": "The Northern Virginia Daily",
-        "outletUrl": "https://www.nvdaily.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
         "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - Idaho State Journal",
         "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQ045ZEktNW1Tamo1VWJ0cFJQQ0hrQVc3NGc3V3p2dVlETTh3cjBnNnlEaER4QzFtbmRteHZqb0Jta0trcktwUHM0c3RBZ3JCRFUyRnhha1ZtTWRMci13czNMYkpzSmdzQS1KbTVKQ1NQb0txRmlXdjgxMlZFajI1WW9YZlJNclRtM1dSLU5DNHV0dVJORllZREVSanFLM2VGcUVBbkNDZEZ6SURsTVp4LUJyVmJxY0ZlTmlPcEp3UjFFcFJxRGVsSEJNZjIxakRadWkwQ1hkMFAxNGdjVVAtMTNOVHpzT0Nzd1htalpGWWV6R2hvWDNLLThCbktBLUFMZjdObGI5cjJvZUppX052N2FwOVZkTTNjamtma1Nn?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 16:46:10 GMT",
@@ -3341,29 +3389,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - Henry Herald",
-        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUXRPRDlab09JdEh6aG5qdl9qblF0djBCczJQU0F5WmV4VGZTM3NWb1JxUk9yMlRWVDhfRFFiRFBkSGhCdVdLMTBRMktGbzRQa1hLQkwwcDNxWFRNZVEyQ3BnRS1oNDNrbzk3V2pVYzhENXV2dnAzV3Vpa2xCLTRKc1ZjVWJ5ejhYNVo5bGNtb0RkbTZITEtJbjBiUzNibmx3aHFMNlJ6Z1hXVUVZcUdybU9SWFU4Tm4yM043SG0xcWJ6OXk4LTB4eDlQbDdmUkV3LUM5dVVlNjBWejZCdkJzQ2duZzdQaktwS01Bd1ZtS3pxdUtMQWxtYkxuQktZZmVIYkpBYjYyeHQ5YUZTTElIdEh0NTJjVzA1T3dIcg?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:46:10 GMT",
-        "summary": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China &nbsp;&nbsp; Henry Herald",
-        "outlet": "Henry Herald",
-        "outletUrl": "https://www.henryherald.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
         "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - Marietta Daily Journal",
         "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZzBrSVlRWDYyLVQ1WlZrZW1hOXhRUFlqbW04aTg3TzNsTFNHRVVTYWdhUnlpZ2F6aGJVbDF4T1JMNXpmN1k1VW5XZ0tqd3lQWmhXdUNCYXk5QTF4eHR3QjZSWjRoN1JrcmJTbE9ZYlZZbUp1TGhFWk9kdjk5YUJzSHhMODRhdmxzM2NCUXBaNUVjY3VHM2hTRUtNS0VpVXp1ckF6Y3NvSlhveWRRMjdMd2VHM2FIUzRETjc0NU9fOHBJTExjaDJ4QTNqTDhVUEVYNXlVQ1BPMEdHdXZaOUZJbTBaTEhROHZGNmhtbEdnaWMxdUcyQ1pSaHNRaHhrRkRRYlJyQTJzRS1JUmpOaFRfdTIxUk0?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 16:46:10 GMT",
@@ -3410,58 +3435,12 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Ottumwa Courier",
-        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaG5iLTNmQW1xdzR5MWp1aDRCbkl4UU1UZU9INVYyZjN0TjN1VVduMHlaeHpIY1g4VFZmUWhMZHZfbTd1bTJ6Rkt6dktnLXlpZkhKRm15TUxZa3Zic3NUdUZRdUU5SXBMVk1XMDg4SzNzRzZSYUE1bmlHQUtpMjNybTNCT0YxbHluM2N5c014ZHhxbGZiRUNUMWNlTXVkREczc0o1Y180YXhHQmI5ZXBvVEZ6bkM3bVppWEpYUE9JcTFCam5NWE01SWw4Y0Mwc0d0UzRqYVZkeWdXYzUzZUdkWGlYY1lybkhkM1lMMzZXaTRITzdXQm1kR0VJQml0NkZkZDBCX2hyRUY5VHhaZ2NoOVZqWFBRYXhlR1E?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:29:19 GMT",
-        "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; Ottumwa Courier",
-        "outlet": "Ottumwa Courier",
-        "outletUrl": "https://www.ottumwacourier.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
         "title": "US indictment alleges Megaspeed executive diverted Nvidia AI chips to China - Gulf News",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnVGUGJHSTA5WWdYdmJlYlllUC1Ud2N2RlJQUUtGRXFTMnFwUVJYMGR0ckc1T1BnU1VYaXNsdURVa1RMaC1GSFlialhkTk5vNjMxUndTRDk0RmZWaDBZM25QTFl2ZndSSkdlV0hHTmZnSXZ0Y1lxeGxJcEpTekNPOHJiTlZDcWg2bzBtMGNpcXVUVXhkZnprVDlsRWMwcF9INUZuUDQ3Sndud2lQb0FFWmdER1V2NjJBU0840gHLAUFVX3lxTE56T1NBUVFja0lVdVQ1MVo5bW9HbjVkOVMzeC1EbEx6OHhtLVhfcHotdUdEZlVlX0t4c2trN1pHcU5fdkctY05CV0ZpcmkwU1V4ckM4WFdaN3Z0RDFPMWFKVU5XZlJCT3AtYXBQRzZsbk5HeEhZaU9EdnpYTGtfSkZtS2M1Nzczc2xoS3ZuNlJjZ1ZXNVR1Ym9WVWRCVDFMWE5HamdOaGR3bGNJTFNubVVPejJ0bXVWLUdfRjJSSHB0SWstb2RTNzJQcUMw?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 16:21:27 GMT",
         "summary": "US indictment alleges Megaspeed executive diverted Nvidia AI chips to China &nbsp;&nbsp; Gulf News",
         "outlet": "Gulf News",
         "outletUrl": "https://gulfnews.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - The Korea Times",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdzJueFBDNldUM2xDRVRmX0JGTTUxR3QxbXZkNXJtZllUQUY3TXZWRHFJREJYNlBVRjFjb2NkN1ZtNTRCdHB1ckprUFgxb2lycUhJN3o0UGZqVG1DVFJKeTZWTjFubGhaZkM3bVMwcjJ5UHhJWDlKU3NzWHdXMVRDUzQ1UDZQLXg0alBacHRtN2FfWGd5Z3AtOW9FWUZlVmJ2YzBCcndweDdmMFczMG9OblhmcmoyM0ZHcWhOWEVLVnlpQkc1N0tXM095M08wRUM2cllzQWdDMElqSmthNFY00gHfAUFVX3lxTE93Mm54UEM2V1QzbENFVGZfQkZNNTFHdDFtdmQ1cm1mWVRBRjdNdlZEcUlEQlg2UFVGMWNvY2Q3Vm01NEJ0cHVySmtQWDFvaXJxSEk3ejRQZmpUbUNUUkp5NlZOMW5saFpmQzdtUzByMnlQeElYOUpTc3NYd1cxVENTNDVQNlAteDRqUFpwdG03YV9YZ3lncC05b0VZRmVWYnZjMEJyd3B4N2YwVzMwb05uWGZyajIzRkdxaE5YRUtWeWlCRzU3S1czT3kzTzBFQzZyWXNBZ0MwSWpKa2E0VjQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:21:02 GMT",
-        "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; The Korea Times",
-        "outlet": "The Korea Times",
-        "outletUrl": "https://www.koreatimes.co.kr",
         "source": "NVIDIA 이슈",
         "sourceIds": [
           "nvidia-ai"
@@ -3502,58 +3481,35 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
+        "title": "Chinese CEO working with Megaspeed conspired to divert Nvidia’s high-powered AI chips to China, a US indictment alleges - Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDhiY00taVhvWnlpV0Zfa0xBSTJzU210ZmNlVVgtaHhVcDJ4NENrQWNGdEg0QXpoV05lVVFYLTVJcEFyNWZIR3ZnR1piZ3JMbFU5MThqZllKRmcwZm9OSnRRUW9xMk1GbVVGUkpwSFFOSEZ3WFZ3Z1FkaHhuREVraHkzOVI1c0Q2dHNoX29nMW5aZw?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 16:06:28 GMT",
+        "summary": "Chinese CEO working with Megaspeed conspired to divert Nvidia’s high-powered AI chips to China, a US indictment alleges &nbsp;&nbsp; Yahoo! Finance Canada",
+        "outlet": "Yahoo! Finance Canada",
+        "outletUrl": "https://ca.finance.yahoo.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
+        "score": 23
+      },
+      {
         "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - KTBS 3",
         "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQ0tWeTROUHlwajdJSTN4NkhsWVZyWjB6SGpMaXFNZF93cXBPa2pORW9oaGZnWG5PczR2S1k3ZTF1WTVvNmtnbW01ME5kTkQ4eU1XTW9sZl81ZU0wVzk5VGszMXNEaEVMVHI1YUtoSmhtZmZGNDM3YXU3LUNGU2Z4enJOMlNFTnBTSXFtc1hNUThON21jeTZRaTF6MHBBRzdFYThJa0hoZllKWS1uYjhNa2N6Tl9VM2dCbjFRb2ZCSWJWb1U1NWpmX0JrT0pPZDkzSHlkX0hkUkJaV3E2bGRkTHpNS0pva2JXaDBlWW9IUEpicHR6RS1fY3JXVGM4cm1UY0tqNFJR?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 16:05:40 GMT",
         "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; KTBS 3",
         "outlet": "KTBS 3",
         "outletUrl": "https://www.ktbs.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Enidnews.com",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbl9DcnpzUjItTzhaZHFJMUF0NUVDR0ZhSHZLNnhuUk1CU3p1SFo5U0JraVdiTVNjWHpFS3NBamROMDdNbVZSV2FOdTNlWXlqUlR1N0taZnJHTXdKdHdrbHZzbU9aUmxZQ1dMM2NFQndyeUZ5U0FCTTQzOWtLczFqMTk4c3ZBYzRhUlIzUS1hdFR4bzZKdTVlTEVjUV9rWnN3M3dXdEF1Xzg3X3VXWFNOczNWckJzeklxTFBRelZoT3FaMHpuR185bGMzcC1UTFRlSmNDTklmYW1HblJhRlo4X0NzSnUzbmxpWmNXLWM5bGh6LUUxRW5BSmZTM2lMNXFPbVE?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:05:40 GMT",
-        "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; Enidnews.com",
-        "outlet": "Enidnews.com",
-        "outletUrl": "https://www.enidnews.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - KSAT",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMW5zb0FSaHN0eXpXV2xBUjFXbS1UdXdKY2dKdFllbWZ2Y2VTZy1wUUZZeDgtRmIzOUhfcUR0ZS11OGtjSnN1eWRBVy1DVWdmTnZ6WEtoQWdfWXdNMHpXd0tnTHBpb3QyVnEweWk4WGF6RzRKWGxhNWpWc2xGUTEtcVpxbkNjSDktYlFTbV9ESW5IbVJwclZwZ3VvM1lVcE5tT29fV1V3cjVQTlNzQWhpRGxKa0x3TklVbS1wUWJ2Qm9iU1RRR1FMRVUwNk43by11UzVNTFNaVQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:05:10 GMT",
-        "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; KSAT",
-        "outlet": "KSAT",
-        "outletUrl": "https://www.ksat.com",
         "source": "NVIDIA 이슈",
         "sourceIds": [
           "nvidia-ai"
@@ -3617,52 +3573,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - WPLG Local 10",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOczNNNWt4SVJWUDFRVHhDdXhmNFdncWdaY3UtbUFBeDZ3V1dOVzlSMTZWcV9JaGJyRV9tRXNTY0tSUUFFeDI1MzEyNVd6Q2lRMFpRYVN1Uk90NndfOWM2c0RYeHloazdVc2xZNWZaVy1hU1JCWUhRVUxFcHFQOFhUQVdOMnNnSmhOMXFXdnZBcXVieW12T2JSZjlreHJjdVg4MEJocjhUNDkxc1dJMy1FTW9zRmJIWTQ1d0plcnY4SFQ2Z1NIMU9KNjlpQlNzUEdTUDFWR2t3UWN5eWhOLU5v?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 13:31:19 GMT",
-        "summary": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China &nbsp;&nbsp; WPLG Local 10",
-        "outlet": "WPLG Local 10",
-        "outletUrl": "https://www.local10.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - WSYR",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaHAwYkcwd0JiYzhxOTRaSWJLekpUWEpiMFpDZjBfdmFoY3RpNHd2QXRrdnhJSWctT1BSNWRHa2xyZzRiRzFtUUFRMFRtRkNjLUc2X08yNFpCdWd2NGRxdk0tWHVGUVlGdm1qeGNhWUVTVDRuSG90LU5zbUU2ZDZEVVVFN3NpcTNqX3IxNHJlQ1FBUkFRazE0THFRdXdfQkVVdi1ZWS1QcGlVMVhiR2lYQXFCandzaFlRYVQxNDI3MVE1a2xXSDZJMTFJUjQyakIxbEVhRmtQWnNnQU5FMjhBSXlSSXdiUlVPNTNDM2Vn0gHuAUFVX3lxTE1ocDBiRzB3QmJjOHE5NFpJYkt6SlRYSmIwWkNmMF92YWhjdGk0d3ZBdGt2eElJZy1PUFI1ZEdrbHJnNGJHMW1RQVEwVG1GQ2MtRzZfTzI0WkJ1Z3Y0ZHF2TS1YdUZRWUZ2bWp4Y2FZRVNUNG5Ib3QtTnNtRTZkNkRVVUU3c2lxM2pfcjE0cmVDUUFSQVFrMTRMcVF1d19CRVV2LVlZLVBwaVUxWGJHaVhBcUJqd3NoWVFhVDE0MjcxUTVrbFdINkkxMUlSNDJqQjFsRWFGa1Bac2dBTkUyOEFJeVJJd2JSVU81M0MzZWc?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 13:22:14 GMT",
-        "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; WSYR",
-        "outlet": "WSYR",
-        "outletUrl": "https://www.localsyr.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
         "title": "'Secret' Nvidia-China deal for Mellanox reportedly included thousands of GPUs - The Jerusalem Post",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWZKU1NNYWxyZnV5N0RzcllkNzI5c2lSbEZsTWRvSTRGekg0cjhmTGl5RVFWZHh6bmZfZDNqUlNRR0l1UUh1Um5lVDBqUUJHUldsN3lzNGFZNzEtOEd3OFY3MW9aZWZMaFU5UVNaYkFwMFdYSzhqRWJHajcyT1pLMDRFdjlfUQ?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 13:13:05 GMT",
@@ -3686,38 +3596,15 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "This $3 Billion Clean Energy Company Uses a Fracking Technique to Power AI—and Google Is Buying In - Inc.com",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQmF4R2lNQWlFXzBMYVNBNS1yVGtwUTF2UTJTM1dKNUZ4TnVYSUNibVhEYWNHS1dwaXg5V2pETkI4NjkwSmF1aWg1MGl5Q2xJZXNnQkZUb0dpUkxLODVOSGJmWTFVMXMwSG5wdkRhT2tidXRRTmRRM0RsMWhvdUJRNUdreldGalVvYWJNNjlTcUlYUGYtaVpob1dkQUZoT052TWFKTmtjeV9RRGpfckNDVzIxaFVnVW41S3NTRzhSb2VGR2RwVUxfUlVMNWx5TmJwMms0OGFB?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 12:04:34 GMT",
-        "summary": "This $3 Billion Clean Energy Company Uses a Fracking Technique to Power AI—and Google Is Buying In &nbsp;&nbsp; Inc.com",
-        "outlet": "Inc.com",
-        "outletUrl": "https://www.inc.com",
-        "source": "Google AI 이슈",
+        "title": "ChronoScale to Provide Together AI Cloud Services on 3,072 NVIDIA H100 GPUs - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUS15ZTAzbFZWX1RWY0xnbHJlU2VWVEtmR240OEVqZFcwRWRQRXNlb1Z1MGljOTlNbGlVVTNkcklha29FLWVSTXhSM3BQcXpzY0c0VWdZQVRYMGdkUFd3NnhjUnZfTzdvQUxqRXZYcml0cWRmQ3IyMnZmN1p0bnB2Snh1YVBhcjBoMVg4WjJKUU0yOWk0ZmgwNEp3emRNUWY4S3JZMFhVTXhkSjBsRjExRWVTamUzWWdjbmMzUXFRaWNKTWUtZXdXNk9sVUVEYkZzQ21R?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 12:33:02 GMT",
+        "summary": "ChronoScale to Provide Together AI Cloud Services on 3,072 NVIDIA H100 GPUs &nbsp;&nbsp; TradingView",
+        "outlet": "TradingView",
+        "outletUrl": "https://www.tradingview.com",
+        "source": "AI 서비스·클라우드",
         "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "데이터센터",
-          "Google"
-        ],
-        "issueCategory": "데이터센터",
-        "score": 23
-      },
-      {
-        "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - DC News Now",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcDZnNWdqOWlZcW1neVRUbWxZN0tpVk9qWVN5YUJlUUEwY0NaX1lqSEVoSC1SbFFOU1Q2aVFPZDUweTdnckNpcHdyTEFYdzdLc3NXZ3lQYUJFRFlwU3dhVjdkU29sQ2xfZEpUNGJ6dkI1Q3gzdUxscWNrekhxVEJYclpFdFpwMkNyVUhYLXVIVWJia2haSk5lR1BYZFNzZUVqQjlNR21oZzVCaG9vR1ZYQmJzMTR4Q2J0VmtDNDNzc1NlU1EwdFB1Q2tmZndEWHRnYzV5RkZydHZMQdIB2gFBVV95cUxPcDZnNWdqOWlZcW1neVRUbWxZN0tpVk9qWVN5YUJlUUEwY0NaX1lqSEVoSC1SbFFOU1Q2aVFPZDUweTdnckNpcHdyTEFYdzdLc3NXZ3lQYUJFRFlwU3dhVjdkU29sQ2xfZEpUNGJ6dkI1Q3gzdUxscWNrekhxVEJYclpFdFpwMkNyVUhYLXVIVWJia2haSk5lR1BYZFNzZUVqQjlNR21oZzVCaG9vR1ZYQmJzMTR4Q2J0VmtDNDNzc1NlU1EwdFB1Q2tmZndEWHRnYzV5RkZydHZMQQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 11:46:10 GMT",
-        "summary": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China &nbsp;&nbsp; DC News Now",
-        "outlet": "DC News Now",
-        "outletUrl": "https://www.dcnewsnow.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
+          "ai-agents-cloud"
         ],
         "sourceLang": "en",
         "region": "global",
@@ -3725,10 +3612,10 @@ window.__DASHBOARD_DATA__ = {
           "NVIDIA"
         ],
         "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
+          "AI인프라",
+          "NVIDIA"
         ],
-        "issueCategory": "수출통제·공급망",
+        "issueCategory": "AI인프라",
         "score": 23
       },
       {
@@ -3840,7 +3727,6 @@ window.__DASHBOARD_DATA__ = {
         "sourceIds": [
           "korea-npu",
           "rebellions",
-          "local-government-npu",
           "npu-commercialization"
         ],
         "sourceLang": "ko",
@@ -3922,6 +3808,29 @@ window.__DASHBOARD_DATA__ = {
           "NVIDIA"
         ],
         "issueCategory": "AI에이전트",
+        "score": 23
+      },
+      {
+        "title": "KT, 엔비디아와 6G 공동 연구…AI-RAN·엣지 기술 검증 - 포인트경제",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TY19vNmRxLVNXeTBnY3p5bDBvMnlQaTM2cVZkbThHQUctSDY0WHFYZW1MM1NwOFZhRkRLU1YxbTJzckFEZzA1SEVveGliMXBVQjBhSUxqSS1iNG4xRXd0R1ZMRFVRTUdTR2c?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 07:25:42 GMT",
+        "summary": "KT, 엔비디아와 6G 공동 연구…AI-RAN·엣지 기술 검증 &nbsp;&nbsp; 포인트경제",
+        "outlet": "포인트경제",
+        "outletUrl": "https://www.pointe.co.kr",
+        "source": "해외 빅테크 국내 보도",
+        "sourceIds": [
+          "korea-global-ai-companies"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "온디바이스AI",
+          "NVIDIA"
+        ],
+        "issueCategory": "온디바이스AI",
         "score": 23
       },
       {
@@ -4046,29 +3955,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성 - AI타임스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVk5uQzhEaGFVbS12aHoyWHppQ0RsYmJtdVE0T2dlbkxmX2M3elloV2JEZDhiZGpVSXNwRmludm1GRXRnVDVnTlR2NVI0UlZyWkUwRU5DaVJPa2dOWkdMRmg3NUJQV0dhb0E?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 02:44:55 GMT",
-        "summary": "엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성 &nbsp;&nbsp; AI타임스",
-        "outlet": "AI타임스",
-        "outletUrl": "https://www.aitimes.com",
-        "source": "해외 빅테크 국내 보도",
-        "sourceIds": [
-          "korea-global-ai-companies"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "AI에이전트",
-          "NVIDIA"
-        ],
-        "issueCategory": "AI에이전트",
-        "score": 23
-      },
-      {
         "title": "AI 에이전트 바꿔도 정보 그대로…엔비디아·오픈AI·MS 맞손 - 지디넷코리아",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0YU00ZVhSWGVvRWx3QlR3bVFnRl9sX0x4R3MwLUZYTTZYS2VuTmtQbWxIeDlJck5KUUR2b3haejMwdC1sd0plR3doMzRjbjdQY0lId3N3?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 02:10:05 GMT",
@@ -4102,7 +3988,8 @@ window.__DASHBOARD_DATA__ = {
         "sourceIds": [
           "korea-npu",
           "rebellions",
-          "korea-ai-market"
+          "korea-ai-market",
+          "local-government-npu"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -4139,6 +4026,133 @@ window.__DASHBOARD_DATA__ = {
         ],
         "issueCategory": "데이터센터",
         "score": 23
+      },
+      {
+        "title": "SKT, 리벨리온 2세대 NPU 서버 40대 실전 투입 - 경제타임스",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hTFZKY21ZbU1MbEpYTmNneENiTVFxQ2w1aWZkMk80RUxtTGQ5cDV6OUFFYWpFZGRrQkllOVJBZm1CeFF2WDNad05oX01Dazk2NG8ySDBLc2o?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 01:38:45 GMT",
+        "summary": "SKT, 리벨리온 2세대 NPU 서버 40대 실전 투입 &nbsp;&nbsp; 경제타임스",
+        "outlet": "경제타임스",
+        "outletUrl": "https://www.ket.kr",
+        "source": "국내 NPU 기업",
+        "sourceIds": [
+          "korea-npu",
+          "rebellions",
+          "korea-ai-market",
+          "npu-commercialization"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "리벨리온"
+        ],
+        "taxonomyHits": [
+          "NPU",
+          "리벨리온"
+        ],
+        "issueCategory": "NPU",
+        "score": 23
+      },
+      {
+        "title": "SK텔레콤, 리벨리온 2세대 NPU 서버 40대 도입…'모두의 AI'에 국산 반도체 적용 확대 - 와이드경제",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kaEtzU1NSX2tsNS1CX3d3TURYaUZXUnc1dzk4M0l2Q1pfR1VicVRrT1NidTRmSVZpdFYtbGVXWHlOaEhaa1JOR0xoOVVVQ2dLVHc0RGlWT3NtWmFwcE9MZGVQQUFBN0xqZUFaOQ?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 01:38:29 GMT",
+        "summary": "SK텔레콤, 리벨리온 2세대 NPU 서버 40대 도입…'모두의 AI'에 국산 반도체 적용 확대 &nbsp;&nbsp; 와이드경제",
+        "outlet": "와이드경제",
+        "outletUrl": "https://www.widedaily.com",
+        "source": "국내 NPU 기업",
+        "sourceIds": [
+          "korea-npu",
+          "rebellions",
+          "korea-ai-market",
+          "npu-commercialization"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "리벨리온"
+        ],
+        "taxonomyHits": [
+          "NPU",
+          "리벨리온"
+        ],
+        "issueCategory": "NPU",
+        "score": 23
+      },
+      {
+        "title": "SKT, 리벨리온 NPU 서버 40대 도입…AI 인프라 국산화 확대 - 뉴스투데이",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PM05kRHNNQXpQNzVkcWpZck9TSGluN3VST0E0dU96SXJCNVBPQkRoSXRULXZ5YXNVb01hYnhwZXN5T3Nvb1h3d3JOSzcwOGFjUzNXNjdEeXd0cjJDYWc?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 01:30:00 GMT",
+        "summary": "SKT, 리벨리온 NPU 서버 40대 도입…AI 인프라 국산화 확대 &nbsp;&nbsp; 뉴스투데이",
+        "outlet": "뉴스투데이",
+        "outletUrl": "https://www.news2day.co.kr",
+        "source": "국내 NPU 기업",
+        "sourceIds": [
+          "korea-npu",
+          "rebellions",
+          "korea-ai-market",
+          "npu-commercialization"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "리벨리온"
+        ],
+        "taxonomyHits": [
+          "NPU",
+          "리벨리온"
+        ],
+        "issueCategory": "NPU",
+        "score": 23
+      },
+      {
+        "title": "SKT, 리벨리온 2세대 NPU '리벨서버' 40대 도입 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94VFlKME1ZT3pla19QYzBpQlhiMnJ0cXg1eUNUcGdUNkQweW80emhZOEhsMDFWOU82X1VuV2dGOUJ3d1JwZ1QtaF9VV0dTY0JFbWxMMUJkS1FkaW_SAWBBVV95cUxPWWc4YzhFSFBpZFp5X3ZmeDRvTWNsRFZIUEVVczJPd2IwVTlCa3h4SHI4ZGt2TnhibWIzMS04RjlycDBndkZDMVA1ZUhPZmZqZ0NJamxrbHEwaHNYS0VMdEU?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 01:22:33 GMT",
+        "summary": "SKT, 리벨리온 2세대 NPU '리벨서버' 40대 도입 &nbsp;&nbsp; 연합뉴스",
+        "outlet": "연합뉴스",
+        "outletUrl": "https://www.yna.co.kr",
+        "source": "국내 NPU 기업",
+        "sourceIds": [
+          "korea-npu",
+          "rebellions",
+          "korea-ai-market",
+          "npu-commercialization"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "리벨리온"
+        ],
+        "taxonomyHits": [
+          "NPU",
+          "리벨리온"
+        ],
+        "issueCategory": "NPU",
+        "score": 23
+      },
+      {
+        "title": "SKT, 리벨리온 2세대 NPU 서버 40대 도입 - 데일리바이트",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUQ5cERfZlBxWlhtYm80RUhrWjJFVndaSDl4MlBrN09YVmdOSmc2cEFscFpPYnlPVHdKemluQ1FvalFCTXZSakdZRC12OHR4Q1FKVGw1b1dSN19VQVpuZHNZcUp5anlyd1A0cnVGSDJsZzhBLW8xRkExZWVkX0xVVjlfMHFCek4zcmVQTG11M2czc0N2Q1E?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 01:22:33 GMT",
+        "summary": "SKT, 리벨리온 2세대 NPU 서버 40대 도입 &nbsp;&nbsp; 데일리바이트",
+        "outlet": "데일리바이트",
+        "outletUrl": "https://www.mydailybyte.com",
+        "source": "국내 NPU 기업",
+        "sourceIds": [
+          "korea-npu"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "리벨리온"
+        ],
+        "taxonomyHits": [
+          "NPU",
+          "리벨리온"
+        ],
+        "issueCategory": "NPU",
+        "score": 23
       }
     ],
     "errors": []
@@ -4149,11 +4163,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "NVDA",
         "name": "NVIDIA",
         "market": "US",
-        "price": 129.992,
+        "price": 129.86,
         "currency": "USD",
-        "changePct": -30.351478782683238,
+        "changePct": -30.422203171881684,
         "previousClose": 186.64,
-        "marketTime": "2026-12-08T20:52:35.000Z",
+        "marketTime": "2026-12-08T21:00:00.000Z",
         "closes": [
           178.6699981689453,
           168.88999938964844,
@@ -4175,7 +4189,7 @@ window.__DASHBOARD_DATA__ = {
           150.57000732421875,
           138.80999755859375,
           130.8699951171875,
-          129.99220275878906
+          129.86000061035156
         ],
         "candles": [
           {
@@ -4323,7 +4337,7 @@ window.__DASHBOARD_DATA__ = {
             "open": 130.69000244140625,
             "high": 132.92999267578125,
             "low": 128.75,
-            "close": 129.99220275878906
+            "close": 129.86000061035156
           }
         ]
       },
@@ -4331,11 +4345,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "GOOGL",
         "name": "Alphabet",
         "market": "US",
-        "price": 284.82,
+        "price": 284.55,
         "currency": "USD",
-        "changePct": 0.014045930191734134,
+        "changePct": -0.08076409860241637,
         "previousClose": 284.78,
-        "marketTime": "2026-12-08T20:52:36.000Z",
+        "marketTime": "2026-12-08T21:00:01.000Z",
         "closes": [
           288.1499938964844,
           287.3800048828125,
@@ -4357,7 +4371,7 @@ window.__DASHBOARD_DATA__ = {
           291.7099914550781,
           285.3900146484375,
           287.75,
-          284.82000732421875
+          284.54998779296875
         ],
         "candles": [
           {
@@ -4502,10 +4516,10 @@ window.__DASHBOARD_DATA__ = {
           },
           {
             "date": "2026-12-08T14:30:00.000Z",
-            "open": 289.6300048828125,
+            "open": 289.6199951171875,
             "high": 290.3900146484375,
             "low": 283.8699951171875,
-            "close": 284.82000732421875
+            "close": 284.54998779296875
           }
         ]
       },
@@ -4513,11 +4527,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "AMD",
         "name": "AMD",
         "market": "US",
-        "price": 419.59,
+        "price": 418.96,
         "currency": "USD",
-        "changePct": -6.558435774095858,
+        "changePct": -6.698735079280251,
         "previousClose": 449.04,
-        "marketTime": "2026-12-08T20:52:35.000Z",
+        "marketTime": "2026-12-08T21:00:01.000Z",
         "closes": [
           508.5799865722656,
           515.2100219726562,
@@ -4539,7 +4553,7 @@ window.__DASHBOARD_DATA__ = {
           490.42999267578125,
           451.1400146484375,
           428.69000244140625,
-          419.5899963378906
+          418.9599914550781
         ],
         "candles": [
           {
@@ -4684,10 +4698,10 @@ window.__DASHBOARD_DATA__ = {
           },
           {
             "date": "2026-12-08T14:30:00.000Z",
-            "open": 433.2449951171875,
+            "open": 433.2749938964844,
             "high": 433.58990478515625,
             "low": 414.67999267578125,
-            "close": 419.5899963378906
+            "close": 418.9599914550781
           }
         ]
       },
@@ -4695,11 +4709,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "AVGO",
         "name": "Broadcom",
         "market": "US",
-        "price": 311.15,
+        "price": 312.04,
         "currency": "USD",
-        "changePct": 5.945044094112832,
+        "changePct": 6.248084715175874,
         "previousClose": 293.69,
-        "marketTime": "2026-12-08T20:52:34.000Z",
+        "marketTime": "2026-12-08T21:00:01.000Z",
         "closes": [
           319.4800109863281,
           331.9800109863281,
@@ -4721,7 +4735,7 @@ window.__DASHBOARD_DATA__ = {
           344.0799865722656,
           317.17999267578125,
           310.2200012207031,
-          311.1499938964844
+          312.0400085449219
         ],
         "candles": [
           {
@@ -4866,10 +4880,10 @@ window.__DASHBOARD_DATA__ = {
           },
           {
             "date": "2026-12-08T14:30:00.000Z",
-            "open": 311.7950134277344,
+            "open": 311.9049987792969,
             "high": 315.0899963378906,
             "low": 305.6099853515625,
-            "close": 311.1499938964844
+            "close": 312.0400085449219
           }
         ]
       },
@@ -4877,11 +4891,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "TSM",
         "name": "TSMC ADR",
         "market": "US",
-        "price": 338.14,
+        "price": 337.64,
         "currency": "USD",
-        "changePct": -9.935009588749203,
+        "changePct": -10.068186660984448,
         "previousClose": 375.44,
-        "marketTime": "2026-12-08T20:52:33.000Z",
+        "marketTime": "2026-12-08T21:00:02.000Z",
         "closes": [
           388.6199951171875,
           396.4800109863281,
@@ -4903,7 +4917,7 @@ window.__DASHBOARD_DATA__ = {
           376.04998779296875,
           358.4100036621094,
           340.79998779296875,
-          338.1400146484375
+          337.6400146484375
         ],
         "candles": [
           {
@@ -5050,8 +5064,8 @@ window.__DASHBOARD_DATA__ = {
             "date": "2026-12-08T14:30:00.000Z",
             "open": 343.3500061035156,
             "high": 347.6499938964844,
-            "low": 337.7099914550781,
-            "close": 338.1400146484375
+            "low": 337.42010498046875,
+            "close": 337.6400146484375
           }
         ]
       },
@@ -5059,11 +5073,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "ARM",
         "name": "Arm",
         "market": "US",
-        "price": 153.753,
+        "price": 153.43,
         "currency": "USD",
-        "changePct": -11.949948459512093,
+        "changePct": -12.134921543923948,
         "previousClose": 174.62,
-        "marketTime": "2026-12-08T20:52:34.000Z",
+        "marketTime": "2026-12-08T21:00:01.000Z",
         "closes": [
           186.3000030517578,
           181.49000549316406,
@@ -5085,7 +5099,7 @@ window.__DASHBOARD_DATA__ = {
           179.6300048828125,
           161.38999938964844,
           153.85000610351562,
-          153.75250244140625
+          153.42999267578125
         ],
         "candles": [
           {
@@ -5230,10 +5244,10 @@ window.__DASHBOARD_DATA__ = {
           },
           {
             "date": "2026-12-08T14:30:00.000Z",
-            "open": 155.39999389648438,
+            "open": 155.52999877929688,
             "high": 156,
             "low": 148.6999969482422,
-            "close": 153.75250244140625
+            "close": 153.42999267578125
           }
         ]
       },
@@ -5241,11 +5255,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "MU",
         "name": "Micron",
         "market": "US",
-        "price": 668.84,
+        "price": 665.15,
         "currency": "USD",
-        "changePct": -3.066666666666662,
+        "changePct": -3.601449275362322,
         "previousClose": 690,
-        "marketTime": "2026-12-08T20:52:35.000Z",
+        "marketTime": "2026-12-08T21:00:01.000Z",
         "closes": [
           733.1500244140625,
           725.1099853515625,
@@ -5267,7 +5281,7 @@ window.__DASHBOARD_DATA__ = {
           761.0999755859375,
           727.0800170898438,
           678.1199951171875,
-          668.8400268554688
+          665.1500244140625
         ],
         "candles": [
           {
@@ -5412,10 +5426,10 @@ window.__DASHBOARD_DATA__ = {
           },
           {
             "date": "2026-12-08T14:30:00.000Z",
-            "open": 682.489990234375,
+            "open": 682.3049926757812,
             "high": 688.5599975585938,
             "low": 658.3499755859375,
-            "close": 668.8400268554688
+            "close": 665.1500244140625
           }
         ]
       },
@@ -5423,11 +5437,11 @@ window.__DASHBOARD_DATA__ = {
         "symbol": "SMCI",
         "name": "Supermicro",
         "market": "US",
-        "price": 22.246,
+        "price": 22.34,
         "currency": "USD",
-        "changePct": -22.649513212795558,
+        "changePct": -22.32267037552156,
         "previousClose": 28.76,
-        "marketTime": "2026-12-08T20:52:32.000Z",
+        "marketTime": "2026-12-08T21:00:00.000Z",
         "closes": [
           28.600000381469727,
           27.790000915527344,
@@ -5449,7 +5463,7 @@ window.__DASHBOARD_DATA__ = {
           25.93000030517578,
           24.530000686645508,
           23.079999923706055,
-          22.245899200439453
+          22.34000015258789
         ],
         "candles": [
           {
@@ -5597,7 +5611,7 @@ window.__DASHBOARD_DATA__ = {
             "open": 23.2549991607666,
             "high": 23.290000915527344,
             "low": 20.7637996673584,
-            "close": 22.245899200439453
+            "close": 22.34000015258789
           }
         ]
       },
@@ -5631,7 +5645,8 @@ window.__DASHBOARD_DATA__ = {
           195500,
           201000,
           188800,
-          185500
+          185500,
+          187000
         ],
         "candles": [
           {
@@ -5780,6 +5795,13 @@ window.__DASHBOARD_DATA__ = {
             "high": 193700,
             "low": 183100,
             "close": 185500
+          },
+          {
+            "date": "2026-12-08T00:00:00.000Z",
+            "open": 180500,
+            "high": 187000,
+            "low": 180300,
+            "close": 187000
           }
         ]
       },
@@ -5813,7 +5835,8 @@ window.__DASHBOARD_DATA__ = {
           1291000,
           1337000,
           1253000,
-          1234000
+          1234000,
+          1270000
         ],
         "candles": [
           {
@@ -5962,6 +5985,13 @@ window.__DASHBOARD_DATA__ = {
             "high": 1285000,
             "low": 1207000,
             "close": 1234000
+          },
+          {
+            "date": "2026-12-08T00:00:00.000Z",
+            "open": 1190000,
+            "high": 1270000,
+            "low": 1185000,
+            "close": 1270000
           }
         ]
       }
@@ -5970,11 +6000,11 @@ window.__DASHBOARD_DATA__ = {
       {
         "symbol": "^IXIC",
         "name": "Nasdaq Composite",
-        "price": 24023.752,
+        "price": 24026.105,
         "currency": "USD",
-        "changePct": -2.2607440449188605,
+        "changePct": -2.251170999490227,
         "previousClose": 24579.43,
-        "marketTime": "2026-12-08T20:52:34.000Z",
+        "marketTime": "2026-12-08T21:55:27.000Z",
         "closes": [
           25253.140625,
           25065.869140625,
@@ -5996,7 +6026,7 @@ window.__DASHBOARD_DATA__ = {
           24773.01953125,
           24186.779296875,
           23826.0390625,
-          24023.751953125
+          24026.10546875
         ],
         "candles": [
           {
@@ -6144,18 +6174,18 @@ window.__DASHBOARD_DATA__ = {
             "open": 23899.271484375,
             "high": 24086.845703125,
             "low": 23804.599609375,
-            "close": 24023.751953125
+            "close": 24026.10546875
           }
         ]
       },
       {
         "symbol": "^SOX",
         "name": "PHLX Semiconductor",
-        "price": 8931.596,
+        "price": 8933.823,
         "currency": "USD",
-        "changePct": -4.8843641010622765,
+        "changePct": -4.860648012566222,
         "previousClose": 9390.25,
-        "marketTime": "2026-12-08T20:52:34.000Z",
+        "marketTime": "2026-12-08T21:55:26.000Z",
         "closes": [
           10033.9296875,
           9998.330078125,
@@ -6177,7 +6207,7 @@ window.__DASHBOARD_DATA__ = {
           10002.2900390625,
           9362.48046875,
           8991.849609375,
-          8931.595703125
+          8933.8232421875
         ],
         "candles": [
           {
@@ -6325,18 +6355,18 @@ window.__DASHBOARD_DATA__ = {
             "open": 9081.828125,
             "high": 9121.3193359375,
             "low": 8851.34765625,
-            "close": 8931.595703125
+            "close": 8933.8232421875
           }
         ]
       },
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": 7258.62,
+        "price": 7257.08,
         "currency": "USD",
-        "changePct": -1.6028499930864866,
+        "changePct": -1.6237260839977952,
         "previousClose": 7376.86,
-        "marketTime": "2026-12-08T20:52:35.000Z",
+        "marketTime": "2026-12-08T21:27:48.000Z",
         "closes": [
           7549.93994140625,
           7520.93017578125,
@@ -6358,7 +6388,7 @@ window.__DASHBOARD_DATA__ = {
           7405.97998046875,
           7297.06982421875,
           7222.5400390625,
-          7258.6201171875
+          7257.080078125
         ],
         "candles": [
           {
@@ -6506,7 +6536,7 @@ window.__DASHBOARD_DATA__ = {
             "open": 7235.2900390625,
             "high": 7270.10009765625,
             "low": 7204.89013671875,
-            "close": 7258.6201171875
+            "close": 7257.080078125
           }
         ]
       },
@@ -6873,14 +6903,14 @@ window.__DASHBOARD_DATA__ = {
         ]
       }
     ],
-    "generatedAt": "2026-12-08T20:52:36.695Z"
+    "generatedAt": "2026-12-08T21:55:30.535Z"
   },
   "briefing": {
     "date": "2026년 12월 9일 수요일",
     "summary": [
       "오늘의 최상위 이슈: 엔비디아, 과기정통부와 AI-RAN 협력 MoU 체결… 연세대에 개방형 연구·실증 거점 설립 - 데일리뉴스",
-      "강한 기술·시장 신호: NPU 24, AI인프라 16, 데이터센터 9, 온디바이스AI 5, 추론 8",
-      "주요 기업 신호: 리벨리온 17, 딥엑스 4, 퓨리오사AI 0, 하이퍼엑셀 0, 모빌린트 0"
+      "강한 기술·시장 신호: NPU 29, AI인프라 17, 데이터센터 8, 온디바이스AI 6, 추론 8",
+      "주요 기업 신호: 리벨리온 22, 딥엑스 4, 퓨리오사AI 0, 하이퍼엑셀 0, 모빌린트 0"
     ],
     "leadArticles": [
       {
@@ -7125,19 +7155,19 @@ window.__DASHBOARD_DATA__ = {
       "technologies": [
         [
           "NPU",
-          24
+          29
         ],
         [
           "AI인프라",
-          16
+          17
         ],
         [
           "데이터센터",
-          9
+          8
         ],
         [
           "온디바이스AI",
-          5
+          6
         ],
         [
           "추론",
@@ -7145,7 +7175,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "AI에이전트",
-          21
+          20
         ],
         [
           "파운드리·패키징",
@@ -7155,7 +7185,7 @@ window.__DASHBOARD_DATA__ = {
       "companies": [
         [
           "리벨리온",
-          17
+          22
         ],
         [
           "딥엑스",
@@ -7175,15 +7205,15 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "NVIDIA",
-          93
+          90
         ],
         [
           "Google",
-          17
+          16
         ],
         [
           "AMD",
-          11
+          10
         ],
         [
           "TSMC",
@@ -7194,12 +7224,12 @@ window.__DASHBOARD_DATA__ = {
           2
         ],
         [
-          "Broadcom",
+          "Samsung",
           2
         ],
         [
-          "Samsung",
-          2
+          "Broadcom",
+          1
         ]
       ]
     },
@@ -7290,11 +7320,11 @@ window.__DASHBOARD_DATA__ = {
       "metrics": [
         [
           "AI시장",
-          30
+          31
         ],
         [
           "NPU",
-          21
+          26
         ],
         [
           "정책",
@@ -7302,11 +7332,11 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "국내 기사",
-          106
+          111
         ],
         [
           "해외 기사",
-          74
+          69
         ]
       ],
       "sections": [
