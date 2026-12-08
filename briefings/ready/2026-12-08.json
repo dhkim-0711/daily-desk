@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-08",
+  "cutoff_at": "2026-12-08T09:30:00+09:00",
+  "window_start": "2026-12-07T09:30:00+09:00",
+  "created_at": "2026-12-08T09:53:15+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "SK텔레콤이 리벨리온의 리벨100 NPU 320장을 담은 추론 서버 40대를 AI 데이터센터에 도입하고 ‘모두의 AI’와 사내 에이전트에 적용한다.",
+        "K-Perf 검증이 실제 대규모 구매와 상용 서비스 배치로 이어지면서 국산 NPU 지원체계의 성과 판단이 벤치마크에서 운영 데이터로 이동했다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "SK하이닉스가 HBM 베이스다이에 일부 곱셈누산 연산을 넣어 GPU와 일을 나누는 차세대 설계를 검토하고 있으며 상용화 가능 시점으로 2030년 안팎이 거론됐다.",
+        "HBM이 저장·전송 부품에서 연산에 참여하는 구성요소로 확장되면 메모리 아키텍처와 컴파일러·시스템 소프트웨어의 공동설계가 경쟁축이 된다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "OpenAI·마이크로소프트·엔비디아·노션이 지식베이스·스킬·플러그인·지시사항을 여러 AI 에이전트에서 재사용하는 ‘Interoperable Context’ 공동 작업을 시작했다.",
+        "가속기와 모델 경쟁이 에이전트 문맥의 이동성·신뢰성 표준으로 넓어지면서 운영 SW의 잠금효과와 개발 생태계 주도권이 함께 재편될 가능성이 커졌다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "AMD가 로봇·자율주행 디지털트윈과 물리 시뮬레이션, 하드웨어 인더루프 시험 기술을 보유한 Robotec.ai를 인수했다.",
+        "칩 공급사가 실제 장비 제작 전에 소프트웨어와 하드웨어 배치를 시험하는 도구까지 내재화해 피지컬 AI 고객의 설계 선택 단계부터 자사 플랫폼을 연결한다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "동남아 4개국 대형 데이터센터 85곳 중 최소 29곳이 중국 자본·고객과 연계됐고, 관련 기업에 미국 금융·연기금 자금 75억달러가 유입된 것으로 조사됐다.",
+        "AI칩 수출통제가 장비 이동뿐 아니라 원격 컴퓨팅 고객과 프로젝트 자금의 최종 수혜자를 검증하는 금융·운영 규제로 확장되고 있다."
+      ]
+    },
+    {
+      "article_numbers": [6],
+      "bullets": [
+        "MiniMax가 가속기 커널이 NVMe SSD의 4KiB 블록을 직접 읽고 쓰도록 하는 MFlashKV를 MIT 라이선스로 공개하고 CUDA와 Ascend 950 경로를 제시했다.",
+        "장기 문맥의 KV 캐시를 HBM에서 SSD 계층으로 내리려는 시도가 이기종 가속기 운영기술로 공개되면서 메모리 용량이 추론 동시성을 제한하는 구조에 새 선택지가 생겼다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "SK텔레콤, 리벨리온 NPU 서버 40대 도입…K-Perf 검증을 상용 서비스로 연결",
+      "category": "국내 NPU·고객 도입",
+      "collected_at": "2026-12-08T09:44:40+09:00",
+      "original_published_at": "2026-12-08T09:04:56+09:00",
+      "original_url": "https://www.newsis.com/view/NISX20261208_0003899658",
+      "main_points": [
+        "SK텔레콤은 리벨리온의 2세대 NPU 리벨100을 탑재한 리벨서버 40대를 자사 AI 데이터센터에 도입했다. 서버 한 대에 리벨카드 8장이 들어가 전체 도입 규모는 NPU 320장이며, ‘모두의 AI’ 일부 기능과 세무·회계 AI 에이전트, AI 보안 솔루션에 적용할 예정이다.",
+        "도입 전 한국정보통신기술협회는 K-Perf로 gpt-oss-120b와 Qwen3-8B를 사용해 질문·답변 길이와 동시 이용자 수를 달리한 12개 환경에서 처리량과 전력 효율을 측정했다. SK텔레콤은 측정값과 기존 아톰맥스 상용 운영치를 비교한 자체 분석에서 리벨서버의 토큰 처리량이 약 8배, 전력 효율이 약 4.5배 높았다고 밝혔다."
+      ],
+      "importance": [
+        "국산 NPU가 성능시험과 단기 실증을 넘어 수요기업의 데이터센터 구매·설치와 소비자·사내 서비스 적용으로 이어진 사례다. 공공 성능지표, 제3자 시험, 기존 상용 서버의 운영 데이터가 한 도입 의사결정에 연결돼 K-Perf가 실제 초기수요 형성에 쓰이는 경로도 확인됐다."
+      ],
+      "implications": [
+        "40대 도입은 국산 데이터센터 NPU의 매출과 운영 레퍼런스를 동시에 만드는 규모 있는 고객 검증이다. 공개 모델 시험에서 확인한 성능이 ‘모두의 AI’의 실제 트래픽, 응답지연, 장애 대응과 비용 절감에서도 유지되면 다른 통신·금융·공공 고객이 도입을 판단할 때 활용할 비교자료가 축적될 수 있다.",
+        "후속 판단에서는 서비스별 GPU·NPU 배분, 이용자 증가에 따른 처리량과 전력비, 모델 최적화 기간, 서버 가동률을 함께 볼 필요가 있다. 이번 발표의 8배·4.5배 수치는 SK텔레콤의 자체 비교 결과이므로 실제 운영기간의 총비용과 반복 구매 여부가 사업화 성과를 가를 것이다."
+      ],
+      "event_id": "skt-rebellions-rebel100-forty-servers-kperf-production-2026-12-08",
+      "event_first_published_at": "2026-12-08T09:04:56+09:00",
+      "event_evidence_url": "https://www.newsis.com/view/NISX20261208_0003899658",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "SKT, '모두의 AI'에 국산 AI 반도체 쓴다…리벨서버 40대 도입",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-08T09:04:56+09:00",
+          "url": "https://www.newsis.com/view/NISX20261208_0003899658",
+          "verification": "full_text",
+          "verified_at": "2026-12-08T09:45:10+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "뉴시스 원문에 기사등록 시각이 2026-12-08 09:04:56 KST로 표시돼 09:30 마감 전에 서버 40대·NPU 320장 도입과 K-Perf 비교 수치가 공개됐음을 확인했다. 09:44 KST 직접 발견 뒤 SK텔레콤 공식 보도자료와 대조했으며 핵심 사실의 마감 후 수정 정황은 확인되지 않았다."
+        },
+        {
+          "title": "SKT, 국산 NPU ‘리벨서버’ 도입",
+          "publisher": "SK텔레콤 뉴스룸",
+          "published_at": "2026-12-08",
+          "url": "https://news.sktelecom.com/233655",
+          "verification": "public_primary",
+          "verified_at": "2026-12-08T09:45:25+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "SK텔레콤 공식 페이지는 날짜만 표시하지만 뉴시스가 동일 보도자료의 핵심 내용을 09:04:56 KST에 공개했다. 공식 원문에서 서버 40대, 리벨카드 320장, K-Perf 12개 시험환경과 자체 비교 수치를 재확인했다."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "SK하이닉스, HBM 베이스다이에 연산 기능 탑재 검토",
+      "category": "메모리·연산 아키텍처",
+      "collected_at": "2026-12-08T08:17:47.046+09:00",
+      "original_published_at": "2026-12-08T06:00:00+09:00",
+      "original_url": "https://biz.chosun.com/it-science/ict/2026/12/08/LGTZ7GCXJRB7TOKILIRU3Y52H4/",
+      "main_points": [
+        "SK하이닉스는 차세대 HBM의 맨 아래층인 베이스다이에 일부 곱셈누산 연산을 처리하는 유닛을 넣는 방안을 검토하는 것으로 보도됐다. 단순 연산은 메모리 가까이에서 처리하고 복잡한 연산은 GPU가 맡아 데이터 왕복을 줄이는 구상이다.",
+        "회사는 데이터 이동량을 줄여 전력소모와 GPU 대기시간, 베이스다이 주변의 발열 부담을 낮출 가능성을 살피고 있다. 다만 메모리 연산을 인식해 작업을 배분할 컴파일러와 시스템 소프트웨어, 표준화가 선결과제로 지목됐으며 내부에서는 상용화 가능 시점으로 2030년 안팎이 거론되는 것으로 전해졌다."
+      ],
+      "importance": [
+        "HBM 경쟁이 적층 수와 대역폭을 높이는 방향에서 메모리가 연산에 직접 참여하는 구조로 확장될 가능성을 보여준다. 이 구상이 제품화되면 GPU·NPU와 HBM의 역할 경계가 달라지고, 메모리 공급사의 가치가 데이터 전달에서 워크로드별 연산 최적화까지 넓어질 수 있다."
+      ],
+      "implications": [
+        "데이터 이동 전력을 줄이는 방식은 추론 규모가 커질수록 전력·냉각·지연시간을 함께 낮출 여지가 있다. 특히 단순 MAC 비중이 높은 워크로드에서 연산을 베이스다이로 내리면 가속기 활용률을 높일 수 있지만, 실제 이득은 연산 정밀도와 메모리 용량, 열설계에 따라 달라진다.",
+        "산업 경쟁은 메모리 셀과 패키징만이 아니라 컴파일러, 런타임, 모델 분할과 고객 공동설계로 이어질 가능성이 크다. 아직 설계 검토 단계인 만큼 향후 제품 로드맵 편입, 가속기 업체와의 인터페이스 표준, 시제품의 전력·성능 결과가 확인돼야 기존 PIM 구상과 구별되는 상용성을 판단할 수 있다."
+      ],
+      "event_id": "sk-hynix-compute-enabled-hbm-base-die-review-2026-12-08",
+      "event_first_published_at": "2026-12-08T06:00:00+09:00",
+      "event_evidence_url": "https://biz.chosun.com/it-science/ict/2026/12/08/LGTZ7GCXJRB7TOKILIRU3Y52H4/",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "SK하이닉스, ‘자체 연산 HBM’ 설계 검토… 전력효율·발열 문제 잡는다",
+          "publisher": "조선비즈",
+          "published_at": "2026-12-08T06:00:00+09:00",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/08/LGTZ7GCXJRB7TOKILIRU3Y52H4/",
+          "verification": "full_text",
+          "verified_at": "2026-12-08T09:45:40+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "OpenAI·마이크로소프트·엔비디아·노션, 에이전트 문맥 상호운용 표준 협력",
+      "category": "AI 에이전트·운영 SW 생태계",
+      "collected_at": "2026-12-08T08:17:47.046+09:00",
+      "original_published_at": "2026-12-08T02:31:21+09:00",
+      "original_url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+      "main_points": [
+        "OpenAI·마이크로소프트·엔비디아·노션은 AI 에이전트가 축적한 지식베이스, 스킬, 플러그인, 지시사항과 문서를 공통 형식·프로토콜로 여러 도구에서 재사용할 수 있도록 ‘Interoperable Context’ 공동 작업을 시작했다. 네 회사는 기존 표준을 채택·확장하고 부족한 영역은 함께 개발하겠다는 공개 서한을 냈다.",
+        "서한은 MCP, AGENTS.md, Agent Skills와 Agent Plugins를 이미 형성된 기반으로 들면서도 대화기록·기억·개인화·플랫폼 내부상태는 반드시 이동 대상일 필요가 없다고 구분했다. 참여 기업을 추가로 받는 작업그룹 형태이며, 구체적인 규격이나 출시 일정은 아직 제시하지 않았다."
+      ],
+      "importance": [
+        "모델과 가속기 공급사를 포함한 주요 사업자가 에이전트의 문맥 이동성을 공동 의제로 올렸다는 점에서 개별 API 호환을 넘어선 생태계 경쟁 변화다. 기업이 에이전트를 바꿀 때 업무지식과 도구 설정을 다시 구축하는 비용을 낮추는 한편, 어떤 문맥을 개방하고 어떤 내부상태를 보호할지에 대한 새로운 경계가 형성될 수 있다."
+      ],
+      "implications": [
+        "공통 문맥 규격이 확산되면 모델·클라우드·가속기 선택을 바꾸더라도 스킬과 업무지식을 재사용할 수 있어 멀티모델·이기종 인프라 운영이 쉬워질 수 있다. 반대로 구현 범위가 문서·지시사항 수준에 머물거나 각 플랫폼의 메모리 형식이 비공개로 남으면 실제 전환비용 감소는 제한적일 수 있다.",
+        "가속기 사업자인 엔비디아의 참여는 에이전트 소프트웨어 표준이 CUDA-X 도구와 서버 운영 생태계의 접점으로 연결될 가능성을 보여준다. 후속 판단에서는 중립적 거버넌스, 공개 사양과 참조 구현, 인증·권한 모델, 국내 NPU·운영 SW가 동일 문맥을 처리하는 데 필요한 어댑터가 실제로 나오는지를 살펴야 한다."
+      ],
+      "event_id": "interoperable-context-openai-microsoft-nvidia-notion-2026-12-07",
+      "event_first_published_at": "2026-12-08T02:31:21+09:00",
+      "event_evidence_url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+          "publisher": "Reuters",
+          "published_at": "2026-12-08T02:31:21+09:00",
+          "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+          "verification": "full_text",
+          "verified_at": "2026-12-08T09:45:55+09:00"
+        },
+        {
+          "title": "Interoperable Context",
+          "publisher": "Interoperable Context Working Group",
+          "published_at": "2026-12-07",
+          "url": "https://interoperable-context.org/letter",
+          "verification": "public_primary",
+          "verified_at": "2026-12-08T09:46:05+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "공식 서한은 2026-12-07 최종 갱신으로 표시되고 OpenAI·Notion·Microsoft·NVIDIA를 협력사로 명시한다. 로이터가 2026-12-08 02:31:21 KST에 해당 서한과 작업그룹 구성을 보도해 09:30 마감 전 공개를 확인했다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "AMD, Robotec.ai 인수로 피지컬 AI 시뮬레이션 스택 내재화",
+      "category": "글로벌 가속기·전략적 인수",
+      "collected_at": "2026-12-08T08:17:47.046+09:00",
+      "original_published_at": "2026-12-07",
+      "original_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "main_points": [
+        "AMD는 로봇과 자율주행 시스템의 종단간 시뮬레이션 기술을 보유한 폴란드 기업 Robotec.ai를 인수했다. Robotec.ai의 기술은 디지털트윈, 물리 기반 시뮬레이션과 하드웨어 인더루프 시험을 하나의 스택으로 연결하며 거래금액과 인력 규모는 공개되지 않았다.",
+        "AMD는 센서·모터 가까이에서 처리할 작업과 여러 입력을 합쳐 처리할 작업을 실제 설계 전에 시뮬레이션해 지연시간·전력소모와 하드웨어 배치를 비교하도록 할 계획이다. 회사는 Robotec.ai 기술을 자사의 고성능·임베디드 AI 컴퓨팅 포트폴리오와 결합하면서도 개방형 로봇·시뮬레이션 생태계 지원을 유지하겠다고 밝혔다."
+      ],
+      "importance": [
+        "가속기 기업이 칩 성능만이 아니라 고객이 로봇을 설계·검증하는 단계의 소프트웨어를 직접 확보한 거래다. 피지컬 AI에서 하드웨어 선택이 실제 장비 제작 전에 시뮬레이션 결과로 결정되는 비중이 커지면, 시뮬레이션 도구가 가속기 채택과 개발자 생태계를 묶는 핵심 접점이 될 수 있다."
+      ],
+      "implications": [
+        "통합 시뮬레이션은 CPU·GPU·적응형·임베디드 가속기 사이의 연산 분할을 물리 환경과 함께 시험하게 해 개발기간과 현장 실패비용을 줄일 수 있다. AMD는 학습·추론 칩 이후 디지털트윈과 하드웨어 검증까지 포트폴리오를 넓혀 엔비디아 중심의 피지컬 AI 개발도구와 경쟁할 기반을 강화했다.",
+        "국산 NPU와 로봇 SW 기업에도 모델 정확도만큼 시뮬레이터·컴파일러·보드의 연결성이 고객 설계 채택에 중요해진다는 신호다. 다만 인수 뒤 지원 하드웨어 범위와 오픈소스·상용 도구 연동, 실제 고객 프로젝트의 배치 성과가 공개돼야 개방형 생태계 약속과 플랫폼 종속 가능성을 비교할 수 있다."
+      ],
+      "event_id": "amd-acquires-robotec-ai-physical-ai-simulation-2026-12-07",
+      "event_first_published_at": "2026-12-07",
+      "event_evidence_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "selection_tier": "supplement",
+      "recency_evidence": "AMD 공식 뉴스룸은 발표일을 2026-12-07로 표시하며, 2026-12-08 06:46:04 KST 공개 기사와 08:17:47 KST 아카이브 수집기록으로 당일 09:30 마감 전 공개를 확인했다.",
+      "sources": [
+        {
+          "title": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
+          "publisher": "AMD Newsroom",
+          "published_at": "2026-12-07",
+          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-08T09:46:15+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "AMD 공식 원문은 2026-12-07 발표로 표시되고 12월 8일 06:46:04 KST 공개 기사 및 08:17:47 KST 아카이브 수집으로 인수 사실이 마감 전에 공개됐음을 확인했다. 공식 원문과 후속 공개본문의 핵심 내용이 일치했다."
+        },
+        {
+          "title": "AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware",
+          "publisher": "Unite.AI",
+          "published_at": "2026-12-08T06:46:04+09:00",
+          "url": "https://www.unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware/",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-08T09:46:20+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "중국 연계 동남아 데이터센터에 미국 자금 75억달러 유입",
+      "category": "AI 인프라·금융구조·수출통제",
+      "collected_at": "2026-12-08T08:17:47.046+09:00",
+      "original_published_at": "2026-12-08T07:09:00+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261208012800071?section=international/all",
+      "main_points": [
+        "뉴욕타임스가 투자 신고서·무역 기록·업계 자료를 분석한 결과 말레이시아·싱가포르·인도네시아·태국의 대형 데이터센터 85곳 중 최소 29곳이 중국 자본을 보유하거나 중국 기업을 고객으로 둔 업체가 건설한 것으로 파악됐다. 중국 기업은 이들 시설의 엔비디아 가속기를 원격으로 사용해 AI 모델을 학습해 온 것으로 보도됐다.",
+        "9월 말 기준 월가 은행·헤지펀드·주정부 연금 운용기관 등이 해당 시설을 건설·운영하거나 장비를 공급하는 중국 연계 기업에 투자한 금액은 약 75억달러, 기사 환산 기준 9조8,500억원이며 지분 보유 금융사는 300곳을 넘었다. 내년 2월 시행 예정인 미국 규정은 미국산 반도체를 쓰는 상당수 해외 데이터센터가 중국 기업에 컴퓨팅을 제공하기 전에 허가를 받도록 요구한다."
+      ],
+      "importance": [
+        "수출통제의 우회 경로가 칩의 물리적 이동만이 아니라 해외 데이터센터의 고객과 자금조달 구조까지 연결돼 있음을 수치로 보여준다. 합법적으로 집행된 미국 금융·연금 자금이 중국의 역외 컴퓨팅 기반에 들어간 사실은 국가안보 규제와 AI 인프라 투자수익 사이의 충돌을 금융기관의 심사 문제로 확대한다."
+      ],
+      "implications": [
+        "데이터센터 금융에서는 장비 사양과 전력계약 외에 최종 컴퓨팅 사용자, 고객 변경, 원격서비스 제공지역과 수출허가가 대출 실행 조건으로 자리잡을 가능성이 높다. 허가가 늦어지거나 철회되면 이미 예약한 전력·건설비·이자비용을 부담하면서 핵심 고객을 잃는 구조여서 프로젝트 위험가격도 달라질 수 있다.",
+        "아시아의 AI 인프라 사업자와 가속기 공급사에는 장비 위치 추적과 고객 확인, 자금 출처를 함께 관리하는 운영체계가 중요해진다. 이번 75억달러는 투자·보유액 조사이지 모두 집행 완료된 데이터센터 대출이나 불법 거래액을 뜻하지 않으므로, 새 규정 시행 뒤 실제 허가·투자회수·대체 고객 변화로 파급을 확인해야 한다."
+      ],
+      "event_id": "nyt-us-capital-china-linked-southeast-asia-datacenters-2026-12-08",
+      "event_first_published_at": "2026-12-08T07:09:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261208012800071?section=international/all",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "中연계 동남아 AI거점에 美자금 10조원 유입…공적연금도 투자",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-08T07:09:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261208012800071?section=international/all",
+          "verification": "full_text",
+          "verified_at": "2026-12-08T09:46:30+09:00"
+        },
+        {
+          "title": "Offshore Compute: China’s Data Center Footprint in Southeast Asia",
+          "publisher": "Rhodium Group",
+          "published_at": "2026-12-01",
+          "url": "https://rhg.com/research/offshore-compute-chinas-data-center-footprint-in-southeast-asia/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-08T09:46:35+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "MiniMax, NVMe SSD 기반 KV 캐시 엔진 MFlashKV 공개",
+      "category": "이기종 가속기·추론 운영 SW",
+      "collected_at": "2026-12-08T00:05:02.952+09:00",
+      "original_published_at": "2026-12-07T23:44:22+09:00",
+      "original_url": "https://wccftech.com/minimax-open-sources-mflashkv-nvme-ssd-kv-cache-engine-ai-inference/amp/",
+      "main_points": [
+        "MiniMax는 가속기 커널이 NVMe SSD의 4KiB 블록을 직접 읽고 쓰도록 하는 MFlashKV를 MIT 라이선스로 공개했다. 시스템은 장기 문맥의 KV 캐시 대부분을 SSD에 두고 자주 쓰는 블록과 인덱스만 HBM에 유지하며, 다음 계층에서 필요한 블록을 미리 예측해 현재 계층 연산과 SSD 읽기를 겹친다.",
+        "공개 구현은 NVIDIA CUDA에서 DOCA GPUNetIO·RoCE 경로를, Ascend 950에서는 AIV·UDMA 경로를 제공한다. MiniMax는 자사 M4 재생시험에서 SSD 기반 구성이 768개 동시 세션에서 전체 HBM 구성과 같은 출력 토큰당 중앙 지연시간 14.2밀리초를 기록했다고 밝혔지만, 이는 회사의 모델·시스템 환경에서 얻은 자체 시험치다."
+      ],
+      "importance": [
+        "대규모 추론의 병목인 KV 캐시를 비싼 HBM 증설만으로 해결하지 않고 가속기와 SSD를 직접 연결하는 운영 SW로 완화하려는 시도다. CUDA와 Ascend 경로를 함께 공개해 특정 칩 성능보다 모델·런타임·네트워크·스토리지의 공동설계가 이기종 가속기의 실제 활용도를 좌우한다는 점을 보여준다."
+      ],
+      "implications": [
+        "장시간 에이전트 세션에서는 과거 문맥이 HBM을 점유해 동시 사용자 수를 제한한다. 필요한 블록을 정확히 예측하고 SSD 읽기를 연산 뒤에 숨길 수 있다면 기존 가속기의 HBM 용량을 늘리지 않고도 더 많은 세션을 수용하고 스토리지 비용과 전력구조를 바꿀 수 있다.",
+        "다만 전용 NVMe 제어, RDMA·UDMA 네트워크와 모델의 희소 주의 구조가 함께 필요해 범용 추론엔진에 바로 적용되는 구성은 아니다. 독립 모델과 다양한 SSD·가속기에서의 재현성, 장애복구와 데이터 일관성, vLLM·SGLang 같은 운영 프레임워크와의 통합이 확인돼야 산업 전반의 메모리 계층 변화로 이어질 수 있다."
+      ],
+      "event_id": "minimax-mflashkv-open-source-nvme-kv-cache-2026-12-06",
+      "event_first_published_at": "2026-12-06",
+      "event_evidence_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "selection_tier": "supplement",
+      "recency_evidence": "MiniMax의 공개 저장소는 2026-12-06 업데이트와 기술문서 추가 기록을 보이고, 오픈소스 발표를 다룬 기사는 2026-12-07 23:44:22 KST에 공개돼 48시간 보완 범위 안의 미게재 사건임을 확인했다.",
+      "sources": [
+        {
+          "title": "MFlashKV",
+          "publisher": "MiniMax-AI GitHub",
+          "published_at": "2026-12-06",
+          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "verification": "public_primary",
+          "verified_at": "2026-12-08T09:46:40+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "MiniMax 공식 GitHub 조직 페이지가 MFlashKV 저장소의 마지막 업데이트를 2026-12-06으로 표시하고 README·코드·기술문서를 공개하고 있다. 12월 7일 23:44:22 KST 후속 공개기사와 12월 8일 00:05:02 KST 아카이브 수집 전 이미 공개된 상태였음을 대조했다."
+        },
+        {
+          "title": "Chinese AI Firm MiniMax Releases Open-Source MFlashKV Engine To Store KV Caches Directly On NVMe SSDs While Delivering HBM-Level Inference Speeds",
+          "publisher": "Wccftech",
+          "published_at": "2026-12-07T23:44:22+09:00",
+          "url": "https://wccftech.com/minimax-open-sources-mflashkv-nvme-ssd-kv-cache-engine-ai-inference/amp/",
+          "verification": "full_text",
+          "verified_at": "2026-12-08T09:46:45+09:00"
+        },
+        {
+          "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+          "publisher": "MiniMax Research",
+          "published_at": "2026-12-04",
+          "url": "https://www.minimax.io/blog/m4",
+          "verification": "public_primary",
+          "verified_at": "2026-12-08T09:46:50+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 아카이브 9,035건 전체와 리벨리온·퓨리오사AI·딥엑스·모빌린트·하이퍼엑셀·운영 SW 기업의 고객도입·수출·실증·매출 후보를 확인했다. 최신 collection 저장은 08:17:41 KST였고 09:20·09:27 완료기록이 없어 공개검색으로 보완했다. 09:04:56 KST 공개된 SK텔레콤의 리벨서버 40대 도입을 늦게 발견해 마감 전 공개 근거와 실제 발견시각을 기록하고 선정했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP와 중앙정부·지자체·공공기관·테크노파크의 NPU 예산·조달·실증·데이터센터 후보를 아카이브와 공식 공개자료로 점검했다. 2025년 추경 고성능컴퓨팅 선정결과는 검색 재노출된 과거 사건이었고, 최근 공고는 기존 사업·입찰의 반복이었다. K-Perf가 SK텔레콤의 NPU 구매와 서비스 배치로 이어진 새 수요사례를 선정했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "엔비디아·AMD·인텔·화웨이와 피지컬 AI, 수출통제, 전략적 인수·제휴 후보를 비교했다. AMD의 Robotec.ai 인수와 OpenAI·마이크로소프트·엔비디아·노션의 에이전트 문맥 표준 협력을 선정했다. TSMC 애리조나 2나노 기사는 12월 4일 착공과 7월 투자계획의 재서술이라 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "ROCm·CUDA·커널·런타임·vLLM·SGLang·에이전트 표준과 국내 NPU 운영 SW를 확인했다. MFlashKV의 CUDA·Ascend SSD KV 캐시 경로와 Interoperable Context 작업그룹을 선정했다. 래블업의 GITEX 참가는 기존 지원 가속기·사이트 수를 재소개한 행사 예고여서 우선순위를 낮췄다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·인터커넥트와 데이터센터 전력·용수·인허가·금융구조를 점검했다. SK하이닉스의 연산형 HBM 베이스다이 검토와 동남아 중국 연계 데이터센터 29곳·미국 자금 75억달러 분석을 선정했다. 최신 collection은 08:17:41 KST였으며 09:30 전 마지막 수집 공백을 공개 원문 검색으로 보완했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국산 NPU 320장이 제3자 K-Perf 검증을 거쳐 서버 40대 구매와 상용 서비스 적용으로 연결된 고객·매출·운영 검증 사건이다."
+      },
+      {
+        "article_number": 2,
+        "reason": "HBM의 역할을 저장·전송에서 연산으로 넓히려는 국내 메모리 기업의 차세대 설계 검토로 가속기·메모리·SW 공동설계의 경쟁 변화를 보여준다."
+      },
+      {
+        "article_number": 3,
+        "reason": "가속기·모델·업무도구 주요 기업이 에이전트 문맥 이동성에 공동 투자해 운영 SW 생태계의 표준 경쟁이 구체화됐다."
+      },
+      {
+        "article_number": 4,
+        "reason": "AMD가 피지컬 AI 고객의 설계·검증 단계까지 자사 컴퓨팅 포트폴리오를 연결하려고 시뮬레이션 기업을 인수한 전략적 변화다."
+      },
+      {
+        "article_number": 5,
+        "reason": "수출통제 우회 컴퓨팅과 미국 금융·연금 75억달러의 연결을 수치로 확인해 AI 인프라 금융의 고객확인·허가 위험을 드러냈다."
+      },
+      {
+        "article_number": 6,
+        "reason": "HBM 용량 병목을 SSD 계층과 가속기 직접 I/O로 완화하고 CUDA·Ascend 구현을 공개한 이기종 추론 운영 SW 변화다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "’25년(추경) 고성능컴퓨팅 지원사업 사용자(1트랙) 선정자 명단",
+        "url": "https://nipa.kr/home/bsnsAll/3/nttList?bbsNo=1&bsnsDtlsIemNo=29&tab=3",
+        "reason": "검색·RSS에 12월 7일 신규처럼 나타났지만 NIPA 목록에서 2025년 8월 14일 공개된 과거 선정결과임을 확인해 제외했다."
+      },
+      {
+        "title": "피지컬 AI·NPU 스타트업 '상용화 원년'…전통 제조는 '원가 생존'",
+        "url": "https://www.news1.kr/industry/sb-founded/6377780",
+        "reason": "연말 결산 기사로 딥엑스 수출과 기존 NPU 상용화 사례를 재정리했으며 마감 전 새 계약·도입·매출 수치가 확인되지 않았다."
+      },
+      {
+        "title": "SAP코리아, 한국AI반도체팹리스산업협회와 MOU 체결",
+        "url": "https://news.sap.com/korea/2026/12/sap%EC%BD%94%EB%A6%AC%EC%95%84-%ED%95%9C%EA%B5%ADai%EB%B0%98%EB%8F%84%EC%B2%B4%ED%8C%B9%EB%A6%AC%EC%8A%A4%EC%82%B0%EC%97%85%ED%98%91%ED%9A%8C%EC%99%80-mou-%EC%B2%B4%EA%B2%B0/",
+        "reason": "회원사 ERP·AI 교육·행사 협력을 검토하는 MOU로 구체적인 NPU 고객도입·공동개발·실증이나 집행규모가 없어 최종 후보보다 후순위로 평가했다."
+      },
+      {
+        "title": "래블업, 두바이 GITEX서 소버린 AI 기술 선보인다",
+        "url": "https://www.newspim.com/news/view/20261207000109",
+        "reason": "GPU·NPU 통합운영 기술의 중동 전시 계획은 확인됐지만 현지 고객·계약·실증 결과가 공개되지 않았고 120개 사이트 운영은 기존 공개사실이었다."
+      },
+      {
+        "title": "어니컴 컨소시엄, 국산 AI반도체 기반 금융거래 이상거래 탐지 기술 개발 추진",
+        "url": "https://www.etnews.com/20261207000065",
+        "reason": "48시간 보완 범위의 별도 R&D지만 11월 24일 게재한 금융결제원·NIPA 금융거래 이상탐지 실증과 수요분야·검증단계가 겹치고 구체적 신규 수요기관이 공개되지 않았다."
+      },
+      {
+        "title": "미국산 2나노 칩 나온다… 애리조나에 모인 시선",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002777",
+        "reason": "TSMC의 다섯 번째 팹 착공은 12월 4일, 2나노 이하 투자계획은 7월에 공개된 사건으로 12월 8일 기사에 독립적인 새 집행사실이 없었다."
+      },
+      {
+        "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+        "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+        "reason": "12월 2일 행사 토론을 12월 7일 재정리한 글로 마이크론 투자·인력 부족 수치가 기존 발표이며 신규 계약·투자 확정이 아니었다."
+      },
+      {
+        "title": "삼성, 플랙트 이어 美 모덱서스 노린다…글로벌 AIDC 공략 속도",
+        "url": "https://www.ceoscoredaily.com/page/view/2026120715093899022",
+        "reason": "삼성전자의 모덱서스 인수 협상은 12월 6일 원고에 이미 게재됐고 새 가격·확정계약·승인 변화가 확인되지 않았다."
+      },
+      {
+        "title": "BNK금융·SK에어플러스, 지역산업·공급망 활성화 금융 협약",
+        "url": "https://www.yna.co.kr/view/AKR20261207114500051",
+        "reason": "산업용 가스 공급망 기업에 대한 금융지원 협약으로 반도체 기반과 연관되지만 구체적 지원한도·집행대상·AI반도체 수요 변화가 공개되지 않았다."
+      }
+    ],
+    "count_reason": "12월 아카이브 9,035건 전체에서 최근 48시간 공개·수집 조건에 들어온 2,118건을 읽고 최근 14일 원고와 사건 단위로 대조했다. 08:17:41 KST 이후 09:20·09:27 수집 완료기록이 없어 다섯 영역의 공식자료·공개본문 검색을 수행했으며, 21개 독립 사건을 비교해 14개의 핵심 사실과 최초 공개시점을 검증했다. 시의성·중복·산업 관련성을 충족한 6건을 선정했다.",
+    "company_overlap_review": "최종 기사 3과 4에 글로벌 가속기 기업이 등장하지만 기사 3은 OpenAI·마이크로소프트·엔비디아·노션의 에이전트 문맥 표준이고 기사 4는 AMD의 로봇 시뮬레이션 기업 인수로 주체·원문·제품계층·산업적 판단이 다르다. 기사 2와 6은 모두 메모리 병목을 다루지만 각각 HBM 베이스다이 연산 설계와 SSD 기반 KV 캐시 운영 SW로 기술계층과 사건이 독립적이다.",
+    "candidate_counts": {
+      "discovered": 9035,
+      "time_eligible": 2118,
+      "independent_events": 21,
+      "verified": 14,
+      "selected": 6,
+      "basis": "docs/data/archive/index.json의 2026-12 월 91개 parts를 모두 읽어 9,035건을 확인했고, 마감 전 72시간부터 작성시점까지 수집된 자료 중 사건 최초 공개가 48시간 범위에 들어온 2,118건을 시간조건 후보로 집계했다. 12월 8일 collection은 00:05:00 및 08:17:41 KST 두 번 저장됐고 최신 실행은 1,555건을 아카이브에 반영했으며 42개 출처 ok, 3개 empty였다. 09:20·09:27 저장 완료는 없었다. 아카이브와 직접 보완검색을 사건 단위로 정리해 21건을 비교하고 공개본문·공식자료를 확인한 14건 중 6건을 선정했다."
+    },
+    "history_review": {
+      "start_date": "2026-11-24",
+      "end_date": "2026-12-07",
+      "checked_dates": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ],
+      "note": "최근 14일 ready 원고 14개를 제목·주요 내용·importance·event_id·출처까지 읽었다. SK텔레콤 리벨서버 40대, SK하이닉스 연산형 HBM 검토, Interoperable Context, AMD의 Robotec.ai 인수, 동남아 데이터센터 미국자금 분석과 MFlashKV 공개는 동일 사건의 게재 이력이 없다. 딥엑스 수출, 금융거래 이상탐지, 삼성 모덱서스, TSMC·데이터센터 수출통제 반복 후보는 제외했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 SK텔레콤의 리벨100 서버 40대·NPU 320장 구매와 K-Perf 기반 서비스 배치는 없다. 7월 A.X K1 구동과 기존 아톰맥스 운영에서 실제 2세대 서버 도입으로 단계가 바뀌었다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고의 SK하이닉스 HBF 규격·소프트웨어 생태계와 다른 사건으로, HBM 베이스다이에 MAC 연산을 넣는 설계 검토가 처음 공개됐다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 OpenAI·마이크로소프트·엔비디아·노션의 Interoperable Context 공동 서한과 작업그룹은 없다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 AMD의 Robotec.ai 인수와 피지컬 AI 시뮬레이션 스택 내재화는 없다. 12월 2일 웨이모의 AMD 임베디드 채택과도 주체·거래·제품계층이 다르다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "11월 26일과 12월 5일 원고는 수출규제가 동남아·브라질 데이터센터 대출심사에 미친 영향을 다뤘다. 이번 사건은 85개 시설 중 29개의 중국 연계와 미국자금 75억달러를 투자자료로 처음 집계한 별도 정량 분석이어서 신규 사건으로 구분했다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 MiniMax의 MFlashKV 코드·기술문서 공개와 CUDA·Ascend용 NVMe KV 캐시 경로는 없다. 11월 27일 키옥시아·엔비디아 SSD 메모리 PoC와도 구현주체·소프트웨어·공개방식이 다르다."
+      }
+    ],
+    "shared_original_reviews": [],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 7일 09:30~8일 09:30 리벨리온 퓨리오사AI 딥엑스 모빌린트 하이퍼엑셀 NPU 고객 계약 도입 실증 매출 수출; SKT 리벨100 서버 40대 공식",
+          "official_sources": "SK텔레콤 뉴스룸 https://news.sktelecom.com/233655, 리벨리온·딥엑스 공개자료와 한국AI반도체팹리스산업협회 회원사 소식을 확인했다.",
+          "result": "SK텔레콤의 리벨서버 40대·NPU 320장 도입과 K-Perf 검증을 선정했다. 딥엑스 수출은 12월 5일 원고, 연말 결산·기존 계약 종합기사는 반복이었다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr site:nipa.kr site:iitp.kr 2026 12 8 NPU AI반도체 예산 조달 실증 선정; 지자체 테크노파크 국산 NPU 도입 구매 데이터센터",
+          "official_sources": "과기정통부·NIPA 사업공고와 고성능컴퓨팅 공지 목록, IITP·지자체 공개자료, SK텔레콤의 K-Perf 적용 설명을 확인했다.",
+          "result": "NIPA 2025년 추경 선정명단은 검색 재노출된 과거 사건으로 제외했다. 새 지자체 구매·예산 확정은 확인되지 않았고 K-Perf가 실제 SK텔레콤 도입으로 연결된 사례를 선정했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 7-8 2026 Nvidia AMD Intel accelerator acquisition partnership robotics simulation agent interoperability export controls; AMD Robotec.ai official; Interoperable Context official",
+          "official_sources": "AMD 뉴스룸 https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/, Interoperable Context 공식 서한 https://interoperable-context.org/letter와 Reuters 공개본문을 확인했다.",
+          "result": "AMD의 Robotec.ai 인수와 에이전트 문맥 표준 작업그룹을 선정했다. TSMC 2나노 애리조나는 기존 착공·투자계획의 재서술, 엔비디아 제조업 글은 12월 2일 행사 재정리였다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 6-8 2026 ROCm CUDA vLLM SGLang kernel runtime KV cache SSD MFlashKV agent context interoperability open source; 국내 NPU 운영 SW",
+          "official_sources": "MiniMax-AI MFlashKV 저장소 https://github.com/MiniMax-AI/MFlashKV, MiniMax M4 기술블로그 https://www.minimax.io/blog/m4, Interoperable Context 공식 서한을 확인했다.",
+          "result": "MFlashKV와 Interoperable Context를 선정했다. 래블업 GITEX는 기존 기능 전시계획으로 고객계약·실증 결과가 없어 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 12월 7일~8일 HBM 베이스다이 연산 패키징 인터커넥트 데이터센터 전력 금융 수출통제 투자; China-linked Southeast Asia data centers US capital",
+          "official_sources": "조선비즈 공개전문, 연합뉴스 공개전문, Rhodium Group 동남아 역외 컴퓨팅 연구자료와 미국 수출규제 후속 보도를 대조했다.",
+          "result": "SK하이닉스 연산형 HBM 검토와 중국 연계 동남아 데이터센터·미국자금 75억달러 분석을 선정했다. 삼성 모덱서스는 전날 원고 후속 새 사실이 없었고 일반 HBM 가격·장비 소식은 우선순위를 낮췄다."
+        }
+      },
+      "alternative_sources": "오전 collection의 마지막 저장이 08:17:41 KST여서 09:04:56 KST 공개된 SK텔레콤 도입은 뉴시스의 초 단위 발행시각과 SK텔레콤 공식 원문으로 마감 전 공개를 확인했다. AMD 발표는 날짜만 표시돼 06:46:04 KST 공개 전문과 08:17:47 KST 아카이브 수집을 대조했다. MFlashKV는 공식 저장소의 12월 6일 업데이트, 12월 7일 23:44:22 KST 공개기사와 실제 00:05:02 KST 수집기록을 함께 사용했다. 유료 NYT 원분석은 연합뉴스 공개전문과 Rhodium Group 연구자료로 핵심 수치·구조를 교차확인했다."
+    }
+  }
+}
