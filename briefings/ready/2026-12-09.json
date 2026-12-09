@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-09",
+  "cutoff_at": "2026-12-09T09:30:00+09:00",
+  "window_start": "2026-12-08T09:30:00+09:00",
+  "created_at": "2026-12-09T09:53:57+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "한국가스기술공사는 2027년 8월까지 차량 영상 기반 가스배관 안전관리 시스템을 실증하고, 전국 확대 단계에서 차량용 AI CCTV와 중앙 서버에 국산 NPU를 적용할 계획이다.",
+        "국산 NPU 수요가 데이터센터 추론을 넘어 이동형 현장 영상 분석과 공공 인프라 안전관리로 확장될 수 있는 실증 경로가 제시됐다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "엔비디아는 GPU·CPU 상태, NVLink, Xid 오류, RDMA 장애를 공통 절차로 점검하는 Health Validation 카탈로그와 참조 CLI를 공개했다.",
+        "대규모 AI 팩토리의 가용성 경쟁이 개별 장애 대응에서 배치 전후 자동 검증과 운영 표준화로 이동하고 있다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "Red Hat AI 3.6은 에이전트 격리 실행, 다중 공급자 AI 게이트웨이, 다중 클러스터 모델 서비스와 prefill-decode 분리 추론을 묶어 12월 중 제공할 예정이다.",
+        "이기종 가속기 운영의 초점이 모델 배포를 넘어 에이전트 권한 통제, 클러스터 간 라우팅, 추론 단계별 자원 배치로 넓어지고 있다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "중租控股은 태국 산업용지에 AI 컴퓨팅·데이터센터 단지를 개발하고, 대만에서는 AI 센터 금융과 중고 GPU 금융리스를 추진하겠다고 밝혔다.",
+        "AI 인프라 자금조달이 신설 데이터센터 대출뿐 아니라 가속기 잔존가치와 재사용 시장을 전제로 한 리스 구조로 확장되는 흐름이다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "Ceres는 256×256 실리콘 포토닉 행렬 프로세서의 상용화를 위해 6,500만달러를 조달했으며 2027년 3월 실제 칩 기반 LLM 시연을 예고했다.",
+        "광학 연산이 연구용 시제품을 넘어 표준 CMOS 제조와 데이터센터 추론 제품화를 겨냥하면서 패키징·광원·소프트웨어 검증의 중요성이 커지고 있다."
+      ]
+    },
+    {
+      "article_numbers": [6],
+      "bullets": [
+        "정부는 당진·울산의 각 7조원 AI 데이터센터 입주와 계통영향평가, 음성 1.5조원 전력반도체 팹의 용수, 경기 반도체 팹의 8,400억원 재이용수 사업을 지원 대상으로 제시했다.",
+        "AI·반도체 투자의 병목이 투자 의향보다 산업단지 용도·용적률, 전력계통, 공업용수와 환경영향평가의 실제 처리 순서에 있음을 보여준다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "한국가스기술공사, 차량 영상 AI 배관안전 실증…전국 확대 단계서 국산 NPU 적용 계획",
+      "category": "국내 NPU·공공 수요 실증",
+      "collected_at": "2026-12-08T20:01:59+09:00",
+      "original_published_at": "2026-12-08T17:21:43+09:00",
+      "original_url": "https://www.e-platform.net/news/articleView.html?idxno=107705",
+      "main_points": [
+        "한국가스기술공사는 차량에 장착한 카메라와 AI 영상분석으로 굴착공사, 배관 주변 이상 징후, 재난 상황을 탐지하는 가스배관망 안전관리 시스템을 실증한다. 실증은 2027년 8월까지 진행하며 탐지 정보를 지자체와 관계기관에 공유해 현장 대응을 지원하는 구조다.",
+        "공사는 실증을 마친 뒤 적용 지역을 전국으로 확대하는 단계에서 차량용 AI CCTV와 중앙 서버 전 구간에 국산 NPU를 도입할 계획이라고 밝혔다. 현재 공개된 내용은 실증과 후속 적용 계획이며 NPU 공급사, 도입 수량, 구매금액은 공개되지 않았다."
+      ],
+      "importance": [
+        "국산 NPU의 수요처가 고정형 데이터센터와 일반 영상관제에서 차량 이동형 엣지와 국가 가스배관 안전관리로 넓어질 수 있는 구체적 경로다. 현장 카메라와 중앙 서버를 함께 국산 가속기로 구성하면 엣지 추론과 중앙 분석 사이의 성능·전력·운영 SW 연동을 한 실증에서 검증할 수 있다."
+      ],
+      "implications": [
+        "이번 실증은 탐지 정확도뿐 아니라 주행 중 영상 품질, 통신 단절 시 처리, 경보 지연, 차량 전력소비와 중앙 서버의 동시처리량을 함께 확인해야 하는 수요 검증이다. 결과가 전국 확대와 실제 구매로 연결되려면 기존 GPU·CPU 방식과의 총비용, 유지보수 체계, 모델 업데이트 절차가 비교 가능하게 축적돼야 한다.",
+        "지자체·관계기관과의 정보 공유가 포함된 만큼 장비 성능만으로는 사업화가 결정되지 않는다. 데이터 형식과 경보 책임, 보안, 현장 대응 프로세스까지 표준화되면 국산 NPU 기반 산업안전 솔루션이 가스 외 도로·철도·전력 설비로 확장될 가능성이 커진다."
+      ],
+      "event_id": "kogas-tech-vehicle-video-pipeline-safety-domestic-npu-pilot-2026-12-08",
+      "event_first_published_at": "2026-12-08T17:21:43+09:00",
+      "event_evidence_url": "https://www.e-platform.net/news/articleView.html?idxno=107705",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "가스기술공사, AI 기반 가스배관망 안전관리 고도화",
+          "publisher": "에너지플랫폼뉴스",
+          "published_at": "2026-12-08T17:21:43+09:00",
+          "url": "https://www.e-platform.net/news/articleView.html?idxno=107705",
+          "verification": "full_text",
+          "verified_at": "2026-12-09T09:42:00+09:00"
+        },
+        {
+          "title": "가스기술공사, AI 배관망 안전관리·국산 NPU 도입 추진",
+          "publisher": "에너지경제신문",
+          "published_at": "2026-12-08T19:57:00+09:00",
+          "url": "https://www.efn.co.kr/news/articleView.html?idxno=3386",
+          "verification": "full_text",
+          "verified_at": "2026-12-09T09:42:20+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "엔비디아, AI 팩토리 GPU 노드 상태검증 카탈로그·참조 CLI 공개",
+      "category": "글로벌 가속기·운영 신뢰성",
+      "collected_at": "2026-12-09T05:52:39+09:00",
+      "original_published_at": "2026-12-09T03:44:48+09:00",
+      "original_url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "main_points": [
+        "엔비디아는 AI 팩토리의 GPU 노드 상태를 일관된 절차로 평가하도록 Health Validation 점검 카탈로그와 참조 명령줄 도구를 공개했다. 점검 항목에는 GPU·CPU 상태, NVLink 연결, Xid 오류와 mlx5 RDMA 장애가 포함되며 워크로드 배치 전후와 수리 후 재검증 과정에 연결할 수 있다.",
+        "공개 도구는 단일 노드의 수동적 상태평가에 초점을 맞추며 GB200은 검증된 대상으로, GB300은 실험적 대상으로 표시됐다. 엔비디아는 분산 워크로드 수준 검증에는 Cluster Readiness Engine, 쿠버네티스의 지속 감시와 조치에는 NVSentinel을 구분해 사용하도록 설명했다."
+      ],
+      "importance": [
+        "GPU 수가 늘수록 개별 부품 고장보다 노드 간 연결과 드라이버·펌웨어 상태의 미세한 불일치가 전체 학습·추론 작업을 지연시킨다. 공통 점검 카탈로그가 공개되면 클라우드·서버 업체가 서로 다른 진단 스크립트를 유지하는 비용을 줄이고, 장애 격리와 재투입 기준을 동일한 언어로 관리할 수 있다."
+      ],
+      "implications": [
+        "AI 인프라 운영 경쟁력은 칩의 최고 성능뿐 아니라 문제 노드를 작업 전에 걸러내고 수리 후 안전하게 복귀시키는 시간에서 갈릴 가능성이 크다. 이번 도구는 배치 스케줄러와 유지보수 절차 사이의 상태검증 계층을 표준화하는 출발점으로 볼 수 있다.",
+        "국산 NPU와 이기종 가속기 환경에서도 장치 상태, 인터커넥트, 드라이버 오류를 공통 형식으로 표현하는 운영 인터페이스가 중요해진다. 다만 단일 노드 점검이 분산 작업의 실제 성능과 장애를 모두 보증하지 않으므로 클러스터 수준 부하검증과 상시 모니터링을 별도로 결합해야 한다."
+      ],
+      "event_id": "nvidia-health-validation-gpu-node-catalog-cli-2026-12-09",
+      "event_first_published_at": "2026-12-09T03:44:48+09:00",
+      "event_evidence_url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "publisher": "NVIDIA Technical Blog",
+          "published_at": "2026-12-09T03:44:48+09:00",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-09T09:43:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Red Hat AI 3.6, 에이전트 격리·다중 클러스터 추론 운영 통합",
+      "category": "가속기 운영 SW·에이전트 보안",
+      "collected_at": "2026-12-09T05:52:39+09:00",
+      "original_published_at": "2026-12-09T02:15:00+09:00",
+      "original_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+      "main_points": [
+        "Red Hat은 12월 중 일반 제공할 Red Hat AI 3.6에 OpenShell 기반 에이전트 격리 실행과 다중 AI 공급자를 통제하는 AI Gateway를 포함한다고 발표했다. 에이전트가 도구와 데이터에 접근할 때 실행환경과 정책 경계를 분리하고, 모델 공급자별 접근·사용을 한 관리면에서 제어하려는 구성이다.",
+        "추론 운영에서는 여러 클러스터를 묶는 Model-as-a-Service, 배치 추론, llm-d 기반 prefill-decode 분리와 지능형 추론 스케줄링을 확대했다. vLLM, llm-d, KServe와 서비스 단위 관측성을 연결하고 엔비디아 Vera Rubin과 ConnectX-9에 대한 Day 0 준비도 함께 제시했다."
+      ],
+      "importance": [
+        "기업용 AI 플랫폼의 경쟁 단위가 단일 모델 서빙에서 에이전트 권한, 이기종 모델 공급자, 여러 클러스터의 가속기 자원을 함께 통제하는 운영 계층으로 이동하고 있다. 특히 prefill과 decode를 다른 자원에 배치하는 기능이 일반 제공 단계로 들어가면 가속기별 성능 특성을 활용한 비용 최적화가 플랫폼 기본 기능이 될 수 있다."
+      ],
+      "implications": [
+        "이기종 GPU·NPU 환경에서는 모델 호환성만큼 스케줄러가 각 장치의 메모리·대역폭·지연 특성을 이해하고 요청을 적절히 배분하는지가 중요하다. 국내 가속기와 운영 SW 기업은 OpenShift·KServe·vLLM 계열 인터페이스에서 장치 플러그인, 관측성, prefill-decode 연동 범위를 넓힐 필요가 있다.",
+        "에이전트 격리와 도구 접근 통제는 추론 성능과 별개의 구매 기준으로 부상하고 있다. Red Hat AI 3.6의 실제 제공 이후에는 격리 오버헤드, 공급자 간 정책 일관성, 다중 클러스터 장애 전환과 비용 절감이 운영 현장에서 어느 수준으로 검증되는지가 관건이다."
+      ],
+      "event_id": "red-hat-ai-3-6-agent-sandbox-multicluster-disaggregated-inference-2026-12-09",
+      "event_first_published_at": "2026-12-09T02:15:00+09:00",
+      "event_evidence_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Red Hat Brings Autonomous AI Agents Under Enterprise Control with Red Hat AI 3.6",
+          "publisher": "Red Hat",
+          "published_at": "2026-12-09T02:15:00+09:00",
+          "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+          "verification": "public_primary",
+          "verified_at": "2026-12-09T09:43:40+09:00"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "중租控股, 태국 AI 컴퓨팅파크·대만 중고 GPU 금융리스 진출",
+      "category": "AI 인프라·금융구조",
+      "collected_at": "2026-12-09T05:52:39+09:00",
+      "original_published_at": "2026-12-08T19:04:05+09:00",
+      "original_url": "https://money.udn.com/money/story/5612/9927824",
+      "main_points": [
+        "대만 중租控股은 태국 방콕에서 현지 산업용지에 AI 컴퓨팅·데이터센터 단지를 개발하겠다는 구상을 밝혔다. 회사는 부지 규모를 다안삼림공원 8개에 해당한다고 설명했으며 태국의 산업용지 개발과 데이터센터 수요를 금융사업과 연결할 계획이다.",
+        "대만에서는 이미 AI 컴퓨팅센터 금융 사례를 수행하고 있으며 앞으로 중고 GPU를 대상으로 금융리스를 추진해 대만 금융업계 최초 진입을 목표로 한다고 밝혔다. 공개 내용은 신규 사업 방향과 진행 중인 금융 사례에 대한 경영진 설명으로, 태국 단지의 총투자액이나 입주 고객, GPU 리스 물량은 제시되지 않았다."
+      ],
+      "importance": [
+        "AI 인프라 투자가 서버 구매와 프로젝트 대출을 넘어 가속기의 잔존가치와 재판매 가능성을 반영하는 자산금융으로 확장되는 사례다. GPU 세대교체가 빨라질수록 중고 장비의 성능·수명·수출규제 위험을 가격에 반영할 수 있는 금융사가 데이터센터 투자속도에 영향을 줄 수 있다."
+      ],
+      "implications": [
+        "중고 GPU 리스가 활성화되면 초기 투자비가 낮아져 중소 클라우드와 추론 서비스 사업자의 연산자원 접근성이 높아질 수 있다. 반면 장비 이력, 남은 수명, 전력효율, 펌웨어 보안과 수출통제 준수에 대한 표준화된 실사가 없으면 잔존가치 산정과 부실 위험이 커진다.",
+        "국산 NPU도 반복 구매와 중고시장으로 넘어가려면 성능시험 외에 가동시간, 장애율, 소프트웨어 지원기간, 재배치 가능성을 기록하는 자산 데이터가 필요하다. 태국 컴퓨팅파크가 실제 고객과 금융약정으로 이어지는지, 대만의 중고 GPU 리스가 어떤 담보·보험 구조를 채택하는지가 향후 시장성을 보여줄 지표다."
+      ],
+      "event_id": "chailease-thailand-ai-compute-park-used-gpu-finance-lease-2026-12-08",
+      "event_first_published_at": "2026-12-08T19:04:05+09:00",
+      "event_evidence_url": "https://money.udn.com/money/story/5612/9927824",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "中租進軍AI基建金融 泰國開發算力園區、台灣鎖定中古GPU租賃",
+          "publisher": "經濟日報",
+          "published_at": "2026-12-08T19:04:05+09:00",
+          "url": "https://money.udn.com/money/story/5612/9927824",
+          "verification": "full_text",
+          "verified_at": "2026-12-09T09:44:20+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Ceres, 256×256 실리콘 포토닉 AI 추론칩 상용화에 6,500만달러 조달",
+      "category": "글로벌 가속기·실리콘 포토닉스",
+      "collected_at": "2026-12-09T05:52:39+09:00",
+      "original_published_at": "2026-12-08T23:00:00+09:00",
+      "original_url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+      "main_points": [
+        "실리콘 포토닉 가속기 스타트업 Ceres는 스텔스 모드에서 나와 6,500만달러를 조달했다고 발표했다. 회사는 표준 CMOS 공정으로 제조 가능한 256×256 광학 행렬 프로세서를 개발했으며, 조달금은 엔지니어링 확대와 연구개발, 상용화 준비에 투입할 계획이다.",
+        "Ceres는 전자식 메모리·제어 계층과 광학 행렬연산을 결합해 AI 추론의 전력과 처리량 병목을 줄이겠다고 설명했다. 2027년 3월 OFC에서 실제 Ceres 실리콘으로 LLM을 구동하는 시연을 예고했으며, 최대 100배 에너지 효율 주장은 회사가 제시한 목표로 독립적인 벤치마크는 아직 공개되지 않았다."
+      ],
+      "importance": [
+        "광학 연산이 소규모 연구칩을 넘어 256×256 배열과 표준 제조공정, 상용 LLM 시연 일정을 함께 제시한 점에서 제품화 경쟁이 한 단계 구체화됐다. 전력과 데이터 이동비용이 AI 데이터센터의 핵심 제약이 되면서 행렬연산 자체를 광학으로 처리하려는 접근이 GPU 보완 가속기 후보로 부상하고 있다."
+      ],
+      "implications": [
+        "상용화의 핵심은 광학 연산의 이론적 효율보다 정밀도, 온도 안정성, 광원 수명, 메모리 공급과 전자식 제어 오버헤드를 포함한 시스템 성능이다. 2027년 시연에서 모델 정확도, 토큰 처리량, 전력, 칩 간 확장성이 함께 공개돼야 기존 GPU·NPU 대비 경쟁력을 판단할 수 있다.",
+        "실리콘 포토닉 가속기는 파운드리 공정뿐 아니라 광소자 패키징, 테스트, 인터커넥트와 컴파일러가 함께 성숙해야 한다. 국내 반도체 생태계에는 광패키징과 메모리 결합 기회가 생길 수 있지만, 회사 주장과 양산 수율·고객 검증을 분리해 추적할 필요가 있다."
+      ],
+      "event_id": "ceres-65m-256x256-silicon-photonic-ai-inference-processor-2026-12-08",
+      "event_first_published_at": "2026-12-08T23:00:00+09:00",
+      "event_evidence_url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Ceres Emerges from Stealth with $65 Million to Break the Power Consumption and Performance Bottleneck in AI Data Centers",
+          "publisher": "Ceres",
+          "published_at": "2026-12-08T23:00:00+09:00",
+          "url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-09T09:45:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "정부, 당진·울산 AI 데이터센터와 반도체 팹 전력·용수·인허가 병목 지원",
+      "category": "국내 AI 인프라·반도체 산업기반",
+      "collected_at": "2026-12-09T09:46:00+09:00",
+      "original_published_at": "2026-12-09T09:00:00+09:00",
+      "original_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792840&pWise=mSub&pWiseSub=C4",
+      "main_points": [
+        "정부는 12월 9일 오전 9시 경제관계장관회의에서 현장중심 기업투자·혁신 지원방안 3차 대책을 발표했다. 전체 16.4조원 규모의 현장대기 프로젝트 가운데 S사가 당진 석문산단과 울산 미포산단에 각각 계획한 7조원 AI 데이터센터의 입주·전력 절차를 지원 대상으로 제시했다.",
+        "당진 사업은 산업단지 업종을 자동차·트레일러에서 정보서비스업으로 바꾸고 용적률을 250%보다 높이는 계획 변경을 2027년 1분기까지 승인하는 방안을 추진한다. 울산 사업은 계통영향평가 사전협의를 지원하며, 음성의 1.5조원 차세대 전력반도체 파운드리에는 2027년 하반기 국가수도기본계획에 공업용수 배분을 반영하고 경기 반도체 팹의 약 8,400억원 재이용수 사업에는 민관협의체와 병행 평가를 적용할 계획이다."
+      ],
+      "importance": [
+        "AI 데이터센터와 반도체 팹의 투자 실행을 가르는 요소가 자금 발표보다 산업단지 용도·용적률, 전력계통영향평가, 공업용수 배분과 환경평가의 처리 순서임을 구체적인 프로젝트로 보여준다. 데이터센터 14조원과 반도체 관련 2.34조원은 기업 투자계획이며 정부 대책의 전체 16.4조원을 AI·반도체 신규 예산으로 볼 수는 없다."
+      ],
+      "implications": [
+        "당진과 울산 사례는 같은 AI 데이터센터라도 지역별 병목이 토지이용과 전력계통으로 다르다는 점을 보여준다. 인허가 기간 단축이 실제 착공과 서버 반입으로 이어지는지 판단하려면 산단 계획 변경 승인, 계통영향평가 통과, 전력공급 계약과 투자 집행을 단계별로 확인해야 한다.",
+        "반도체 팹의 용수 대책은 신규 취수뿐 아니라 하수처리수 재이용과 민간투자 구조를 산업기반에 연결한다. AI 가속기와 전력반도체 공급능력 확대는 공정기술과 수요 전망 외에도 용수 배분 일정과 환경평가 병행이 실제로 공사기간을 줄이는지에 영향을 받을 전망이다."
+      ],
+      "event_id": "korea-field-investment-support-ai-datacenters-semiconductor-water-power-2026-12-09",
+      "event_first_published_at": "2026-12-09T09:00:00+09:00",
+      "event_evidence_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792840&pWise=mSub&pWiseSub=C4",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "현장중심 기업투자·혁신 지원방안 3차 발표",
+          "publisher": "대한민국 정책브리핑",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792840&pWise=mSub&pWiseSub=C4",
+          "verification": "public_primary",
+          "verified_at": "2026-12-09T09:47:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "정부는 2026-12-09 09:00 KST 경제관계장관회의에서 대책을 발표했고 정책브리핑 원문에 같은 날짜와 회의 시각, 당진·울산 AI 데이터센터 및 반도체 팹 지원 내용이 공개됐다. 09:46 KST 직접 검색으로 처음 읽었으며 09:30 마감 전에 공개된 원문 본문과 첨부자료의 프로젝트·금액·절차를 대조했다. 확인 시점까지 핵심 사실의 마감 후 수정 정황은 확인되지 않았다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 아카이브 10,493건과 리벨리온·퓨리오사AI·딥엑스·모빌린트·하이퍼엑셀 및 공공 수요기관의 고객도입·공동개발·실증·매출 후보를 확인했다. 최신 collection은 06:55:30 KST였고 09:20·09:27 완료기록이 없어 공식자료와 공개본문으로 보완했다. 한국가스기술공사의 차량 영상 배관안전 실증과 전국 확대 단계의 국산 NPU 적용 계획을 선정했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP, 중앙정부·지자체·공공기관·테크노파크의 NPU 조달·실증·지원사업·데이터센터·반도체 기반 후보를 점검했다. 새 NIPA·IITP 선정·배정 결과는 확인되지 않았고, 한국가스기술공사의 공공 인프라 실증과 09:00 KST 정부의 AI 데이터센터·반도체 팹 인허가·전력·용수 지원 대책을 선정했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "엔비디아·AMD·인텔·Arm과 신규 가속기·인수·제휴 후보를 비교했다. 엔비디아 Health Validation과 Ceres의 실리콘 포토닉 프로세서 상용화 자금조달을 선정했다. Google·Arm CPU 대 GPU 비교는 인터뷰 기반 재분석, Rebellions·Samsung 특허 보도는 사업화 단계 변화가 약해 후순위로 평가했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "CUDA·ROCm·vLLM·KServe·llm-d·커널·런타임·에이전트 보안 후보를 확인했다. Red Hat AI 3.6의 에이전트 격리, 다중 클러스터 MaaS와 prefill-decode 분리를 선정하고 엔비디아의 GPU 노드 상태검증 운영 계층을 함께 비교했다. 전날 게재한 MFlashKV와 Interoperable Context 후속 보도는 새 사실이 없어 제외했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·인터커넥트·실리콘 포토닉스와 데이터센터 전력·용수·인허가·금융구조를 점검했다. Ceres 광학 행렬 프로세서, 중租控股의 AI 센터·중고 GPU 금융, 정부의 데이터센터·반도체 기반 지원을 선정했다. 통상적인 CES 메모리 제품 예고와 반복 HBM 전망은 우선순위를 낮췄다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "차량 엣지와 중앙 서버를 연결하는 공공 안전 실증에서 전국 확대 단계의 국산 NPU 적용 계획이 공개돼 새로운 수요영역과 사업화 판단지점을 제시했다."
+      },
+      {
+        "article_number": 2,
+        "reason": "대규모 GPU 클러스터의 장애 격리와 재투입을 공통 카탈로그·CLI로 표준화해 AI 팩토리 운영 신뢰성의 새로운 경쟁계층을 구체화했다."
+      },
+      {
+        "article_number": 3,
+        "reason": "에이전트 권한통제, 다중 클러스터 모델 서비스와 분리 추론을 한 플랫폼에 통합해 이기종 가속기 운영 SW의 변화가 크다."
+      },
+      {
+        "article_number": 4,
+        "reason": "AI 데이터센터 금융과 중고 GPU 리스를 연결해 가속기 잔존가치·재사용을 전제로 한 새로운 인프라 금융구조를 보여준다."
+      },
+      {
+        "article_number": 5,
+        "reason": "대규모 실리콘 포토닉 행렬연산 칩이 자금조달과 실제 LLM 시연 일정을 제시해 연구단계에서 상용화 검증단계로 이동했다."
+      },
+      {
+        "article_number": 6,
+        "reason": "AI 데이터센터와 반도체 팹의 토지·전력·용수·환경평가 병목을 프로젝트별로 해결하려는 정부 대책으로 산업기반 투자 실행에 직접 영향을 준다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "SK텔레콤, 리벨리온 NPU 서버 40대 도입…K-Perf 검증을 상용 서비스로 연결",
+        "url": "https://www.newsis.com/view/NISX20261208_0003899658",
+        "reason": "12월 8일 원고에 서버 40대·NPU 320장 도입과 K-Perf 검증을 이미 게재했으며 이번 마감 전 반복 보도에서 추가 구매·운영성과가 확인되지 않았다."
+      },
+      {
+        "title": "NHN클라우드 광주 데이터센터 침해…GPU 드라이버가 AI 인프라 공격면으로",
+        "url": "https://m.ytn.co.kr/news_view.php?key=202612070326065747&s_mcd=0103",
+        "reason": "12월 7일 원고에 GPU 드라이버 악용과 후속 조사 필요성을 이미 게재했고 이번 후속 보도에 독립적인 피해규모·보안조치가 공개되지 않았다."
+      },
+      {
+        "title": "MiniMax, NVMe SSD 기반 KV 캐시 엔진 MFlashKV 공개",
+        "url": "https://wccftech.com/minimax-opensources-mflashkv-nvme-ssd-kv-cache-engine-ai-inference/amp/",
+        "reason": "12월 8일 원고에 동일 코드 공개와 CUDA·Ascend 구현을 게재했으며 이번 재보도는 실사용 성능이나 지원 가속기 확대를 추가하지 않았다."
+      },
+      {
+        "title": "AMD, Robotec.ai 인수로 피지컬 AI 시뮬레이션 스택 내재화",
+        "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+        "reason": "12월 8일 원고에 인수와 제품 결합 방향을 이미 게재했고 마감 전 거래완료·고객통합의 새 단계가 확인되지 않았다."
+      },
+      {
+        "title": "TSMC 미국 2나노 팹 투자·착공 후속 보도",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002777",
+        "reason": "12월 4일 착공과 이전 투자계획을 재서술한 기사로 이번 분석창에 새 투자액·일정·인허가 변화가 없었다."
+      },
+      {
+        "title": "Hoid, 에이전트 컴파일러 개발 자금조달",
+        "url": "https://www.hoid.ai/",
+        "reason": "컴파일러·런타임 후보로 검토했으나 사건 최초 공개가 48시간 보완구간이고 구체적인 가속기 고객·성능검증이 공개되지 않아 Red Hat·엔비디아 운영 SW 변화보다 후순위로 평가했다."
+      },
+      {
+        "title": "CES 2027 차세대 메모리·스토리지 제품 예고",
+        "url": "https://www.ces.tech/",
+        "reason": "행사 출품과 제품 예고가 중심이며 확정 고객·양산·공급망 변화가 확인되지 않아 국산 NPU 수요와 인프라 금융·산업기반 후보보다 우선하지 않았다."
+      }
+    ],
+    "count_reason": "docs/data/archive/index.json의 2026-12 월 105개 parts를 모두 읽어 10,493건을 확인했고, 마감 전 72시간부터 작성시점까지 수집된 3,574건을 시간조건 후보로 검토했다. 12월 9일 collection은 05:52:36 및 06:55:30 KST 두 번 저장됐고 최신 실행은 1,678건을 아카이브에 반영했으며 43개 출처 ok, 2개 empty, failed 0개였다. 09:20·09:27 완료기록이 없어 직접 검색으로 보완했으며 24개 독립 사건을 비교하고 공개본문·공식자료로 16건의 핵심 사실과 최초 공개시점을 확인해 6건을 선정했다.",
+    "company_overlap_review": "최종 기사 2와 3은 모두 AI 인프라 운영을 다루지만 기사 2는 엔비디아 GPU 노드의 하드웨어·인터커넥트 상태검증, 기사 3은 Red Hat의 에이전트 격리와 다중 클러스터 추론 스케줄링으로 주체·원문·운영계층이 독립적이다. 기사 4와 6은 데이터센터 투자와 연결되지만 각각 민간의 GPU 자산금융·재사용 구조와 국내 토지·전력·용수 인허가 지원으로 판단 대상이 다르다.",
+    "candidate_counts": {
+      "discovered": 10493,
+      "time_eligible": 3574,
+      "independent_events": 24,
+      "verified": 16,
+      "selected": 6,
+      "basis": "docs/data/archive/index.json의 2026-12 월 항목이 가리키는 part-001.json부터 part-105.json까지 모두 결합해 10,493건을 읽었다. cutoff 72시간 전부터 2026-12-09 09:30 KST까지 공개·수집 조건에 들어온 3,574건을 추출하고 반복·종합기사를 사건 단위로 정리해 24건을 비교했다. 아카이브 공개본문과 다섯 영역 직접 보완검색을 구분해 16건을 검증했고 6건을 선정했다."
+    },
+    "history_review": {
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-08",
+      "checked_dates": [
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "note": "최근 14일 ready 원고 14개를 제목·주요 내용·importance·event_id·출처까지 읽었다. 한국가스기술공사 배관안전 실증, NVIDIA Health Validation, Red Hat AI 3.6, 중租控股의 AI 인프라 금융, Ceres 광학 프로세서와 정부 3차 현장투자 지원대책은 동일 사건의 게재 이력이 없다. 한국가스공사의 CCTV 국산 NPU 실증은 11월 26일에 게재했지만 이번 사건은 별도 공기업인 한국가스기술공사의 차량 배관망 실증으로 주체·현장·도입단계가 다르다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 한국가스기술공사의 차량 영상 기반 배관망 실증과 2027년 8월 일정은 없다. 11월 26일 한국가스공사의 3개 사업소 CCTV 실증과는 법인·현장·시스템 구조가 다른 별도 사건이다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 NVIDIA Health Validation의 공통 점검 카탈로그·참조 CLI와 GB200·GB300 적용상태는 없다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 Red Hat AI 3.6의 OpenShell 에이전트 격리, 다중 클러스터 MaaS와 llm-d 분리 추론 일반 제공 계획은 없다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 중租控股의 태국 AI 컴퓨팅파크 개발과 대만 중고 GPU 금융리스 진출 계획은 없다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 Ceres의 6,500만달러 조달, 256×256 실리콘 포토닉 프로세서와 2027년 LLM 시연 계획은 없다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 원고에 12월 9일 정부의 당진·울산 AI 데이터센터 산단·계통평가 지원과 음성·경기 반도체 팹 용수 대책은 없다. 전날 동남아 데이터센터 금융 분석과도 국가·주체·규제단계가 다르다."
+      }
+    ],
+    "shared_original_reviews": [],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 8일 09:30~9일 09:30 리벨리온 퓨리오사AI 딥엑스 모빌린트 하이퍼엑셀 NPU 고객 도입 공동개발 실증 매출 수출; 한국가스기술공사 국산 NPU 배관 안전 공식",
+          "official_sources": "한국가스기술공사 배관안전 보도 공개본문과 에너지플랫폼뉴스 https://www.e-platform.net/news/articleView.html?idxno=107705, 국내 NPU 기업 뉴스룸·협력사 공개자료를 확인했다.",
+          "result": "한국가스기술공사의 2027년 8월까지 차량 영상 안전실증과 전국 확대 단계의 차량·서버 국산 NPU 적용 계획을 선정했다. 전날 SK텔레콤·리벨리온 도입 반복 보도와 회사·고객 단계가 없는 특허 기사는 제외했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr site:nipa.kr site:iitp.kr 2026 12 9 NPU AI반도체 조달 실증 선정 배정; 지자체 공공기관 테크노파크 국산 NPU 데이터센터 예산 전력 용수 인허가",
+          "official_sources": "과기정통부·NIPA·IITP 공지·사업공고와 대한민국 정책브리핑 https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792840&pWise=mSub&pWiseSub=C4, 한국가스기술공사 관련 공개자료를 확인했다.",
+          "result": "새 NIPA·IITP GPU/NPU 지원사업 선정·배정 결과는 확인되지 않았다. 09:00 KST 공개된 정부의 AI 데이터센터·반도체 팹 인허가·전력·용수 지원과 한국가스기술공사 실증을 선정했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 8-9 2026 NVIDIA AMD Intel Arm accelerator silicon photonics acquisition partnership official; NVIDIA Health Validation; Ceres 256x256 photonic processor",
+          "official_sources": "NVIDIA Technical Blog https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/, Ceres 공식 발표 https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html를 확인했다.",
+          "result": "NVIDIA Health Validation과 Ceres의 실리콘 포토닉 프로세서 상용화 자금조달을 선정했다. Google·Arm CPU 대 GPU 보도는 인터뷰 재분석, 특허·밀수 기사는 고객도입·제품단계 변화가 약해 후순위로 평가했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 8-9 2026 ROCm CUDA vLLM KServe llm-d kernel runtime agent sandbox inference scheduling GPU health validation; 국내 NPU 운영 SW",
+          "official_sources": "Red Hat AI 3.6 공식 발표 https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36, NVIDIA Health Validation 공식 기술문서를 확인했다.",
+          "result": "Red Hat AI 3.6의 에이전트 격리·다중 클러스터 MaaS·prefill-decode 분리와 NVIDIA 노드 상태검증을 선정했다. 전날 MFlashKV·Interoperable Context 반복 보도는 새 릴리스·성능검증이 없어 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 12월 8일~9일 HBM 첨단패키징 실리콘 포토닉스 인터커넥트 AI 데이터센터 전력 용수 금융 리스 인허가; Thailand AI compute park used GPU finance lease",
+          "official_sources": "Ceres 공식 발표, 經濟日報 https://money.udn.com/money/story/5612/9927824, 대한민국 정책브리핑의 현장투자 지원대책을 공개본문으로 확인했다.",
+          "result": "Ceres 광학 프로세서, 중租控股의 AI 센터·중고 GPU 금융과 국내 데이터센터·반도체 기반 지원을 선정했다. 통상적인 HBM 가격·CES 출품·장비 공급 예고는 산업구조 변화가 상대적으로 작아 제외했다."
+        }
+      },
+      "alternative_sources": "당일 collection은 05:52:36 및 06:55:30 KST에만 저장됐고 09:20·09:27 완료기록이 없어 09:30 마감 전 공개자료를 직접 검색했다. 한국가스기술공사 사건은 복수 공개전문으로 대조했고, NVIDIA·Red Hat·Ceres는 공식 원문과 아카이브의 초 단위 공개·수집시각을 연결했다. 정부 대책은 09:46 KST 늦게 발견했지만 정책브리핑에 표시된 09:00 KST 회의 공개시각과 원문·첨부 내용을 확인해 마감 전 사실만 사용했다. 중租控股은 대만 공개전문에서 계획·진행 사례와 확정 계약을 구분했다."
+    }
+  }
+}
