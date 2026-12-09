@@ -1,5 +1,5 @@
 window.__DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-09T11:39:55.516Z",
+  "generatedAt": "2026-12-09T11:52:06.749Z",
   "news": {
     "articles": [
       {
@@ -34,6 +34,30 @@ window.__DASHBOARD_DATA__ = {
         "summary": "과기정통부-엔비디아, 연세대에 AI-RAN 연구·실증 거점 구축 &nbsp;&nbsp; 브릿지경제",
         "outlet": "브릿지경제",
         "outletUrl": "https://www.viva100.com",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "정책",
+          "NVIDIA",
+          "실증·조달"
+        ],
+        "issueCategory": "실증·조달",
+        "score": 35
+      },
+      {
+        "title": "과기정통부·엔비디아, 연세대에 AI-RAN 실증 거점 만든다 - 컨슈머타임스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByX3cwejlkTFFYcy1LMmtINW1PWW5KTnlaZVdTVEhJeTk1ZWpQTS10M2QxOVRsZFlUV0xGTmdubjh2c0pmeHlGMUxPUGhQYkdHaERTWlhrYjE4bklPcmZNSTZhaGVQd1NoS0E?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 07:49:51 GMT",
+        "summary": "과기정통부·엔비디아, 연세대에 AI-RAN 실증 거점 만든다 &nbsp;&nbsp; 컨슈머타임스",
+        "outlet": "컨슈머타임스",
+        "outletUrl": "https://www.cstimes.com",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -241,6 +265,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 33
       },
       {
+        "title": "엔비디아, 과기정통부·KT와 ‘AI 네이티브 6G’ 협력 확대 - 헤럴드경제 미주판",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42SkdKNVU3Tk11MnpndG9rcW5NNnQ4c2s0VTRIbEdpdzVsSkF2UWRsdldqY3RJS3VQbFZyNVFKMHE2RFRfY2NyckZBOTg4djNOQkVkdmJTclBRQQ?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 08:30:00 GMT",
+        "summary": "엔비디아, 과기정통부·KT와 ‘AI 네이티브 6G’ 협력 확대 &nbsp;&nbsp; 헤럴드경제 미주판",
+        "outlet": "헤럴드경제 미주판",
+        "outletUrl": "http://heraldk.com",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "정책",
+          "NVIDIA"
+        ],
+        "issueCategory": "NVIDIA",
+        "score": 32
+      },
+      {
         "title": "과기정통부, 엔비디아와 AI-RAN 생태계 협력 MOU - 데일리안",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNnVVRERXT09wZ3NBcFc1bnVuQmlNeTd1cHVSUnZ4djY4R3M4OXoyRUdROHhOdkNMSkxRV3pidGJYWU5aTmNnYlNxZlZIR1Q0UTdRd3poZTY5NUZKTHBmVV9KZVhXTUQzZnk2SmtzQmJNMjV0MVFJWkZORUFORWFiX2tZSU9hX2RSTEFWcHVYUERFLXpCaGNfN1o2OGVUX2RtODRMZjh5WWdzZFBheDdCaDdsVDI2TkpfbGtpelkxa3VNelM2Z1p0WmZXNTNkb3RCZGVjZ1YtakFtLVVNajZIWmFDbGV0SWZGZjRhU3p3?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 07:03:00 GMT",
@@ -333,16 +380,15 @@ window.__DASHBOARD_DATA__ = {
         "score": 32
       },
       {
-        "title": "과기정통부·엔비디아, AI-RAN 생태계 육성 협력…연세대에 거점 구축 - 뉴스웍스",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuN0V3OWFpUE82NWNJX3I3SE1lSG5ON2JTVGF4M1JrYndXb2wyYnBqVjhBdDJ4WURMTmxzLXlRNU9EcHY3aEtKbDU1U29zTncyOXR3NVQ4TjN0bzc1OFRYYlB2aW1DbW5CekJVbU0zWdIBc0FVX3lxTE5hSzRLSDZkYXBqQ0xUOGxtR09LMTlPY2kzLWNkdHlJeHJaajNVYW12QlhESXRQMG5WZGh3R01haWtwUDZhYzhJQWc0Mk8zQmhwRllWM0JSc0M1d1haQkh6NXFmY3NIRE9tV0tLZUo5WE1JUU0?oc=5",
+        "title": "과기정통부-엔비디아, 차세대 'AI-RAN' 생태계 구축 맞손 - 신아일보",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aUHUzY1FqVi1helk4UENGZW1EbWtVNzBydGJYemJtT1k3N0xtZHNhVUg5Z2lxRllfV2d6RG5sOW9YSVg4dFlqeFFCbE8yN0RFZVZaWTNRYUpZZ1FpY29VekNieTh6ZXIwQ29MUUpOc0Y?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 07:00:00 GMT",
-        "summary": "과기정통부·엔비디아, AI-RAN 생태계 육성 협력…연세대에 거점 구축 &nbsp;&nbsp; 뉴스웍스",
-        "outlet": "뉴스웍스",
-        "outletUrl": "https://www.newsworks.co.kr",
+        "summary": "과기정통부-엔비디아, 차세대 'AI-RAN' 생태계 구축 맞손 &nbsp;&nbsp; 신아일보",
+        "outlet": "신아일보",
+        "outletUrl": "https://www.shinailbo.co.kr",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
-          "nipa-msit-policy",
-          "korea-global-chip-cooperation"
+          "nipa-msit-policy"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -357,15 +403,16 @@ window.__DASHBOARD_DATA__ = {
         "score": 32
       },
       {
-        "title": "과기정통부-엔비디아, 차세대 'AI-RAN' 생태계 구축 맞손 - 신아일보",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aUHUzY1FqVi1helk4UENGZW1EbWtVNzBydGJYemJtT1k3N0xtZHNhVUg5Z2lxRllfV2d6RG5sOW9YSVg4dFlqeFFCbE8yN0RFZVZaWTNRYUpZZ1FpY29VekNieTh6ZXIwQ29MUUpOc0Y?oc=5",
+        "title": "과기정통부·엔비디아, AI-RAN 생태계 육성 협력…연세대에 거점 구축 - 뉴스웍스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuN0V3OWFpUE82NWNJX3I3SE1lSG5ON2JTVGF4M1JrYndXb2wyYnBqVjhBdDJ4WURMTmxzLXlRNU9EcHY3aEtKbDU1U29zTncyOXR3NVQ4TjN0bzc1OFRYYlB2aW1DbW5CekJVbU0zWdIBc0FVX3lxTE5hSzRLSDZkYXBqQ0xUOGxtR09LMTlPY2kzLWNkdHlJeHJaajNVYW12QlhESXRQMG5WZGh3R01haWtwUDZhYzhJQWc0Mk8zQmhwRllWM0JSc0M1d1haQkh6NXFmY3NIRE9tV0tLZUo5WE1JUU0?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 07:00:00 GMT",
-        "summary": "과기정통부-엔비디아, 차세대 'AI-RAN' 생태계 구축 맞손 &nbsp;&nbsp; 신아일보",
-        "outlet": "신아일보",
-        "outletUrl": "https://www.shinailbo.co.kr",
+        "summary": "과기정통부·엔비디아, AI-RAN 생태계 육성 협력…연세대에 거점 구축 &nbsp;&nbsp; 뉴스웍스",
+        "outlet": "뉴스웍스",
+        "outletUrl": "https://www.newsworks.co.kr",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
-          "nipa-msit-policy"
+          "nipa-msit-policy",
+          "korea-global-chip-cooperation"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -948,30 +995,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 27
       },
       {
-        "title": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition - Techzine Global",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 11:50:15 GMT",
-        "summary": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition &nbsp;&nbsp; Techzine Global",
-        "outlet": "Techzine Global",
-        "outletUrl": "https://www.techzine.eu",
-        "source": "글로벌 가속기 전략적 거래",
-        "sourceIds": [
-          "accelerator-strategic-deals-global"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA",
-          "AMD"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "투자·M&A"
-        ],
-        "issueCategory": "AI시장",
-        "score": 27
-      },
-      {
         "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도 - 뉴스체인지",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44SHJDb3F1MmhsaWZieUViT3k4bU8xNUZIYlhyWjJhbHhRUmtfWEJDWlRjTEFoSUp4aUVFUXRZLUZlU2U4UmxNY3A1RQ?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 07:37:00 GMT",
@@ -995,24 +1018,26 @@ window.__DASHBOARD_DATA__ = {
         "score": 27
       },
       {
-        "title": "2023년 AI바우처 지원사업 신규분과[AI반도체/소상공인/글로벌] 최종선정 과제 - 정보통신산업진흥원(NIPA)",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2kxekxWdFRIX3R6czJDb0lQUXNwRjRKOWpkVkQ3RnliRWd3ZDIxSUNWaDRVanV6bV9mNDRxbjMtV0R5VUdqblFEeVdCcVNJMTY3OTktRndoNTNFbWwtbUp3N1VHb1BQRHVaTGtyNGlubHo0WjgxeVpRSlRVcmVPUU9fYnhKR1R0ZXVRZHRVMnk4ckp4NXdJRVh1NHRIUTFKV1lKNlUyd0NYbU9PWDNGV2JRejgxM0M5cWc1SnUwOXFYOFU?oc=5",
-        "publishedAt": "Mon, 07 Dec 2026 07:24:27 GMT",
-        "summary": "2023년 AI바우처 지원사업 신규분과[AI반도체/소상공인/글로벌] 최종선정 과제 &nbsp;&nbsp; 정보통신산업진흥원(NIPA)",
-        "outlet": "정보통신산업진흥원(NIPA)",
-        "outletUrl": "https://www.nipa.kr",
-        "source": "정부·공공기관 공식자료",
+        "title": "과기정통부-엔비디아, 지능형 기지국 협력 MOU..연세대에 연구거점 - 브레이크뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9WYVFVeldncFhxQ0lpU1B4d09SRFo1M2g1aWVBajV4Y3Z1V2g4QmMzcWM0d2lTbFp5Q0htZFZrNldvZw?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 07:22:00 GMT",
+        "summary": "과기정통부-엔비디아, 지능형 기지국 협력 MOU..연세대에 연구거점 &nbsp;&nbsp; 브레이크뉴스",
+        "outlet": "브레이크뉴스",
+        "outletUrl": "http://breaknews.com",
+        "source": "NIPA·과기정통부 정책",
         "sourceIds": [
-          "official-korea-policy"
+          "nipa-msit-policy"
         ],
         "sourceLang": "ko",
         "region": "domestic",
-        "companyHits": [],
+        "companyHits": [
+          "NVIDIA"
+        ],
         "taxonomyHits": [
           "정책",
-          "NPU"
+          "NVIDIA"
         ],
-        "issueCategory": "정책",
+        "issueCategory": "NVIDIA",
         "score": 27
       },
       {
@@ -1324,6 +1349,30 @@ window.__DASHBOARD_DATA__ = {
         "summarySource": "article"
       },
       {
+        "title": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition - Techzine Global",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 11:50:15 GMT",
+        "summary": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition &nbsp;&nbsp; Techzine Global",
+        "outlet": "Techzine Global",
+        "outletUrl": "https://www.techzine.eu",
+        "source": "글로벌 가속기 전략적 거래",
+        "sourceIds": [
+          "accelerator-strategic-deals-global"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA",
+          "AMD"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 26
+      },
+      {
         "title": "Inovo leads $7.8M seed for Hoid, an AI compiler that tunes models for NVIDIA and AMD chips - Tech Funding News",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lUjF2WGxxSWZLY3FjaWpNMWNfLUthOGlpekFBVjFENjd6dUxRZkhyVzFJUFdPcEFacGhRZ2ZEMGZwSVhFMDZ2N0xvQjRJeW92MGc0ZUMzSmQ2bEs5aGJmTVZXVjNXZUUzQ1JZV1pLV2hXWS1s?oc=5",
         "publishedAt": "Mon, 07 Dec 2026 13:01:24 GMT",
@@ -1513,8 +1562,7 @@ window.__DASHBOARD_DATA__ = {
         "source": "국내 NPU 기업",
         "sourceIds": [
           "korea-npu",
-          "rebellions",
-          "korea-ai-market"
+          "rebellions"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -1527,26 +1575,6 @@ window.__DASHBOARD_DATA__ = {
           "리벨리온"
         ],
         "issueCategory": "NPU",
-        "score": 25
-      },
-      {
-        "title": "과기정통부, K-문샷 AI 신약 미션 본격화... 26개 사업 역량 결집 - 피디언뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xNm5HQUpIWGV2YmlYVUd6WmhDZVl6OEtnb0FibjFjX2lxV29STXRhU2RUb3cySFhBUTczVV9ROXlBX1FVSXRvYW52TXBSd3M3dkFNOVlOdGo0cFpB?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 07:02:26 GMT",
-        "summary": "과기정통부, K-문샷 AI 신약 미션 본격화... 26개 사업 역량 결집 &nbsp;&nbsp; 피디언뉴스",
-        "outlet": "피디언뉴스",
-        "outletUrl": "https://www.pedien.com",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
         "score": 25
       },
       {
@@ -1576,26 +1604,6 @@ window.__DASHBOARD_DATA__ = {
         "summary": "과기정통부, K-문샷 AI 신약 미션 협의회 출범 &nbsp;&nbsp; 바이오북미디어",
         "outlet": "바이오북미디어",
         "outletUrl": "https://www.biobookmedia.com",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
-        "score": 25
-      },
-      {
-        "title": "과기정통부, '6G 비전 페스트 2026' 개최…AI-RAN·피지컬 AI 기술 전시 - 뉴스후플러스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tTkJhZkhoaHdiZjZjVDVoTWhzUlFTLTE1RmZsb0tUSEp5eGtuRzJsTHVyYkdTaUlqVlVTRW5oTUF2bE94WWF6M1A1TlcxZHFmay1kTXp5TzJmNWZOQzNwUjRHM1ZHSFo3UEN2bXd3?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 04:44:34 GMT",
-        "summary": "과기정통부, '6G 비전 페스트 2026' 개최…AI-RAN·피지컬 AI 기술 전시 &nbsp;&nbsp; 뉴스후플러스",
-        "outlet": "뉴스후플러스",
-        "outletUrl": "https://www.newswhoplus.com",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -1824,12 +1832,12 @@ window.__DASHBOARD_DATA__ = {
         "score": 25
       },
       {
-        "title": "AI를 현실로 만드는 6G…과기정통부, 6G 비전 페스트 개최 - 아주경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1icjNnM0REVkNsNGZlS0VCM2lYNkJNd1dwZV9xYkVNbGxxQ0lodjZBTHFsaXc2WGdlV0UxX09HY0E5bm50aXI3VjlpeDFHdld3TE0tcDNqaklmd9IBWEFVX3lxTE9VY21mQTFTZEYzR193SkFLa0FJcldZSGZEQ3AxTUdwbmVYT2I3X3I0S2d2bUR0eTg1b0x0LVpyb0RkUHlVSWE5NlpFaEdRcG1CMDNHdnB0X2M?oc=5",
+        "title": "AI 시대 통신 미래 한자리에…과기정통부, '6G 비전 페스트' 개최 - 디지털투데이",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UOHRDcWJscUdxd3F6TEZ4cF8xdHE4OUhmZ1VjbHRKM2wzdVZNWU5Nd0t6Ny1DaXI1dGRpU014V2gzTVNiaWRoRjh3ZTdwNDlqekQ5X0w3ZmY1eWp0TVQ3d0Nud3RZa2VGLUJWSlQ1X1pRZ0E?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 01:00:00 GMT",
-        "summary": "AI를 현실로 만드는 6G…과기정통부, 6G 비전 페스트 개최 &nbsp;&nbsp; 아주경제",
-        "outlet": "아주경제",
-        "outletUrl": "https://www.ajunews.com",
+        "summary": "AI 시대 통신 미래 한자리에…과기정통부, '6G 비전 페스트' 개최 &nbsp;&nbsp; 디지털투데이",
+        "outlet": "디지털투데이",
+        "outletUrl": "https://www.digitaltoday.co.kr",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -1844,12 +1852,12 @@ window.__DASHBOARD_DATA__ = {
         "score": 25
       },
       {
-        "title": "AI 시대 통신 미래 한자리에…과기정통부, '6G 비전 페스트' 개최 - 디지털투데이",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UOHRDcWJscUdxd3F6TEZ4cF8xdHE4OUhmZ1VjbHRKM2wzdVZNWU5Nd0t6Ny1DaXI1dGRpU014V2gzTVNiaWRoRjh3ZTdwNDlqekQ5X0w3ZmY1eWp0TVQ3d0Nud3RZa2VGLUJWSlQ1X1pRZ0E?oc=5",
+        "title": "AI를 현실로 만드는 6G…과기정통부, 6G 비전 페스트 개최 - 아주경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1icjNnM0REVkNsNGZlS0VCM2lYNkJNd1dwZV9xYkVNbGxxQ0lodjZBTHFsaXc2WGdlV0UxX09HY0E5bm50aXI3VjlpeDFHdld3TE0tcDNqaklmd9IBWEFVX3lxTE9VY21mQTFTZEYzR193SkFLa0FJcldZSGZEQ3AxTUdwbmVYT2I3X3I0S2d2bUR0eTg1b0x0LVpyb0RkUHlVSWE5NlpFaEdRcG1CMDNHdnB0X2M?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 01:00:00 GMT",
-        "summary": "AI 시대 통신 미래 한자리에…과기정통부, '6G 비전 페스트' 개최 &nbsp;&nbsp; 디지털투데이",
-        "outlet": "디지털투데이",
-        "outletUrl": "https://www.digitaltoday.co.kr",
+        "summary": "AI를 현실로 만드는 6G…과기정통부, 6G 비전 페스트 개최 &nbsp;&nbsp; 아주경제",
+        "outlet": "아주경제",
+        "outletUrl": "https://www.ajunews.com",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -1892,8 +1900,7 @@ window.__DASHBOARD_DATA__ = {
         "outletUrl": "https://www.cstimes.com",
         "source": "리벨리온",
         "sourceIds": [
-          "rebellions",
-          "msit-ai-chip"
+          "rebellions"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -2256,12 +2263,12 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
-        "title": "과학기술정보통신부, 정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다 - 코리아타임뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Pc2hRVGlpOVJZNEtfLVFUQ3lzZ0sxVmtPUUVLc0RvSUk4ZTFOQU5za2NJOHk3UEhzTmthRml1M1J1YWhEaERtNmVDN1BOb0lHOWZvbEdxczJMcExEeG1NanBKTWhhS3F5UkE?oc=5",
+        "title": "과학기술정보통신부, 정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다 - 누리일보",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mc3k4TTk5RUxDdEU3Y25SODV5djlFbjJMbzRkNUtJeG5JdGhRcXpTX2V0V1h5TFIwa1hESmhQS21zQXd3NEViUlBucGdORUw4akNsWjBJOFVsN2h0?oc=5",
         "publishedAt": "Mon, 07 Dec 2026 10:30:27 GMT",
-        "summary": "과학기술정보통신부, 정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다 &nbsp;&nbsp; 코리아타임뉴스",
-        "outlet": "코리아타임뉴스",
-        "outletUrl": "https://www.koreatimenews.com",
+        "summary": "과학기술정보통신부, 정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다 &nbsp;&nbsp; 누리일보",
+        "outlet": "누리일보",
+        "outletUrl": "https://nuriilbo.com",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -2340,6 +2347,26 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
+        "title": "과기정통부, 파리 OECD 본부서 ‘AI 컴퓨트 정책 대화’ 개최 - 데일리안",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZDhOeFJXUUtocEtxTVp4UG1XUW9jcU10MUxDQmEyMlBqbE9JdmVlSTJ2S1F2M2hzV09qNVktTHhJQkNHTnNQMWZ0bzJCYUpnUUVLOVdkVDd6TkhYSDBvMGF1ak9ZTm96cURick9wM0FpYTV1OUxteTJFVVZoRUVlaS15OWZIdnlsQ2lrODNPT1AwQUJGRW94U3NjTU5IZ2RiZG5yUVozYVp1OHk0WkVnYWo0aUxNeWIyZHo1ZmdhTGlfTkVDRGloWEJ1SjhTakRzcWhVRjhnaUUxMy1MWXlTQlVTYUJId3IyOUl0bEVB?oc=5",
+        "publishedAt": "Mon, 07 Dec 2026 08:01:00 GMT",
+        "summary": "과기정통부, 파리 OECD 본부서 ‘AI 컴퓨트 정책 대화’ 개최 &nbsp;&nbsp; 데일리안",
+        "outlet": "데일리안",
+        "outletUrl": "https://www.dailian.co.kr",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "정책",
+        "score": 24
+      },
+      {
         "title": "과기정통부, OECD 회원국에 GPU 등 AI 컴퓨트 전략 공유 - 전자신문",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZM3cyYWZDcWtfZFBFSXcyTmxTVkUtQmpNM2VjeGFYNW5fY2RNT19Wd3hFallMN2Nkem55dWVTbkVpWUFaMFQ0ajFlNTBCQQ?oc=5",
         "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
@@ -2406,26 +2433,6 @@ window.__DASHBOARD_DATA__ = {
         "summary": "과기정통부 \"AI안전연구소 기능 강화…AI기본법 개선 작업 중\" &nbsp;&nbsp; 연합뉴스",
         "outlet": "연합뉴스",
         "outletUrl": "https://www.yna.co.kr",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
-        "score": 24
-      },
-      {
-        "title": "NIPA, 공공 AI 전환 시대 발주자 역할·역량 강화 방안 논의 - 아이티데일리",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XdElOZGxtRkxLLTNkLXdqVUQwMDJZOThCbDNUZkVYblJpVnBxZXhhQndpOF9oMkp1aE1VUXdBVnhrck5hd08xOGNWUE5TWjZjY04xVUxrYVlPNnRlNzhZUVNfWjdwbEVv?oc=5",
-        "publishedAt": "Mon, 07 Dec 2026 06:29:29 GMT",
-        "summary": "NIPA, 공공 AI 전환 시대 발주자 역할·역량 강화 방안 논의 &nbsp;&nbsp; 아이티데일리",
-        "outlet": "아이티데일리",
-        "outletUrl": "https://www.itdaily.kr",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -2595,6 +2602,29 @@ window.__DASHBOARD_DATA__ = {
         ],
         "issueCategory": "AI인프라",
         "score": 24
+      },
+      {
+        "title": "Nscale Scraps $1.65B Anyscale Acquisition as Nvidia Credit Backstop Stalls and IPO Slips Into 2027 - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWFyczV5ak1qVE54dE42V01CTXFkMWtfMS1sM3FPYktfZV9EOWJIT19zcHpMWGFpZ1pmMmZFQnNZVlRyRkJFN1M5LW5qZ0NrbmUyeUxDYld5SkFlSGRQN184eVRHWFc1MEJfVzlsSE1fQ0xRdGw0Y0sxeVJzOUhkZUE4OWl1cXhHMjJIcU0xSkt2bW8wSnNVZW16UHNZTzVteHFLRVd3?oc=5",
+        "publishedAt": "Wed, 09 Dec 2026 10:57:11 GMT",
+        "summary": "Nscale Scraps $1.65B Anyscale Acquisition as Nvidia Credit Backstop Stalls and IPO Slips Into 2027 &nbsp;&nbsp; AI Weekly",
+        "outlet": "AI Weekly",
+        "outletUrl": "https://aiweekly.co",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 23
       },
       {
         "title": "Chinese CEO diverted Nvidia AI chips to China, US indictment alleges - ktnv.com",
@@ -2851,6 +2881,29 @@ window.__DASHBOARD_DATA__ = {
           "파운드리·패키징"
         ],
         "issueCategory": "파운드리·패키징",
+        "score": 23
+      },
+      {
+        "title": "‘Smuggle America’s AI Technology to China and You Will Be Found’: Howard Lutnick Applauds Nvidia Chip Charges - Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzlwOXNjM0VxX3pDc0tsVVJtcFp5RlowZ3lrSGRpc1huTG1sVzFvS1VMNWFGRlVzTWxRbVdCYWFaTDVsdEEtc1pSR0hIQ0pYbldJbGZoWjhPN0QwZm5DSlR6S2hhT3l0X29qNE1JV1g3ZU1ZSkJuOWNhY0dCZjhBa0hpdDZOa0Q3V050VkdDX21vdw?oc=5",
+        "publishedAt": "Wed, 09 Dec 2026 06:51:38 GMT",
+        "summary": "‘Smuggle America’s AI Technology to China and You Will Be Found’: Howard Lutnick Applauds Nvidia Chip Charges &nbsp;&nbsp; Benzinga",
+        "outlet": "Benzinga",
+        "outletUrl": "https://www.benzinga.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
         "score": 23
       },
       {
@@ -3365,29 +3418,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "엔비디아 장비가 연세대로…정부, 6G AI 기지국 실증 거점 만든다 - 뉴스후플러스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xSk5vRHpjbkdpTnUwN094ejVSc1pyYmR2YkJnX09aN1U2Zmt1R3VacDI0Y1ZEcXhuUDNGai1QQWpKa1pmTmxOSk1xNXNrUFlSNFB3N2ZLRXRhcHNxOERFQ3lqbEhrZ3d4WlVod1lR?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 21:00:00 GMT",
-        "summary": "엔비디아 장비가 연세대로…정부, 6G AI 기지국 실증 거점 만든다 &nbsp;&nbsp; 뉴스후플러스",
-        "outlet": "뉴스후플러스",
-        "outletUrl": "https://www.newswhoplus.com",
-        "source": "글로벌 기업·한국 반도체 협력",
-        "sourceIds": [
-          "korea-global-chip-cooperation"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "실증·조달"
-        ],
-        "issueCategory": "실증·조달",
-        "score": 23
-      },
-      {
         "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell | NVIDIA Technical Blog - NVIDIA Developer",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZG90b2lGb25JZnhNcE1pTTVScXBQeW1zU05ERkdxVUkzT1RYUXFSNVpxeWdYNWFvN0ZJd3h5ZmlGd05VVEY2NDZmSzBvOXJEMnV3TGp2NmlTVGVTOFlUUGlpcFFSMV9JMkdqYjB1T2FpdjdYbzc2NjhwakVyMDJ1YUpHTmZHdmh5R1RQZGRBc1FrM1pBZU5GWml5ZWpldUV3bF8xdk9RbjN3TVlSMTlCZ2pwWQ?oc=5",
         "publishedAt": "Tue, 08 Dec 2026 19:56:45 GMT",
@@ -3430,6 +3460,29 @@ window.__DASHBOARD_DATA__ = {
         ],
         "taxonomyHits": [
           "AI시장",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 23
+      },
+      {
+        "title": "3 Strong AI Stocks to Buy for 2027 as Investors Look Beyond NVIDIA - Zacks Investment Research",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUZ1clR2VnRRTWk1czlhSlRKUVkzcEFTUms4ZFlXYmFvQkRKalNpV3ltUWFDYi0tYlpySkN6NUVLaElWUk5MR3FheFJqVXBHT2Y3VWFaa1FUWmItZHF5TU9oM3NSRzJRQ19sTGtSQUpUWi1uUzlTeHBHR2ZpR1NXWVl4U0lrUXF2SWdfV09KcWNTRDFZYVpyUDI5RHpTbk1JbVc0a2JjZVFxODA?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 19:10:22 GMT",
+        "summary": "3 Strong AI Stocks to Buy for 2027 as Investors Look Beyond NVIDIA &nbsp;&nbsp; Zacks Investment Research",
+        "outlet": "Zacks Investment Research",
+        "outletUrl": "https://www.zacks.com",
+        "source": "AI 투자·자본시장",
+        "sourceIds": [
+          "ai-investment-market"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
           "투자·M&A"
         ],
         "issueCategory": "AI시장",
@@ -3651,29 +3704,6 @@ window.__DASHBOARD_DATA__ = {
         "summary": "DOJ charges Chinese executive over Nvidia AI chips sent to China &nbsp;&nbsp; Quartz",
         "outlet": "Quartz",
         "outletUrl": "https://qz.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Mainline Media News",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFRBT3Z0RUlBWV9JNU5YU01hUUd0bVYxMXZhWjJHSXdLbHV1QXFfamVIMmxiOFRPYjFXdFJBOUZkSlY4OHRNU3J1UHhtdzFrSEFzTDVUWlIyR3pOMXJsN2V6QVAxNjhXVzlMaThHQUFjeE1WZWdsZzBfc1BqQnNfck42Yw?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 17:30:11 GMT",
-        "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges &nbsp;&nbsp; Mainline Media News",
-        "outlet": "Mainline Media News",
-        "outletUrl": "https://www.mainlinemedianews.com",
         "source": "NVIDIA 이슈",
         "sourceIds": [
           "nvidia-ai"
@@ -3998,6 +4028,28 @@ window.__DASHBOARD_DATA__ = {
         "score": 22
       },
       {
+        "title": "Kellton Moves into AI Infrastructure with Dedicated GPU Investment through Strategic Partnership with ESDS, Launches Kellton Private AI Inference for Regulated Enterprises - First India",
+        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeWRmdnNoZ0dvcVUzZG1Ub3BLSm5XYmxEbFVUVmRzYy04TmRkWmdrb1BhVG9qdTNXdzhuVjZDYUpKdDJLMkc4ejlQbEQyWkJSR1JkVEFjNXJFMVd0akVQZXluTVpISjFYYWZKeUpYdDY2UmJ2Q0VYODd2SU5DSWhKZTMxT21EeDBYYzlxcGpyTkUyZ1NUdHY2NzJlQ1JPamlyWUpuS1VYcGR4a1lXMTMzTmx0a25QR3JMdDhYUkQyVHk4SEt4LWxraVpwZ3lwZzFzdkg5MlVhOGFPWnpIQlRpQ3l3SVJHN1Q4NnYzREk2MlgtQUtibmlVZHpsaGVlcGQ5cnJBZW5mM25HSHlySHJuUXdFVDBYdndGajNlQ0NndkdoSGR2S1RxQWZQMGxEZzBBdFQ0TXlyYl9kUDA?oc=5",
+        "publishedAt": "Wed, 09 Dec 2026 06:24:25 GMT",
+        "summary": "Kellton Moves into AI Infrastructure with Dedicated GPU Investment through Strategic Partnership with ESDS, Launches Kellton Private AI Inference for Regulated Enterprises &nbsp;&nbsp; First India",
+        "outlet": "First India",
+        "outletUrl": "https://firstindia.co.in",
+        "source": "해외 정책·투자",
+        "sourceIds": [
+          "global-policy"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [],
+        "taxonomyHits": [
+          "AI인프라",
+          "추론",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 22
+      },
+      {
         "title": "용인시, 국산 NPU 기반 AI 화재감지기 현장 실증…중앙시장서 모의시험 - 팔당유역신문",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Pa1UzWE1FSU44ZFVTNmVzLTh2UlBWYlJHV3ZxOXpTV29Hc05Vb2pnaVFLTjIwNGZBN05BUVJwcENOazJod2toYnZMSmctWHRqUWpIOUdjWmJWZ1Y5X2JBU3hrUHZ4Vkk1cGNF?oc=5",
         "publishedAt": "Wed, 09 Dec 2026 03:55:34 GMT",
@@ -4045,16 +4097,15 @@ window.__DASHBOARD_DATA__ = {
         "score": 22
       },
       {
-        "title": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents - The Journal News | lohud.com",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdll2cENrRC1seDNSZDFTa2hNVFdHWUpRUHVpZDd0OV94ejliMXNkejRDbGZ1YW9GUWpuTnY1M29od25VTWhlRjR0bENzWE9kZk1tYlF5LU9jNDkwS1FRa1hzX1lld1dabWtZaVVnOWxRUVl1VWFtMmdqSDFuQlhSVnBvdV9ycTRSZ09zM0hNeVZ0ZFA3c25OQ0d1aUdlbXN5bXNsbkMtbTJLUTZ2SVg2bE5sUTF3QmNfcXpqTklSU2JPS0VZaF9JYmNBLXBuZzFCV1BKZ2R1aW45RUE5NWJvMzhkVmJZTER1NlRxMWFzU0s2TXV0cnJkVTRZVVZuZw?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 16:50:52 GMT",
-        "summary": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents &nbsp;&nbsp; The Journal News | lohud.com",
-        "outlet": "The Journal News | lohud.com",
-        "outletUrl": "https://www.lohud.com",
+        "title": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents - Detroit Free Press",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRnJHTExxbHFmSzRwTjVmQU1OTnpYQWRRNmJQS254dFk3SXBNcENoWFZQdVR0dWNCQTV0ZkRXazcwX3VmUmpWR2QwNFQ0MFNSUGg3RjdsR2RIcjREeGN6YnZGdHpfZmpVeW04dE5Td2EzcUxXaWpMNFdSUHVCMHpNRFVZLTFXd2E5VWdKOXNCMXB4VUtKZkxBS0E4MFNyc19CZDdadHh5TWIxdVowSUhTUllPdFBDa0pqaXJxY0l2cVE0RmtpaTRaV3p5aFM5cUtTc2RIQU44ejRTX0tUSmtxOVVFc3c0cThjaTFwYXBMaUV6UUdWOHNNTUdXR2dDZw?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 16:54:00 GMT",
+        "summary": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents &nbsp;&nbsp; Detroit Free Press",
+        "outlet": "Detroit Free Press",
+        "outletUrl": "https://www.freep.com",
         "source": "AI 시장·비즈니스",
         "sourceIds": [
-          "ai-market-business",
-          "ai-agents-cloud"
+          "ai-market-business"
         ],
         "sourceLang": "en",
         "region": "global",
@@ -4068,76 +4119,25 @@ window.__DASHBOARD_DATA__ = {
         "score": 22
       },
       {
-        "title": "Cloudflare, Nebius Partner on Enterprise AI Deployment - marketscreener.com",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVVXWkVYOXpISEZKbjRTUFNaa3ltR1lWUXg3S3RIMU81X2tzNUl4XzdoWmRTYWd3Q0dBWm1HMlJoOUlRLTRBVE5QdkpCcHQ0aTllOGw3YXBDTXIxZkFZTFNBVldMclQyWlh1TTBuU29JeV9WQ0FXX21WSlRXNDB4ZzNONGtZZ05ab2pMcmp0NS03M2FFaXJLUFdKeUY3VzRySWpkOTItNWhyQQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 14:55:25 GMT",
-        "summary": "Cloudflare, Nebius Partner on Enterprise AI Deployment &nbsp;&nbsp; marketscreener.com",
-        "outlet": "marketscreener.com",
-        "outletUrl": "https://www.marketscreener.com",
-        "source": "AI 시장·비즈니스",
+        "title": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents - The Journal News | lohud.com",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdll2cENrRC1seDNSZDFTa2hNVFdHWUpRUHVpZDd0OV94ejliMXNkejRDbGZ1YW9GUWpuTnY1M29od25VTWhlRjR0bENzWE9kZk1tYlF5LU9jNDkwS1FRa1hzX1lld1dabWtZaVVnOWxRUVl1VWFtMmdqSDFuQlhSVnBvdV9ycTRSZ09zM0hNeVZ0ZFA3c25OQ0d1aUdlbXN5bXNsbkMtbTJLUTZ2SVg2bE5sUTF3QmNfcXpqTklSU2JPS0VZaF9JYmNBLXBuZzFCV1BKZ2R1aW45RUE5NWJvMzhkVmJZTER1NlRxMWFzU0s2TXV0cnJkVTRZVVZuZw?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 16:50:52 GMT",
+        "summary": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents &nbsp;&nbsp; The Journal News | lohud.com",
+        "outlet": "The Journal News | lohud.com",
+        "outletUrl": "https://www.lohud.com",
+        "source": "AI 서비스·클라우드",
         "sourceIds": [
-          "ai-market-business"
+          "ai-agents-cloud"
         ],
         "sourceLang": "en",
         "region": "global",
         "companyHits": [],
         "taxonomyHits": [
           "AI시장",
-          "AI인프라",
+          "AI에이전트",
           "실증·조달"
         ],
         "issueCategory": "AI시장",
-        "score": 22
-      },
-      {
-        "title": "SKT, 모두의 AI에 국산 ‘리벨리온 NPU’ 적용 - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQWdvdGV2dll4S0k2WkI5MGtaWkI3V19aTWxreEVsSm1GeUFOMzJMYnY3Q29RS0VvY21Vb1FZRzBpdVRQYzg0NXFQd3NjTzNiMy1SMFU5c242UQ?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 11:25:00 GMT",
-        "summary": "SKT, 모두의 AI에 국산 ‘리벨리온 NPU’ 적용 &nbsp;&nbsp; 경향신문",
-        "outlet": "경향신문",
-        "outletUrl": "https://www.khan.co.kr",
-        "source": "국내 NPU 기업",
-        "sourceIds": [
-          "korea-npu",
-          "rebellions",
-          "korea-ai-market",
-          "government-npu-policy",
-          "npu-commercialization",
-          "accelerator-software-ko"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "리벨리온"
-        ],
-        "taxonomyHits": [
-          "NPU",
-          "리벨리온"
-        ],
-        "issueCategory": "NPU",
-        "score": 22
-      },
-      {
-        "title": "NHN Cloud, Nvidia GPU 드라이버 취약점이 악성코드 공격에 악용됐다고 밝혀…개인정보 유출은 확인되지 않아 - Mezha.net",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZC1ISHBLcm5CQmJtOF9OM0dYZkxxbFlJVHFGVkZ1YVlTdVRuRzFEQ2xpdkphcUhLczA5cGFlSTRsV3Vmek9nWVlJZmVNY2ZtcU5kZmFydURFRnBxcmZvNXFqcjF1YUh1azVPWjB6OTZsQTE3dlp4YlRQUnJfN05nTmwyd1l3aU9NbDUwdlY1YkRpblJP?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 11:02:00 GMT",
-        "summary": "NHN Cloud, Nvidia GPU 드라이버 취약점이 악성코드 공격에 악용됐다고 밝혀…개인정보 유출은 확인되지 않아 &nbsp;&nbsp; Mezha.net",
-        "outlet": "Mezha.net",
-        "outletUrl": "https://mezha.net",
-        "source": "국내 가속기 운영 SW 보도",
-        "sourceIds": [
-          "accelerator-software-ko"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "AI인프라",
-          "NVIDIA"
-        ],
-        "issueCategory": "AI인프라",
         "score": 22
       }
     ],
@@ -6937,14 +6937,14 @@ window.__DASHBOARD_DATA__ = {
         ]
       }
     ],
-    "generatedAt": "2026-12-09T11:39:52.419Z"
+    "generatedAt": "2026-12-09T11:52:06.749Z"
   },
   "briefing": {
     "date": "2026년 12월 9일 수요일",
     "summary": [
       "오늘의 최상위 이슈: 과기정통부·엔비디아, AI 기지국 연구·실증 거점 구축 - IT조선",
-      "강한 기술·시장 신호: NPU 27, AI인프라 19, 데이터센터 9, 온디바이스AI 2, 추론 11",
-      "주요 기업 신호: 리벨리온 15, 딥엑스 4, 퓨리오사AI 1, 하이퍼엑셀 1, 모빌린트 0"
+      "강한 기술·시장 신호: NPU 25, AI인프라 18, 데이터센터 9, 온디바이스AI 2, 추론 12",
+      "주요 기업 신호: 리벨리온 14, 딥엑스 4, 퓨리오사AI 1, 하이퍼엑셀 1, 모빌린트 0"
     ],
     "leadArticles": [
       {
@@ -6979,6 +6979,30 @@ window.__DASHBOARD_DATA__ = {
         "summary": "과기정통부-엔비디아, 연세대에 AI-RAN 연구·실증 거점 구축 &nbsp;&nbsp; 브릿지경제",
         "outlet": "브릿지경제",
         "outletUrl": "https://www.viva100.com",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "정책",
+          "NVIDIA",
+          "실증·조달"
+        ],
+        "issueCategory": "실증·조달",
+        "score": 35
+      },
+      {
+        "title": "과기정통부·엔비디아, 연세대에 AI-RAN 실증 거점 만든다 - 컨슈머타임스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByX3cwejlkTFFYcy1LMmtINW1PWW5KTnlaZVdTVEhJeTk1ZWpQTS10M2QxOVRsZFlUV0xGTmdubjh2c0pmeHlGMUxPUGhQYkdHaERTWlhrYjE4bklPcmZNSTZhaGVQd1NoS0E?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 07:49:51 GMT",
+        "summary": "과기정통부·엔비디아, 연세대에 AI-RAN 실증 거점 만든다 &nbsp;&nbsp; 컨슈머타임스",
+        "outlet": "컨슈머타임스",
+        "outletUrl": "https://www.cstimes.com",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -7161,40 +7185,17 @@ window.__DASHBOARD_DATA__ = {
         ],
         "issueCategory": "NVIDIA",
         "score": 33
-      },
-      {
-        "title": "과학기술정보통신부와 엔비디아의 지능형 기지국(AI-RAN) 생태계 협력 양해각서 체결 - 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12VHp5cjg2OTJhMzRZT3dZTmFzcVZwbUN3YnZuSVVfcERHcF9MY2lUR1RsUkdNMC1DdWVyaF9BNWZpMWdLcFhmLWZDaw?oc=5",
-        "publishedAt": "Tue, 08 Dec 2026 12:31:10 GMT",
-        "summary": "과학기술정보통신부와 엔비디아의 지능형 기지국(AI-RAN) 생태계 협력 양해각서 체결 &nbsp;&nbsp; 뉴스1",
-        "outlet": "뉴스1",
-        "outletUrl": "https://www.news1.kr",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "정책",
-          "NVIDIA"
-        ],
-        "issueCategory": "NVIDIA",
-        "score": 33
       }
     ],
     "signals": {
       "technologies": [
         [
           "NPU",
-          27
+          25
         ],
         [
           "AI인프라",
-          19
+          18
         ],
         [
           "데이터센터",
@@ -7206,11 +7207,11 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "추론",
-          11
+          12
         ],
         [
           "AI에이전트",
-          26
+          27
         ],
         [
           "파운드리·패키징",
@@ -7220,7 +7221,7 @@ window.__DASHBOARD_DATA__ = {
       "companies": [
         [
           "리벨리온",
-          15
+          14
         ],
         [
           "딥엑스",
@@ -7240,7 +7241,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "NVIDIA",
-          81
+          84
         ],
         [
           "Google",
@@ -7351,11 +7352,11 @@ window.__DASHBOARD_DATA__ = {
       "metrics": [
         [
           "AI시장",
-          49
+          52
         ],
         [
           "NPU",
-          22
+          21
         ],
         [
           "정책",
@@ -7363,11 +7364,11 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "국내 기사",
-          117
+          114
         ],
         [
           "해외 기사",
-          63
+          66
         ]
       ],
       "sections": [

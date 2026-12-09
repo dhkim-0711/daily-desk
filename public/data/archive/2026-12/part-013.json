@@ -1,7 +1,332 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T11:39:55.516Z",
+  "updatedAt": "2026-12-09T11:52:06.749Z",
   "articles": [
+    {
+      "title": "Samsung, Google, Gentle Monster Launch AI Glasses in Korea and U.S. - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnpFWVhBeHV5MjVhOUlqYkFFeEhmUnNMdTJfejVpMi04eFlacWRoWlFHeTNvX0JHR01TaHJrOFhENnBkbm1RNVhOTFlQV1RwSVBaZkJJZUpIbFdNVXItMzdUUl9kYlRVekthTkI5Mkd2N2tORThQeFhZYjFZSGFjTHh4Vm00aXdE?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:49:51 GMT",
+      "summary": "Samsung, Google, Gentle Monster Launch AI Glasses in Korea and U.S. &nbsp;&nbsp; 조선일보",
+      "outlet": "조선일보",
+      "outletUrl": "https://www.chosun.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google",
+        "Samsung"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 24,
+      "firstSeenAt": "2026-12-09T06:09:27.781Z",
+      "lastSeenAt": "2026-12-09T06:40:49.638Z"
+    },
+    {
+      "title": "tab32 Introduces Alpine: An All-in-One Agentic AI Cloud Platform for Dental Practices, Starting at $95/Month - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcEl6Z2RqWlZhUUZ3WEk3a1R3VlBpZzZsSEhzd1REekYtVndST0Z5WUFhQURwS3l6UU5IUUpZRXVZMWtvWkZLaWhKNVRENUQzSS1SVDhQTHZnZDN5YXNZUkJwS2tfRVRNZEJOY0VpOFRKamhKbFdZOHh0RVZTcHVfXzVDbnVTVXJOVEdDV18tX2ZFS2tmMVEzUEVkSDdiYTBSN0ptelVKRFhtQWpJSl8xM2tja1V2aGp6aGkyek10NHFaVjZrY2ZDRy1NQmdNSWl1UnNQYXJoelBEZWM0NWZYeGl1NjNqX2ZiSFZMNmRQbUR2Z28?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:47:59 GMT",
+      "summary": "tab32 Introduces Alpine: An All-in-One Agentic AI Cloud Platform for Dental Practices, Starting at $95/Month &nbsp;&nbsp; The Detroit News",
+      "outlet": "The Detroit News",
+      "outletUrl": "https://www.detroitnews.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트",
+        "AI인프라"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 19,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T06:40:49.638Z"
+    },
+    {
+      "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFpxc0RNbFNMcDZEdUpiMUUzX1FTbVlRZ0dzcFBzTGVWTFpZQ2lPZ044VUVmMy1iVGJuRURhbDRaRF9PVkhJUmJOaGxIcWxUQU55SEZYZ1RYejhiVHUxbEJrZ0xwbnY2VlVpN09XWEtQbzhGTnpkWWZIS2drZWpZUHlTWWlNNG9FNTQzaFpMTUQwMUN5ZTkxbncwbjlNS2lSbmotbTdTdEtlRXRjejZpY3A5TTExU0NSeWNDQzlmcGJiTUluUW02S081bEw4ajg?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:45:33 GMT",
+      "summary": "Justice Department indicts Chinese executive in Nvidia chip smuggling case &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
+    },
+    {
+      "title": "Litellm Raises $24.7 Mln Led By Kleiner Perkins To Become Control Layer For Enterprise AI - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaGViUmp3VXV1a2hGSnkzQ05DVzRFQlFYTVJncHpMb0NXRFlxcjVCSFg1MFU1QWJYVmVXa0Y1QXlQZG5LNi0xVUZpb2ZabzB0WGlKMmtpMjVGQ3lWNUgyTG9vSFVtQlZfMGZndDFLbWdfV0c1Y2dzOXM5VHFFZU1tMmxoZmtqUVV4LUU3VkxoSnBOY0FMM0x6cXJaY1NoTWlPbmpIblpydmZJNkRzTmxnNHI1eU81NVhUN3lSS0hJQVZPb0JkYkR6WTJ5ZGdtdzhYVTg4ZlE1OTN4Sm41MHQzeVgydHdsbGVyTUlYMWpsNA?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:43:46 GMT",
+      "summary": "Litellm Raises $24.7 Mln Led By Kleiner Perkins To Become Control Layer For Enterprise AI &nbsp;&nbsp; TradingView",
+      "outlet": "TradingView",
+      "outletUrl": "https://www.tradingview.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T06:40:49.638Z"
+    },
+    {
+      "title": "Google's Nano Banana 3 Image Generation Model is Now Available Across Gemini and Search - Thurrott.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZzeTR0NXdWSzVhQnF1dHRwa0l4dVRJT1pfUFBnUHNaXzVsV29mcl8wRW81bTk1NUxmM2VZTEs1VWZRaldZbVlZRXp1UVF3MWdiUFJ5S3pBZnpYaEVpQ0JHaXlLUHlVa3llUlg1cHhlc001NThTTnJRN1ExbXNDb1BpdnhFNi1NZlFHaGR5N1JlcmYzYzJqbGYyVVVyVUdpcWxVcUV0ai1Fb24tdXJSeUN4LU43WGVaMFROY19COA?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:43:32 GMT",
+      "summary": "Google's Nano Banana 3 Image Generation Model is Now Available Across Gemini and Search &nbsp;&nbsp; Thurrott.com",
+      "outlet": "Thurrott.com",
+      "outletUrl": "https://www.thurrott.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-12-09T06:09:27.781Z",
+      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+    },
+    {
+      "title": "The trifecta—Nano Banana 3 rolls out globally with custom styles - Android Central",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3A5RzlKRE1QNVF5R2hIWFpFdjE0ZUdqdHhJeUpTazEzdTYwc0UtRW0wRzR5YXAxR3hpSXZraHh6Z1RiWVdwU29FUTlKQXNwSks3SWdnNF9HbzRWb2ZqeElZbU5iWGJZQ2lPWTd3enV1clZuRjFxSk5qQzJSQ2V0UDVCTl9JbkdIV1kwUWJZZXN2U19n?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:43:29 GMT",
+      "summary": "The trifecta—Nano Banana 3 rolls out globally with custom styles &nbsp;&nbsp; Android Central",
+      "outlet": "Android Central",
+      "outletUrl": "https://www.androidcentral.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
+    },
+    {
+      "title": "SailPoint Jumps 11% After Hitting Its AI Revenue Target Early, and BUG Holders Own a Piece of It - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd5N3VkVW85dG4xVXRzU3BzX1c2RzJtazJvd0FBTDlkdTE4SXRpdlNBQzk2aWpKZXNESUFQOEZHdzFIbl9uMjUzNTBTUEpVRnRqVFRMN1JkdWZ0V2p4YUtrb05qY1dxWmJpUHRuZTlCb0Q1Vm4yeXdxMzFNbG10Wm43VjB6TnBnYVlFWWxZQnVTeTNDbWs2UQ?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:43:20 GMT",
+      "summary": "SailPoint Jumps 11% After Hitting Its AI Revenue Target Early, and BUG Holders Own a Piece of It &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
+    },
+    {
+      "title": "Building Twist Multi-Modal Video Understanding at Scale - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGdVUjNrdlEzOVBOa2QtcFdjX3NkelYyc2d5SXRIa3FnVkFsbWl5Yl9SU0c1SEVoSzc2SXZUcFRJM3cxRGNBNjRYQnpkc19HLWRleTktR3JJX1pEYVNxVi1VN1VXSmtvc2duTVRXcXpodXpLZ0UzSGZOYTVqV3ZCWDVlWjNtemp5UTRUQ2RfRXVNdUNQcnlKbXZ4dG9CekxfTkhnck5JM24yaUFKZHJWYk1OX1U?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:42:17 GMT",
+      "summary": "Building Twist Multi-Modal Video Understanding at Scale &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-09T06:09:27.781Z",
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
+    },
+    {
+      "title": "Nvidia and the AI trade: The Investment Committee's Nvidia strategy - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUU3QjV4YzUzQ1J5Q013M2JKRklsZ251d0c5amxjbV91N01aeFVZcF9iTDJVWHdKQVB0VC0xWjkwdERtODdUMHJLT1BNRDgxcmVjWHZDNnAwNXJlelBrYXg4UWRoUGhGZlJiLWZZeldRV0JiRGswQzdwMlAxbzFOZGZtdXJhZmRUSTkwZFB1LXpqV1p3QjBaanZKWmxtM2RnU1J0SW1LTjZhZ2Zl?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:41:39 GMT",
+      "summary": "Nvidia and the AI trade: The Investment Committee's Nvidia strategy &nbsp;&nbsp; CNBC",
+      "outlet": "CNBC",
+      "outletUrl": "https://www.cnbc.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T06:40:49.638Z"
+    },
+    {
+      "title": "Google Launches Nano Banana 3 With Editable Layers - The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmxCOFJReHBzYjNZazBwMXNUclVybGNORGlNREVxMWNidF9TdGd2UG1rTG43Q09tTzhrZ0Jjb3l6QW5aSjc1blJkMDg1YVVKVERoUEIyT1Nfb1hUalE1VzVtYzdqbHdUZWxFQndQeXJzTFhiVXlkM0NTR1NZanY3NnJ1WUJVWDNCUFNlRA?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:40:25 GMT",
+      "summary": "Google Launches Nano Banana 3 With Editable Layers &nbsp;&nbsp; The Defiant",
+      "outlet": "The Defiant",
+      "outletUrl": "https://thedefiant.io",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-08T21:55:32.714Z"
+    },
+    {
+      "title": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027 - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSk9QclMzR1FVelE2U2U0TjVaOUpwbjMxSHU1ejRfb19IMU16YjROUG1JcmthQnppcnJHTmNvN05iZVZoU1VPXzRXOXdvS2pudUlyMDFZZzM5OE9QS281RnF5SG9FU1lYNUJDeDFYWWlSLXFUZzlvOHRGMHU2UmpfRnRtSnE3M3hLTU1lQTQ5UUNfSUdLT2ZTSFVn?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:34:00 GMT",
+      "summary": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027 &nbsp;&nbsp; digitimes",
+      "outlet": "digitimes",
+      "outletUrl": "https://www.digitimes.com",
+      "source": "해외 AI반도체",
+      "sourceIds": [
+        "global-ai-chip"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 16,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T06:40:49.638Z"
+    },
+    {
+      "title": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process - CNET",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNXy1nWUpEM0tfUmhQNjRfZG1NY0Z2Mk1udGxwMzdpaHlhS1NkNnFuMDBuZUVRQXlPcldaZGNoWWhQZHdnTEoyOFBnXzZFaFA4Y0xDRTdKS0VQdlVmN2wyQVFhZnVPYnpfUXFQdlQyaHk4V2tKY1l1aFF3VDBhVmt6M0x2WVdNb0pxamF0MldDVXoyM1pHeGVXem9aOUVYQ2NHZ29Gd29zV1BORG5vNmgxanI2WGJjUGhqM3RpcU9pNjBiQQ?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:32:33 GMT",
+      "summary": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process &nbsp;&nbsp; CNET",
+      "outlet": "CNET",
+      "outletUrl": "https://www.cnet.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google",
+        "파운드리·패키징"
+      ],
+      "issueCategory": "파운드리·패키징",
+      "score": 23,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
+    },
+    {
+      "title": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14eENQbUFmLXU3Z2QyUmFvQzdkQ2xWYzYwa0VfbzR6aUhZVlVhMndOczl4cjNGUmc1dm1NRDBGc2ctRGxsZnpBTHlnUGtPVXRxYXZKRVJ6aWdWUFlMSXN5UmhnYlk3YVhRUjh3eVo0Nl8yRXR0NElJ0gF3QVVfeXFMTXh4Q1BtQWYtdTdnZDJSYW9DN2RDbFZjNjBrRV9vNHppSFlWVWEyd05zOXhyM0ZSZzV2bU1EMEZzZy1EbGxmekFMeWdQa09VdHFhdkpFUnppZ1ZQWUxJc3lSaGdiWTdhWFFSOHd5WjQ2XzJFdHQ0SUk?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:32:01 GMT",
+      "summary": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability &nbsp;&nbsp; CyberSecurityNews",
+      "outlet": "CyberSecurityNews",
+      "outletUrl": "https://cybersecuritynews.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-08T20:52:39.267Z"
+    },
+    {
+      "title": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQl9nNkNsMUtVbVpxT0VPTC10UGk3Y1pBSngxRHZ4WjJNdTJOVEJLbTE3clBLTXJURU5qZkU5N2NjcWx0Q285bzhYeURyalprQ010eDNrVF8tbkIzcTI3RGZPVjRsVEhIdFlfcEw3V1BGSEw2aE9hdGs4cEs1ZTlHcFgtMG1YQ3FNcVJ6blRrbTh4dw?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 17:30:57 GMT",
+      "summary": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-08T21:55:32.714Z"
+    },
     {
       "title": "Study: 65% of Top-Ranking Local Plumbers Are Invisible in AI Search - Contractor Magazine",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2JEV3ptTXZxSXl4Y09ZVHlQdXBfaHdwNGNGY2N5SkU0RGs4cGlmQlJodDF3UUxIenVBZUlscll5bFQ5MWx4VXlHSFlLRVhfWXZHdGRCcVRnT1BoNkRfb2FzZ25lbHR0T29RaWxIdW5VZnBjNnpPX2d0RnhfQjlXT3FQT25RNnNrbFIyMXpfT1l5NVRYT0ZXa05IdFdJYXFNT2FfRk4xNFF6RWZub2I5N2I4X3ZLWWdDUHppRA?oc=5",
@@ -21,7 +346,7 @@
       "issueCategory": "AI시장",
       "score": 13,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Empery Digital Sells All Bitcoin Holdings as AI Investment Takes Priority - Bitcoin News",
@@ -89,7 +414,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Nvidia volatility highlights risk of pension funds’ AI exposure - Asia Asset Management",
@@ -138,7 +463,7 @@
       "issueCategory": "AI인프라",
       "score": 23,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Is Nano Banana 3 free, and how do you use it? Yes, in the Gemini app for anyone 18 and older - Nacionale",
@@ -187,7 +512,7 @@
       "issueCategory": "AI에이전트",
       "score": 23,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "CEO working for Megaspeed helped divert Nvidia AI chips to China: DOJ indictment - The Independent",
@@ -306,7 +631,7 @@
       "issueCategory": "AI에이전트",
       "score": 16,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Google debuts Nano Banana 3 for AI image generation and editing - Crypto Briefing",
@@ -354,7 +679,7 @@
       "issueCategory": "Google",
       "score": 15,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Devs guide to Nano Banana 3 - Google Cloud",
@@ -404,7 +729,7 @@
       "issueCategory": "AI인프라",
       "score": 18,
       "firstSeenAt": "2026-12-09T11:39:55.516Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Nvidia gives its staff Perplexity’s AI agent after a 2M-session pilot - The Next Web",
@@ -478,7 +803,7 @@
       "issueCategory": "NPU",
       "score": 19,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "This AI Startup Uses Tactile Gloves To Collect Data For Robots - Forbes",
@@ -500,7 +825,7 @@
       "issueCategory": "AI시장",
       "score": 16,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "DOJ alleges new Megaspeed ties to Nvidia chip smuggling scheme - Axios",
@@ -524,7 +849,7 @@
       "issueCategory": "NVIDIA",
       "score": 15,
       "firstSeenAt": "2026-12-08T21:55:32.714Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Cloud CISO Perspectives : The CISO’s role in focusing on preparedness, not panic - Google Cloud",
@@ -549,7 +874,7 @@
       "issueCategory": "AI인프라",
       "score": 18,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed - The Hill",
@@ -595,7 +920,7 @@
       "issueCategory": "AI시장",
       "score": 12,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Scaling AI solutions in accessibility, food security, health, and wildfires - blog.google",
@@ -619,7 +944,7 @@
       "issueCategory": "Google",
       "score": 20,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini - blog.google",
@@ -643,7 +968,7 @@
       "issueCategory": "Google",
       "score": 15,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics. - blog.google",
@@ -667,7 +992,7 @@
       "issueCategory": "Google",
       "score": 15,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Bringing Nano Banana 3 to Google Flow - blog.google",
@@ -691,7 +1016,7 @@
       "issueCategory": "Google",
       "score": 15,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet. - blog.google",
@@ -715,7 +1040,7 @@
       "issueCategory": "Google",
       "score": 15,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Quantum Machines built an AI agent that calibrates quantum chips it has never seen - RuntimeWire",
@@ -787,7 +1112,7 @@
       "issueCategory": "AI인프라",
       "score": 26,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale - Google Cloud",
@@ -812,7 +1137,7 @@
       "issueCategory": "AI인프라",
       "score": 18,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Nano Banana 3 brings precise creative control to your images - blog.google",
@@ -836,7 +1161,7 @@
       "issueCategory": "Google",
       "score": 15,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Coherent Targets 45%+ Gross Margin: Can AI Demand Fuel Further Gains? - Zacks Investment Research",
@@ -859,7 +1184,7 @@
       "issueCategory": "AI시장",
       "score": 19,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed - TechCrunch",
@@ -883,7 +1208,7 @@
       "issueCategory": "NVIDIA",
       "score": 20,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model - Search Engine Journal",
@@ -951,7 +1276,7 @@
       "issueCategory": "Google",
       "score": 20,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort - WIRED",
@@ -975,7 +1300,7 @@
       "issueCategory": "Google",
       "score": 20,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Google’s Nano Banana 3 AI image generator can match your custom style - The Verge",
@@ -999,7 +1324,7 @@
       "issueCategory": "Google",
       "score": 20,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Nano Banana 3 is here — and it turns Google’s AI image generator into a proper image editor - TechRadar",
@@ -1023,7 +1348,7 @@
       "issueCategory": "Google",
       "score": 20,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Nano Banana 3 Powering Google Search, AI Mode & Google Lens - Search Engine Roundtable",
@@ -1071,7 +1396,7 @@
       "issueCategory": "Google",
       "score": 15,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Google's Nano Banana 3 Can Generate Transparent Images - Engadget",
@@ -1166,7 +1491,7 @@
       "issueCategory": "AI시장",
       "score": 19,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Ask Aida MCP: How to manage hosting from your AI app - One.com",
@@ -1300,7 +1625,7 @@
       "issueCategory": "AI시장",
       "score": 19,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents - Detroit Free Press",
@@ -1325,7 +1650,7 @@
       "issueCategory": "AI시장",
       "score": 22,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Meta’s Muse AI app reportedly links with DoorDash for food orders, Grubhub unconfirmed - Crypto Briefing",
@@ -1345,7 +1670,7 @@
       "issueCategory": "AI시장",
       "score": 13,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "ON: Stronger visibility and AI demand underpin 2027 growth; utilization and mix drive margin gains - TradingView",
@@ -1367,7 +1692,7 @@
       "issueCategory": "AI시장",
       "score": 16,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Nvidia and Megaspeed in Even Bigger Trouble After Bombshell DOJ Filing - The New Republic",
@@ -1417,7 +1742,7 @@
       "issueCategory": "AI시장",
       "score": 25,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China - The Northern Virginia Daily",
@@ -1510,7 +1835,7 @@
       "issueCategory": "데이터센터",
       "score": 16,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Agent Experience: New features for you and your AI agent in developer docs - Cisco Blogs",
@@ -1532,7 +1857,7 @@
       "issueCategory": "AI에이전트",
       "score": 16,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China - The New York Times",
@@ -1581,7 +1906,7 @@
       "issueCategory": "Google",
       "score": 20,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "AI Agent Group: 4 Backers, Anthropic and Google Out - shattered.io",
@@ -1606,7 +1931,7 @@
       "issueCategory": "AI에이전트",
       "score": 23,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "SK hynix wants its HBM to share the GPU's AI workload - Notebookcheck",
@@ -1627,7 +1952,7 @@
       "issueCategory": "",
       "score": 13,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Palantir's U.S. Commercial Revenues Soar 148%: Will the Momentum Last? - TradingView",
@@ -1670,7 +1995,7 @@
       "issueCategory": "AI시장",
       "score": 16,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Netwrix 1Secure Beta Maps What Enterprise AI Agents Can Access - Unite.AI",
@@ -1694,7 +2019,7 @@
       "issueCategory": "AI시장",
       "score": 19,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "AI Agent Consortium: 4 Backers, Anthropic, Google Out - shattered.io",
@@ -1765,7 +2090,7 @@
       "issueCategory": "AI인프라",
       "score": 16,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "84% of Tech Leaders Expect Transatlantic M&A to Rise Despite AI Market Scrutiny - FF News",
@@ -1857,7 +2182,7 @@
       "issueCategory": "데이터센터",
       "score": 16,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "미 법무부, Megaspeed 관계자의 Nvidia AI 칩 중국 반출 혐의 제기 - AP - Investing.com 한국어",
@@ -1903,7 +2228,7 @@
       "issueCategory": "AI에이전트",
       "score": 16,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Google AI Chip Shipments Seen Rising 134% in 2027 - Wisevoter",
@@ -1927,7 +2252,7 @@
       "issueCategory": "Google",
       "score": 20,
       "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "Formal Raises $35M Series A to Expand AI Agent Access Controls - Unite.AI",
@@ -1977,7 +2302,7 @@
       "issueCategory": "AI시장",
       "score": 30,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
     },
     {
       "title": "EU, 아마존·MS 클라우드 서비스 규제 강화…'게이트키퍼' 지정 - 연합뉴스",
@@ -2024,332 +2349,6 @@
       "score": 20,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
       "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "AI stocks stabilise as yields slip | FXStreet - شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wMFU1Y1VTZVhVbDFhRFVCTkR2b1VYbGNaNFY4cThiLVFWckRpY2V2TWRBeS1Mc1pCWThDdk0wbTdhZWhTZkVodU9na3pYZ2htUU5j?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:13:55 GMT",
-      "summary": "AI stocks stabilise as yields slip | FXStreet &nbsp;&nbsp; شبكة تواصل الإخبارية",
-      "outlet": "شبكة تواصل الإخبارية",
-      "outletUrl": "https://twaslnews1.twaslnews.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "Dynamic Data Infrastructure Positions Palantir Technologies (PLTR) as Core Enterprise AI Backbone - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHl3MkM4eEdja1lDRXhtYUgzR2ZVQXJDT1d2M1BUTmpuVmRlbEFrMEpQempoNk82azU2bEdweFVPUU4zbTlSTDFKVFJNdTFIdE9SU3NyWjc0VWhCNlFaUXQ3dmJvTW9meHpaX213cjJ2RlprbGw0ZzRDV3NEcEROYS14NVZkZ3d2eGUwRmxpTjlTdzVqTWpITVdsSjB6cDg2X0pmcUIzYVFqU0g1a3J3?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:12:12 GMT",
-      "summary": "Dynamic Data Infrastructure Positions Palantir Technologies (PLTR) as Core Enterprise AI Backbone &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-09T06:09:27.781Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
-    },
-    {
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "publishedAt": "Tue, 08 Dec 2026 16:12:03 +0000",
-      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]",
-      "outlet": "NVIDIA Blog",
-      "outletUrl": "https://blogs.nvidia.com",
-      "source": "NVIDIA 공식 기술발표",
-      "sourceIds": [
-        "nvidia-official-blog",
-        "nvidia-official-news",
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 26,
-      "fullSummary": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA NVIDIA accelerated computing and Nemotron open models power Perplexity’s agents from the cloud to the desktop, helping NVIDIA employees work faster while keeping agent access controlled. December 8, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research,...",
-      "summarySource": "article",
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
-    },
-    {
-      "title": "美 무역적자 19개월 만에 최대…AI 데이터센터 투자에 반도체·컴퓨터 수입 급증 - 세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaUk1fZGRhSFJBeVpRTXpqR2lqbmx2U2stR2NlQm9abk5MWjF1ejlfSHJZUTJXaXRCSFViV0JucjY1aGVPNG9rRm1ZR2NEdlN1anhiM1hLOTVOQWdxNE5YbGR2TmVMaVHSAVRBVV95cUxQQWJXQWFaWVc3UHN5bS1xWXl1aVY3dGRkZk1zR2U4bFB6OVY1R1JqU0FtU19jYXo1MHlmcUVSbzlwd1lFQ1dZUlRlbkN3dGhnZkZhdkE?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:11:57 GMT",
-      "summary": "美 무역적자 19개월 만에 최대…AI 데이터센터 투자에 반도체·컴퓨터 수입 급증 &nbsp;&nbsp; 세계일보",
-      "outlet": "세계일보",
-      "outletUrl": "https://www.segye.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T06:40:49.638Z"
-    },
-    {
-      "title": "EVER: Home growth and AI investment support a $1B revenue goal in 1–2 years - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOW9FZ1lfY2FaS3BlNUFhS1pPcUxIeG5iaV8zSkJjWnhPOWU4bUtZclI5Z3FRdktaX203UkJsenBZUXQ5UFI0QjZyc1NUa29VNEJRMUtnb3UzRU44eERINEhKLVhmU3RxLTV5VVpCSGNXbFZXRGNDTXRJTHFUNlY0Q0hvdllzYnBCc0lOb01IeG9FNzFUeGJLLVg5VEY2RGNJM0pXLTJTcXZneDVWYm1fZkM1U2FMekpvUXdzdzktdl9EbVdyS3RJeHZ6MzV2YnY1bjZpOUUyTnktekpIZnlka2w3Q1pOb3NxcVhwVTRKTURmdw?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:11:08 GMT",
-      "summary": "EVER: Home growth and AI investment support a $1B revenue goal in 1–2 years &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
-    },
-    {
-      "title": "Google DeepMind CEO Demis Hassabis warns against self-replicating AI - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VOG8zSjVrMGloMUdwZFFqVTRobnctWG02Qko4b2pETjU1REtqb1dWLVRGZHpTN0lvQ2wtN2l2SHNiajVSM3Z3cGR1MmdWQUo5a0lBc0RudkZlYzlWRVgxeW1Lb3U5NEstbjZKdWxYcGZSYUxsRHlj?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:10:40 GMT",
-      "summary": "Google DeepMind CEO Demis Hassabis warns against self-replicating AI &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "Singulr Adopts 100% Partner-Led Model to Scale Enterprise AI Governance and Control - VMblog",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGV1NzlyejVGR2FmbzluX0JOdVdvS0xWbS1mSU1EV2daelFvX2tZVUlPNFJZRWd2QWt2REJ3WGc0Q05PYWk1UlExazFrSzNlTW12NWwteTZrVHQ1ZDY0SnY1YzQ1dTV3dDIxTGpESEVKTktNSWxiakNydncyd1dTSjFuNlBCbG9rcnppc01ueTByOEVMdUQtcDZXV0NtVnZRdDFMbjdMYV9Ob3M?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:09:03 GMT",
-      "summary": "Singulr Adopts 100% Partner-Led Model to Scale Enterprise AI Governance and Control &nbsp;&nbsp; VMblog",
-      "outlet": "VMblog",
-      "outletUrl": "https://vmblog.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
-    },
-    {
-      "title": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent - ForkLog",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTlrSGpfRDUyd1B1T1VPcDhaYmRCNzl0ZVdWdl9DUG9UWHpKRXA4MU5sa0hqQ1IwLW9ZaUpDUVVhZW9HdUtBQTA3M2JpbnZHWTZYNUpXblFOeXU0YUUwUU43cGtBeVRjM3hHN1BZcTBubkp2VHV6a2RqZ3oyMEJZZFZrNmtaenBza3RMT0pBcWswZGZuRXB1ZmFENXQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:07:26 GMT",
-      "summary": "Meta launches Muse Charm, a Tamagotchi-style device for its Muse AI agent &nbsp;&nbsp; ForkLog",
-      "outlet": "ForkLog",
-      "outletUrl": "https://forklog.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Arm"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "온디바이스AI"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "GreenNode와 Viettel은 대규모 자율형 AI 인프라 개발을 위해 협력합니다. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEJ5UF9GVUZNU1U4NTdpTjJCSlYyM05NMi1lRG9kQl9DTDB3ZkFHZmI4cTNLcThKVDU5TDFXZmtzTXBBV0NRZG1xT01qaUg1Y05wanBoWTRlUkZ1UnRoRE8wNk9fVXVoWExtUVgwdEFJLVZYWVRZbGxrU0J6X0dlaXlOS0YxWTR2UTdlTmJIZTlxdVhuRUI3ekI2YmpyQQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:07:13 GMT",
-      "summary": "GreenNode와 Viettel은 대규모 자율형 AI 인프라 개발을 위해 협력합니다. &nbsp;&nbsp; Vietnam.vn",
-      "outlet": "Vietnam.vn",
-      "outletUrl": "https://www.vietnam.vn",
-      "source": "국내 가속기 운영 SW 보도",
-      "sourceIds": [
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T20:52:39.267Z"
-    },
-    {
-      "title": "Chinese CEO working with Megaspeed conspired to divert Nvidia’s high-powered AI chips to China, a US indictment alleges - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDhiY00taVhvWnlpV0Zfa0xBSTJzU210ZmNlVVgtaHhVcDJ4NENrQWNGdEg0QXpoV05lVVFYLTVJcEFyNWZIR3ZnR1piZ3JMbFU5MThqZllKRmcwZm9OSnRRUW9xMk1GbVVGUkpwSFFOSEZ3WFZ3Z1FkaHhuREVraHkzOVI1c0Q2dHNoX29nMW5aZw?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:06:28 GMT",
-      "summary": "Chinese CEO working with Megaspeed conspired to divert Nvidia’s high-powered AI chips to China, a US indictment alleges &nbsp;&nbsp; Yahoo! Finance Canada",
-      "outlet": "Yahoo! Finance Canada",
-      "outletUrl": "https://ca.finance.yahoo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 23,
-      "firstSeenAt": "2026-12-08T21:55:32.714Z",
-      "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "Rostelecom and Rubytech Group to cooperate on enterprise AI adoption - Telecompaper",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMm92ekg1cVE5aEtBM2tNV2drYkN1UkRFTTh6M2lRU1lJZEdVeGlLeTljV2Z5VkxiM01aNFlUdGJsak9Kak9SaVA2T3c2Z0VFUkFmNU1QTEFZYWdoSzhlZDdrVVQzRXktY2x5ZXIzY2ZocTZucFdfaGlsdmx3VjkweS1ZRC1nMGtDQjFkeVpMZzJrVjZGbDFvZy1ESWROa2FNbHpVWGlPbFg5azFxODJEWA?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:04:50 GMT",
-      "summary": "Rostelecom and Rubytech Group to cooperate on enterprise AI adoption &nbsp;&nbsp; Telecompaper",
-      "outlet": "Telecompaper",
-      "outletUrl": "https://www.telecompaper.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global",
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T11:39:55.516Z"
-    },
-    {
-      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZG5LeDItNkJnVVZhaS1KSUt0UTh2Z0h0TEJ6bEJQbV9BTDNXcXlYQnNaNUpXem9QS0RsSklQSEh0bzVTeFFVMU9PbjJPVDBuRk5IZ2VNS1RtMlQ4SjJwTTFIUUlzbUcwSGVHMmctcWZoMllkX0o4TFZBUU92eUE4ejFNTUJHT3lhWTMzRnBaQ3VYY2psX2xId1JDSXRlUQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:02:57 GMT",
-      "summary": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff &nbsp;&nbsp; Coinpaper",
-      "outlet": "Coinpaper",
-      "outletUrl": "https://coinpaper.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "AMD",
-        "Broadcom"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 28,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T20:52:39.267Z"
-    },
-    {
-      "title": "Amazon, Microsoft Hit With EU’s Landmark Digital Competition Rules - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXJrLVZ5bVZXSlA5VWNncGtKQ0gwd3hSRVdhMlNSanVGWGFuQk04Zi14TklnX0thMG1hUVZxS0xxbFhqOGhmUmtuVVgzdk1sMW1SSnVkNFA5Ykc1VVhuUWNJTU81R2t3azhCMzhWX0JGbXE0RXFlMDNwNUgzVTYxT2NISnlWUHRMSHhERV85bXI3eEllUlc1UERMeHk5SGM?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:02:07 GMT",
-      "summary": "Amazon, Microsoft Hit With EU’s Landmark Digital Competition Rules &nbsp;&nbsp; PYMNTS.com",
-      "outlet": "PYMNTS.com",
-      "outletUrl": "https://www.pymnts.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T20:52:39.267Z"
-    },
-    {
-      "title": "VAST Data Signs Nine-Figure Deal With Aleria - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TejBUWVFYQUVGOENFQWd2dng3REg0TkthQTdlal82M0xFUEJ4Z01lT1NUd05SNC1nZTkzQkxkWVVPMWZxT2FRZXlGY3FzR25KLUpxOW5ENjBHMkxoeUloWEtPSTlvNGdtcThXVTh2NTJCajV6VFpBNnpDS0hDUQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 16:02:00 GMT",
-      "summary": "VAST Data Signs Nine-Figure Deal With Aleria &nbsp;&nbsp; Wisevoter",
-      "outlet": "Wisevoter",
-      "outletUrl": "https://wisevoter.com",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T06:40:49.638Z"
     }
   ]
 }
