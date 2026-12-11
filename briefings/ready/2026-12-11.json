@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-11",
+  "cutoff_at": "2026-12-11T09:30:00+09:00",
+  "window_start": "2026-12-10T09:30:00+09:00",
+  "created_at": "2026-12-11T09:44:17+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "리벨리온 NPU 서버 1대가 한국전력 경기지역 변전소 17곳의 CCTV 358대를 통합 처리하고 있으며, 앞선 기술검증에서는 500채널을 72시간 무중단으로 처리했다.",
+        "국산 NPU가 공공기관의 단기 시험을 넘어 다지점 영상관제 운영으로 이동해 성능·전력효율뿐 아니라 장애 대응과 유지보수 능력을 검증할 단계에 들어섰다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "아이에이클라우드는 리벨리온·퓨리오사AI NPU를 활용한 GPU·NPU 통합 오케스트레이션을 포항테크노파크에서 검증하고 전주 모듈형 데이터센터에 적용했다.",
+        "서로 다른 가속기를 자동 배분하고 NPU 장애 때 GPU로 전환하는 운영 계층이 국산 NPU 도입의 활용률·가용성 문제를 직접 다루기 시작했다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "브이원텍은 딥엑스 NPU를 탑재한 산업용 엣지 디바이스 개발을 마치고 양산협력 협약을 체결했으며 후속 로봇 제품 공동개발도 추진한다.",
+        "국산 NPU가 기존 GPU를 대체해 머신비전 제품과 로봇 라인업으로 연결되는 고객 제품통합·양산 단계의 사례가 구체화됐다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "가온칩스는 296억880만원 규모 ASIC 설계개발 계약의 상대방이 퓨리오사AI라고 정정 공시했으며 계약금액은 2025년 연결매출의 43.22%다.",
+        "6월 체결 당시 비공개였던 국내 NPU 고객과 공급지역이 확인돼 퓨리오사AI의 차세대 칩 개발이 국내 설계서비스 매출로 연결된 구조가 드러났다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "NVIDIA는 10-Q에서 AI 인프라 관련 보증의 최대 총노출을 1,180억달러로 공시했으며, 이 중 1,050억달러는 OpenAI가 사용할 오하이오 4.25GW 부지와 연결됐다.",
+        "가속기 공급사가 칩 판매를 넘어 토지·전력·건물·GPU 시스템의 신용위험까지 부담하는 구조가 공식 수치로 확인돼 수요와 금융노출을 함께 볼 필요가 커졌다."
+      ]
+    },
+    {
+      "article_numbers": [6],
+      "bullets": [
+        "Ai2와 Google Cloud는 TPU v4 3,072개로 726억 파라미터 MoE 모델을 14조 토큰에 사전학습해 기존 Olmo 3 32B 대비 학습 연산량을 약 70% 줄였다고 밝혔다.",
+        "PyTorch 기반 학습법을 JAX·MaxText·Pallas 커널로 옮겨 결과를 맞춘 사례는 모델·데이터를 유지하면서 가속기와 운영 SW를 전환할 수 있는 실증 근거를 제공한다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "리벨리온 NPU, 한국전력 변전소 17곳 CCTV 358대 통합 운영",
+      "category": "국내 NPU 수요·현장운영",
+      "collected_at": "2026-12-10T18:59:27.031+09:00",
+      "original_published_at": "2026-12-10T17:57:11+09:00",
+      "original_url": "https://app.inews24.com/v/2036161",
+      "event_id": "kepco-rebellions-npu-17-substations-operational-results-2026-12-10",
+      "event_first_published_at": "2026-12-10T17:57:11+09:00",
+      "event_evidence_url": "https://app.inews24.com/v/2036161",
+      "selection_tier": "primary",
+      "main_points": [
+        "리벨리온은 한국전력이 경기지역 변전소 17곳의 CCTV 358대를 NPU 서버 1대로 통합 관제하고 있다고 공개했다. 한국전력은 전국 822개 변전소에서 CCTV 1만5,279대를 운영하고 있으며, 양사는 올해 두 차례 기술검증을 거쳐 9월부터 현장 실증을 진행했다.",
+        "2월 경북 문경변전소의 영상분석 종합평가에서 리벨리온 NPU는 95.4점을 받아 NVIDIA RTX 4000의 93.3점을 웃돌았다. 7월 두 번째 검증에서는 서버 1대가 500개 영상채널을 72시간 동안 중단과 프레임 손실 없이 처리했고, 현재 경기지역 통합관제 운영으로 적용 범위를 넓혔다.",
+        "10월 한국전력·리벨리온·TTA 업무협약 당시에는 K-Perf 기반 현장검증 계획이 중심이었지만, 이번 보도에서는 실제 운영 지점과 카메라 수, 연속처리 결과가 처음 구체적으로 제시됐다. 한국전력은 변전소별 분산 영상분석 인프라를 통합하는 방향을 검토하고 있다."
+      ],
+      "importance": [
+        "이번 변화는 국산 NPU의 공공시장 활용이 성능시험이나 도입협약을 넘어 여러 변전소를 묶은 상시 관제 운영으로 이동했다는 점에서 중요하다. 공공기관이 실제 장비·영상 수와 연속운영 결과를 공개해 후속 구매와 확산 여부를 판단할 기준이 생겼다.",
+        "영상관제는 반복 추론과 전력효율이 중요한 대표 수요처이면서 장애가 안전운영에 직접 영향을 주는 분야다. 단일 서버의 처리밀도와 운영 안정성이 확인되면 국산 NPU의 가격·전력 장점이 공공 인프라의 총소유비용과 연결될 수 있다."
+      ],
+      "implications": [
+        "향후 평가는 벤치마크 점수보다 17개 변전소의 가동률, 오탐·미탐, 장애복구시간, 모델 갱신과 유지보수 비용을 함께 볼 필요가 있다. 500채널 검증치와 현재 358대 운영치의 차이가 현장 여유용량, 영상해상도와 분석모델 조건에 따른 것인지도 확인해야 한다.",
+        "한국전력의 822개 변전소로 확산하려면 서버·네트워크·관제 SW와 보안요건을 표준화하고 기존 GPU 시스템과의 전환 절차를 마련해야 한다. TTA의 K-Perf 결과가 구매 사양과 검수 기준으로 이어지는지가 공공 레퍼런스의 재현성을 좌우한다.",
+        "동일한 영상관제 구조는 철도·도로·산단·재난안전 등 다른 공공 수요처로 확장될 수 있다. 다만 확산성은 한 번의 실증보다 반복 구매, 운영기관의 자체 관리 가능성, 소프트웨어 파트너 생태계가 증명할 전망이다."
+      ],
+      "sources": [
+        {
+          "title": "리벨리온 \"한전 변전소 17곳에 국산 NPU…공공시장 공략\"[현장]",
+          "publisher": "아이뉴스24",
+          "published_at": "2026-12-10T17:57:11+09:00",
+          "url": "https://app.inews24.com/v/2036161",
+          "verification": "full_text",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "아이에이클라우드, GPU·국산 NPU 통합 오케스트레이션 실증 완료",
+      "category": "운영 SW·이기종 가속기",
+      "collected_at": "2026-12-10T18:59:27.031+09:00",
+      "original_published_at": "2026-12-10T16:23:22+09:00",
+      "original_url": "https://m.etnews.com/20261210000451",
+      "event_id": "ia-cloud-xpu-orchestration-verified-and-jeonju-deployed-2026-12-10",
+      "event_first_published_at": "2026-12-10T16:23:22+09:00",
+      "event_evidence_url": "https://m.etnews.com/20261210000451",
+      "selection_tier": "primary",
+      "main_points": [
+        "아이에이클라우드는 GPU와 국산 NPU를 한 클라우드 인프라에서 통합 관리하는 xPU 오케스트레이션 기술을 개발하고 포항테크노파크 데이터센터 테스트베드에서 실증을 마쳤다. 리벨리온과 퓨리오사AI NPU를 사용한 주요 시험항목은 모두 적합 판정을 받았다.",
+        "이 기술은 AI 서비스 특성에 따라 GPU와 NPU에 작업을 자동 배분하고, 요청을 묶어 처리하는 배칭으로 자원 활용률을 높인다. NPU 장애가 발생하면 작업을 GPU로 자동 전환하는 기능도 포함해 이기종 환경의 가용성을 보완했다.",
+        "아이에이클라우드는 자사 Cloud:iA와 Gen:iA에 기술을 적용해 전주에 공급한 GPU·NPU 하이브리드 모듈형 데이터센터에 배치했다고 밝혔다. 개발·실증은 과학기술정보통신부와 NIPA의 2026년 지속가능한 데이터센터 산업 발전 지원 사업을 통해 진행됐다."
+      ],
+      "importance": [
+        "국산 NPU 확산의 병목은 칩 성능뿐 아니라 기존 GPU와 함께 자원을 배치하고 장애에 대응하는 운영 SW에 있다. 이번 결과는 두 국내 NPU를 단일 관리계층에서 검증하고 실제 데이터센터 적용 사례까지 연결했다는 점에서 이전의 풀스택 검증 협약보다 한 단계 진전됐다.",
+        "가속기 종류별로 서비스를 별도 운영하면 유휴자원과 전환비용이 커진다. 자동배분·배칭·장애전환은 국산 NPU를 보조 장비가 아니라 운영 가능한 추론자원 풀에 편입하는 핵심 기능이다."
+      ],
+      "implications": [
+        "후속 검증에서는 적합 판정의 시험항목과 기준, GPU 대비 처리량·지연시간·전력사용량, 장애전환 때의 서비스 중단시간을 공개할 필요가 있다. 여러 NPU의 SDK와 모델 변환 차이를 오케스트레이션 계층이 얼마나 흡수했는지가 이식성의 핵심이다.",
+        "전주 데이터센터 적용이 상용 고객의 반복 사용과 유상 계약으로 이어지는지, 적용된 NPU 수량과 실제 워크로드가 무엇인지가 사업화 수준을 가를 것이다. 운영 SW가 하드웨어 공급사별 기능을 공통 인터페이스로 제공하면 국내 NPU 기업의 개별 통합 부담도 줄일 수 있다.",
+        "정책 지원도 장비 도입량과 함께 이기종 자원 활용률, 서비스 가용성, 모델 이전시간을 성과지표로 삼을 여지가 있다. 실증 테스트베드와 실제 데이터센터 사이의 운영자료가 축적되면 GPU·NPU 혼합 조달의 위험과 비용을 더 정확히 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "아이에이클라우드, GPU·NPU 통합 운영 기술 실증",
+          "publisher": "전자신문",
+          "published_at": "2026-12-10T16:23:22+09:00",
+          "url": "https://m.etnews.com/20261210000451",
+          "verification": "full_text",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        },
+        {
+          "title": "2026년 지속가능한 데이터센터 산업 발전 지원 사업 통합 공고",
+          "publisher": "정보통신산업진흥원",
+          "published_at": "2026-04-01",
+          "url": "https://www.nipa.kr/home/bsnsAll/3/nttDetail?bbsNo=4&bsnsDtlsIemNo=885&nttNo=16615&tab=2",
+          "verification": "public_primary",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "브이원텍·딥엑스, NPU 산업용 엣지 디바이스 양산협력",
+      "category": "국내 NPU 제품통합·양산",
+      "collected_at": "2026-12-10T18:59:27.031+09:00",
+      "original_published_at": "2026-12-10T08:38:00+09:00",
+      "original_url": "https://www.finance-scope.com/article/view/scp202612100004",
+      "event_id": "v-one-tech-deepx-npu-edge-device-production-cooperation-2026-12-10",
+      "event_first_published_at": "2026-12-10T08:38:00+09:00",
+      "event_evidence_url": "https://www.finance-scope.com/article/view/scp202612100004",
+      "selection_tier": "supplement",
+      "recency_evidence": "공개 원문은 2026-12-10 08:38 KST에 게시돼 이번 마감의 48시간 범위에 포함된다. 협약은 12월 9일 체결됐지만 개발 완료와 양산협력 내용이 처음 공개된 시점을 사건 시점으로 사용했다.",
+      "main_points": [
+        "산업용 AI 기업 브이원텍과 온디바이스 AI 반도체 기업 딥엑스는 NPU 기반 엣지 디바이스 양산협력 개발 협약을 체결했다. 브이원텍은 자체 머신비전 솔루션 with AI의 엣지 장비에서 기존 GPU 대신 딥엑스 NPU를 적용한 제품 개발을 완료한 뒤 양산과 후속 제품 개발 단계로 넘어갔다.",
+        "해당 장비는 공장 현장에서 영상과 센서 데이터를 직접 추론하는 용도로 설계됐다. 양사는 with AI 제품군 적용을 시작으로 시맨틱 자율이동로봇과 피지컬 AI 기반 설비작업 이동로봇 등 차세대 로봇 라인업에도 NPU 적용을 확대할 계획이다.",
+        "이번 발표는 양산협력과 공동개발의 범위를 밝힌 단계이며 구체적인 생산수량, 공급 고객과 매출 규모는 공개되지 않았다. 다만 제품 개발을 마친 수요기업이 NPU 공급사와 양산을 공동 추진한다는 점에서 단순 기술제휴보다 사업화 단계가 구체적이다."
+      ],
+      "importance": [
+        "국내 NPU가 반도체 기업의 데모를 벗어나 산업용 머신비전 기업의 실제 제품 설계에서 기존 GPU를 대체했다는 점이 중요하다. 수요기업의 제품개발 완료와 양산협력은 칩 성능을 고객 매출과 현장 설치로 전환하는 중간 단계다.",
+        "스마트팩토리와 로봇은 낮은 전력, 짧은 지연시간과 현장 데이터 보호가 동시에 요구돼 엣지 NPU의 대표 수요처다. 동일 플랫폼이 검사장비와 이동로봇으로 확장되면 NPU용 모델·도구의 반복 사용 가능성도 커진다."
+      ],
+      "implications": [
+        "사업화 성과는 양산 시작일, 초도 물량, 실제 설치 고객과 반복 주문에서 확인될 것이다. 제품 개발 완료와 대량 생산·납품을 구분해 추적하고, GPU 대비 비용·전력·정확도와 유지보수 결과를 함께 비교할 필요가 있다.",
+        "산업용 장비는 모델 변경과 장기간 부품공급, 현장 장애 대응이 중요하므로 딥엑스 SDK와 브이원텍 애플리케이션의 버전관리 체계가 확산성을 좌우한다. 로봇으로 확대할 때에는 카메라 추론 외에 센서 융합과 실시간 제어 요구를 충족하는지도 별도 검증해야 한다.",
+        "국산 NPU 지원사업에서는 팹리스 단독 실증보다 수요기업 제품의 설계동결, 양산검증, 고객 출하로 이어지는 단계를 나눠 볼 수 있다. 수요기업이 후속 제품까지 같은 칩·SW를 채택하는지가 생태계의 전환비용과 반복매출을 보여주는 지표가 된다."
+      ],
+      "sources": [
+        {
+          "title": "브이원텍, 딥엑스와 AI NPU 엣지 디바이스 양산 협력…피지컬 AI 로봇 확대 적용",
+          "publisher": "파이낸스스코프",
+          "published_at": "2026-12-10T08:38:00+09:00",
+          "url": "https://www.finance-scope.com/article/view/scp202612100004",
+          "verification": "full_text",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        },
+        {
+          "title": "브이원텍, 딥엑스와 AI 반도체 기반 엣지 디바이스 양산 협력",
+          "publisher": "더벨",
+          "published_at": "2026-12-10T10:43:35+09:00",
+          "url": "https://www.thebell.co.kr/front/newsview.asp?code=0705&key=202612100959209080106029",
+          "verification": "full_text",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "가온칩스, 퓨리오사AI와 296억원 ASIC 설계개발 계약 상대 공개",
+      "category": "국내 NPU 공동개발·매출",
+      "collected_at": "2026-12-10T18:59:27.031+09:00",
+      "original_published_at": "2026-12-10T14:00:26+09:00",
+      "original_url": "https://m.fntoday.co.kr/news/articleView.html?idxno=405558",
+      "event_id": "gaonchips-furiosaai-asic-contract-counterparty-disclosed-2026-12-10",
+      "event_first_published_at": "2026-12-10T13:57:00+09:00",
+      "event_evidence_url": "https://samara.kr/disclosure/20261210900351",
+      "selection_tier": "primary",
+      "main_points": [
+        "가온칩스는 12월 10일 정정 공시를 통해 6월 체결한 ASIC 반도체 설계개발 계약의 상대방이 퓨리오사AI라고 공개했다. 계약 상대방의 영업비밀 요청으로 ‘글로벌 AI반도체 기업’으로 기재했던 정보를 유보기한 종료에 따라 실명으로 바꾸고 판매·공급지역도 대한민국으로 명시했다.",
+        "확정 계약금액은 1,950만달러를 2026년 6월 10일 최초 고시환율로 환산한 296억880만원이며, 가온칩스의 2025년 연결매출 685억1,018만1,008원의 43.22%에 해당한다. 계약기간은 2026년 5월 29일부터 2028년 6월 30일까지다.",
+        "이번에 새로 확인된 사실은 계약 자체가 아니라 고객의 정체와 공급지역이다. 계약금액과 기간은 개발 진행과정에서 변경될 수 있다는 공시 조건이 유지되며, 대상 칩의 세부 사양과 양산 일정은 공개되지 않았다."
+      ],
+      "importance": [
+        "국내 AI반도체 기업이 차세대 칩 개발을 위해 국내 설계서비스 기업과 296억원 규모 계약을 체결했다는 고객·공급망 관계가 공식화됐다. 익명 계약으로만 파악되던 국내 NPU 개발투자가 가온칩스의 확정 수주와 연결돼 팹리스–디자인하우스 분업 구조가 구체적으로 드러났다.",
+        "계약금액이 가온칩스 전년 매출의 43.22%인 만큼 단일 개발 프로젝트가 설계기업 실적에 미치는 영향도 크다. 동시에 25개월에 걸친 개발계약이어서 총액을 단년 매출이나 퓨리오사AI의 양산 매출로 해석하지 않는 구분이 필요하다."
+      ],
+      "implications": [
+        "후속 관찰 지점은 설계 마일스톤, 시제품 테이프아웃, 제조·패키징 파트너와 양산 전환 일정이다. 설계개발 계약이 계획대로 진행되면 퓨리오사AI의 제품 로드맵과 가온칩스의 반복 수주 역량을 함께 판단할 수 있다.",
+        "국내 NPU 생태계에서는 팹리스가 모든 설계기능을 내부화하기보다 디자인하우스와 역할을 나누는 방식이 개발속도와 비용에 영향을 준다. 고성능 AI칩의 인터페이스·메모리·검증 요구를 국내 서비스 기업이 소화하면 후속 팹리스 고객으로 확장될 기반이 된다.",
+        "정책·사업 분석에서는 계약 총액, 실제 매출 인식, 개발 완료와 양산 주문을 별도 단계로 추적해야 한다. 이번 공시는 고객 실명과 수주 규모를 확인한 자료이며, 향후 납품과 반복매출은 후속 공시와 제품 출시에서 검증될 것이다."
+      ],
+      "sources": [
+        {
+          "title": "가온칩스, 퓨리오사에이아이와 296억 원 계약…상대방·공급지역 공개",
+          "publisher": "파이낸스투데이",
+          "published_at": "2026-12-10T14:00:26+09:00",
+          "url": "https://m.fntoday.co.kr/news/articleView.html?idxno=405558",
+          "verification": "full_text",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        },
+        {
+          "title": "가온칩스 [기재정정]단일판매·공급계약체결",
+          "publisher": "DART 공개공시 재배포",
+          "published_at": "2026-12-10T13:57:00+09:00",
+          "url": "https://samara.kr/disclosure/20261210900351",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "NVIDIA, AI 인프라 보증 최대노출 1,180억달러 공시",
+      "category": "AI 인프라 금융구조",
+      "collected_at": "2026-12-10T07:20:37.153+09:00",
+      "original_published_at": "2026-12-09T16:41:29-05:00",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "event_id": "nvidia-10q-ai-infrastructure-guarantee-exposure-2026-12-09",
+      "event_first_published_at": "2026-12-09T16:41:29-05:00",
+      "event_evidence_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "selection_tier": "supplement",
+      "recency_evidence": "SEC가 2026-12-09 16:41:29 미국 동부시간, 한국시간 2026-12-10 06:41:29에 10-Q를 접수해 이번 마감의 48시간 범위에 포함된다. 10-Q가 처음 공개한 보증 항목별 최대노출을 사건 시점으로 사용했다.",
+      "main_points": [
+        "NVIDIA는 10-Q에서 토지·전력·건물과 데이터센터 인프라 금융을 지원하는 보증의 최대 총노출이 2026년 10월 25일 기준 1,180억달러라고 공시했다. 구성은 네오클라우드의 토지·전력·건물 임차 보증 35억달러, 전력·GPU 시스템 신용보증 95억달러, SB Energy 관련 신용보증 1,050억달러다.",
+        "1,050억달러 보증은 오하이오 PORTS-Pike 캠퍼스 약 4.25GW의 IT 부하와 연결되며, OpenAI 계열사가 20년간 임차하고 NVIDIA 인프라를 독점적으로 사용하는 구조다. 보증은 건물과 전력 인프라가 완공·시운전되고 임대가 시작된 뒤 단계적으로 효력이 생기며, OpenAI가 임대료를 낼수록 노출이 줄어든다.",
+        "95억달러 보증은 전력 인프라 개발 또는 GPU 시스템을 취득해 제3자에게 5~20년간 임대하는 두 특수목적법인의 지급불이행 위험을 지원한다. 네오클라우드 보증에는 7억1,200만달러의 에스크로가 설정돼 있고, 공시 시점까지 NVIDIA가 보증에 따라 지급한 금액은 없었다."
+      ],
+      "importance": [
+        "AI 가속기 공급사가 고객의 칩 구매를 지원하는 수준을 넘어 데이터센터 부지·전력·건물과 장비 리스의 신용위험까지 부담하는 규모가 공식 공시로 확인됐다. 최대 총노출 1,180억달러는 AI 인프라 수요가 공급사의 금융지원과 얼마나 깊게 연결됐는지 보여준다.",
+        "보증은 즉시 확정된 지급액이 아니라 프로젝트 금융, 준공·가동, 임차인의 지급불이행 조건에 따라 효력이 달라지는 최대노출이다. 따라서 AI 인프라 투자규모와 NVIDIA의 실제 손실위험, 확정 매출을 서로 구분해 볼 필요가 있다."
+      ],
+      "implications": [
+        "가속기 시장을 평가할 때 출하량과 주문잔고 외에 공급사 보증, 고객의 자체 신용, 프로젝트 금융종결과 데이터센터 가동률을 함께 봐야 한다. 공급사가 금융위험을 부담하는 구조는 초기 구축을 앞당길 수 있지만 고객 수요의 독립성과 현금회수 시점을 흐릴 수 있다.",
+        "보증 구조는 데이터센터가 완공되지 않거나 전력 인입이 지연될 때 가속기 수요도 함께 늦어질 수 있음을 보여준다. 특히 4.25GW 프로젝트의 단계별 준공, OpenAI 임차 개시와 NVIDIA 장비의 실제 설치가 재무노출과 매출전환을 좌우한다.",
+        "국내 정책금융·AI 데이터센터 사업에서도 장비공급자, 개발사, 전력사업자와 최종 사용자의 위험분담을 투명하게 구분하는 것이 중요하다. 보증 한도보다 발효조건, 담보·에스크로, 손실부담 순위와 실제 지급 여부를 추적해야 금융지원의 산업효과를 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "NVIDIA Corporation Quarterly Report on Form 10-Q for the quarter ended October 25, 2026",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "published_at": "2026-12-09T16:41:29-05:00",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "verification": "public_primary",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Ai2, Google TPU로 차세대 Olmo 학습…연산량 약 70% 절감",
+      "category": "글로벌 가속기·운영 SW",
+      "collected_at": "2026-12-11T00:18:58.997+09:00",
+      "original_published_at": "2026-12-10T15:07:22Z",
+      "original_url": "https://allenai.org/blog/google-cloud-neurips",
+      "event_id": "ai2-next-olmo-google-cloud-tpu-training-results-2026-12-10",
+      "event_first_published_at": "2026-12-10T15:07:22Z",
+      "event_evidence_url": "https://allenai.org/blog/google-cloud-neurips",
+      "selection_tier": "primary",
+      "main_points": [
+        "Allen Institute for AI(Ai2)와 Google Cloud는 차세대 Olmo의 사전학습을 Cloud TPU에서 수행한 결과를 공개했다. 모델은 총 726억개 파라미터 가운데 토큰당 41억개를 활성화하는 MoE 구조이며, TPU v4 3,072개 단일 슬라이스로 14조개 토큰을 17.8일 동안 학습했다.",
+        "Ai2는 새 모델이 예비평가에서 Olmo 3 32B와 동등하거나 더 나은 성능을 보이면서 학습 연산량은 약 70% 적게 사용했다고 밝혔다. 전체 422시간 가운데 406.5시간을 학습에 썼고 체크포인트·평가에 7시간, 예기치 않은 재시작 복구에 8.4시간이 사용됐다.",
+        "양사는 PyTorch 기반 Olmo-core 학습법을 JAX·MaxText로 옮기고 체크포인트와 데이터 로더를 맞춰 손실곡선과 평가결과가 일치하는지 검증했다. Cloud Pathways, Pallas 커스텀 커널과 GKE를 함께 사용했으며 후속학습은 진행 중이고 모델 공개 목표는 2027년 초다."
+      ],
+      "importance": [
+        "대형 공개모델의 실제 사전학습을 NVIDIA GPU가 아닌 TPU와 JAX 계열 운영스택에서 재현한 구체적 사례다. 모델 아키텍처·데이터·평가를 유지하면서 하드웨어와 프레임워크를 전환한 과정이 공개돼 가속기 선택권을 논의할 실증자료가 생겼다.",
+        "연산량 70% 절감은 MoE 구조와 하드웨어 공동최적화, 커널·분산운영 SW가 결합한 결과로 제시됐다. 칩 단품 성능보다 모델 설계와 컴파일러·커널·클러스터 운영의 공동설계가 전체 학습비용을 좌우한다는 점을 보여준다."
+      ],
+      "implications": [
+        "이기종 가속기 생태계에서는 같은 학습법의 결과를 서로 다른 프레임워크에서 맞추는 체크포인트 변환, 데이터 로더와 수치검증 도구가 핵심 기반이 된다. 국내 NPU·가속기에서도 모델 포팅 성공 여부뿐 아니라 학습곡선과 최종 평가의 동등성을 공개하는 방식이 신뢰도를 높일 수 있다.",
+        "사전학습 효율은 하드웨어 이용률, 재시작 복구, 체크포인트와 통신비용까지 포함해 평가해야 한다. Ai2가 공개한 96.3% 학습시간 비중과 운영구성은 대규모 클러스터의 실효성 비교에 유용하지만, 최종 모델 성능은 후속학습과 2027년 공개 뒤 다시 확인해야 한다.",
+        "공개모델이 여러 가속기에서 재현되면 연구기관과 기업의 공급자 종속을 낮추고 가격·성능 협상력을 넓힐 수 있다. 반대로 커널과 분산런타임 최적화에 상당한 공동개발이 필요해 하드웨어 접근성만으로 전환이 이루어지지는 않는다는 점도 함께 드러난다."
+      ],
+      "sources": [
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "publisher": "Allen Institute for AI",
+          "published_at": "2026-12-10T15:07:22Z",
+          "url": "https://allenai.org/blog/google-cloud-neurips",
+          "verification": "public_primary",
+          "verified_at": "2026-12-11T09:44:00+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "국내 NPU 기업·수요기업과 공개 원문을 확인했다. 한국전력 17개 변전소 운영, 아이에이클라우드 이기종 운영 SW 실증, 브이원텍 제품통합·양산협력, 가온칩스–퓨리오사AI 설계계약 고객 공개를 선정했다. 수치 원문을 재확인해 한국전력은 822개 변전소·CCTV 15,279대·점수 95.4 대 93.3·500채널 72시간·현행 358대/17곳, 가온칩스는 원계약 1,950만달러를 공시 환산 29,608,800,000원으로 기재했다. DEEPX의 CES 2027용 DX-Newton·2나노 DX-M2 계획은 출시 전 계획 단계여서 후순위로 뒀다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP, 중앙부처·공공기관·지자체·지역기관의 NPU 도입·조달·실증·국비·지방비와 12월 10일 공공기관 CIO 간담회 후속을 확인했다. 한국전력 실제 운영과 NIPA 지원사업의 포항 실증·전주 적용을 선정했다. 전남광주의 국가 NPU 컴퓨팅센터·파일럿 실증센터 예산 보도는 12월 3일 최초 공개로 48시간 범위 밖이었고, 당진·울산 데이터센터 및 반도체 팹 인허가 지원은 12월 9일 원고에 이미 선정돼 제외했다. 당일 collection은 2026-12-11 00:18:56 KST 1회뿐이며 09:20·09:27 실행 기록이 없어 최신 실제 수집시각과 수집 공백을 직접 검색·공식자료 대조로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "NVIDIA 10-Q, Nscale 데이터센터 중단, Google TPU·Ai2 Olmo, Rapidus 칩렛, 가속기 수출통제와 시장 후보를 비교했다. NVIDIA 공시의 보증 최대노출 1,180억달러는 1,050억+95억+35억달러의 합계이며 4.25GW·20년 임차, 7억1,200만달러 에스크로와 지급액 0을 원문으로 재확인했다. Ai2는 726억 총파라미터·41억 활성파라미터, TPU v4 3,072개, 14조 토큰, 17.8일과 약 70% 연산절감을 공식 본문에서 대조했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "ROCm·커널·런타임·모델 포팅, GPU/NPU 오케스트레이션과 TPU용 JAX·MaxText·Pallas 스택을 확인했다. 아이에이클라우드의 자동배분·배칭·GPU 장애전환과 Ai2의 PyTorch–JAX 결과 정합성 검증을 선정했다. 최근 회차의 Red Hat AI 3.6, NVIDIA Health Validation, NCCL 2.32, MFlashKV는 중복 제외했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·칩렛·CXL·첨단패키징과 데이터센터 전력·용수·인허가·금융구조를 확인했다. NVIDIA의 토지·전력·건물·GPU 시스템 보증을 인프라 금융 변화로 선정했다. Rapidus의 HBM 8스택·로직칩 2개 시제품, SK하이닉스 말레이시아 패키징 시설, 통상 HBM 전망은 공개본문 범위와 국내 NPU 현장·운영 후보 대비 우선순위가 낮았다. Nscale의 웨스트버지니아 데이터센터 중단은 중요하지만 NVIDIA 신용지원 지연과 같은 금융축에 있어 공식 수치가 확인된 10-Q를 우선했다."
+      }
+    },
+    "selected": [
+      {"article_number": 1, "reason": "한국전력의 국산 NPU 검증이 17개 변전소·CCTV 358대 실제 통합운영과 연속처리 수치로 진전돼 공공 수요처의 현장 성과를 판단할 수 있다."},
+      {"article_number": 2, "reason": "리벨리온·퓨리오사AI NPU와 GPU를 자동배분·장애전환하는 운영 SW가 포항 실증과 전주 적용까지 이어져 이기종 가속기 활용의 핵심 병목을 다룬다."},
+      {"article_number": 3, "reason": "딥엑스 NPU를 수요기업의 산업용 엣지 제품에 통합해 개발 완료 후 양산협력으로 이동한 고객 검증·사업화 사건이다."},
+      {"article_number": 4, "reason": "퓨리오사AI가 296억원 규모 ASIC 설계개발 계약의 고객으로 공식 확인돼 국내 NPU 개발투자와 디자인하우스 매출의 구체적 연결이 드러났다."},
+      {"article_number": 5, "reason": "가속기 공급사가 데이터센터 부지·전력·건물·장비 금융에 부담하는 최대노출 1,180억달러가 공식 공시돼 AI 인프라 수요와 금융위험을 함께 판단할 핵심 변화다."},
+      {"article_number": 6, "reason": "대형 공개모델을 TPU와 JAX 계열 스택으로 실제 사전학습하고 PyTorch 결과와 정합성을 검증해 가속기 전환성과 운영 SW 생태계를 보여준다."}
+    ],
+    "excluded": [
+      {"title": "Nscale, NVIDIA 신용지원 지연 속 웨스트버지니아 Anthropic 데이터센터 공사 중단", "url": "https://www.reuters.com/business/nvidia-backed-nscale-halts-work-anthropic-data-center-over-funding-crunch-2026-12-10/", "reason": "프로젝트 금융 지연의 실제 영향으로 중요하지만 NVIDIA 보증 공시와 같은 인프라 금융축에 집중돼 공식 원문에서 구조·규모를 확인한 10-Q를 우선했다."},
+      {"title": "Rapidus, HBM 8스택과 로직칩 2개 결합한 칩렛 시제품 공개", "url": "https://www.digitimes.com/news/a20261210VL232.html", "reason": "첨단패키징 경쟁 변화로 검토했으나 공개본문이 제한적이고 고객검증·양산 일정이 확인되지 않아 현장운영·제품양산·인프라 금융 후보보다 후순위로 뒀다."},
+      {"title": "정부, AI 데이터센터·반도체 팹 전력·용수·인허가 병목 해소 지원", "url": "https://www.ajupress.com/view/20261209080470222", "reason": "산업기반 정책으로 중요하지만 12월 9일 원고에 이미 선정된 동일 현장투자 지원방안이며 이번 회차에 실질적인 추가 사실이 확인되지 않았다."},
+      {"title": "DEEPX, CES 2027에서 로봇 SW 플랫폼 DX-Newton과 2나노 DX-M2 공개 계획", "url": "https://www.koreaittimes.com/news/articleView.html?idxno=164094", "reason": "국내 NPU와 로봇 생태계 후보로 확인했으나 행사 공개와 2027년 제품 계획 중심이고 고객 양산·유상 도입의 새 사실은 브이원텍 협약보다 약했다."},
+      {"title": "SK하이닉스, 말레이시아 HBM 패키징 시설 검토", "url": "https://www.digitimes.com/news/a20261210PD212.html", "reason": "공급망 변화 가능성을 검토했으나 시설 투자 확정과 규모·일정의 공개 검증이 부족해 통상적인 패키징 후보로 후순위에 뒀다."},
+      {"title": "전남광주, 국가 NPU 컴퓨팅센터·파일럿 국산 NPU 실증센터 국비 반영", "url": "https://www.yna.co.kr/view/AKR20261203077800054", "reason": "정부·지자체 NPU 수요 후보로 중요하지만 12월 3일 최초 공개돼 이번 회차의 48시간 보완 범위를 벗어났다."}
+    ],
+    "count_reason": "기본 6건을 유지했다. 국내 NPU의 공공 현장운영, 이기종 운영 SW, 수요기업 제품양산, ASIC 공동개발 매출, 글로벌 인프라 금융, TPU 기반 모델·SW 전환이 서로 다른 산업 단계와 판단 지점을 보완한다. 7번째 후보는 기존 선정 사건과의 중복이나 공개본문·실행단계가 상대적으로 약했다.",
+    "company_overlap_review": "리벨리온은 1번의 현장운영 주체이자 2번 실증 장비 중 하나로 반복 등장하지만, 1번은 한국전력 수요처의 17개 변전소 운영성과, 2번은 아이에이클라우드의 다중 공급사 GPU·NPU 운영 SW로 주체·원문·산업적 변화가 독립적이다. 퓨리오사AI도 2번의 실증 장비와 4번의 ASIC 설계개발 고객으로 등장하지만 운영 SW 검증과 확정 수주 관계가 별개다. 다른 선정 기사 중심기업은 중복되지 않는다.",
+    "candidate_counts": {
+      "discovered": 4113,
+      "time_eligible": 2520,
+      "independent_events": 21,
+      "verified": 13,
+      "selected": 6,
+      "basis": "docs/data/archive/2026-12의 part-001부터 part-042까지 읽어 2026-12-08 09:30 KST 초과~2026-12-11 09:30 KST 이하 4,113건을 확인했다. 이 가운데 48시간 범위 기사 2,520건과 직접 보완검색을 대조했다. 반복보도를 사건 단위로 묶어 업무 관련성이 높은 독립 사건 21건을 비교하고 공개 본문·공식자료까지 검증한 13건 중 6건을 선정했다. 당일 collection은 00:18:56 KST 한 차례로 raw 2,607·recent 2,496·unique/archive 2,019, 43개 출처 ok·2개 empty·failed 0이었으며 09:20·09:27 실행 기록은 없었다."
+    },
+    "history_review": {
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-10",
+      "checked_dates": ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"],
+      "note": "GitHub main의 14개 ready 원고를 제목·주요 사실·event_id·원문·출처까지 읽어 사건 단위로 비교했다. 한국전력은 12월 1일 K-Perf 현장검증 추진에서 운영 지점·카메라·연속처리 수치 공개로, 아이에이클라우드는 11월 27일 풀스택 검증 협약에서 포항 실증 완료·전주 적용으로 진전돼 material_update로 기록했다. 브이원텍–딥엑스, 가온칩스–퓨리오사AI 고객 공개, NVIDIA 보증 상세, Ai2–Google TPU 학습은 최근 14일 원고에 같은 사건이 없다."
+    },
+    "event_reviews": [
+      {"article_number": 1, "result": "material_update", "previous_editions": ["2026-12-01"], "note": "12월 1일 원고는 한국전력의 K-Perf 현장검증 추진을 배경으로 다뤘고 이번에는 17개 변전소 운영과 358대·500채널·72시간의 구체적 결과가 공개됐다.", "new_fact": "NPU 서버 1대가 변전소 17곳 CCTV 358대를 실제 통합운영하고, 500채널을 72시간 무중단 처리한 검증결과가 처음 공개됐다.", "evidence_url": "https://app.inews24.com/v/2036161"},
+      {"article_number": 2, "result": "material_update", "previous_editions": ["2026-11-27"], "note": "11월 27일 원고의 K-Perf 풀스택 검증 업무협약과 달리 이번에는 리벨리온·퓨리오사AI NPU 실증 적합 판정과 전주 데이터센터 적용이 확인됐다.", "new_fact": "GPU·NPU 자동배분·장애전환 기술의 포항 실증 완료와 전주 하이브리드 데이터센터 적용이 새로 공개됐다.", "evidence_url": "https://m.etnews.com/20261210000451"},
+      {"article_number": 3, "result": "new_event", "previous_editions": [], "note": "브이원텍이 딥엑스 NPU 제품개발을 완료하고 양산협력을 체결한 사건은 최근 14일 원고에 없다."},
+      {"article_number": 4, "result": "new_event", "previous_editions": [], "note": "6월 익명 계약의 고객이 퓨리오사AI라고 처음 공개된 12월 10일 정정 공시는 최근 14일 원고에 없는 신규 공개 사건이다."},
+      {"article_number": 5, "result": "new_event", "previous_editions": [], "note": "NVIDIA의 고객금융 논의는 과거 보도됐지만 10-Q가 보증 항목별 최대노출과 발효조건을 공식 수치로 처음 공개한 사건은 최근 14일 원고에 없다."},
+      {"article_number": 6, "result": "new_event", "previous_editions": [], "note": "Ai2의 차세대 Olmo를 Google TPU에서 사전학습한 규모·효율·운영결과는 최근 14일 원고에 없는 신규 사건이다."}
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "리벨리온 한국전력 변전소 17곳 NPU; 아이에이클라우드 GPU NPU 통합 오케스트레이션; 브이원텍 딥엑스 양산협력; 가온칩스 퓨리오사AI 296억원 공시",
+          "official_sources": "아이뉴스24 공개 전문 https://app.inews24.com/v/2036161, 전자신문 공개 전문 https://m.etnews.com/20261210000451, DEEPX 공개 게시물과 DART 공개공시 재배포 https://samara.kr/disclosure/20261210900351를 확인했다.",
+          "result": "현장운영·이기종 SW 실증·수요기업 제품양산·ASIC 고객 및 수주 공개의 서로 다른 네 사건을 선정했다. 회사 주장과 독립 기사, 계약 총액과 매출 인식을 구분했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr 2026 12 10 AI반도체 NPU 실증; site:nipa.kr 2026 12 10 AI반도체 NPU 공고; site:iitp.kr 2026 12 10 AI반도체 NPU; 2026년 12월 10일 NPU 국비 예산 실증 조달 지자체",
+          "official_sources": "NIPA 2026년 지속가능한 데이터센터 산업 발전 지원 공고 https://www.nipa.kr/home/bsnsAll/3/nttDetail?bbsNo=4&bsnsDtlsIemNo=885&nttNo=16615&tab=2, 과기정통부·IITP 공개자료와 지역 예산 보도를 확인했다.",
+          "result": "한국전력 운영과 정부지원 실증·전주 적용을 선정했다. 최근 48시간 내 새 중앙·지방 NPU 구매·예산 확정 후보는 추가 확인되지 않았고, 12월 3일 지역예산과 12월 9일 인프라 정책은 각각 기간 밖·최근 원고 중복으로 제외했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "site:sec.gov Nvidia 10-Q 2026 guarantees 9.5 billion AI cloud partners; Nscale Anthropic data center on hold Nvidia credit backstop December 10 2026; Allen Institute Olmo Google Cloud TPUs December 10 2026; Rapidus chiplet prototype eight HBM stacks December 10 2026",
+          "official_sources": "NVIDIA SEC 10-Q https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm, SEC 접수색인 https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html, Ai2 공식 블로그 https://allenai.org/blog/google-cloud-neurips를 확인했다.",
+          "result": "NVIDIA의 보증 구조와 Ai2–Google TPU 학습을 선정했다. Nscale 중단은 금융구조의 실제 경고신호로 비교했으나 NVIDIA 보증 사건과의 중복을 재검토해 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 10 2026 accelerator software runtime ROCm kernel TPU NPU; GPU NPU orchestration failover batching Pohang; Ai2 PyTorch JAX MaxText Pallas TPU training",
+          "official_sources": "Ai2 공식 기술본문 https://allenai.org/blog/google-cloud-neurips, NIPA 지원사업 공고, 전자신문의 공개 실증 전문을 확인했다.",
+          "result": "아이에이클라우드의 이기종 자원관리·장애전환과 Ai2의 PyTorch–JAX 포팅·커널·분산운영 결과를 선정했다. 최근 게재된 NCCL·Health Validation·Red Hat 후보는 중복 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "December 10 2026 HBM advanced packaging interconnect AI accelerator; December 10 2026 semiconductor cluster power water permit investment Korea; NVIDIA infrastructure guarantees SEC 10-Q; Rapidus eight HBM stacks",
+          "official_sources": "NVIDIA SEC 10-Q, 관계부처 현장중심 기업투자·혁신 지원방안, DIGITIMES의 Rapidus 공개요약과 Reuters·WSJ의 Nscale 보도를 확인했다.",
+          "result": "공식 수치와 발효조건이 확인된 NVIDIA 인프라 보증을 선정했다. 국내 인허가 지원은 12월 9일 원고 중복, Rapidus·SK하이닉스 패키징 후보는 공개검증·실행단계가 상대적으로 약해 제외했다."
+        }
+      },
+      "alternative_sources": "DART 원문 링크의 자동화 접근이 제한돼 공시번호 20261210900351의 전문을 그대로 공개한 Samara 재배포본과 가온칩스 IR 공시목록, 언론 원문을 교차확인했다. 한국전력·아이에이클라우드·브이원텍은 공개 전문이 있는 복수 매체로 단계와 수치를 대조했다. Rapidus와 일부 해외 패키징 기사는 유료벽·요약 제한으로 최종 선정하지 않았다."
+    }
+  }
+}
