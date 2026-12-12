@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-12",
+  "cutoff_at": "2026-12-12T09:30:00+09:00",
+  "window_start": "2026-12-11T09:30:00+09:00",
+  "created_at": "2026-12-12T09:50:42+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "하이퍼엑셀은 LPDDR5X 가격 상승을 반영해 베르다 PCIe 카드 가격을 약 5,000달러에서 최대 7,500달러로 조정하고, 내년 하반기 월 1,000장 양산을 목표로 제시했다.",
+        "저가 메모리를 활용한 국산 추론칩의 가격 전략도 메모리 시황에 직접 노출되면서 성능·전력뿐 아니라 부품 조달과 원가 전가 능력이 시장 진입의 핵심 변수가 됐다."
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "HS효성인포메이션시스템은 퀄컴·딥엑스·퓨리오사AI·모빌린트 NPU를 국산 Arm 서버에서 비교하고, 한 공공기관 RAG 챗봇 PoC에 퀄컴과 퓨리오사AI 제품을 함께 검증했다.",
+        "고객 모델·동시접속·응답속도·전력·공간을 기준으로 여러 NPU를 골라주는 중간 통합사업자가 등장해 칩 단품 비교를 실제 도입 판단으로 연결하기 시작했다."
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "SK텔레콤과 노타는 A.X K2의 전문가 모듈을 20% 줄이고 B200 GPU 4장 환경에서 첫 응답시간 17.2% 단축, 출력 처리량 6.1% 향상을 자체 측정했다.",
+        "모델 프루닝과 추론엔진·GPU 커널 최적화를 결합한 결과는 가속기 도입량뿐 아니라 운영 SW 최적화가 대규모 추론비용을 좌우한다는 점을 보여준다."
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "NVIDIA는 지역 클라우드에 통합 시스템을 공급하되 수명주기 동안 소유권을 유지하고, 실사·위치확인·최종사용자 공개·수출허가를 결합하는 새 공급모델을 제시했다.",
+        "Vera Rubin을 이 구조로만 제공하면 칩 판매사가 감가상각과 잔존가치 위험을 떠안는 대신 장비 위치와 사용자를 통제하는 임대형 인프라 사업자로 이동하게 된다."
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "ERCOT는 감사 뒤 약 11GW 규모의 AI 관련 개발사업 18건 진행을 늦췄으며, 조사 대상 429개 데이터센터가 요청한 계통 전력은 177.4GW로 집계됐다.",
+        "가속기 확보보다 계통접속 심사가 투자 일정의 선행조건이 되면서 데이터센터 사업성은 칩 수요 전망과 전력망 검증·증설 속도를 함께 반영해야 하는 단계에 들어섰다."
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "Nscale은 웨스트버지니아의 8GW Monarch Compute Campus 공사를 금융조달 문제로 단계적으로 줄여 일시 중단하고, 2027년 1분기 자금조달 종결 뒤 재개하겠다고 밝혔다.",
+        "Anthropic이 초기 1.38GW 용량의 약 3분의 1을 사용할 예정이던 대형 프로젝트의 중단은 장기 사용계약과 가속기 수요만으로 건설금융이 자동 확보되지 않는다는 경고다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "하이퍼엑셀, 메모리 상승에 베르다 카드 가격 최대 50% 조정",
+      "category": "국내 NPU 사업화·원가",
+      "collected_at": "2026-12-11T20:32:17.909+09:00",
+      "original_published_at": "2026-12-11T14:36:26+09:00",
+      "original_url": "https://www.thelec.kr/news/articleView.html?idxno=66699",
+      "event_id": "hyperaccel-bertha-card-price-revised-memory-cost-2026-12-11",
+      "event_first_published_at": "2026-12-11T14:36:26+09:00",
+      "event_evidence_url": "https://www.thelec.kr/news/articleView.html?idxno=66699",
+      "selection_tier": "primary",
+      "main_points": [
+        "하이퍼엑셀은 1세대 LLM 추론용 반도체 베르다의 PCIe 카드 판매가격을 당초 검토하던 약 5,000달러에서 최대 7,500달러로 조정할 전망이다. HBM 대신 16GB LPDDR5X 8개로 128GB 메모리를 구성해 가격 경쟁력을 확보하려 했지만, D램 가격 상승이 제품 출시 전 원가와 판매전략을 바꿨다.",
+        "베르다는 삼성전자 4나노 공정으로 생산되며 하이퍼엑셀은 9월 초도 양산에 들어갔다. 회사는 내년 하반기 본격 양산과 PCIe 카드 월 1,000장 생산을 목표로 제시했지만, 이 수치는 잠재고객 논의를 반영한 생산목표이지 확정 주문량은 아니다.",
+        "네이버클라우드 요구사항이 아키텍처에 반영됐고 크래프톤과도 협력 중이지만 구체적인 적용 서비스는 아직 고객사와 모색하는 단계다. 보도에 따르면 메모리 수급 때문에 기존 생산일정이 지연된 것은 아니며, 이번 변화는 가격 책정에 먼저 반영됐다."
+      ],
+      "importance": [
+        "국산 추론칩이 HBM 대신 범용 저전력 메모리를 택해 낮추려던 시스템 가격도 메모리 시황에서 자유롭지 않다는 점이 확인됐다. 제품 출시 전 최대 50%의 가격 조정은 벤치마크 성능과 별개로 고객의 총도입비용과 경쟁 GPU·NPU 대비 가격우위를 바꿀 수 있다.",
+        "월 1,000장 생산목표와 초도 양산은 공급 확대 의지를 보여주지만, 고객 적용처와 확정 주문은 아직 공개되지 않았다. 가격 인상 뒤에도 네이버클라우드 등 잠재고객의 구매조건이 유지되는지가 사업화와 반복매출의 다음 검증지점이다."
+      ],
+      "implications": [
+        "국산 NPU 사업성 평가는 칩 원가뿐 아니라 메모리 용량·가격, 카드 조립, 서버 통합비용을 포함한 시스템 단위로 이뤄져야 한다. 동일 모델의 처리량·지연시간·전력당 성능이 가격 인상분을 상쇄하는지 고객 워크로드에서 비교할 필요가 있다.",
+        "LPDDR5X 조달계약과 가격연동 조건, 공급사 다변화가 판매가 안정성에 직접 영향을 줄 수 있다. 지원사업이나 공공 실증에서도 초기 장비가격만 고정하기보다 부품가격 변동과 유지보수·확장비용을 함께 확인하는 방식이 현실적이다.",
+        "후속 관찰 지점은 내년 하반기 양산 개시, 월 생산량, 유상 납품과 고객별 실제 서비스 적용이다. 생산목표가 주문으로 전환되는 속도가 베르다의 가격전략과 국내 LPU 생태계의 상업성을 보여줄 것이다."
+      ],
+      "sources": [
+        {
+          "title": "메모리 값 오른 탓에... 하이퍼엑셀, 베르다 출시가 최대 50% 인상",
+          "publisher": "디일렉",
+          "published_at": "2026-12-11T14:36:26+09:00",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66699",
+          "verification": "full_text",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "HS효성인포메이션, 공공기관 RAG에 복수 NPU 맞춤 검증",
+      "category": "국내 NPU 수요·통합검증",
+      "collected_at": "2026-12-11T12:52:20.483+09:00",
+      "original_published_at": "2026-12-11T11:17:57+09:00",
+      "original_url": "https://www.ddaily.co.kr/page/view/2026121111163022654",
+      "event_id": "hs-hyosung-multi-npu-public-rag-poc-disclosed-2026-12-11",
+      "event_first_published_at": "2026-12-11T11:17:57+09:00",
+      "event_evidence_url": "https://www.ddaily.co.kr/page/view/2026121111163022654",
+      "selection_tier": "primary",
+      "main_points": [
+        "HS효성인포메이션시스템은 퀄컴·딥엑스·퓨리오사AI·모빌린트 등 여러 NPU를 자체 Arm 서버 그린코어에 탑재해 고객 모델과 서비스에 맞는 조합을 검증하고 있다고 밝혔다. 후보 선정은 지원 모델, 모델 규모, 동시사용자 수, 목표 응답속도, 전력·공간과 데이터센터 형태를 함께 보는 방식이다.",
+        "회사가 공개한 대표 사례는 내부문서 기반 RAG 챗봇을 준비한 한 공공기관 PoC다. 그린코어 서버에 퀄컴과 퓨리오사AI NPU를 각각 결합하고 페르소나AI의 RAG 솔루션을 연계해 한 공급사 제품만이 아니라 두 제품을 실제 업무환경에서 비교했다.",
+        "NPU 사업은 아직 대부분 PoC와 벤치마크 단계이며 구체적인 구매수량이나 유상 계약은 공개되지 않았다. 회사는 내년 초중반까지 검증사례를 늘린 뒤 NPU·Arm 서버·AI 솔루션·운영도구·스토리지를 묶은 통합 제안을 확대할 계획이다."
+      ],
+      "importance": [
+        "제조사별 SDK와 지원 모델이 다른 상황에서 수요기관이 직접 모든 NPU를 비교하기 어렵다는 도입 병목을 서버·솔루션 통합사업자가 다루기 시작했다. 복수 제품을 같은 고객 서비스에서 비교한 사례는 카탈로그 성능을 실제 조달·구축 판단으로 전환하는 중간 단계다.",
+        "공공기관 RAG는 문서보안과 상시 추론비용이 함께 중요한 수요처다. 복수 NPU와 국산 Arm 서버를 결합한 검증이 반복되면 칩 기업은 지원해야 할 모델과 운영조건을 구체적으로 파악하고, 수요기관은 GPU·NPU 혼합구성의 선택근거를 확보할 수 있다."
+      ],
+      "implications": [
+        "후속 검증에는 각 NPU의 모델 변환시간, 정확도, 동시요청 처리량, 전력사용량과 장애대응 결과가 같은 조건으로 공개될 필요가 있다. 현업 만족도라는 회사 설명을 실제 운영기간과 정량지표, 유지보수 비용으로 이어서 확인해야 한다.",
+        "중간 통합사업자가 여러 NPU의 차이를 흡수하려면 공통 모니터링, 모델 배포, 버전관리와 장애전환 기능이 필요하다. 고객마다 새로 통합하는 구조에 머무르면 PoC 비용이 반복되므로 검증방법과 지원범위의 표준화가 확산성을 좌우한다.",
+        "공공 실증의 성과도 장비 설치 건수보다 PoC 이후 제품 선정, 구매와 반복사용으로 나눠 추적할 수 있다. 동일 워크로드에서 복수 국산 칩을 비교한 결과가 축적되면 K-Perf 같은 공통지표와 기관별 서비스 요건을 연결하는 자료가 된다."
+      ],
+      "sources": [
+        {
+          "title": "AI 추론 시대, 어떤 NPU 써야 하나…HS효성인포메이션의 ‘맞춤 검증’",
+          "publisher": "디지털데일리",
+          "published_at": "2026-12-11T11:17:57+09:00",
+          "url": "https://www.ddaily.co.kr/page/view/2026121111163022654",
+          "verification": "full_text",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "SKT·노타, A.X K2 전문가 20% 줄여 추론 지연 개선",
+      "category": "운영 SW·추론 최적화",
+      "collected_at": "2026-12-10T18:59:27.031+09:00",
+      "original_published_at": "2026-12-10T10:52:00+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261210081800017",
+      "event_id": "skt-nota-ax-k2-expert-pruning-kernel-optimization-2026-12-10",
+      "event_first_published_at": "2026-12-10T10:52:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261210081800017",
+      "selection_tier": "supplement",
+      "main_points": [
+        "SK텔레콤과 노타는 A.X K2 NVFP4에 비균일 전문가 프루닝을 적용해 전문가 모듈을 15%와 20% 줄인 두 모델을 만들었다. 엔비디아 B200 GPU 4장에서 한국어·영어 문서요약 요청 64건을 동시에 처리한 자체평가에서 20% 축소 모델의 첫 응답시간은 17.2% 단축되고 출력 토큰 처리량은 6.1% 늘었다.",
+        "토큰 간 지연시간 P99는 77.0ms에서 60.7ms로 21.2% 감소했다. 양사는 한국어·영어 지시이행과 도구호출 등 네 가지 평가에서 기존 모델과 유사한 품질을 유지했다고 설명했다.",
+        "노타는 모델 구조 축소와 함께 추론엔진과 GPU 연산커널을 최적화했으며, 경량화 모델을 허깅페이스에 공개할 예정이다. 측정치는 SK텔레콤의 단일 B200 구성과 정해진 요약 부하에서 나온 자체결과이므로 다른 모델·가속기·서비스 부하의 성능을 직접 대변하지는 않는다."
+      ],
+      "importance": [
+        "대규모 추론비용은 가속기 수량뿐 아니라 활성 파라미터, 배칭, 커널과 엔진 효율의 영향을 받는다. 모델 프루닝과 실행계층을 함께 조정해 지연과 처리량을 동시에 개선한 수치는 하드웨어 도입 전후의 소프트웨어 최적화 여지를 보여준다.",
+        "국내 최적화 기업이 통신사의 실제 서비스 확대를 전제로 모델을 경량화했다는 점도 의미가 있다. 공개 예정 모델이 재현 가능한 형태로 제공되면 특정 GPU 결과를 다른 가속기와 운영환경에서 비교할 기반이 생긴다."
+      ],
+      "implications": [
+        "향후에는 동일 품질 기준에서 GPU 시간, 전력과 요청당 비용이 얼마나 줄었는지 함께 공개할 필요가 있다. 첫 응답시간과 처리량 개선이 장문 생성, 다양한 동시성, 실제 에이닷올 트래픽에서도 유지되는지가 운영효과를 결정한다.",
+        "전문가 프루닝은 모델별 중요 모듈 분석과 커널 최적화가 결합돼야 하므로 자동화 도구와 재현 가능한 평가셋이 생태계의 핵심 자산이 된다. 국내 NPU로 이식할 때에는 지원 연산자와 메모리 구조에 맞춘 별도 최적화 비용도 확인해야 한다.",
+        "공개 모델과 벤치마크가 확보되면 GPU·NPU 지원사업에서 칩 단품 성능 외에 모델 압축·컴파일·런타임 개선 효과를 분리해 평가할 수 있다. 이는 제한된 연산자원을 더 많은 서비스 수요에 배분하는 운영정책과도 연결된다."
+      ],
+      "sources": [
+        {
+          "title": "SKT, 노타와 독자 AI 모델 A.X K2 경량화…속도·효율 제고",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-10T10:52:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261210081800017",
+          "verification": "full_text",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        },
+        {
+          "title": "SKT, 노타와 ‘A.X K2’ 경량화… AI 응답 속도·처리 효율 높인다",
+          "publisher": "SK텔레콤 뉴스룸",
+          "published_at": "2026-12-10",
+          "url": "https://news.sktelecom.com/233826",
+          "verification": "public_primary",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "NVIDIA, 지역 클라우드 공급을 판매에서 소유·임대 모델로 전환",
+      "category": "글로벌 가속기·공급금융",
+      "collected_at": "2026-12-12T09:44:12+09:00",
+      "original_published_at": "2026-12-12T05:05:32+09:00",
+      "original_url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+      "event_id": "nvidia-regional-cloud-retained-ownership-rental-compliance-model-2026-12-10",
+      "event_first_published_at": "2026-12-10",
+      "event_evidence_url": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf",
+      "selection_tier": "supplement",
+      "recency_evidence": "Jensen Huang의 준비서면은 2026-12-10자로 공개돼 이번 마감의 48시간 범위에 포함되며, Reuters가 2026-12-12 05:05:32 KST에 임대형 수익·감가상각 영향을 추가 보도했다. 준비서면의 정확한 공개시각은 제시되지 않아 사건 최초 공개일을 날짜로 보존했다.",
+      "main_points": [
+        "Jensen Huang은 미국 의회 제출 준비서면에서 지역 클라우드 사업자에 완전한 NVIDIA 시스템을 공급하되 장비의 전체 사용기간 동안 소유권을 유지하는 종단간 규정준수 모델을 도입하겠다고 밝혔다. 정기 현장실사, Fleet Intelligence를 통한 GPU 신원·위치 확인, 최종사용자 공개와 필요한 미국 수출허가가 포함된다.",
+        "NVIDIA는 즉시 Vera Rubin을 지역 클라우드에 이 구조로만 제공할 계획이라고 밝혔다. 소유권을 판매자에게 남기면 클라우드 사업자가 시스템을 재판매할 수 없어 우회수출 통제를 강화할 수 있다는 설명이다.",
+        "Reuters는 이 구조가 일시 판매매출을 반복 임대수익으로 바꾸는 동시에 NVIDIA에 노후 장비의 감가상각과 잔존가치 위험을 남긴다고 분석했다. 보도 기준 NVIDIA의 현금·시장성 증권은 약 977억달러, 최근 분기 잉여현금흐름은 약 440억달러로 제시됐지만, 고객이 장비 소유 대신 임대를 받아들일지는 별도 변수다."
+      ],
+      "importance": [
+        "선도 가속기 공급사가 칩 판매를 넘어 장비의 소유·위치·최종사용자를 관리하는 인프라 운영자로 이동하는 변화다. 수출통제 대응이 공급계약, 클라우드 금융과 하드웨어 잔존가치까지 재설계하면서 가속기 유통구조 자체를 바꿀 수 있다.",
+        "임대모델은 자금력이 약한 지역 클라우드의 초기 장비투자를 낮출 수 있지만 공급사 종속과 계약상 사용제약을 키운다. NVIDIA가 장비 리스크를 떠안는 대신 최신 칩 접근을 통제하면 클라우드 사업자의 자본조달과 경쟁구도도 달라진다."
+      ],
+      "implications": [
+        "향후에는 임대기간, 가격, 업그레이드·반납조건과 장애·분실 책임이 공개돼야 판매모델과 총비용을 비교할 수 있다. 연간 신제품 주기가 빠른 시장에서 구형 장비의 활용률과 재배치 능력이 NVIDIA의 수익성과 대차대조표 부담을 좌우할 것이다.",
+        "지역 클라우드는 장비 소유권 없이도 금융을 조달하고 고객 SLA를 책임져야 하므로 계약해지와 수출허가 변경 위험을 가격에 반영할 가능성이 있다. 최종사용자 공개와 위치추적은 규정준수 효과와 함께 데이터 주권·영업비밀 문제도 낳을 수 있다.",
+        "국산 가속기 기업과 인프라 사업자에게는 판매·리스·성능기반 과금 등 금융구조가 시장진입 수단이 될 수 있다는 신호다. 다만 공급사가 자산위험을 감당할 자본력과 장비 재사용 생태계를 갖췄는지가 기술경쟁력만큼 중요해진다."
+      ],
+      "sources": [
+        {
+          "title": "Statement of Jensen Huang",
+          "publisher": "NVIDIA 의회 제출자료",
+          "published_at": "2026-12-10",
+          "url": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf",
+          "verification": "public_primary",
+          "verified_at": "2026-12-12T09:45:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "문서 URL과 본문에 2026-12-10 준비서면이 공개돼 있었고, NVIDIA가 전체 사용기간 소유권 유지·정기실사·Fleet Intelligence·최종사용자 공개 및 Vera Rubin 즉시 적용 계획을 마감 전 발표한 사실을 Reuters의 2026-12-12 05:05:32 KST 보도와 대조했다. 마감 뒤 수정 정황은 확인되지 않았다."
+        },
+        {
+          "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+          "publisher": "Reuters",
+          "published_at": "2026-12-12T05:05:32+09:00",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+          "verification": "full_text",
+          "verified_at": "2026-12-12T09:45:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "Reuters 원문은 2026-12-11 20:05:32 UTC, 즉 2026-12-12 05:05:32 KST에 게시돼 09:30 마감 전에 공개됐다. 소유권 유지와 해외 지역클라우드 공급조건, 임대수익·감가상각 영향이 최초 게시본에서 확인됐고 마감 뒤 핵심사실 수정 정황은 확인되지 않았다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "ERCOT, AI 개발 18건·11GW 계통접속 진행 지연",
+      "category": "AI 인프라·전력망",
+      "collected_at": "2026-12-12T00:22:15.521+09:00",
+      "original_published_at": "2026-12-11T11:17:00+09:00",
+      "original_url": "https://news.bloomberglaw.com/artificial-intelligence/texas-delays-18-ai-projects-fueling-data-center-worry-correct",
+      "event_id": "ercot-delays-18-ai-projects-11gw-after-data-center-audit-2026-12-11",
+      "event_first_published_at": "2026-12-11T11:17:00+09:00",
+      "event_evidence_url": "https://news.bloomberglaw.com/artificial-intelligence/texas-delays-18-ai-projects-fueling-data-center-worry-correct",
+      "selection_tier": "primary",
+      "main_points": [
+        "Bloomberg는 텍사스 전력망 운영기관 ERCOT가 데이터센터 감사를 마친 뒤 AI 관련 개발사업 18건의 계통접속 진행을 늦췄다고 보도했다. 영향받는 프로젝트의 예상 전력수요는 약 11GW이며, ERCOT는 개별 사업명을 공개하지 않았다.",
+        "같은 감사의 공식 보고서에서 ERCOT는 25MW 이상 데이터센터 465곳 가운데 433곳의 응답을 받았고 429곳, 요청 계통전력 177.4GW를 분석했다고 밝혔다. 75MW 이상 대형부하 245곳은 모두 응답했지만 25~75MW 중형부하 32곳은 응답하지 않았다.",
+        "응답 사업자의 2032년 총 피크수요 예상치는 184.3GW로 2026년 ERCOT 사상 최고수요 91.1GW의 약 두 배이며, 이를 모두 수용하면 전체 계통수요는 과거 피크의 약 세 배가 된다. ERCOT는 이 수치가 개발사 응답에 기반하고 독립 검증되지 않았으며 모든 사업이 계획대로 건설되지는 않을 것이라고 명시했다."
+      ],
+      "importance": [
+        "AI 데이터센터 투자에서 전력망 감사와 접속승인이 토지·가속기·임차계약보다 앞선 실행조건임을 보여주는 사례다. 11GW 규모 프로젝트가 동시에 지연되면 서버 주문과 건설·냉각·금융 일정이 연쇄 조정될 수 있다.",
+        "177.4GW의 접속요청과 184.3GW의 2032년 피크계획은 단순 수요예측이 아니라 현재 계통능력을 크게 넘는 신청집중을 보여준다. 다만 개발사 자기보고와 중복·미실행 가능성이 있어 이를 확정 수요나 실제 전력소비로 해석해서는 안 된다."
+      ],
+      "implications": [
+        "데이터센터 정책과 금융심사에서는 발표된 IT 부하뿐 아니라 접속심사 단계, 송전증설 책임, 비상감축 조건과 현장 발전의 실제 가용성을 확인해야 한다. 계통 승인이 늦어지면 가속기 납기와 감가상각이 건설일정보다 앞서는 위험도 커진다.",
+        "한국의 AIDC와 반도체 클러스터도 전력사용계획을 사업 총량이 아니라 접속가능 시점과 단계별 확정용량으로 관리할 필요가 있다. 전력·용수·주민영향 자료를 표준화하면 계획 수요와 실행 가능한 수요를 구분하는 데 도움이 된다.",
+        "이번 사례는 대규모 신청을 그대로 산업성장으로 해석하기보다 취소율, 자금조달, 계통공사와 실제 통전 실적을 추적해야 함을 시사한다. 전력망 비용을 누가 부담하는지도 데이터센터의 입지경쟁력과 최종 연산비용에 반영될 것이다."
+      ],
+      "sources": [
+        {
+          "title": "Texas Grid’s Delay of 18 Projects Risks Adding to AI Fears",
+          "publisher": "Bloomberg Law",
+          "published_at": "2026-12-11T11:17:00+09:00",
+          "url": "https://news.bloomberglaw.com/artificial-intelligence/texas-delays-18-ai-projects-fueling-data-center-worry-correct",
+          "verification": "full_text",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        },
+        {
+          "title": "Data Center State and Community Impact Report 2026",
+          "publisher": "ERCOT",
+          "published_at": "2026-12-10",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+          "verification": "public_primary",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Nscale, 8GW 웨스트버지니아 AI 데이터센터 공사 금융난으로 중단",
+      "category": "AI 인프라·프로젝트금융",
+      "collected_at": "2026-12-10T23:34:55.375+09:00",
+      "original_published_at": "2026-12-10T22:06:32+09:00",
+      "original_url": "https://www.reuters.com/business/nvidia-backed-nscale-halts-work-anthropic-data-center-over-funding-crunch-2026-12-10/",
+      "event_id": "nscale-monarch-campus-construction-pause-financing-2026-12-10",
+      "event_first_published_at": "2026-12-10T22:06:32+09:00",
+      "event_evidence_url": "https://www.reuters.com/business/nvidia-backed-nscale-halts-work-anthropic-data-center-over-funding-crunch-2026-12-10/",
+      "selection_tier": "supplement",
+      "main_points": [
+        "Nscale은 웨스트버지니아 Monarch Compute Campus의 공사를 단계적으로 줄여 일시 중단하고 프로젝트 금융을 해결한 뒤 2027년 1분기에 재개·가속할 계획이라고 밝혔다. 전체 구상은 8GW이며 초기 1.38GW 용량 가운데 약 3분의 1을 Anthropic에 제공할 예정이었다.",
+        "Anthropic은 이 부지에서 NVIDIA 칩을 사용하는 데 최대 450억달러를 지출하겠다고 밝힌 바 있다. 장기 고객수요가 제시됐는데도 자금조달 종결이 지연되면서 공사 일정이 직접 멈춘 사례다.",
+        "Nscale은 NVIDIA의 지원을 받아 성장했고 데이터센터 금융에서 공급사의 신용지원이 중요한 역할을 해 왔다. 이번 중단은 고객의 예정 지출과 시설 총용량이 확정 납입자본이나 건설대출과 동일하지 않으며, 시장금리와 담보·보증 조건이 실제 착공속도를 좌우한다는 점을 드러냈다."
+      ],
+      "importance": [
+        "초대형 AI 인프라 프로젝트가 가속기 수요와 고객계약을 확보해도 금융종결에 실패하면 공사가 중단될 수 있음을 보여준다. 8GW라는 장기 구상보다 초기 1.38GW의 자금집행과 통전 일정이 사업 현실성을 판단하는 핵심이 됐다.",
+        "네오클라우드가 공급사 투자·보증과 고객 장기계약을 결합해 성장해 온 구조에서 한 축이 약해지면 건설사, 전력사업자와 가속기 주문까지 영향을 받을 수 있다. 프로젝트별 위험이 AI 인프라 시장 전체의 자본비용으로 전파될 가능성도 커졌다."
+      ],
+      "implications": [
+        "AI 데이터센터의 투자규모는 발표된 총용량보다 금융약정, 자기자본 납입, 선행임차료와 단계별 공사비 집행으로 확인해야 한다. 2027년 1분기 금융종결과 실제 공사재개가 이번 사업의 다음 검증지점이다.",
+        "가속기 공급사의 보증은 장비 판매를 촉진하지만 프로젝트 손실위험을 공급망 상단으로 옮긴다. NVIDIA의 새 소유·임대모델과 함께 보면 장비금융을 누가 부담하고 노후자산을 누가 보유하는지가 시장구조의 핵심 변수로 떠올랐다.",
+        "국내 대형 AIDC 기획에서도 부지·전력·수요의향서와 확정 금융을 구분하고, 단계별 최소수요와 중단조건을 공개할 필요가 있다. 정책금융은 총사업비보다 민간자본의 실제 납입과 장기 사용계약의 신용도를 기준으로 위험을 나눠 볼 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+          "publisher": "Reuters",
+          "published_at": "2026-12-10T22:06:32+09:00",
+          "url": "https://www.reuters.com/business/nvidia-backed-nscale-halts-work-anthropic-data-center-over-funding-crunch-2026-12-10/",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        },
+        {
+          "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "publisher": "TechCrunch",
+          "published_at": "2026-12-10T23:58:00+09:00",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "verification": "full_text",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        },
+        {
+          "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-11T00:14:00+09:00",
+          "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+          "verification": "full_text",
+          "verified_at": "2026-12-12T09:45:20+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "국내 NPU 기업·수요기업 후보를 전체 아카이브와 공개 본문으로 확인했다. 하이퍼엑셀 베르다의 카드가격 5,000달러→최대 7,500달러, LPDDR5X 128GB 구성, 월 1,000장 생산목표를 원문에서 재확인하고, HS효성인포메이션의 공공기관 RAG에서 퀄컴·퓨리오사AI 복수 NPU PoC를 선정했다. 공공기관 100곳 도입과 리벨리온·퓨리오사AI·딥엑스 관련 직전 회차 사건은 중복으로 제외했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP, 산업부 공공구매 발표, 중앙·지방 공공기관·테크노파크·지역 예산·조달·실증 후보를 점검했다. 12월 10일 산업부의 2030년 100개 공공기관 도입과 우선구매 추진은 12월 10일 원고에 이미 선정된 동일 사건이어서 재게재하지 않았다. HS효성인포메이션이 공개한 익명 공공기관 RAG PoC는 복수 NPU를 실제 업무환경에서 비교한 별도 수요사건으로 선정했다. 당일 collection은 00:22·00:34 KST 두 차례뿐이며 09:20·09:27 실행 기록이 없어 수집 공백을 공식자료와 직접 검색으로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "NVIDIA의 지역 클라우드 소유·임대 전환, Nscale 공사중단, ERCOT 계통심사, Cloudflare Infire, Amazon Trainium4와 주요 GPU·TPU 후보를 비교했다. NVIDIA 준비서면과 Reuters 본문을 대조해 소유권 유지·실사·위치확인·최종사용자 공개 및 Vera Rubin 적용을 확인했다. Trainium4 메모리 협상은 12월 5일 원고 중복, Infire 공개는 공식 새 공개자료가 충분히 확인되지 않아 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "ROCm·커널·런타임·모델 압축·이기종 자원관리 후보를 점검했다. SK텔레콤·노타의 전문가 모듈 20% 축소, 첫 응답 17.2%·처리량 6.1%·P99 21.2% 개선을 공식자료와 공개기사로 대조해 선정했다. Cloudflare Infire의 RDMA 분리서빙 보도는 기존 기술블로그는 확인됐지만 이번 오픈소스 사건의 공식 저장소·공지를 확인하지 못해 최종 선정하지 않았다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·LPDDR·패키징·인터커넥트와 데이터센터 전력·용수·인허가·금융구조를 확인했다. 하이퍼엑셀의 LPDDR5X 가격전가, ERCOT의 18개 사업·11GW 지연과 177.4GW 접속요청, Nscale 금융종결 지연을 선정했다. 통상적인 HBM 전망·세정소재·장비 공급과 SK하이닉스 패키징 보도는 실행단계와 업무 관련성이 낮아 후순위로 뒀다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국산 LPU의 카드가격이 메모리 원가로 최대 50% 조정돼 고객 도입비용·양산·수익성 검증에 직접 영향을 주는 사업화 변화다."
+      },
+      {
+        "article_number": 2,
+        "reason": "복수 국산·비국산 NPU를 같은 공공기관 RAG 업무에서 비교한 PoC가 공개돼 수요기관의 실제 선정과 통합 병목을 판단할 수 있다."
+      },
+      {
+        "article_number": 3,
+        "reason": "국내 모델·최적화 기업이 프루닝과 추론엔진·커널을 결합해 지연·처리량 수치를 공개해 운영 SW가 연산비용에 미치는 효과를 보여준다."
+      },
+      {
+        "article_number": 4,
+        "reason": "NVIDIA가 지역 클라우드 장비의 소유권을 유지하는 공급모델을 제시해 수출통제·가속기 금융·감가상각 위험을 동시에 재편하는 변화다."
+      },
+      {
+        "article_number": 5,
+        "reason": "전력망 감사로 AI 프로젝트 18건·11GW가 지연되고 177.4GW 접속요청이 공식 집계돼 데이터센터 투자실행의 전력 병목이 구체화됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "장기 고객수요가 있는 8GW 데이터센터도 금융종결 지연으로 공사가 멈춰 가속기 수요와 인프라 자금집행의 간극을 보여준다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "공기업 AI 칩, 99%가 엔비디아…K-반도체 우선구매 의무화",
+        "url": "https://www.sedaily.com/NewsView/2H1QFK7M3P",
+        "reason": "공공조달 편중 수치는 검토했지만 2030년 100개 공공기관 도입·우선구매 추진이라는 핵심 사건이 12월 10일 원고에 이미 선정돼 같은 발표의 후속보도로 판단했다."
+      },
+      {
+        "title": "Cloudflare Open-Sources Infire, Its Rust LLM Inference Engine With RDMA Disaggregated Prefill/Decode",
+        "url": "https://mlq.ai/news/cloudflare-open-sources-infire-its-rust-llm-inference-engine-with-rdma-disaggregated-prefilldecode/",
+        "reason": "운영 SW 변화로 중요하지만 기존 Infire 기술블로그는 확인된 반면 이번 공개의 Cloudflare 공식 공지·저장소를 충분히 검증하지 못해 제외했다."
+      },
+      {
+        "title": "기업 GPU 자원 효율적 배분해 AX 극대화…클라이온-텐 맞손",
+        "url": "https://news.mt.co.kr/mtview.php?no=2026121116333071092",
+        "reason": "GPU 운영 SW 협력 후보로 확인했으나 제품 적용·고객 운영결과와 정량 성과가 SK텔레콤·노타 사례보다 구체적이지 않았다."
+      },
+      {
+        "title": "Amazon, Trainium4용 HBM 공급 놓고 삼성전자·SK하이닉스와 협상",
+        "url": "https://www.reuters.com/world/asia-pacific/amazon-talks-samsung-sk-hynix-over-hbm-supply-trainium4-2026-12-11/",
+        "reason": "중요한 메모리 공급망 후보지만 Trainium4 메모리 협상은 12월 5일 원고에서 이미 다뤘고 이번 보도에서 독립적인 계약확정·물량 변화가 확인되지 않았다."
+      },
+      {
+        "title": "제이케이시냅스, 차세대 HBM 공정용 특수 세정 소재 양산 체제 구축",
+        "url": "https://www.etoday.co.kr/news/view/2534961",
+        "reason": "소재 양산 후보로 확인했으나 고객·공급규모와 AI반도체 산업 파급이 국내 NPU 가격·수요검증과 전력·금융 후보보다 제한적이었다."
+      },
+      {
+        "title": "AI 추론 서비스 인프라, LLM 특화 반도체로 효율 개선",
+        "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=76434",
+        "reason": "하이퍼엑셀 기술 설명을 중심으로 한 보도로 같은 회사·제품의 가격과 양산 변화보다 별도 신규 사건이 약해 통합하지 않고 제외했다."
+      }
+    ],
+    "count_reason": "기본 6건을 유지했다. 국내 NPU의 원가·가격전략과 공공 수요자 맞춤검증, 모델·커널 최적화, 글로벌 가속기 소유·임대 전환, 전력망 접속 지연, 프로젝트금융 중단이 서로 다른 기술·시장·인프라 단계를 보여준다. 추가 후보는 최근 원고 중복, 공식 원문 부족 또는 실행단계가 상대적으로 약했다.",
+    "company_overlap_review": "NVIDIA는 4번의 공급·소유모델 주체이자 6번 Nscale 금융생태계의 투자자로 반복되지만, 4번은 수출통제 대응으로 지역 클라우드 공급계약을 바꾸는 사건이고 6번은 별도 사업자의 웨스트버지니아 건설금융 중단으로 원문·주체·실행결과가 독립적이다. 하이퍼엑셀은 1번에서만 중심기업이며, 2번의 복수 NPU와 3번의 SK텔레콤·노타도 서로 다른 수요·SW 사건이다.",
+    "candidate_counts": {
+      "discovered": 3740,
+      "time_eligible": 2136,
+      "independent_events": 19,
+      "verified": 12,
+      "selected": 6,
+      "basis": "docs/data/archive/2026-12의 part-001부터 part-038까지 읽어 2026-12-09 09:30 KST 초과~2026-12-12 09:30 KST 이하 3,740개 고유 URL을 확인했다. 이 중 48시간 범위는 2,136개, 24시간 범위는 735개였고 직접 보완검색으로 마감 전 공개된 NVIDIA Reuters 기사 등을 추가 확인했다. 반복보도를 사건 단위로 묶어 업무 관련성이 높은 독립 사건 19건을 비교하고 공개 본문·공식자료까지 검증한 12건 중 6건을 선정했다. collection 실행은 00:22:07 KST(raw 2,493·recent 2,374·unique/archive 2,000, 42 ok·3 empty)와 00:34:56 KST(raw 2,534·recent 2,416·unique/archive 2,016, 43 ok·2 empty)뿐이며 09:20·09:27 완료 기록은 없었다."
+    },
+    "history_review": {
+      "start_date": "2026-11-28",
+      "end_date": "2026-12-11",
+      "checked_dates": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "note": "GitHub main의 14개 ready 원고를 제목·주요 사실·event_id·원문·출처까지 읽어 사건 단위로 비교했다. 하이퍼엑셀은 11월 28일 LPDDR 조달요청·제품계획에서 실제 카드가격 최대 50% 조정으로 진전돼 material_update로 기록했다. 공공기관 100곳 도입, Trainium4 메모리 협상, 최근 NVIDIA 금융보증은 중복 또는 별도 사건 여부를 검토했다. HS효성 공공 RAG 복수 NPU PoC, SKT·노타 최적화, NVIDIA 소유·임대 모델, ERCOT 18건 지연, Nscale 공사중단은 최근 14일 선정 원고와 같은 사건이 없다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-11-28"
+        ],
+        "note": "11월 28일 원고는 하이퍼엑셀의 LPDDR 공급요청과 2027년 제품계획을 다뤘고 이번에는 메모리 가격 상승에 따른 실제 카드가격 조정과 생산목표가 공개됐다.",
+        "new_fact": "베르다 PCIe 카드의 검토가격이 약 5,000달러에서 최대 7,500달러로 조정됐고 내년 하반기 월 1,000장 생산목표가 제시됐다.",
+        "evidence_url": "https://www.thelec.kr/news/articleView.html?idxno=66699"
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "HS효성인포메이션이 한 공공기관 RAG에서 퀄컴·퓨리오사AI NPU를 함께 비교한 PoC와 통합검증 절차는 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "SK텔레콤·노타가 A.X K2 전문가 모듈 축소와 커널 최적화의 지연·처리량 결과를 공개한 사건은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "NVIDIA의 기존 투자·보증 공시와 달리 지역 클라우드 장비의 전수명 소유권 유지와 Vera Rubin 전용 공급조건은 새 공급모델 사건이다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "ERCOT 감사 후 AI 관련 개발 18건·11GW를 지연하고 429개 시설의 접속수요를 공개한 사건은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "Nscale의 Monarch 캠퍼스 공사중단은 12월 11일 원고에서 제외 후보로 검토됐지만 최근 14일 선정 원고에는 같은 사건이 없으며, 이번 회차에는 실제 건설중단의 산업적 중요성을 독립 비교해 선정했다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 11일 국산 NPU 리벨리온 퓨리오사AI 딥엑스 모빌린트 하이퍼엑셀; 하이퍼엑셀 베르다 가격 메모리; HS효성인포메이션 공공기관 NPU PoC",
+          "official_sources": "디일렉 공개 전문 https://www.thelec.kr/news/articleView.html?idxno=66699, 디지털데일리 공개 API·본문, 산업부 공공구매 브리핑 https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156793087를 확인했다.",
+          "result": "하이퍼엑셀 가격조정과 HS효성 공공기관 복수 NPU PoC를 선정했다. 직전 회차의 공공구매·개별 기업 사건은 중복 제외했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr 2026년 12월 11일 AI반도체 NPU 공공기관 조달 실증; 지자체 AI반도체 국비 예산 도입 구매 실증",
+          "official_sources": "산업통상부 12월 10일 공공기관 CIO-팹리스 간담회와 협력선언문, NIPA AX 실증지원·AI반도체 응용실증지원 공개 사업자료를 확인했다.",
+          "result": "새 중앙·지방 예산 확정이나 조달계약은 추가 확인되지 않았다. 100개 공공기관 도입 발표는 전 회차 중복이고, 공공기관 RAG 복수 NPU PoC는 별도 현장수요로 선정했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "Nvidia regional cloud retain ownership rental Vera Rubin December 11 2026; Nscale financing pause Anthropic data center; Cloudflare Infire open source official; Amazon Trainium4 HBM",
+          "official_sources": "Jensen Huang 의회 준비서면 https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf, Reuters NVIDIA 임대모델 기사, Nscale 관련 Reuters·TechCrunch·Guardian 공개본문을 확인했다.",
+          "result": "NVIDIA 소유·임대 전환과 Nscale 건설금융 중단을 독립 사건으로 선정했다. Trainium4는 최근 원고 중복, Infire는 이번 공개의 공식 근거 부족으로 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "2026년 12월 10일 11일 ROCm 커널 런타임 NPU GPU 추론 최적화; SKT 노타 A.X K2 expert pruning TTFT; Cloudflare Infire RDMA",
+          "official_sources": "SK텔레콤 뉴스룸 https://news.sktelecom.com/233826와 연합뉴스 공개 전문, Cloudflare 기존 Infire·분리서빙 기술블로그를 확인했다.",
+          "result": "SKT·노타의 프루닝·엔진·커널 결합 최적화를 선정했다. Cloudflare 보도는 기존 기술과 이번 오픈소스 사건을 공식적으로 구분하기 어려워 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "December 11 2026 HBM packaging interconnect AI data center power financing; Texas 18 AI projects ERCOT 11 GW; Nscale Monarch financing; 한국 반도체 클러스터 전력 용수 인허가",
+          "official_sources": "ERCOT Data Center State and Community Impact Report, Bloomberg Law 공개본문, Reuters·TechCrunch·Guardian Nscale 기사, 디일렉 하이퍼엑셀 원문을 확인했다.",
+          "result": "메모리 원가의 NPU 가격전가, ERCOT 전력망 심사, Nscale 프로젝트금융 중단을 선정했다. 통상 HBM·소재·장비 보도는 후순위로 뒀다."
+        }
+      },
+      "alternative_sources": "아카이브의 Google News 링크는 원문 제목·공개시각 확인에만 사용하고 직접 공개된 기사·기업 뉴스룸·공식 PDF로 대조했다. 디지털데일리 직접 페이지 접근이 제한된 환경에서는 공개 API의 기사코드·본문·게시시각을 확인했다. Reuters Nscale 사건은 TechCrunch와 Guardian 공개 전문으로 단계·용량·자금조달 발언을 교차확인했다. 당일 09:20·09:27 수집 공백은 공식자료와 직접 검색으로 보완했으며, 오류·미확인을 후보 없음으로 기록하지 않았다."
+    }
+  }
+}
+
