@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-13",
+  "cutoff_at": "2026-12-13T09:30:00+09:00",
+  "window_start": "2026-12-12T09:30:00+09:00",
+  "created_at": "2026-12-13T09:54:49+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "한빛·고리·한울 원전의 사용후핵연료 저장률이 각각 86.0%, 93.4%, 75.4%로 집계됐고, 호남·부산·경북 반도체 거점의 생산 확대 시점과 저장시설 포화 예상 시점이 2028~2031년에 겹친다.",
+        "반도체 클러스터의 전력 리스크가 발전설비와 송전망뿐 아니라 원전 저장시설 인허가·건설 일정까지 확장되면서 산업단지 가동계획과 전원 유지계획의 동시 검증이 중요해졌다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "AMD의 MOAT는 CUDA 프로젝트 후보 587개를 검토해 127개를 ROCm·HIP으로 이식하고 자체 시험을 통과시켰으며, 상류 프로젝트에 제출한 PR 119건 중 38건이 병합되거나 반영됐다.",
+        "AI 에이전트가 포팅 규모를 넓혔지만 1,992회의 빌드 실패와 실제 AMD 하드웨어 검증, 사람의 PR 승인을 거쳐야 했다는 점은 가속기 전환의 병목이 자동 코드 변환만으로 해소되지 않음을 보여준다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "Covex Neuron은 AWS Trainium2 한 대에서 1.1조 매개변수 모델을 구동하며, 디코드 버킷 조정 뒤 단일 사용자 처리량을 14.0에서 19.9토큰/초로, 4명 동시 처리량을 11.5에서 12.8토큰/초로 높인 예비 결과를 공개했다.",
+        "vLLM 호환 API와 NKI 커널을 결합한 신생 오픈소스가 Trainium의 운영 경로를 넓히는 가운데, 별도 인스턴스에서 측정된 예비 수치는 같은 환경의 재검증과 고동시성 구간 확인이 다음 판단 기준이다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "익산 상생포럼은 지역 기업 62곳 가운데 반도체 전·후공정에 직접 납품 가능한 핵심 소부장 기업을 26곳·41.9%로 분류하고, 2027년 기반 조성부터 2030년 자립 고도화까지 단계별 구상을 제시했다.",
+        "지역 반도체 구상이 기업 수 집계에서 공급역량 분류와 실증평가센터·광역분업 논의로 구체화됐지만, 포럼 제안을 실제 수요기업·투자·사업 일정과 연결하는 검증이 남아 있다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "한빛·고리·한울 저장시설 포화 시점, 반도체 거점 가동계획과 겹쳐",
+      "category": "반도체 산업기반·전력",
+      "collected_at": "2026-12-13T08:02:24.774+09:00",
+      "original_published_at": "2026-12-13T05:36:00+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44M21QZUY2M0pra1FhNHF5SmpmVF9LeGtEUHJ2aUNWYjM5N21wbTZ4ZUw4LVIyWjU5SzJnVUtPYmNJcDdlWmdQVzlaMm9xSzBKRGZna2stb3Nmc0RDY0J5WDdDU2xjaENndFpj0gFwQVVfeXFMTmUtc0R6ZndNZTJRQzlYRDlfa241QkxHRWZOX0diSFlCVTZSWV9sWlN6dXhOYjRkR081UGNuVmdRYkp3cHA4VjlGRFdMcU5oOE9qZG1BWEM3VnNRWWE2ZWU1MTNWQ0RLMWZiQldCZjBxNQ?oc=5",
+      "event_id": "korea-semiconductor-regions-nuclear-spent-fuel-storage-schedule-2026-12-13",
+      "event_first_published_at": "2026-12-13T05:36:00+09:00",
+      "event_evidence_url": "https://www.mt.co.kr/amp/economy/2026/12/13/2026121111090317304",
+      "selection_tier": "primary",
+      "main_points": [
+        "한국수력원자력 자료를 인용한 보도에 따르면 한빛·고리·한울 원자력본부의 사용후핵연료 저장률은 각각 86.0%, 93.4%, 75.4%다. 한빛은 2030년, 한울은 2031년 포화가 예상되고, 고리는 조밀저장대 설치가 지연되면 포화 시점이 2032년에서 2028년으로 당겨질 수 있다.",
+        "이 일정은 2030년 6월 첫 상업 양산을 목표로 제시한 호남권 반도체 클러스터 구상, 부산 기장 전력반도체 단지, 구미 반도체 특화단지의 생산 확대 시기와 맞물린다. 호남권 800조원은 전체 클러스터 투자 구상 규모이며, 개별 전력사업 예산이나 집행액을 뜻하지 않는다.",
+        "한수원은 세 본부에 총 1조4,579억원을 투입해 1만1,581다발 규모의 부지 내 건식저장시설을 짓는 계획을 추진한다. 한빛은 2030년 7월, 고리와 한울은 2031년 가동을 목표로 해 예상 포화 연도와 시설 가동 시점 사이의 여유가 짧다."
+      ],
+      "importance": [
+        "반도체 산업단지의 전력 병목이 발전용량·송전망 확보를 넘어 기존 원전의 계속운전과 사용후핵연료 저장능력까지 연결된다는 점이 구체적인 수치와 일정으로 드러났다. 건식저장시설 인허가나 공사가 늦어지면 이미 확보한 발전설비도 계획대로 활용하기 어려울 수 있다.",
+        "호남·부산·경북의 서로 다른 반도체 거점이 유사한 저장시설 일정 위험에 노출돼 있어 개별 산단 차원의 전력계약만으로는 리스크를 충분히 설명하기 어렵다. 산업입지 계획과 전원·연료주기 시설 계획의 시간표를 함께 맞추는 문제가 지역 반도체 투자 실행의 공통 조건이 됐다."
+      ],
+      "implications": [
+        "반도체 클러스터의 단계별 팹 가동률과 전력수요를 원전 계속운전, 건식저장시설 인허가·착공·가동 일정에 연결해 시나리오별로 점검할 필요가 있다. 저장시설 일정이 늦어질 경우 사용할 대체 전원과 송전망 보강의 도달 시점까지 함께 비교해야 실제 공급 안정성을 판단할 수 있다.",
+        "한빛의 시설 가동 목표가 포화 예상 시점보다 한 달 늦고 고리·한울도 완충기간이 제한적이라는 보도 내용은 공정 지연 민감도가 높다는 뜻이다. 반도체 투자협약이나 산단 분양 단계에서도 전력 총량뿐 아니라 기반시설별 선행조건과 지연 책임을 구분하는 방식이 중요해진다.",
+        "향후에는 한빛·고리·한울의 인허가 심사 진행, 조밀저장대 설치, 계속운전 결정과 지역 반도체 팹의 실제 착공·양산 일정 변화를 함께 추적해야 한다. 계획상 총투자 구상과 실제 집행액, 저장시설 사업비와 반도체 개별사업 예산도 분리해 볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "반도체 특구 짓는데 원전은 멈춘다…호남·부산·경북 '2030년 포화' 역설",
+          "publisher": "머니투데이",
+          "published_at": "2026-12-13T05:36:00+09:00",
+          "url": "https://www.mt.co.kr/amp/economy/2026/12/13/2026121111090317304",
+          "verification": "full_text",
+          "verified_at": "2026-12-13T09:50:25+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "AMD MOAT, CUDA 프로젝트 127개를 ROCm으로 이식·검증",
+      "category": "가속기 운영 SW·개발자 생태계",
+      "collected_at": "2026-12-12T15:30:48.241+09:00",
+      "original_published_at": "2026-12-12T10:42:33+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY2JyVFVHdXpDMjhkUDJ0eTAtZEs0eWFBQVNKTjBpVnl4d1JIMGhvNWFMLUdRQ0U3VHU2SnlaM0R6UTBKUTlnaWloSG9nTkRnMzZwdGtHVkllZzRpTVo1UEt4QVRoRU9kYlgzZkpwX1lROXhyS1UzX0tGQ2pUYV9rNHBrRmdYUQ?oc=5",
+      "event_id": "amd-moat-127-cuda-to-rocm-validated-ports-2026-12-11",
+      "event_first_published_at": "2026-12-11",
+      "event_evidence_url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "selection_tier": "supplement",
+      "recency_evidence": "AMD 공식 블로그는 2026-12-11 날짜만 표시하지만 2026-12-12 01:20 KST에 공개된 Phoronix 보도와 15:30 KST 아카이브 수집 기록에서 127개 포트·119개 PR·38개 병합 수치가 마감 전 공개된 사실을 확인했다.",
+      "main_points": [
+        "AMD의 MOAT는 2026년 11월 30일 기준 CUDA 프로젝트 후보 587개를 검토해 179개를 AMD-Ecosystem으로 포크했고, 127개를 ROCm·HIP으로 이식해 각 프로젝트의 자체 테스트를 AMD GPU에서 통과시켰다. 이 가운데 105개는 wave32·wave64와 Windows 환경까지 검증했다.",
+        "상류 프로젝트에 제출한 PR은 119건으로 38건이 병합되거나 반영됐고, 77건은 열려 있으며 4건은 닫혔다. 파이프라인은 약 1억1,100만개의 에이전트 토큰을 사용하고 6,257회의 빌드 중 1,992회 실패를 거쳤으며, 모든 외부 PR은 사람이 승인했다.",
+        "검증 과정에서 이식 대상 프로젝트 40개에 걸친 잠재 버그 최소 70건, ROCm·AMD GPU 라이브러리 이슈 45건, LLVM 컴파일러 버그 8건이 확인됐다. 완료 기준은 자동 변환 성공이 아니라 실제 하드웨어에서 원 프로젝트의 테스트를 통과하는 것이며, AMD는 성능 향상 수치를 이번 결과에 포함하지 않았다."
+      ],
+      "importance": [
+        "CUDA 종속성을 줄이려는 시도가 개별 라이브러리 수작업에서 에이전트 기반 대량 이식·검증 파이프라인으로 확장됐다. 다만 완료된 127개 포트 가운데 상류에 반영된 PR은 38건이어서 코드 변환, 하드웨어 검증, 커뮤니티 채택이 서로 다른 단계임을 보여준다.",
+        "실패한 빌드와 발견된 런타임·컴파일러 버그 수는 가속기 전환 비용의 상당 부분이 API 치환보다 테스트·디버깅·상류 유지보수에 있음을 수치로 드러낸다. 이는 GPU 선택권 확대가 하드웨어 공급뿐 아니라 오픈소스 프로젝트별 호환성과 유지관리 역량에 좌우된다는 의미다."
+      ],
+      "implications": [
+        "ROCm 생태계는 지원 프로젝트 수보다 실제 테스트 통과 범위와 상류 반영률을 함께 봐야 한다. wave32·wave64, Linux·Windows, GPU 세대별 검증 범위가 공개되면 도입기관은 자체 워크로드에서 필요한 이식 위험을 더 구체적으로 추정할 수 있다.",
+        "국산 NPU와 이기종 가속기 생태계에도 모델·커널 자동 변환만 제공하는 방식보다 원 프로젝트 테스트, 실제 하드웨어 CI, 상류 PR 관리까지 연결된 전환 체계가 중요하다. 포팅 건수와 별도로 병합률, 회귀결함, 유지보수 주체를 평가하면 단기 데모와 지속 가능한 소프트웨어 지원을 구분할 수 있다.",
+        "향후 관찰 지점은 열려 있는 77개 PR의 반영 속도, 이식 프로젝트의 성능·정확도 회귀, 신규 ROCm 버전에서의 지속 검증이다. 127개 포트가 사용자 채택과 장기 유지관리로 이어지는지가 MOAT의 산업적 효과를 결정한다."
+      ],
+      "sources": [
+        {
+          "title": "Scaling CUDA to ROCm Porting with AI Agents and Hardware-in-the-Loop Validation",
+          "publisher": "AMD ROCm Blog",
+          "published_at": "2026-12-11",
+          "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-13T09:50:25+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "공식 페이지는 2026-12-11로 날짜만 표시한다. 동일 수치를 담은 Phoronix 보도가 2026-12-12 01:20 KST에 공개됐고 Google News 아카이브가 2026-12-12 15:30:48 KST에 수집해 핵심 내용이 2026-12-13 09:30 KST 전에 공개됐음을 확인했다. 공식 페이지에서 수정시각 표시는 발견되지 않았으며 수치와 본문을 직접 대조했다."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Covex Neuron, Trainium2 장문맥 추론에 vLLM·NKI 최적화 공개",
+      "category": "가속기 운영 SW·Trainium",
+      "collected_at": "2026-12-13T08:02:24.774+09:00",
+      "original_published_at": "2026-12-13T00:26:13+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZFVnLXJnVUVhYnh4SGI3OWxIZmp0bU5aaWd6TEpDby1KUXpaaklXQkNjYUppcE9BOGlNSkRLbEJkRXBjdUJsdXRkY1EtWFZPQ2IxQlB0WjZhQk5abUp6VjIzdm9KY0FXOFdzd0xWLTZRb0k0QVR5WnEzbVdDeXFDMkNma0xMV2pVVDdKb1hQMVZQQ2RzTU45TVB4enFaeEctOVhpckg5UkZORVBCYXVRWlJSLWZUdw?oc=5",
+      "event_id": "covex-neuron-trainium2-decode-buckets-throughput-update-2026-12-11",
+      "event_first_published_at": "2026-12-11T10:05:49+09:00",
+      "event_evidence_url": "https://github.com/Covex-Code/covex-neuron/commit/df459ceaf7ac5a0daf5d3a34a2fedf0da516d35a",
+      "selection_tier": "supplement",
+      "main_points": [
+        "Covex Neuron은 AWS Trainium용 vLLM 포크로 연속 배칭, 슬라이딩 윈도와 전역 KV 캐시의 문맥 병렬화, 사용자 정의 NKI MoE·어텐션 커널을 결합한다. 공개 구성은 Trainium2 칩 16개가 들어간 trn2.48xlarge 한 대에서 1.1조 매개변수 Amazon Ergo 모델과 512K 문맥을 최대 32명 동시 사용자까지 서비스한다.",
+        "12월 5~6일 한 시간씩 측정한 기준선은 동시 사용자 C1·C4·C8·C16·C24·C32에서 사용자당 P90 처리량이 각각 14.0, 11.5, 4.34, 0.97, 0.57, 0.46토큰/초였다. 12월 10일 디코드 버킷 2·4를 추가한 예비 측정에서는 C1이 19.9토큰/초로 42%, C4가 12.8토큰/초로 11% 높아졌다.",
+        "예비 측정은 기준선과 다른 trn2.48xlarge 인스턴스에서 수행됐고 C1과 C4에 프로파일링 오류 한 건이 있었으며 C8 이상은 다시 측정하지 않았다. 저장소는 결과를 동일 인스턴스 A/B 검증 전의 예비치로 표시하고, 벤치마크 데이터와 채점 스크립트를 함께 공개했다."
+      ],
+      "importance": [
+        "Trainium의 경쟁력이 칩 공급과 클라우드 가격만이 아니라 vLLM 호환 API, KV 캐시 배치, NKI 커널 등 운영 소프트웨어 계층에서 형성되고 있음을 보여준다. 초대형 MoE와 장문맥을 단일 인스턴스에 배치한 공개 구성은 비CUDA 가속기의 실제 서비스 경로가 구체화되는 사례다.",
+        "동시에 처리량 개선 수치가 제한된 동시성 구간과 별도 인스턴스의 예비 실험이라는 점은 최적화 발표를 곧바로 범용 성능우위로 해석하기 어렵게 한다. 재현 가능한 설정과 한계를 함께 공개한 것은 가속기 운영 SW를 비교할 때 필요한 검증 기준을 제시한다."
+      ],
+      "implications": [
+        "이기종 가속기 시장에서는 OpenAI 호환 API처럼 상위 애플리케이션 변경을 줄이는 인터페이스와 하드웨어 전용 커널을 동시에 제공하는 구조가 확산될 가능성이 크다. 국산 NPU도 기존 추론 프레임워크와의 호환 범위, 장문맥·MoE 지원, 운영 관측성을 같은 수준에서 설명할수록 도입 전환비용을 낮출 수 있다.",
+        "성능 검토에서는 평균 토큰 처리량만 보지 말고 동시 사용자별 P90, 최초 응답 지연, 정확도와 비용을 동일 인스턴스에서 비교해야 한다. Covex가 공개한 고동시성 급락 곡선은 특정 최적화가 어느 부하구간에서 효과를 내는지 분리해 보는 필요성을 보여준다.",
+        "후속 확인 대상은 같은 인스턴스 A/B 재실험, C8~C32 구간의 재측정, 상류 vLLM-Neuron과의 변경분 유지관리다. 빠르게 성장한 신생 저장소가 안정적인 릴리스·보안·회귀검증 체계를 갖추는지도 실제 운영 채택의 변수다."
+      ],
+      "sources": [
+        {
+          "title": "Covex-Code/covex-neuron: LLM inference engine for AWS Trainium built on vLLM",
+          "publisher": "LavX News",
+          "published_at": "2026-12-13T00:26:13+09:00",
+          "url": "https://news.lavx.hu/article/covex-code-covex-neuron-llm-inference-engine-for-aws-trainium-built-on-vllm-2026-12-12",
+          "verification": "full_text",
+          "verified_at": "2026-12-13T09:50:25+09:00"
+        },
+        {
+          "title": "contrib/ergo: decode batch buckets 2 and 4 (AgentX c1 +42%, c4 +11%)",
+          "publisher": "Covex-Code GitHub",
+          "published_at": "2026-12-11T10:05:49+09:00",
+          "url": "https://github.com/Covex-Code/covex-neuron/commit/df459ceaf7ac5a0daf5d3a34a2fedf0da516d35a",
+          "verification": "public_primary",
+          "verified_at": "2026-12-13T09:50:25+09:00"
+        },
+        {
+          "title": "Covex Neuron README and reproducible AgentX benchmark table",
+          "publisher": "Covex-Code GitHub",
+          "published_at": "2026-12-12T12:01:31+09:00",
+          "url": "https://github.com/Covex-Code/covex-neuron",
+          "verification": "public_primary",
+          "verified_at": "2026-12-13T09:50:25+09:00"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "익산 포럼, AI반도체 소부장 26개 핵심기업·단계별 실증 구상 제시",
+      "category": "지역 반도체 정책·공급망",
+      "collected_at": "2026-12-12T15:30:48.241+09:00",
+      "original_published_at": "2026-12-12T11:41:20+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFdXNTMHl0b2VpRTFGY0E0cGsyN1JVb2Jtd1hITjQyb1NuRGdlQmc2eDVvZXJGbXlpUXdQWURVeURvUTY5VDgyNW51VWFMWjY4OUxqdnE0cDRwZzdiX2tfMGJDdjBtUVBaQVNJ?oc=5",
+      "event_id": "iksan-ai-semiconductor-materials-cluster-forum-roadmap-2026-12-12",
+      "event_first_published_at": "2026-12-12T11:41:20+09:00",
+      "event_evidence_url": "https://m.pressian.com/m/pages/articles/2026121211052116592",
+      "selection_tier": "primary",
+      "main_points": [
+        "전북교수연구자연합이 12월 11일 익산시청에서 개최한 상생포럼에는 약 300명이 참석했고, 장윤석 한국항공대 교수는 익산 AI반도체 핵심 소부장 클러스터의 단계별 구상을 발표했다. 제안은 2027년까지 기반을 조성하고 2028~2029년 실증을 확산한 뒤 2030년부터 자립 고도화로 전환하는 순서다.",
+        "발표에서 익산 지역 기업 62곳을 AI반도체 가치사슬 기준으로 분류한 결과 전·후공정에 직접 납품 가능한 핵심 소부장 기업은 26곳·41.9%였다. 인프라·배관·자연순환 분야와 범용제조·단순임가공 분야는 각각 14곳·22.6%로 분류됐다.",
+        "전략 적용 대상으로는 익산 소재, 군산 원료, 완주·전주 소재를 연계한 4개 시·군 광역분업과 초고순도 소재 실증평가센터 우선 건립, 기존 케미컬·소재 앵커기업 26곳의 역량 강화가 제시됐다. 핵심·순환 소부장 기업 40곳 육성은 발표자가 분석한 기대효과이며 포럼에서 제안된 로드맵이다."
+      ],
+      "importance": [
+        "지역 반도체 구상이 산업단지 지정이나 전체 기업 수를 제시하는 수준에서 벗어나 기업별 직접 납품 가능성과 실증 인프라 수요를 구분하기 시작했다. 62개 연관기업 중 핵심기업이 26개라는 분류는 지역 공급망의 현재 기반과 보완해야 할 구간을 동시에 보여준다.",
+        "전북의 화학소재 기반을 AI반도체 가치사슬과 연결하려면 기업유치 숫자보다 수요기업의 품질인증·공정검증과 반복 납품이 중요하다. 초고순도 소재 실증평가센터와 시·군 분업 제안은 이러한 전환에 필요한 공통 인프라를 구체화한 점에서 산업적 의미가 있다."
+      ],
+      "implications": [
+        "향후 사업기획에서는 26개 핵심기업의 실제 제품, 고객 인증단계, 생산능력과 투자계획을 기업별로 검증해야 한다. 인프라·범용제조 기업이 반도체 공급망으로 전환하는 데 필요한 품질체계와 공동개발 수요를 분리하면 지원수단을 더 정확히 설계할 수 있다.",
+        "실증평가센터는 기존 국내 시험·인증시설과의 역할 중복, 지역 앵커기업의 공동사용 의향, 운영비 부담을 먼저 확인할 필요가 있다. 군산·익산·완주·전주의 분업도 물류·용수·전력·폐수처리와 고객 접근성을 포함한 가치사슬 단위로 검토해야 한다.",
+        "다음 판단 지점은 포럼 제안이 익산시 기본계획, 예산안, 국가사업 기획과 기업 투자로 연결되는지다. 2027년 기반조성이라는 일정이 구체적인 시행주체·재원·수요기업으로 전환될 때 지역 클러스터의 실행력을 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "익산 AI반도체 소부장 클러스터 성공 조건?…전교련 주최 '전북 상생포럼' 열기 후끈",
+          "publisher": "프레시안",
+          "published_at": "2026-12-12T11:41:20+09:00",
+          "url": "https://m.pressian.com/m/pages/articles/2026121211052116592",
+          "verification": "full_text",
+          "verified_at": "2026-12-13T09:50:25+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "국내 NPU 기업·수요기관 후보를 전체 아카이브와 공개 검색으로 확인했다. 브레인치즈의 국산 NPU 기반 군 시설 통합운용체계 보도는 회사 제품 사양과 기사 공개시각은 확인됐지만 해당 체계의 공개 본문을 충분히 읽지 못해 제외했다. 12월 12일 하이퍼엑셀·HS효성·SKT·노타 사건과 직전 14일 리벨리온·퓨리오사AI·딥엑스·모빌린트 사건은 실질적 추가 사실이 없어 재선정하지 않았다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP, 중앙·지방 공공기관, 테크노파크, 지역 예산·조달·실증 후보를 확인했다. 익산 포럼에서 62개 연관기업 중 26개 핵심 소부장 기업과 2027~2030 단계별 제안이 처음 공개돼 선정했다. 광주의 컴퓨팅 자원 개방 보도는 기존 GPU 지원과 과거 NPU 예산을 재서술한 내용으로 판단했다. 당일 collection은 00:00·08:02 KST 두 차례뿐이고 09:20·09:27 실행이 없으며, mobilint-global과 nipa-ai-chip이 empty여서 수집 공백을 직접 검색으로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "GPU·TPU·Trainium과 전략적 인수·제휴, 이기종 가속기 금융·공급 후보를 비교했다. Covex Neuron의 Trainium2 장문맥 추론 최적화는 48시간 보완범위의 코드 변경과 마감 전 공개된 벤치마크를 확인해 선정했다. SGLang-Neuron v0.1.0은 공식 발표가 11월 12일이어서 새 기사만으로 신규 사건이 되지 않았고, NVIDIA 공급·Nscale 금융 사건은 12월 12일 원고 중복으로 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "ROCm·CUDA 이식, vLLM·SGLang·Trainium 런타임, 커널·오케스트레이션 후보를 점검했다. AMD MOAT의 127개 포트·119개 상류 PR과 Covex Neuron의 디코드 버킷 예비 성능을 공식 블로그·공개 저장소·본문으로 검증해 선정했다. WeaveLayer는 원 논문 공개일이 12월 2일, TensorFlow 유지관리 방침은 12월 9일이어서 분석기간 밖 사건으로 제외했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·패키징·인터커넥트와 국내 반도체 클러스터 전력·용수·인허가, 글로벌 데이터센터 금융을 확인했다. 한빛·고리·한울의 저장률과 건식저장시설 가동 일정이 호남·부산·경북 반도체 거점 일정과 겹치는 보도를 선정했다. 통상적인 HBM 공급전망과 Amazon HBM 협상은 최근 원고 중복, ERCOT·Nscale 후속보도는 12월 12일 사건 중복으로 제외했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "반도체 클러스터 전력 병목이 원전 사용후핵연료 저장시설의 포화·인허가 일정과 직접 연결된다는 새 수치가 공개돼 국내 산업기반 투자 실행에 중요하다."
+      },
+      {
+        "article_number": 2,
+        "reason": "CUDA 종속성 완화를 위해 127개 프로젝트를 실제 AMD 하드웨어에서 검증하고 상류 반영률·실패·버그 수까지 공개해 가속기 전환 비용을 구체화했다."
+      },
+      {
+        "article_number": 3,
+        "reason": "Trainium에서 vLLM 호환 런타임과 NKI 커널을 결합한 운영 경로와 부하구간별 예비 성능이 공개돼 이기종 가속기 SW 경쟁을 판단할 수 있다."
+      },
+      {
+        "article_number": 4,
+        "reason": "익산의 반도체 연관기업을 직접 납품 가능성으로 분류하고 실증평가센터·광역분업을 제안해 지역 소부장 사업기획의 검증 대상을 구체화했다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "브레인치즈, 국산 NPU 기반 軍 시설 안전·경계 AI 통합운용체계 공개",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rcWRLYjNncjhzOUNpbk9yNV9vOTNKS3kycjFEdlZGRjhDM0hMcmpraGJrNWRwVk5DcGxYbzB4d0ExWWNYaUIweEVfTlNicHVO?oc=5",
+        "reason": "국산 NPU 수요후보로 우선 검토했지만 공개 검색에서는 기사 제목과 회사의 일반 제품 사양만 확인됐고 군 시설 체계의 주체·도입단계·검증범위를 설명하는 공개 본문을 충분히 읽지 못했다."
+      },
+      {
+        "title": "LMSYS: SGLang-Neuron brings Trainium support, minus the API switch",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WcGU3Z3czVFRBT2N0c2ctOFFRZFVsM2hYUGQ4a25vcWIxcXloNVdWNk5kQ1FuSU1pT092MjRZU3o2dw?oc=5",
+        "reason": "공식 SGLang-Neuron v0.1.0 발표일이 2026년 11월 12일로 확인돼 12월 12일 재소개 기사를 신규 사건으로 보지 않았다."
+      },
+      {
+        "title": "Nvidia engineer says agent-built WeaveLayer beats vLLM throughput by 144%",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1I3QkNYSlk0aWZBSzdhaG90ZDBGS3padmRtcnZ4MTk3WTdmZ1gyM1BTYzBCazk4cTRYTXNSb1N6V0VBQ2lHUWNzN1lYeTlsZUJMLXptVUxHUEgyNnNERWk2NGFDUmt3MDZYc2VkODU4b05yS01QbkhUNHJhUHRmQlAyN0xtc3ZRMktUUE1zeHFvUzNSLXlSQg?oc=5",
+        "reason": "핵심 근거인 arXiv 논문이 12월 2일 공개된 사건으로 확인돼 새 기사 날짜만으로 분석기간에 포함하지 않았다."
+      },
+      {
+        "title": "Google Reaffirms Its TensorFlow Maintenance Plan",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOGhaQ2NHeG12QnpjSGpvdWxBSmhwSjZPN3p2eVZqZVVFRTFXUm5OWExMRldKZE5ZWEYtSUQtNDFHOFJ6VGVvbGk4cjlyRlFCUk5nRkhTTjJUSlV3NTM5NVpPWXdCNkJDNkw2QkVTNlFud3ItNl9VeFM0RjZGSEFieTlFMTVQVHV2OWc?oc=5",
+        "reason": "Google의 공식 유지관리 방침 공개가 12월 9일이어서 48시간 보완범위 밖이며, 후속보도에서 독립적인 새 실행결과가 확인되지 않았다."
+      },
+      {
+        "title": "2026 Micro Center Austin Dual Arc Pro B70 Independent Serving and vLLM",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUk5FdlFwYm9BTV9Nay1aTU5wM2RxTERndXRMc2taeXNLNFVobnJMdldiRkdvSy1BUHd1UnhNaTJNaUxVQWpVLWVvNGhCVERqYUJWU2lJLWFIM2lmeC1YTjdQaFBfNE0tRTVXd3RKWG5GV01mS1NaenZld2FfYXMyOTRIWHlQdHRyVDZEOXFHTTlteVRRZDJwQTRwMmVudEt3MnBzc2pHZWdtby1aYklPaElNTzIyRFRnbC0zbVJMblVhRFFMRG1QbzcyamwzVW0yMjZqSWREUm5vT1o4NW04c1hnc0JYS1R6c0Uzc2hHREY2WHdkREd6Mkl2QWc?oc=5",
+        "reason": "Intel Arc Pro B70 두 장으로 로컬 추론 시스템을 구성한 실험은 확인했지만 개인용 빌드 중심이고 고객·운영규모·생태계 변화가 선정 후보보다 제한적이었다."
+      },
+      {
+        "title": "AI 인프라 갖춘 광주, 하반기 컴퓨팅 자원 기업에 개방",
+        "url": "https://www.e-focus.co.kr/news/articleView.html?idxno=3002368",
+        "reason": "광주 GPU 자원개방과 과거 NPU 예산을 재정리한 보도로, 이번 분석기간에 처음 확정된 NPU 배정·조달·실증 성과를 확인하지 못했다."
+      }
+    ],
+    "count_reason": "다섯 영역의 추가 검색과 공식·대체 공개원문 확인을 완료했지만 검증 가능한 독립 신규 사건은 4건이었다. 국내 NPU 군 시설 후보는 공개 본문 부족, SGLang-Neuron·WeaveLayer·TensorFlow는 사건 최초 공개일이 기간 밖, 직전 회차의 NVIDIA·ERCOT·Nscale 사건은 중복이어서 오래된 기사나 범용 AI 뉴스로 기본 6건을 채우지 않았다.",
+    "company_overlap_review": "선정 기사 중심 주체는 한수원·지역 반도체 거점, AMD, Covex, 익산 지역 포럼으로 중복되지 않는다. 운영 SW 2건은 모두 비CUDA 생태계와 관련되지만 2번은 다수 CUDA 프로젝트의 ROCm 이식·상류 반영, 3번은 Trainium2 장문맥 추론 런타임·커널 최적화로 기술단계와 검증자료가 독립적이다.",
+    "candidate_counts": {
+      "discovered": 3365,
+      "time_eligible": 1452,
+      "independent_events": 17,
+      "verified": 9,
+      "selected": 4,
+      "basis": "최신 체크아웃에서 mail/candidates.py를 실행해 아카이브 전체와 72시간 후보를 읽었다. 48시간 범위 후보는 1,452건이며 그중 24시간 primary는 347건, supplement는 1,105건이었다. 반복보도를 사건 단위로 묶어 업무 관련성이 높은 독립 사건 17건을 비교하고 공개 전문·공식자료까지 확인한 9건 중 4건을 선정했다. 2026-12-13 collection은 00:00:01 KST(raw 2,295·recent 2,151·unique/archive 1,796, failed 없음·mobilint-global empty)와 08:02:16 KST(raw 2,197·recent 2,065·unique/archive 1,717, failed 없음·mobilint-global 및 nipa-ai-chip empty)였고 09:20·09:27 완료 기록은 없었다."
+    },
+    "history_review": {
+      "start_date": "2026-11-29",
+      "end_date": "2026-12-12",
+      "checked_dates": [
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "note": "GitHub main의 14개 ready 원고를 제목·주요 사실·event_id·원문·출처까지 읽어 사건 단위로 비교했다. 12월 12일 하이퍼엑셀·HS효성·SKT·NVIDIA·ERCOT·Nscale와 직전 회차의 국내 NPU 도입·계약·운영 SW 사건은 재게재하지 않았다. 원전 저장시설과 반도체 거점 일정의 결합, AMD MOAT의 대량 이식 검증, Covex Neuron의 48시간 내 코드·벤치마크 갱신, 익산 포럼의 기업 분류·단계별 제안은 최근 14일 선정 원고와 같은 사건이 없다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "한빛·고리·한울의 사용후핵연료 저장률과 건식저장시설 가동 시점을 반도체 거점 일정과 대조한 사건은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "AMD MOAT가 127개 CUDA 포트의 하드웨어 테스트, 상류 PR 현황과 실패·버그 수를 공개한 사건은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "Covex Neuron의 Trainium2용 vLLM·NKI 스택과 12월 11일 마감 전 공개된 디코드 버킷 예비 성능은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "익산 포럼에서 62개 연관기업을 공급역량별로 분류하고 2027~2030 단계별 구상을 제시한 결과는 최근 14일 원고에 없다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 12일 국산 NPU 실증 도입 공동개발 수요처 AI반도체 브레인치즈 군 시설; 브레인치즈 국산 NPU 기반 AI 통합운용체계; 리벨리온 퓨리오사AI 딥엑스 모빌린트 하이퍼엑셀 최근 발표",
+          "official_sources": "브레인치즈 공개 제품 페이지 https://www.braincheese.co.kr/ 와 문화일보 Google News 공개시각을 확인하고 회사 사양과 기사 제목을 대조했다.",
+          "result": "브레인치즈 후보는 제품의 NPU 사양은 확인했지만 군 시설 체계의 공개 본문이 부족해 제외했다. 직전 14일 기업 사건의 새로운 고객·계약·현장성과는 확인되지 않았다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr 2026년 12월 12일 AI반도체 NPU 사업 공고 정책; 2026년 12월 12일 지자체 AI반도체 NPU 국비 실증 조달 데이터센터; 익산 AI반도체 소부장 클러스터 상생포럼",
+          "official_sources": "과기정통부·NIPA·IITP 공개 뉴스룸·사업공고 검색과 프레시안 공개 전문 https://m.pressian.com/m/pages/articles/2026121211052116592, 익산시 AI산업 기본계획 공개 과업내용을 확인했다.",
+          "result": "마감 전 새 중앙정부 NPU 공고·배정은 확인되지 않았다. 익산 포럼의 기업 분류와 단계별 정책 제안을 선정하고, 광주 기사와 기존 공공구매 계획은 새 집행사실이 없어 제외했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 12 2026 AI accelerator official announcement GPU NPU TPU chip infrastructure; SGLang-Neuron Trainium support LMSYS December 2026; covex-neuron GitHub Trainium vLLM; accelerator strategic acquisition partnership",
+          "official_sources": "SGLang 공식 2026-11-12 발표 https://www.lmsys.org/blog/2026-11-12-sglang-neuron-v0.1.0, Covex 공개 저장소 https://github.com/Covex-Code/covex-neuron와 12월 11일 커밋을 확인했다.",
+          "result": "Covex Neuron의 48시간 보완범위 코드·벤치마크 갱신을 선정했다. SGLang-Neuron은 원 발표가 기간 밖이고 직전 회차 NVIDIA·Nscale 사건은 중복으로 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "AMD MOAT 127 CUDA projects ROCm December 12 2026 primary GitHub; Google TensorFlow new feature development stopped PyTorch December 12 2026 official; WeaveLayer 144% vLLM throughput arXiv December 2026 NVIDIA engineer; inference runtime compiler accelerator software official release",
+          "official_sources": "AMD ROCm 공식 블로그 https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html, AMD-Ecosystem MOAT 저장소, Covex 저장소·커밋·공개 벤치마크를 확인했다.",
+          "result": "AMD MOAT와 Covex Neuron을 독립 운영 SW 사건으로 선정했다. TensorFlow·WeaveLayer·SGLang 재소개는 원 발표일이 기간 밖이라 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "December 12 2026 HBM packaging interconnect AI data center power financing; 2026년 12월 12일 반도체 클러스터 한국 전력 용수 인허가 투자; 반도체 특구 짓는데 원전은 멈춘다 2030년 포화; Amazon Samsung SK hynix HBM supply negotiations",
+          "official_sources": "머니투데이 공개 전문 https://www.mt.co.kr/amp/economy/2026/12/13/2026121111090317304에서 한수원 인용 저장률·사업비·가동시점을 확인했다. 직전 ERCOT·Nscale 원문과 최근 Amazon HBM 사건도 중복 대조했다.",
+          "result": "원전 저장시설 일정과 반도체 거점 가동계획의 충돌을 선정했다. HBM 협상·통상 소재장비, ERCOT·Nscale 후속은 중복 또는 상대적 중요성이 낮아 제외했다."
+        }
+      },
+      "alternative_sources": "아카이브의 Google News 링크와 실제 firstSeenAt은 수집·공개시각 근거로 보존하고, 최종 서술은 직접 공개된 기사 전문·기업 공식 블로그·공개 GitHub 저장소와 커밋으로 대조했다. 머니투데이와 프레시안은 공개 전문을 직접 읽었고, AMD 공식 페이지는 날짜만 표시돼 마감 전 동시 보도와 아카이브 수집시각을 cutoff_evidence에 기록했다. 09:20·09:27 수집 공백과 두 empty 출처는 후보 없음으로 바꾸지 않고 각 영역의 직접 검색으로 보완했다."
+    }
+  }
+}
