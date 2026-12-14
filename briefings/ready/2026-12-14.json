@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "cutoff_at": "2026-12-14T09:30:00+09:00",
+  "window_start": "2026-12-13T09:30:00+09:00",
+  "created_at": "2026-12-14T09:48:20+09:00",
+  "status": "ready",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "삼성전자가 미국 법인을 통해 리벨리온에 약 3,000억원을 투자하는 방안을 검토 중이며, 리벨리온의 기업가치는 약 5조원으로 거론됐다.",
+        "기존 파운드리 협력에 지분 관계가 더해질 가능성이 생기면서 국산 데이터센터 NPU의 설계·생산·자본 연결이 한 단계 깊어질 수 있는 사안으로 부상했다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "화웨이는 2026년 어센드 AI 컴퓨팅 제품 출하량이 100만을 넘었다고 밝혔고, 향후 5년간 10배 성장을 전망하면서도 공급 부족을 최대 제약으로 지목했다.",
+        "중국 AI 가속기 경쟁이 기술 자립 선언을 넘어 대량 공급 단계로 이동하는 가운데 첨단 공정·장비·소재 확보력이 성장 속도를 좌우하는 구조가 선명해졌다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "마이크로소프트의 부산 데이터센터 3단계 증설이 전력망 포화와 전력계통영향평가 불확실성에 막히면서 추가 물량의 일본 이전 가능성이 거론됐다.",
+        "비수도권 분산만으로는 AI 데이터센터 입지 문제가 풀리지 않으며, 초저지연 3중 가용영역과 실제 계통 여유·인허가 예측 가능성을 함께 충족해야 한다는 과제가 드러났다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "2026년 3분기 HBM 매출 점유율은 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%로 집계돼 SK하이닉스와 삼성전자의 격차가 1년 전 33%포인트에서 9%포인트로 줄었다.",
+        "3사 모두 HBM4 매출을 내기 시작하면서 세대 전환이 선두 업체의 기존 우위를 재조정하는 경쟁 국면으로 이어지고 있다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "삼성전자, 리벨리온 지분 투자 검토…국산 NPU와 파운드리 결합 가능성",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-13T22:36:19.007+09:00",
+      "original_published_at": "2026-12-13T14:19:58+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jVkRIMjk3THNXZ3J3cUI4OFVEc3F1MU43YWUyUm8ydm92bXpRTmZHTG5XT192dHhaTktKOHJfYmdXUmJIdHd0RlBwOE1uS0EyRHByMW01TzNNWE3SAWBBVV95cUxPeXA2MkZSZDNMNklTNnU1Zi16dm1XODlQVVhiY0JILU9ac2EzMGZqMmhCTmlZOWJCVlhwVEN1RFFLbWJZUk84LWZ0VExWLWtWUEVvZ0c2TjFvRHNET2R3Nk8?oc=5",
+      "event_id": "samsung-rebellions-equity-investment-review-2026-12-13",
+      "event_first_published_at": "2026-12-13T14:19:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261213032100003",
+      "selection_tier": "primary",
+      "main_points": [
+        "삼성전자가 미국 법인을 통해 국내 AI반도체 팹리스 리벨리온에 지분 투자하는 방안을 논의 중인 것으로 보도됐다. 투자 규모는 약 3,000억원, 리벨리온의 기업가치는 약 5조원으로 거론됐지만 투자 방식과 규모 등 세부 조건은 정해지지 않았다.",
+        "리벨리온은 데이터센터 추론용 NPU를 설계하며 삼성전자 파운드리 공정으로 제품을 생산해 왔다. 이번 사안은 기존 제조 협력을 자본 관계로 확장하는 방안에 대한 검토 단계다.",
+        "보도에서 확인된 수치는 업계에서 거론되는 투자 규모와 기업가치 추정치다. 삼성전자나 리벨리온이 확정 계약·납입 일정·지분율을 공식 발표한 단계는 아니다."
+      ],
+      "importance": [
+        "국내 NPU 기업이 대형 반도체 제조사의 파운드리 고객을 넘어 전략적 투자 대상으로 검토된다는 점에서 생태계 관계의 질적 변화가 있다. 자본과 제조 역량이 결합되면 제품 로드맵, 선단공정 접근, 대형 고객 신뢰 확보를 함께 뒷받침할 가능성이 생긴다.",
+        "동시에 특정 제조사와의 결합이 깊어질수록 공정 선택과 공급망 다변화의 폭이 달라질 수 있다. 따라서 투자 규모 자체보다 실제 지분 구조와 공동개발·생산·판매 협력의 범위가 국산 NPU의 독립적 성장경로를 좌우할 핵심 변수다."
+      ],
+      "implications": [
+        "향후 확인할 지점은 최종 투자 주체와 지분율, 납입 시점, 삼성 파운드리 생산 물량 및 공동 영업·고객개발 조항이다. 단순 재무투자와 제품·생산 전략을 묶는 전략투자는 국산 NPU 생태계에 미치는 효과가 크게 다르다.",
+        "리벨리온의 고객 도입과 반복 구매가 늘어나는 과정에서 삼성전자의 제조·HBM·패키징 역량이 실제 제품 경쟁력과 공급 안정성으로 연결되는지도 별도로 검증해야 한다. 투자 논의가 양산 수율, 소프트웨어 호환성, 고객 지원 같은 사업화 과제를 자동으로 해결하지는 않는다.",
+        "국산 AI반도체 육성 측면에서는 정책금융과 대기업 전략투자의 역할이 중복되는지, 후속 민간투자를 촉진하는지 살펴볼 필요가 있다. 경쟁 팹리스에 대한 공정·패키징 접근성이 함께 유지되는지도 생태계 전반의 관점에서 중요한 비교 대상이다."
+      ],
+      "sources": [
+        {
+          "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-13T14:19:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261213032100003",
+          "verification": "full_text",
+          "verified_at": "2026-12-14T09:47:10+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "화웨이 어센드 출하 100만 초과…대량 공급 단계서 병목도 확인",
+      "category": "글로벌 가속기",
+      "collected_at": "2026-12-13T12:18:44.747+09:00",
+      "original_published_at": "2026-12-13T10:11:49+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJZEZtdEN4Tk9ZcjB1aGlCb2ZvdWI5M1pnTWFJWGxwYk12czFtY1ZZQkE5QmZnR2NIeWJfeThkWVg0aXhhdVptelBVUFdfUWcyLVNFNEdrUENoY0NvdEh6UThRR21NQ2VLLVE?oc=5",
+      "event_id": "huawei-ascend-million-shipments-supply-constraint-2026-12-12",
+      "event_first_published_at": "2026-12-12T15:19:00+08:00",
+      "event_evidence_url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+      "selection_tier": "supplement",
+      "recency_evidence": "SCMP가 2026-12-12 15:19 HKT에 화웨이 순환회장의 공급업체 회의 발언을 공개해 2026-12-14 09:30 KST 마감 전 48시간 범위에 들어온다. 12월 13일 국내 보도와 Daily Desk 아카이브 수집시각으로 동일 핵심 사실의 마감 전 공개를 재확인했다.",
+      "main_points": [
+        "화웨이 순환회장 쉬즈쥔은 2026년 어센드 AI 컴퓨팅 제품 출하량이 100만을 넘어서 연초 전망을 웃돌았다고 밝혔다. 다만 화웨이는 이 수치가 칩·카드·시스템 가운데 무엇을 세는지, 제품별 구성과 매출을 공개하지 않았다.",
+        "쉬 회장은 향후 5년간 어센드 출하가 10배 늘 수 있다고 전망하고 거의 매년 한 세대씩 제품을 내놓아 연산 성능을 배로 높이겠다는 계획을 제시했다. 동시에 향후 수년의 최대 제약으로 공급 부족을 꼽고 첨단 공정, 핵심 장비·소재와 부품의 국산 대체 역량을 강조했다.",
+        "화웨이의 2026년 전체 매출은 처음으로 1조위안을 넘을 것으로 회사가 전망했다. 이는 통신장비·스마트폰·클라우드 등을 포함한 그룹 전체 전망으로, 어센드 사업의 확정 매출과는 구분해야 한다."
+      ],
+      "importance": [
+        "중국 AI 가속기 시장에서 어센드가 개발·실증 단계를 넘어 연간 대량 출하 규모를 회사 차원에서 제시했다는 점이 중요하다. 미국의 첨단 칩 수출규제가 엔비디아 공급을 제약하는 동안 중국 내 수요가 국산 가속기 생태계로 이동하는 흐름을 보여준다.",
+        "그러나 100만이라는 수치의 단위와 제품 구성이 불명확하고 회사 전망이라는 한계가 있다. 대규모 채택의 지속 가능성은 설계 성능뿐 아니라 제조 공정, 장비·소재, 메모리와 시스템 공급을 얼마나 안정적으로 확보하느냐에 달려 있다."
+      ],
+      "implications": [
+        "글로벌 AI 가속기 경쟁은 최고 성능 비교뿐 아니라 제약된 공정에서도 충분한 물량을 공급하고 소프트웨어·시스템을 함께 확장하는 능력으로 이동하고 있다. 중국 시장에서는 공급 가능한 자국 제품의 규모가 고객 전환 비용과 생태계 형성 속도를 낮출 수 있다.",
+        "어센드의 실제 경쟁력을 판단하려면 제품별 출하 구성, 고객군, 평균판매가격, 대규모 클러스터 운영 안정성과 소프트웨어 호환성 자료가 추가로 필요하다. 향후 공개되는 독립 시장조사와 화웨이 실적에서 회사 발표 수치의 범위가 확인되는지 추적해야 한다.",
+        "한국 AI반도체 기업에는 수출규제 시장에서 생기는 기회와 함께 중국산 가속기의 규모 경제라는 경쟁 압력이 동시에 커진다. 성능 검증 외에도 장기 공급계약, 메모리·패키징 조달, 런타임과 개발도구 완성도를 결합한 시장진입 전략의 중요성이 높아진다."
+      ],
+      "sources": [
+        {
+          "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+          "publisher": "South China Morning Post",
+          "published_at": "2026-12-12T15:19:00+08:00",
+          "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+          "verification": "full_text",
+          "verified_at": "2026-12-14T09:47:20+09:00"
+        },
+        {
+          "title": "[올댓차이나] 화웨이, 2026년 매출액 1조위안 돌파 전망",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-13T17:05:49+09:00",
+          "url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261213_0003906930",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-14T09:47:24+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "부산 AI 데이터센터 증설, 전력망·인허가 병목에 일본 이전 가능성",
+      "category": "AI 데이터센터·전력",
+      "collected_at": "2026-12-13T22:36:19.007+09:00",
+      "original_published_at": "2026-12-13T18:27:26+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80aFlVaV8wN0FwV3FUQ0hIWERUT2JEQWhxQm1SeDJ3Qlg2LTIxbnE5dnRtd3JqWTRPLXZVSDFkNU9NekNpUk9rTGpkV2t6WlRWSmQxMl9zMkt4QQ?oc=5",
+      "event_id": "microsoft-busan-datacenter-grid-permitting-2026-12-13",
+      "event_first_published_at": "2026-12-13T18:27:00+09:00",
+      "event_evidence_url": "https://www.hankyung.com/article/2026121367791",
+      "selection_tier": "primary",
+      "main_points": [
+        "한국경제는 마이크로소프트가 부산에서 운영 중인 데이터센터 1·2호기에 이어 3단계 신설을 추진하지만 지역 전력망 포화와 전력계통영향평가 불확실성으로 계획이 흔들리고 있다고 보도했다. 3단계가 무산되면 추가 확장 물량을 일본으로 돌리는 방안이 내부에서 거론된다고 전했다.",
+        "MS가 부산 증설을 고집하는 배경에는 세 곳의 물리적으로 분리된 데이터센터를 초저지연망으로 묶는 3중 가용영역 구조가 있다. 금융·의료 등 상업용 AI·클라우드는 짧은 지연과 즉시 백업이 중요해 기존 두 시설과 같은 권역의 세 번째 거점이 필요하다는 설명이다.",
+        "한전 자료를 인용한 보도에 따르면 현재 데이터센터 전력 공급의 77.3%인 938MW가 수도권에 집중돼 있다. 반면 전력수전예정통지 기준 예상 소요전력의 60.4%인 6만1,788MW가 비수도권에 몰렸고, 부울경은 189건·1만8,462MW를 차지했다. 전력수전예정통지는 실제 착공이나 확정 수요가 아니라 전기사용신청 전 단계의 사전통지다."
+      ],
+      "importance": [
+        "수도권 규제로 비수도권 분산을 유도해도 지역 송전망 여유와 다중 가용영역 요건을 함께 확보하지 못하면 글로벌 AI 인프라 투자를 정착시키기 어렵다는 현장 문제가 구체화됐다. 데이터센터 한 곳의 입지 문제가 아니라 금융·의료 클라우드의 지연, 백업, 데이터 위치까지 연결되는 사안이다.",
+        "전력계통영향평가가 기술 항목 55점과 비기술 항목 45점으로 구성돼 있다는 보도는 물리적 전력 여건과 정책·지역 기여 판단이 동시에 사업 예측 가능성을 좌우함을 보여준다. 실제 투자 의지가 있는 수요와 사전통지만 제출한 허수 수요를 구분하는 기준도 계통 배분의 핵심이 됐다."
+      ],
+      "implications": [
+        "AI 데이터센터 입지 평가는 부지·전력 총량만이 아니라 가용영역 간 거리, 초저지연망, 장애 복구 구조, 데이터 국외 이전 위험을 포함해야 한다. 지역 분산 사업도 단일 시설 유치가 아니라 서비스 운영 구조 전체를 기준으로 설계될 필요가 있다.",
+        "전력수전예정통지의 대규모 숫자를 확정 수요로 간주하면 계통 여유와 투자 규모를 과대평가할 수 있다. 부지 확보, 자금조달, 고객계약, 착공 일정이 확인된 진성 수요를 단계별로 구분해야 제한된 계통 자원을 산업 효과가 큰 프로젝트에 연결할 수 있다.",
+        "MS 부산 3단계의 실제 전력공급 협의와 영향평가 결과, 일본 이전 여부를 추적하면 한국의 AI 인프라 규제 경쟁력을 판단할 수 있다. 국내 클라우드·AI 서비스 기업에도 해외 처리 지연과 데이터 거버넌스 부담이 비용으로 전가되는지 함께 살펴봐야 한다."
+      ],
+      "sources": [
+        {
+          "title": "韓 데이터센터 건설 환경 꼴찌…큰손 MS 떠나면 산업계 피해",
+          "publisher": "한국경제",
+          "published_at": "2026-12-13T18:27:00+09:00",
+          "url": "https://www.hankyung.com/article/2026121367791",
+          "verification": "full_text",
+          "verified_at": "2026-12-14T09:47:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "기사 원문은 2026-12-13 18:27 KST 입력, 2026-12-14 01:17 KST 수정으로 표시돼 모두 09:30 KST 마감 전이다. Daily Desk 아카이브는 2026-12-13 22:36:19 KST에 이 기사를 처음 수집했고, 수정 후 공개 본문을 마감 뒤 09:47 KST에 대조했다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "HBM 점유율 격차 33%p→9%p…HBM4 전환이 경쟁판 재편",
+      "category": "국내 메모리·AI 인프라",
+      "collected_at": "2026-12-13T22:36:19.007+09:00",
+      "original_published_at": "2026-12-13T12:38:09+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5",
+      "event_id": "hbm-market-share-gap-nine-points-q3-2026-12-13",
+      "event_first_published_at": "2026-12-13T13:08:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261213029200003?section=industry/all",
+      "selection_tier": "primary",
+      "main_points": [
+        "카운터포인트리서치 자료를 인용한 보도에 따르면 2026년 3분기 글로벌 HBM 매출 점유율은 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%로 집계됐다. SK하이닉스는 전년 동기 56%에서 12%포인트 하락했고 삼성전자는 23%에서 12%포인트 상승했다.",
+        "SK하이닉스와 삼성전자의 격차는 2025년 3분기 33%포인트에서 2026년 3분기 9%포인트로 줄었다. 마이크론의 점유율은 21%로 전년과 같았다.",
+        "조사업체는 3분기에 세 업체 모두 HBM4 매출이 발생하기 시작했다고 설명했다. 2027년에는 HBM4가 각 사 HBM 매출에서 두 자릿수 비중을 차지하고 삼성전자 점유율이 추가 상승할 것으로 전망했으며, 이는 시장조사기관의 예상이다."
+      ],
+      "importance": [
+        "이번 수치는 단순한 공급 전망이 아니라 실제 분기 매출 기준 점유율 변화로, HBM 시장의 선두 격차가 빠르게 축소됐음을 보여준다. AI 가속기용 메모리 수요가 HBM4로 전환되는 시점에 세 업체가 모두 매출을 내기 시작했다는 점도 경쟁 단계가 바뀌었음을 뜻한다.",
+        "HBM 경쟁은 메모리 칩 성능뿐 아니라 고객 인증, 베이스다이, 첨단 패키징과 양산 수율을 결합한 공급능력 경쟁이다. 점유율 변동이 지속될지는 HBM4의 고객별 출하와 고부가 제품 믹스에서 확인해야 한다."
+      ],
+      "implications": [
+        "HBM4 전환은 특정 공급사의 우위를 고정하기보다 고객 인증과 양산 시점에 따라 점유율을 재배분할 수 있다. 가속기 기업의 공급망 다변화가 확대되면 메모리 업체별 패키징·파운드리 연계 전략도 수주 경쟁의 핵심이 된다.",
+        "국내 생태계에는 두 대형 메모리 업체의 경쟁이 패키징 장비·소재·인터커넥트 수요를 확대하는 효과가 있지만, 분기 점유율만으로 장기 우위를 단정하기는 어렵다. HBM4 매출 구성, 평균판매가격, 고객별 인증과 수율을 함께 비교해야 산업 파급을 정확히 판단할 수 있다.",
+        "향후에는 카운터포인트리서치의 후속 분기 수치와 각사 실적에서 HBM4 출하가 실제 매출·수익성으로 이어지는지 확인할 필요가 있다. 통상적인 공급 전망보다 고객 인증과 양산 실적의 변화를 우선 추적하는 것이 중요하다."
+      ],
+      "sources": [
+        {
+          "title": "삼성전자 HBM 맹추격…SK하이닉스와 점유율 격차 1년새 33→9%p",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-13T13:08:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261213029200003?section=industry/all",
+          "verification": "full_text",
+          "verified_at": "2026-12-14T09:47:40+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 아카이브 162개 parts와 국내 NPU 기업·협력사 검색을 확인했다. 삼성전자의 리벨리온 지분투자 검토는 기존 파운드리 협력에서 자본 관계로 확장될 수 있는 새 사건으로 선정했다. 12월 11~13일의 한전 리벨리온 운영, 아이에이클라우드 XPU 실증, 브이원텍·딥엑스 양산협력, 하이퍼엑셀 가격 조정, HS효성 PoC는 최근 원고 중복이며 새로운 고객·계약·운영성과가 확인되지 않았다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP와 중앙·지방 공공기관의 NPU 공고·예산·도입·실증·조달을 검색했다. 12월 10일 공공기관 100곳 도입 추진은 12월 10일 원고에 이미 선정됐고, 12월 13일 재보도에 새 배정·계약·집행 사실이 없었다. 전남광주·지역기관 관련 검색에서도 마감 전 새 확정 NPU 사업은 확인되지 않았다. 09:20·09:27 수집 실행 기록은 없고 최신 수집은 12월 13일 23:23 KST였으며, mobilint-global과 nipa-ai-chip이 empty여서 직접 검색으로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "NVIDIA·AMD·TPU·Trainium·화웨이와 전략적 거래·공급망 후보를 비교했다. 화웨이 어센드 100만 초과 출하와 공급 부족 발언을 보완 선정했다. NVIDIA 지역 클라우드 임대 모델은 12월 12일 원고 중복, AMD MOAT의 127개 CUDA 이식은 12월 13일 원고 중복이며, 추론 5대장 기사는 주가·전망 중심으로 독립적인 새 운영지표가 부족해 제외했다."
+      },
+      "operating_software": {
+        "result": "no_eligible_candidate",
+        "note": "ROCm·CUDA 이식, 런타임·커널·오케스트레이션, 이기종 가속기와 에이전트 보안 플랫폼을 검색했다. AMD MOAT와 Covex Neuron은 12월 13일 원고에 이미 선정됐고, NVIDIA 에이전트 보안 플랫폼 재보도는 원 발표가 48시간 범위 밖이며 이번 기간의 새 릴리스·운영성과가 확인되지 않았다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·패키징·인터커넥트와 데이터센터 전력·인허가·산업단지 후보를 확인했다. 3분기 HBM 매출점유율 격차 축소와 부산 MS 데이터센터 증설 병목을 선정했다. 용인 반도체 산단 방류 기사에는 새 실측과 일정 대조가 있었지만 원문 직접 접근이 실패했고 지역 갈등 비중이 유력 후보를 밀어내지 않도록 제외했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국내 NPU 팹리스와 대형 제조사의 관계가 파운드리 협력에서 약 3,000억원 규모 지분투자 검토로 확장될 가능성이 처음 공개돼 사업화·공급망 구조에 중요하다."
+      },
+      {
+        "article_number": 2,
+        "reason": "화웨이가 어센드의 연간 대량 출하 수치와 공급 제약을 함께 공개해 중국 가속기 생태계의 규모와 병목을 동시에 판단할 수 있다."
+      },
+      {
+        "article_number": 3,
+        "reason": "비수도권 분산 이후에도 전력망·영향평가·다중 가용영역 요건이 AI 데이터센터 투자를 제약하는 구체적 현장 사례와 수치가 공개됐다."
+      },
+      {
+        "article_number": 4,
+        "reason": "HBM 시장의 실제 분기 매출 점유율 격차가 33%포인트에서 9%포인트로 축소되고 HBM4 매출 전환이 시작돼 공급망 경쟁구조의 변화를 보여준다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "AI 에이전트, 엔비디아 '쿠다' 장벽도 허문다…AMD, 127개 소프트웨어 프로젝트 전환",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZUFNeC00Zzh4Nk1zQkZUaWVMRFNGX0VUcHBITzlNbFZfT2tUQ3djNzl5VzQzQW92UTNPVE1RbEU0b1JRYjVwQWNzQXd6RFRIQS10VFBKYjNnRGZJMGNwRzBKOVpTOHc?oc=5",
+        "reason": "AMD MOAT의 127개 CUDA 프로젝트 이식·검증은 2026-12-13 원고에 이미 선정됐고 이번 기사에 별도의 새 이식결과나 상류 반영 수치가 없다."
+      },
+      {
+        "title": "정부, 2030년까지 공공기관 100곳에 국산 AI 반도체 도입",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wUl9fQTJRQUdxaUNvdTB1WHFkOWd6Q3ktTXl3dExHd0l1bjgtSEJVaGJ2YTlBM1Q0b1hkMW1wV0F2SGhLc3I4dGtSRQ?oc=5",
+        "reason": "핵심 계획은 2026-12-10 원고에 선정됐으며 재보도에서 새로운 기관 선정·조달계약·집행결과를 확인하지 못했다."
+      },
+      {
+        "title": "엔비디아, AI칩 '판매→임대' 전환…K-반도체·클라우드 셈법 복잡",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YaTkzaVFwNzJJY3FLUlp5NFJHbnlXWFI1SklYZnVIV21ZOWVVVnlRLTF1MzllLXRTUUhPeDkwOUFjME9lTU9ZOEtHWTg0ZGhFazlTREdxQWE?oc=5",
+        "reason": "NVIDIA의 지역 클라우드 소유·임대 모델은 2026-12-12 원고에 이미 선정돼 동일 사건의 후속 해설로 판단했다."
+      },
+      {
+        "title": "탐사｜반도체 12년 앞당긴 정부, 안성엔 5년 방류",
+        "url": "https://www.theonetv.kr/news/articleView.html?idxno=257468",
+        "reason": "일정과 실측치를 담은 중요한 산업기반 후보였지만 원문 직접 접근이 실패했고 핵심 우회관로 계획은 12월 4일 공개된 기존 사건과 겹쳐 이번 회차의 독립 신규 사실을 충분히 검증하지 못했다."
+      },
+      {
+        "title": "피지컬 AI 강국 꿈꾸는 韓…'로봇의 감각' 센서 반도체 양산 기반 취약",
+        "url": "https://news.mtn.co.kr/article/2026121221453112269",
+        "reason": "센서 반도체 제조기반 문제는 업무 관련성이 있지만 중심 근거가 6월 정책과 11월 예산안의 재해석이며 이번 기간에 새로 확정된 양산·투자·수요처 사실이 부족했다."
+      },
+      {
+        "title": "엔비디아 가고…AI 판 뒤집을 추론 5대장 온다",
+        "url": "https://m.mk.co.kr/news/it/12232897",
+        "reason": "추론시장 구조를 다뤘지만 주가·매출 전망 중심이며 후보 기업들의 독립적인 새 제품·고객·운영실적이 확인되지 않아 검증된 사건 후보보다 우선하지 않았다."
+      }
+    ],
+    "count_reason": "아카이브 전체와 최근 14일 원고, 다섯 영역의 보완 검색을 완료했다. 공개 본문·최초 공개시각·사건 독립성을 모두 확인한 신규 이슈는 4건이었고, 국내 공공 NPU·AMD MOAT·NVIDIA 임대 모델은 최근 원고 중복, 운영 SW는 기간 내 새 사건 부재, 지역 산단 방류 후보는 원문 접근·신규성 검증 부족으로 제외했다. 오래된 기사나 범용 AI 뉴스로 기본 6건을 채우지 않았다.",
+    "company_overlap_review": "삼성전자가 1번 리벨리온 투자 검토와 4번 HBM 점유율 변화에 함께 등장한다. 1번은 국내 NPU 팹리스의 자본·파운드리 결합 가능성, 4번은 3분기 HBM 매출점유율과 HBM4 세대전환으로 사건·사업영역·검증자료가 독립적이며 다른 후보보다 산업적 파급이 커 각각 선정했다.",
+    "candidate_counts": {
+      "discovered": 2830,
+      "time_eligible": 787,
+      "independent_events": 10,
+      "verified": 4,
+      "selected": 4,
+      "basis": "최신 체크아웃에서 mail/candidates.py를 실행하고 docs/data/archive/index.json의 2026-12 아카이브 162개 parts 전부를 읽어 16,181건을 결합했다. helper가 마감 전 72시간부터 작성시점까지 발견한 2,830건 중 48시간 조건에 맞는 787건을 확인했다. 국내 NPU·공공수요·글로벌 가속기·운영 SW·HBM 및 인프라의 업무 관련 후보를 사건 단위로 묶어 10개 독립 사건을 비교했고 공개 전문까지 확인한 4건을 선정했다. 최신 collection은 2026-12-13 23:23:27 KST에 raw 1,989건·recent 1,868건·unique/archive 1,528건, failed 없음, mobilint-global·nipa-ai-chip empty였으며 12월 14일 09:20·09:27 완료 기록은 없었다."
+    },
+    "history_review": {
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-13",
+      "checked_dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "note": "GitHub main의 14개 ready 원고를 제목·주요 사실·event_id·원문까지 읽어 의미상 중복을 대조했다. 리벨리온 투자 검토, 화웨이 어센드 대량 출하, 부산 MS 데이터센터 3단계 병목, 3분기 HBM 점유율 변화는 최근 14일 원고와 같은 사건이 없다. 공공기관 100곳 NPU, AMD MOAT, NVIDIA 임대 모델과 직전 국내 NPU 실증·계약은 재선정하지 않았다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "삼성전자가 리벨리온 지분투자를 검토하고 약 3,000억원 규모가 거론된 사건은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "화웨이가 2026년 어센드 출하 100만 초과와 공급 부족을 함께 공개한 사건은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "부산 MS 데이터센터 3단계의 전력·영향평가 병목과 일본 이전 가능성은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "2026년 3분기 HBM 매출점유율과 HBM4 매출 개시를 공개한 사건은 최근 14일 원고에 없다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 13일 삼성전자 리벨리온 3000억원 투자 검토 연합뉴스; 국산 NPU 도입 실증 조달 2026년 12월 13일; 리벨리온 퓨리오사AI 딥엑스 모빌린트 하이퍼엑셀 최근 발표",
+          "official_sources": "연합뉴스 공개 전문 https://www.yna.co.kr/view/AKR20261213032100003 과 NIPA 사업목록 https://nipa.kr/home/bsnsAll/0/detail?bsnsDtlsIemNo=816 을 확인했다.",
+          "result": "삼성전자·리벨리온 투자 검토를 선정했다. 다른 국내 NPU 기업의 마감 전 새 고객·유상 PoC·양산·반복구매 사건은 확인되지 않았고 최근 회차 사건은 중복 제외했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr NPU AI반도체 2026-12-13; 국산 NPU 도입 실증 조달 2026년 12월 13일; 지자체 테크노파크 AI반도체 국비 예산 공모",
+          "official_sources": "산업통상부 2026-12-10 국산 AI반도체 공공구매 협력선언문 https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/958c3915ec445fd727731a3039142c85/778bdbf5db9ced7c8fd52756c00bf0cd#page=5 와 과기정통부·NIPA·IITP 공개 뉴스룸·사업공고를 확인했다.",
+          "result": "12월 10일 공공기관 100곳 도입 사건 이후 마감 전 새 기관 선정·예산 집행·조달계약은 확인되지 않았다. 지역기관 검색에서도 검증 가능한 신규 NPU 사업이 없어 no new selection으로 기록했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "Huawei Ascend chip shipments 1 million December 12 2026 Xu Zhijun SCMP; Huawei revenue 1 trillion yuan Ascend shipments one million December 12 2026; AI accelerator strategic acquisition partnership December 13 2026",
+          "official_sources": "SCMP 공개 기사 https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls 와 뉴시스 공개 재배포 https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261213_0003906930 을 대조했다.",
+          "result": "화웨이 어센드 100만 초과 출하와 공급 제약을 48시간 보완 후보로 선정했다. NVIDIA 임대 모델과 AMD MOAT는 최근 원고 중복, 투자 중심 추론시장 해설은 새 실행사실 부족으로 제외했다."
+        },
+        "operating_software": {
+          "status": "no_eligible_candidate",
+          "queries": "AI accelerator runtime compiler orchestration December 13 2026 official; ROCm CUDA kernel vLLM SGLang 2026-12-13; NVIDIA agent security open platform December 13 2026",
+          "official_sources": "AMD ROCm MOAT 공식 블로그 https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html 와 최근 공개 검색 결과를 12월 13일 원고와 대조했다.",
+          "result": "AMD MOAT·Covex Neuron은 직전 원고 중복이고, 기간 내 독립적인 새 런타임·컴파일러·커널 운영 결과는 확인되지 않았다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 12월 13일 HBM 시장 점유율 삼성전자 35% SK하이닉스 44% Counterpoint; 2026년 12월 13일 한국 데이터센터 건설 환경 MS 부산 전력; 반도체 클러스터 전력 용수 인허가 2026년 12월 13일",
+          "official_sources": "연합뉴스 HBM 공개 전문 https://www.yna.co.kr/view/AKR20261213029200003?section=industry/all 과 한국경제 데이터센터 공개 전문 https://www.hankyung.com/article/2026121367791 을 확인했다.",
+          "result": "HBM 매출점유율 격차 축소와 부산 데이터센터 전력·인허가 병목을 선정했다. 용인 산단 방류 후보는 원문 직접 접근 실패와 기존 사건 중복을 확인해 제외했다."
+        }
+      },
+      "alternative_sources": "Google News 아카이브의 원래 URL과 firstSeenAt은 실제 수집 근거로 보존했다. 최종 서술은 연합뉴스·한국경제·SCMP 공개본문과 뉴시스 공개 재배포로 대조했다. 운영 SW와 국내 정책 영역의 새 후보 부재는 과거 공고가 아니라 마감 전 공개자료 검색 결과로 확인했으며, 09:20·09:27 수집 공백과 two empty sources를 후보 없음으로 치환하지 않았다."
+    }
+  }
+}
