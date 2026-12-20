@@ -1,7 +1,31 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-20T05:16:53.072Z",
+  "updatedAt": "2026-12-20T05:30:58.878Z",
   "articles": [
+    {
+      "title": "KT스튜디오지니, 구글과 AI 콘텐츠 제작 협력…창작자 지원 확대 - 메트로신문",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zRjZOXzZrSkRtbF91M1FPa3pvM1F1cEpzOUMwcV9Ja0ZzNFBHUnVMVU4xVS1wNDFMdVhrZDcyY0ZsZ1pjRjgwTzBzaGtOY19BMFYyZU9FcEVVUlBObDV3UQ?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 04:01:58 GMT",
+      "summary": "KT스튜디오지니, 구글과 AI 콘텐츠 제작 협력…창작자 지원 확대 &nbsp;&nbsp; 메트로신문",
+      "outlet": "메트로신문",
+      "outletUrl": "https://www.metroseoul.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-17T06:05:52.419Z",
+      "lastSeenAt": "2026-12-17T06:23:06.629Z"
+    },
     {
       "title": "동남아 대형 데이터센터 85곳 중 29곳은 中 연관 - 스타트업레시피",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zaDdRbC1Ic1JndmNoMnVGclljWS00LVJmemRJMnRyb1BJLTFkbFF6VG9wWkZzT2ZTUmVJd1VuaEdkb01rVk1JRy1pN2lJVXBsaWwzdjhtVUFfVjFvWWc?oc=5",
@@ -2221,31 +2245,6 @@
       "score": 13,
       "firstSeenAt": "2026-12-18T01:01:15.721Z",
       "lastSeenAt": "2026-12-20T01:27:37.708Z"
-    },
-    {
-      "title": "SpaceX Taps Broadcom to Develop Custom AI Chips, Seeking to Reduce Nvidia Reliance - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqZjVDUFk3ZUdXS1MycEFfVERBeHc2VjhsR0pVR01hSmJCMFdBOFQwWEsxN0Z5S0ptQ2l3Wlk3bkNPRDhGbTFCTnFGb2l2dVJ6c0JtSGYxaV9vZDBUY3FBRlloUmVOZ1lfY0RmMFJnUllKVWNM?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 02:13:06 GMT",
-      "summary": "SpaceX Taps Broadcom to Develop Custom AI Chips, Seeking to Reduce Nvidia Reliance &nbsp;&nbsp; Businesskorea",
-      "outlet": "Businesskorea",
-      "outletUrl": "https://www.businesskorea.co.kr",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "Broadcom"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 24,
-      "firstSeenAt": "2026-12-17T06:05:52.419Z",
-      "lastSeenAt": "2026-12-17T10:55:15.224Z"
     }
   ]
 }

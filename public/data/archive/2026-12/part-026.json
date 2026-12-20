@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-20T05:16:53.072Z",
+  "updatedAt": "2026-12-20T05:30:58.878Z",
   "articles": [
     {
       "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia - NPR",
@@ -1795,6 +1795,34 @@
       "lastSeenAt": "2026-12-18T01:27:42.781Z"
     },
     {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:35 +0000",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
+      "outlet": "NVIDIA Blog",
+      "outletUrl": "https://blogs.nvidia.com",
+      "source": "NVIDIA 공식 기술발표",
+      "sourceIds": [
+        "nvidia-official-blog",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 21,
+      "firstSeenAt": "2026-12-11T03:52:20.483Z",
+      "lastSeenAt": "2026-12-20T05:30:58.878Z",
+      "fullSummary": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements. December 17, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Your browser doesn't support HTML5 video. Here is a link to the video instead.",
+      "summarySource": "article"
+    },
+    {
       "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale - Microsoft Azure",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDNad29qbWx5UmEyeFYtdmxKazNMbHowR2ozZ2xNZmROZnVUZ2psbmNvLTdVbEMxSlpESUpLZXpqVENuTGZGTkVscW14cGRtR0o1M3AzWGFDVUpZZXo4UTZyVE9XMW1TTU1CNnJ4N0RPYjhidHJjRFZjamRFWm1JTVczRnhPUVFJYXE4ZEt2dnpSZFRGRFlEYUozUHdaWmNqRVo2aWQ3Unkyak53?oc=5",
       "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
@@ -2271,29 +2299,6 @@
       "issueCategory": "NVIDIA",
       "score": 20,
       "firstSeenAt": "2026-12-17T16:57:14.704Z",
-      "lastSeenAt": "2026-12-20T05:16:53.072Z"
-    },
-    {
-      "title": "AI Infrastructure Spending Supports Global Investment but Raises Concentration Risks - kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSldMdkgtclRwaF9WdVR2TElUZ1RuSElRWWxrZkxtdjNRQ0p0eGpMUjdSVzZ4dkNhcjNRc0thVzVoczIxT2lDNE5ZS0R6a0l0MWtwcmxXWUVFdnV3YmpyUEQ0Y0dSOVoweEZUeHFTcHNFWk5CU0dFTWFaOHM4UDZPQXFFSV9Rdk1ERjIxYS13NEhpTHhMbXN1NjNjYUpHT0Q1dkNzVzJtd2JYbzRXeEkwUm1UVVhCNlJBOHFNanZ3UQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 16:40:00 GMT",
-      "summary": "AI Infrastructure Spending Supports Global Investment but Raises Concentration Risks &nbsp;&nbsp; kalkine.ca",
-      "outlet": "kalkine.ca",
-      "outletUrl": "https://kalkine.ca",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-18T10:32:17.142Z",
       "lastSeenAt": "2026-12-20T05:16:53.072Z"
     }
   ]

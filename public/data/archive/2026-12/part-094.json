@@ -1,7 +1,33 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-20T05:16:53.072Z",
+  "updatedAt": "2026-12-20T05:30:58.878Z",
   "articles": [
+    {
+      "title": "Nvidia's Grip Wanes as Five Inference Heavyweights Rise to Reshape AI - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03Q3A3M1ZuTi1jWUs2dzNGSTRMd3M3clFWNmZ2dExkVV83WVpTZE1QTGlLb3RLOWFuMWQxLUhfS0k0b01lb21WN1RKWQ?oc=5",
+      "publishedAt": "Sun, 13 Dec 2026 07:03:51 GMT",
+      "summary": "Nvidia's Grip Wanes as Five Inference Heavyweights Rise to Reshape AI &nbsp;&nbsp; 매일경제",
+      "outlet": "매일경제",
+      "outletUrl": "https://www.mk.co.kr",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai",
+        "global-ai-chip"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "추론",
+        "NVIDIA"
+      ],
+      "issueCategory": "추론",
+      "score": 23,
+      "firstSeenAt": "2026-12-13T13:36:19.007Z",
+      "lastSeenAt": "2026-12-14T14:27:26.926Z"
+    },
     {
       "title": "엔비디아 가고 … AI 판 뒤집을 추론 5대장 온다 - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1eFQ2TVQ5VGoyUHhpVV9LajhCREJfa1pQMG9hRHhmR1pqOVljMUt1WWZwbW1LRXZwbTZlTzdSZm43TXA3VHpCdHdFQk8yUQ?oc=5",
@@ -2286,30 +2312,6 @@
       "score": 16,
       "firstSeenAt": "2026-12-13T13:36:19.007Z",
       "lastSeenAt": "2026-12-16T01:35:09.068Z"
-    },
-    {
-      "title": "월드컵·삼전닉스 다 아니다…올해 구글 검색어 1위는 바로 '이것' - 위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdTQ2ZmU1ZjlKQ3dobXJMWHBMZVBMdWk1RkFuNFdYN0xXcnAwb3FkT1gxZkdpSllpRGI4dXV4bUwtbU9CSDZjMkIydVllMWJrTktrZDh3?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 04:00:00 GMT",
-      "summary": "월드컵·삼전닉스 다 아니다…올해 구글 검색어 1위는 바로 '이것' &nbsp;&nbsp; 위키트리",
-      "outlet": "위키트리",
-      "outletUrl": "https://www.wikitree.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 15,
-      "firstSeenAt": "2026-12-13T13:44:54.139Z",
-      "lastSeenAt": "2026-12-13T13:44:54.139Z"
     }
   ]
 }

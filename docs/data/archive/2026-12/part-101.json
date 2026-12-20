@@ -1,7 +1,29 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-20T05:16:53.072Z",
+  "updatedAt": "2026-12-20T05:30:58.878Z",
   "articles": [
+    {
+      "title": "반도체 반등 시도 속 AMD 3.34% 상승 마감 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKVVdEQWxxNDZuSmhlUXAtZzBORWhPTUt2VFB5MzhFUDVqZVpYWGk0MkFCU1ZZQXVibnU2TnlzSXprTUJVZldfUlpSOA?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 22:30:00 GMT",
+      "summary": "반도체 반등 시도 속 AMD 3.34% 상승 마감 &nbsp;&nbsp; 재경일보",
+      "outlet": "재경일보",
+      "outletUrl": "https://news.jkn.co.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 12,
+      "firstSeenAt": "2026-12-12T06:30:48.241Z",
+      "lastSeenAt": "2026-12-14T09:58:46.385Z"
+    },
     {
       "title": "EKA-1 vLLM Support: From Hotpatch to Open Pull Request - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqX3Q2Zk5pY2llZnpJdEtwaHItck9YdnFJVzFuRTU4R3J5ZzZsckg0c2t5bFllWnQzbDFucHRHRXBGZ05pQUdnUzVJalN0OHpndm5hWVRUcW5wek0wSlQ3aU5xVmdoUHNiNFh3?oc=5",
@@ -2228,28 +2250,6 @@
       "score": 20,
       "firstSeenAt": "2026-12-12T06:30:48.241Z",
       "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "Broadcom's Blowout Earnings Reveal a Paradox for AI Investors - MarketWise",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnYteDFOMVcyNUdTZEp4bjFWb0cybTdHMS1HYkpQTXFLOVA2aXFaZDNIM3B5TFJuT2hLSXhFLXJzSjlTMjNKU2JVcUF6X0NTMVJILVZmMzgxbzVOMGw0ZTZqaFAzdklkR3cwT2s2ZUdNWGJ2dGtrQ0o2dUJyZkQ5Uw?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 20:00:00 GMT",
-      "summary": "Broadcom's Blowout Earnings Reveal a Paradox for AI Investors &nbsp;&nbsp; MarketWise",
-      "outlet": "MarketWise",
-      "outletUrl": "https://marketwise.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Broadcom"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 17,
-      "firstSeenAt": "2026-12-12T06:30:48.241Z",
-      "lastSeenAt": "2026-12-14T14:43:34.064Z"
     }
   ]
 }
