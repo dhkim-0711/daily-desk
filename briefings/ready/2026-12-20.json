@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-20",
+  "cutoff_at": "2026-12-20T09:30:00+09:00",
+  "window_start": "2026-12-19T09:30:00+09:00",
+  "created_at": "2026-12-20T09:56:00+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "당진 송산2산단에서 100MW급 AI 데이터센터 1개 동이 착공됐으며, 사업자는 2028년까지 3개 동·300MW 캠퍼스에 3조3,150억원을 투입할 계획이다.",
+        "충남도가 협약한 8개 민간 AIDC 가운데 첫 실제 착공 사례가 나오면서 지역 인프라 구상이 부지·전기사용계약·건축허가를 거친 건설 단계로 이동했다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "충북도와 청주·괴산·음성, SK하이닉스·심텍·DB하이텍·SK키파운드리·네패스가 반도체 클러스터 지정 공동대응 협약과 건의문을 채택했다.",
+        "메모리·파운드리·패키징·소부장 거점을 하나의 신청권역으로 묶는 민관 협력체계가 출범했지만, 현재 단계는 정부 지정과 인프라 지원을 요청하는 공동신청 준비다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "엔비디아가 해외 AI 클라우드 사업자에게 직접 고객뿐 아니라 하위 임차인까지 계속 심사하고 위반 의심사례와 심사기록을 제출하도록 요구한 것으로 확인됐다.",
+        "첨단 GPU 수출통제가 칩 판매 시점의 고객확인에서 클라우드 재임대망의 최종 이용자 관리로 확장돼 네오클라우드의 운영비와 납기 위험이 커졌다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "트렌드포스는 2026년 3분기 세계 10대 팹리스 매출이 1,685억7천만달러로 전년 대비 81% 늘었고 브로드컴 매출은 246억달러를 넘어섰다고 집계했다.",
+        "브로드컴 AI반도체 매출의 약 75%를 XPU가 차지하고 3개 설계가 양산에 들어가면서 AI 가속기 경쟁축이 범용 GPU에서 고객맞춤 ASIC·네트워킹으로 넓어졌다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "퀄컴은 전사 인력감축 과정에서 인수한 알파웨이브 출신 데이터센터 인력의 약 5%를 줄이겠다고 영국 인수위원회에 공시했다.",
+        "데이터센터용 고속 연결·커스텀 실리콘 역량을 확보하려던 인수의 전략적 근거는 유지됐지만, 인수 당시 제시한 비감원 계획이 1년 만에 바뀌어 통합 실행력을 점검할 신호가 생겼다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "당진 100MW AI 데이터센터 착공…2028년 300MW 캠퍼스로 확대",
+      "category": "AI 데이터센터 투자·전력 인프라",
+      "collected_at": "2026-12-19T23:39:20.724+09:00",
+      "original_published_at": "2026-12-18T15:33:00+09:00",
+      "original_url": "https://www.yna.co.kr/amp/view/AKR20261218124000063",
+      "event_id": "dangjin-songsan-ai-datacenter-100mw-groundbreaking-2026-12-18",
+      "event_first_published_at": "2026-12-18T15:33:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/amp/view/AKR20261218124000063",
+      "selection_tier": "supplement",
+      "main_points": [
+        "충남 당진시와 투자기업은 12월 18일 송산2일반산업단지에서 당진 첫 AI 데이터센터 공사를 시작했다. 이번에 착공한 시설은 100MW급 1개 동이며, 사업자는 인접 필지에 같은 규모의 2개 동을 더해 2028년까지 3개 동·총 300MW의 데이터센터 캠퍼스를 조성할 계획이다.",
+        "3개 동 전체 사업비는 3조3,150억원으로 추산된다. 지역 취재에 따르면 2021년 사업부지 계약 이후 산업단지계획 변경과 건축허가, 200MW 전기사용계약을 거쳤고, 첫 동은 2028년 상업운전을 목표로 건설된다. 현재 고객사·투자사와 계약 협의가 진행 중이며 액체냉각과 고밀도 AI 서버를 수용할 수 있도록 설계됐다.",
+        "충남도가 투자협약을 체결한 8개 민간 AI 데이터센터 가운데 실제 착공까지 간 첫 사례다. 300MW 전체 확장과 고객사 확약은 후속 단계이므로, 이번 변화의 중심은 장기간의 부지·전력·인허가 준비가 첫 100MW 동의 건설로 전환됐다는 데 있다."
+      ],
+      "importance": [
+        "대형 AI 데이터센터 계획은 전력계통과 인허가, 고객확보가 맞물려 발표 후 지연되는 경우가 많다. 당진 사업은 부지계약과 전기사용계약, 건축허가를 거쳐 첫 삽을 뜬 사례여서 지역 단위 AIDC 투자구상이 실제 공사로 넘어가는 실행력을 보여준다.",
+        "한편 3조3,150억원과 300MW는 단계적 캠퍼스 계획 전체의 규모다. 첫 동의 공정률, 금융종결, 고객계약과 추가 100MW 동의 전력확보를 분리해 봐야 지역의 연산자원 공급능력과 투자집행을 정확히 판단할 수 있다."
+      ],
+      "implications": [
+        "향후 핵심 지표는 2028년 첫 동 상업운전 일정, 고객사 계약 확약, 건설·서버 투자에 대한 금융조달, 300MW 전체의 계통연계 승인이다. 착공 자체보다 이 네 가지가 연결될 때 실제 AI 연산용량이 시장에 공급된다.",
+        "고밀도 랙과 액체냉각을 전제로 한 설계는 AIDC의 경쟁력이 건물 면적보다 랙당 전력밀도와 냉각효율, 안정적 전력조달에 좌우된다는 점을 보여준다. 운영 단계에서는 PUE, 전력계약 구조, 냉각수와 폐열 활용, 장애복구 체계를 함께 확인할 필요가 있다.",
+        "국산 NPU와 이기종 가속기 생태계에는 입주 고객이 선택할 서버·가속기 구성과 클라우드 서비스 모델이 중요하다. 특정 GPU 전용 시설인지, 여러 가속기와 국산 운영 소프트웨어를 수용하는지에 따라 국내 팹리스·서버기업과의 연결효과가 달라진다."
+      ],
+      "sources": [
+        {
+          "title": "당진 100㎿급 AI 데이터센터 착공…2028년까지 300㎿로 확대",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-18T15:33:00+09:00",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261218124000063",
+          "verification": "full_text",
+          "verified_at": "2026-12-20T09:51:00+09:00"
+        },
+        {
+          "title": "당진 송산 AI 데이터센터 착공 ‘첫 삽’",
+          "publisher": "당진시대",
+          "published_at": "2026-12-18",
+          "url": "https://www.djtimes.co.kr/news/articleView.html?idxno=114702",
+          "verification": "full_text",
+          "verified_at": "2026-12-20T09:51:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "연합뉴스가 동일 착공식과 100MW·300MW·3조3,150억원을 2026-12-18 15:33 KST에 보도했다. Daily Desk 아카이브에는 관련 보도가 2026-12-19T23:39:20.724+09:00 수집돼 2026-12-20 09:30 KST 마감 전에 공개됐음을 확인했고, 지역 원문의 단계별 일정·전기사용계약은 동시 사건의 공개 사실과 일치한다."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "충북 민관 9곳, 반도체 클러스터 지정 공동대응 체계 출범",
+      "category": "반도체 산업기반·지역정책",
+      "collected_at": "2026-12-19T10:13:28.377+09:00",
+      "original_published_at": "2026-12-18T11:00:00+09:00",
+      "original_url": "https://www.etnews.com/20261218000128",
+      "event_id": "chungbuk-semiconductor-cluster-designation-mou-2026-12-18",
+      "event_first_published_at": "2026-12-18T09:33:32+09:00",
+      "event_evidence_url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261218_0003914454",
+      "selection_tier": "supplement",
+      "main_points": [
+        "충북도는 청주시·괴산군·음성군과 SK하이닉스·심텍·DB하이텍·SK키파운드리·네패스 등 5개 기업과 ‘충북 반도체 클러스터 지정’ 업무협약을 체결하고 공동 건의문을 채택했다. 참여기관은 정부의 국가 반도체산업 육성전략과 연계한 클러스터 지정에 공동 대응하고 기업 투자·기술협력, 연구개발과 지역인재 육성을 함께 추진하기로 했다.",
+        "충북은 청주·음성의 메모리와 파운드리, 오창·괴산의 첨단패키징·소재·부품·장비 기반을 전·후공정 생태계로 묶어 신청하려 한다. 공동 건의문은 대통령실·국무총리실·국회·산업통상부 등 관계기관에 전달될 예정이며, 지역의 기존 생산기반을 국가 차원의 투자·인프라 지원체계와 연결해 달라는 내용이다.",
+        "이번 협약은 지정 신청을 위한 민관 공동대응과 건의 단계다. 반도체 클러스터 지정, 국비·지방비 확정, 개별 기업의 신규 투자계약이나 기반시설 착공이 이 협약으로 결정된 것은 아니며, 참여기관은 후속 조성계획과 정부 심사에 대응하게 된다."
+      ],
+      "importance": [
+        "지자체 단독 건의가 아니라 메모리, 파운드리, PCB, 패키징 기업과 3개 시·군이 공동 신청구조를 만든 점이 기존 지역 유치전과 다르다. 산업기반의 실제 주체가 함께 계획을 마련하면 공정 간 연계, 전력·용수, 인력과 소부장 지원을 하나의 권역 전략으로 설계할 수 있다.",
+        "반도체 클러스터 정책의 경쟁이 신규 부지 조성만이 아니라 이미 집적된 생산시설과 후공정·연구역량을 어떻게 연결할지로 넓어지고 있다. 충북 사례는 AI 메모리와 비메모리·패키징 기반을 동시에 보유한 지역의 정책 수요를 보여준다."
+      ],
+      "implications": [
+        "정부 심사에서는 기업 수나 생산액뿐 아니라 추가 투자계획, 공정 간 기술협력, 전력·용수 수요와 공급계획, 중소 소부장 기업의 참여경로가 중요해질 수 있다. 공동협약을 실행 가능한 조성계획으로 바꾸려면 기관별 투자·인프라·인력 과제를 일정과 책임주체로 구체화해야 한다.",
+        "AI반도체 생태계 관점에서는 SK하이닉스의 메모리와 DB하이텍·SK키파운드리의 파운드리, 네패스의 패키징 역량이 국내 팹리스의 시제품·양산 경로와 어떻게 연결되는지가 관건이다. 단순한 대기업 집적보다 설계기업이 이용할 수 있는 공정·검증·패키징 접근성이 산업적 효과를 가른다.",
+        "후속 확인 항목은 정부 지정 공고와 신청서, 기반시설 분담계획, 기업별 확정 투자, 지역 대학·연구기관의 인력·R&D 프로그램이다. 협약과 건의 이후 실제 지정·집행 단계가 공개되면 국가 공급망 정책과 지역 생태계의 연결 정도를 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "충북 반도체 기업·지자체, 국가 클러스터 지정 ‘총력전’",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-18T09:33:32+09:00",
+          "url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261218_0003914454",
+          "verification": "full_text",
+          "verified_at": "2026-12-20T09:51:00+09:00"
+        },
+        {
+          "title": "충북도, 국가 반도체산업 핵심 거점 도약 시동…민관 공동전선 구축",
+          "publisher": "전자신문",
+          "published_at": "2026-12-18T11:00:00+09:00",
+          "url": "https://www.etnews.com/20261218000128",
+          "verification": "full_text",
+          "verified_at": "2026-12-20T09:51:00+09:00"
+        },
+        {
+          "title": "「반도체클러스터 지정계획」 공고",
+          "publisher": "산업통상부",
+          "published_at": "2026-12-14",
+          "url": "https://www.motir.go.kr/attach/down/c26df36c4f964b1523b31be51e734922/35d06c5e2c21e11c4cb0c28f01606dea/778bdbf5db9ced7c8fd52756c00bf0cd",
+          "verification": "public_primary",
+          "verified_at": "2026-12-20T09:51:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "엔비디아, 네오클라우드에 ‘고객의 고객’ 심사·기록 제출 요구",
+      "category": "글로벌 가속기·수출통제 운영",
+      "collected_at": "2026-12-20T07:32:58.246+09:00",
+      "original_published_at": "2026-12-18T23:05:00+09:00",
+      "original_url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+      "event_id": "nvidia-neocloud-downstream-customer-vetting-2026-12-18",
+      "event_first_published_at": "2026-12-18T23:05:00+09:00",
+      "event_evidence_url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+      "selection_tier": "supplement",
+      "main_points": [
+        "엔비디아가 해외 네오클라우드와 AI 클라우드 사업자에게 직접 계약 상대를 넘어 하위 임차인과 최종 이용자를 지속적으로 심사하도록 요구한 내부 준법 문서가 공개됐다. 사업자는 수출통제 위반 의심·확인 사례를 엔비디아에 보고하고, 요청을 받으면 고객확인 절차와 심사기록을 제출해야 한다.",
+        "이 요구는 11월 19일부터 시행된 미국의 중국 기업 원격 접근 제한에 대응한 조치다. 기존에는 엔비디아가 GPU를 출하하기 전 직접 고객을 확인하는 방식이 중심이었지만, 이제 클라우드 사업자가 재판매·재임대 사슬의 이용자까지 계속 확인해야 하며 준법절차가 미흡하면 칩 공급이 지연될 수 있다.",
+        "엔비디아는 관련 보도에 별도 입장을 내지 않았고, 공개된 내용은 CNBC가 확인한 준법 문서를 다른 공개 매체가 보도한 것이다. 따라서 구체적인 적용대상 국가와 계약별 제재 수준은 추가 확인이 필요하지만, 해외 네오클라우드의 운영 의무가 확대된 사실은 여러 공개 보도에서 일치한다."
+      ],
+      "importance": [
+        "AI칩 수출통제가 제품 이동만 추적하는 단계에서 원격 연산서비스의 최종 이용자와 사용목적을 관리하는 단계로 전환됐다. 칩이 합법적으로 반출됐더라도 여러 클라우드 계층을 거쳐 제한 대상이 이용할 수 있기 때문에, 공급사가 운영사업자에게 지속적 KYC 책임을 부과한 것이다.",
+        "네오클라우드는 장비 조달과 임대가격뿐 아니라 고객심사, 로그 보존, 위반 보고와 공급사 감사에 필요한 비용을 떠안게 된다. 이 변화는 해외 GPU 접근성, 계약 납기, 소규모 클라우드 사업자의 시장진입과 데이터 주권형 연산서비스의 운영모델에 영향을 줄 수 있다."
+      ],
+      "implications": [
+        "가속기 조달계약을 검토할 때는 장비 사양과 가격 외에 하위 고객 심사, 데이터·로그 보존, 공급중단 조건과 책임분담을 함께 살펴야 한다. 특히 다단계 리셀러나 GPUaaS 사업에서는 최종 이용자를 확인할 수 없는 계약구조가 실제 공급위험으로 연결될 수 있다.",
+        "이 규칙은 국산 NPU나 비미국계 가속기의 대체수요를 만들 가능성이 있지만, 대체 하드웨어도 모델 호환성·운영 소프트웨어·성능검증이 뒷받침돼야 한다. 단순한 규제회피보다 감사 가능한 접근통제와 멀티테넌트 운영도구를 제품 경쟁력의 일부로 갖추는 것이 중요해진다.",
+        "후속 관찰대상은 엔비디아가 요구하는 KYC 범위의 표준화, 공급지연 사례, 미국 당국의 집행지침과 다른 가속기 공급사의 유사 조치다. 원격접근 규제가 데이터센터 투자와 광인터커넥트·스위치 수요까지 바꾸는지도 함께 볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "Nvidia asks AI clouds to vet their customers’ customers, CNBC reports",
+          "publisher": "TNW",
+          "published_at": "2026-12-18T23:05:00+09:00",
+          "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+          "verification": "full_text",
+          "verified_at": "2026-12-20T09:51:00+09:00"
+        },
+        {
+          "title": "NVIDIA asks AI cloud providers to vet customers’ customers: report",
+          "publisher": "Anadolu Agency",
+          "published_at": "2026-12-18",
+          "url": "https://mobil.aa.com.tr/en/economy/nvidia-asks-ai-cloud-providers-to-vet-customers-customers-report/4163980",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-20T09:51:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "TNW가 동일 준법 문서의 핵심 내용을 2026-12-18 14:05 GMT(23:05 KST)에 공개했다. 관련 보도는 Daily Desk 아카이브에 2026-12-20T07:32:58.246+09:00 수집돼 09:30 KST 마감 전에 존재했고, 두 공개 본문의 하위 고객 심사·기록 제출·위반 보고 내용이 일치한다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "브로드컴 XPU 양산 확대…3분기 팹리스 성장축이 커스텀 ASIC으로 확장",
+      "category": "글로벌 가속기 시장·커스텀 실리콘",
+      "collected_at": "2026-12-19T14:26:50.760+09:00",
+      "original_published_at": "2026-12-18",
+      "original_url": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
+      "event_id": "trendforce-q3-2026-fabless-custom-xpu-growth-2026-12-18",
+      "event_first_published_at": "2026-12-18",
+      "event_evidence_url": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
+      "selection_tier": "supplement",
+      "recency_evidence": "트렌드포스 원문은 2026-12-18자로 게시됐고, 동일 집계를 인용한 공개 보도가 2026-12-19 13:23 KST에 발행돼 Daily Desk 아카이브에 14:26:50 KST 수집됐다. 따라서 사건 공개일은 48시간 보완범위 안의 2026-12-18로 확인했다.",
+      "main_points": [
+        "트렌드포스는 2026년 3분기 세계 10대 팹리스의 합산 매출이 1,685억7천만달러로 전년 동기 대비 81% 증가했다고 집계했다. 엔비디아는 약 1,090억8천만달러로 상위 10개사 매출의 약 65%를 차지했고, 브로드컴은 246억달러를 넘겨 2위를 기록했다.",
+        "브로드컴의 성장에는 고객맞춤 AI 가속기인 XPU와 데이터센터 네트워킹이 핵심 역할을 했다. 트렌드포스는 브로드컴 AI반도체 매출에서 XPU 비중이 약 75%이며 2026년에 3개 XPU 설계가 양산에 들어갔고, 2027년과 2028년에 각각 1개 설계가 추가 양산될 예정이라고 설명했다.",
+        "같은 집계에서 AMD는 133억7천만달러 이상, 마벨은 30억1천만달러 이상을 기록했고 네트워킹·광통신 칩도 AI 데이터센터 확장의 수혜를 받았다. 수치는 트렌드포스의 산업 추정치이므로 각 회사의 회계 공시와 범위가 완전히 같다고 볼 수는 없지만, GPU·ASIC·네트워킹이 함께 성장하는 시장구조를 보여준다."
+      ],
+      "importance": [
+        "AI 가속기 시장의 성장축이 엔비디아 범용 GPU 한 분야에만 머물지 않고 하이퍼스케일러별 커스텀 ASIC과 이를 연결하는 스위치·광인터커넥트로 확장되고 있다. 브로드컴의 복수 XPU 양산은 고객맞춤 칩이 개발협약을 넘어 반복 생산과 매출로 이어지는 단계에 들어섰음을 시사한다.",
+        "커스텀 ASIC은 칩 단품 성능보다 고객 워크로드, 컴파일러·런타임, 랙 네트워킹과 공동설계 역량이 경쟁력을 좌우한다. 국내 AI반도체 기업에도 범용 제품 판매 외에 특정 수요기업과 장기 공동개발·양산을 연결하는 사업모델의 중요성이 커진다."
+      ],
+      "implications": [
+        "국내 팹리스의 글로벌 진출을 평가할 때는 벤치마크 점수뿐 아니라 고객별 설계 채택, 양산 전환, 반복 주문과 네트워킹·패키징 파트너 구성을 함께 봐야 한다. 브로드컴 사례처럼 여러 세대의 설계가 순차 양산되는 구조가 매출 지속성과 생태계 잠금효과를 만든다.",
+        "하이퍼스케일러용 커스텀 칩은 초기 개발비와 고객집중 위험이 크지만, 대규모 수요를 확보하면 공급예측과 소프트웨어 최적화가 용이하다. 정책·사업기획에서는 국내 수요기업과 팹리스가 공동 명세를 만들고 검증에서 양산까지 이어지는 장기 협력경로가 있는지 점검할 필요가 있다.",
+        "엔비디아의 높은 매출집중은 당분간 유지되지만, XPU와 네트워킹 매출 증가로 경쟁단위가 칩에서 랙·인터커넥트·소프트웨어 전체로 이동하고 있다. 국산 가속기 생태계도 서버·스위치·컴파일러·모델 최적화를 묶은 전주기 공급능력을 확보해야 비교 가능한 제안이 된다."
+      ],
+      "sources": [
+        {
+          "title": "Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26, with Custom Chip Business Driving Broadcom’s Industry-Leading Growth, Says TrendForce",
+          "publisher": "TrendForce",
+          "published_at": "2026-12-18",
+          "url": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-20T09:51:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "트렌드포스 원문은 2026-12-18 게시일과 3분기 팹리스 집계를 표시한다. 동일 수치를 인용한 공개 보도가 2026-12-19 13:23 KST에 발행됐고 Daily Desk 아카이브에 14:26:50.760 KST 수집돼 2026-12-20 09:30 KST 마감 전에 공개됐음을 확인했다. 마감 후 수정으로 추가된 핵심 사실은 사용하지 않았다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "퀄컴, 알파웨이브 출신 데이터센터 인력 5% 감축…인수 후 통합계획 변경",
+      "category": "AI칩 전략 인수·데이터센터 생태계",
+      "collected_at": "2026-12-19T14:26:50.760+09:00",
+      "original_published_at": "2026-12-18T16:22:45+09:00",
+      "original_url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/",
+      "event_id": "qualcomm-alphawave-datacenter-workforce-plan-update-2026-12-18",
+      "event_first_published_at": "2026-12-18T16:22:45+09:00",
+      "event_evidence_url": "https://www.marketscreener.com/news/qualcomm-confirms-it-is-cutting-jobs-ce7850ddd189f526",
+      "selection_tier": "supplement",
+      "main_points": [
+        "퀄컴은 전 세계 인력감축 절차의 일부로 알파웨이브 인수 당시 합류해 데이터센터 사업에서 근무하는 인력의 약 5%를 줄일 예정이라고 영국 인수위원회에 공시했다. 회사 전체의 감원 규모와 알파웨이브 내 대상 직무·지역은 공개하지 않았다.",
+        "퀄컴은 2025년 알파웨이브를 약 23억~24억달러에 인수해 고속 유선 연결 IP, 커스텀 실리콘과 칩렛 역량을 데이터센터 전략에 편입했다. 인수 당시에는 상장폐지 관련 일부 지원기능을 제외한 대규모 인력감축을 예상하지 않는다고 밝혔지만, 인수 완료 1년 뒤 이 계획을 수정했다.",
+        "공시는 이번 감축이 알파웨이브 인수의 근본적 전략을 바꾸지는 않는다고 명시했다. 따라서 데이터센터 사업 철수로 해석하기보다 스마트폰 수요 둔화와 전사 비용조정 속에서 인수 조직의 규모와 기능을 다시 맞추는 통합 변화로 보는 것이 적절하다."
+      ],
+      "importance": [
+        "퀄컴은 스마트폰 의존도를 낮추기 위해 알파웨이브의 고속 인터커넥트와 커스텀 칩 역량을 확보했고 데이터센터 시장 재진입을 추진해 왔다. 핵심 인수조직의 인력계획 변경은 AI 가속기·서버칩 전략이 기술 확보뿐 아니라 통합비용과 조직 실행력의 영향을 받는다는 신호다.",
+        "감원 비율은 알파웨이브 출신 데이터센터 인력의 5%로 제한돼 전략 후퇴를 단정할 수준은 아니다. 다만 인수 당시 약속과 달라졌다는 점에서 향후 제품 일정, 고객 공동개발과 소프트웨어·인터커넥트 조직의 유지 여부를 관찰할 필요가 생겼다."
+      ],
+      "implications": [
+        "AI칩 기업의 인수·제휴를 평가할 때는 거래금액과 보유 IP뿐 아니라 핵심 인력 유지, 제품조직 통합, 고객지원과 출시 일정까지 추적해야 한다. 데이터센터 칩은 CPU·NPU·인터커넥트·패키징·소프트웨어가 함께 움직이므로 일부 조직 축소도 통합 속도에 영향을 줄 수 있다.",
+        "퀄컴의 데이터센터 재진입은 커스텀 실리콘과 고속 연결을 결합해 엔비디아·AMD·브로드컴과 경쟁하려는 전략이다. 알파웨이브 기술이 실제 제품과 고객계약에 얼마나 반영되는지, 감축 후에도 설계·검증 역량이 유지되는지가 인수성과를 가르는 지표가 된다.",
+        "국내 생태계에도 전략적 인수는 단기간에 기술자산을 확보하는 수단이지만 인력과 개발문화 통합이 뒤따르지 않으면 제품 전환효과가 약해질 수 있다. 공동개발·투자 프로그램을 설계할 때 핵심 인력 유지와 로드맵 이행을 성과지표에 포함할 이유를 보여준다."
+      ],
+      "sources": [
+        {
+          "title": "Qualcomm confirms job cuts amid smartphone chip slump",
+          "publisher": "Reuters·MarketScreener",
+          "published_at": "2026-12-18T16:22:00+09:00",
+          "url": "https://www.marketscreener.com/news/qualcomm-confirms-it-is-cutting-jobs-ce7850ddd189f526",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-20T09:51:00+09:00"
+        },
+        {
+          "title": "Update and confirmation of post-offer intentions",
+          "publisher": "Qualcomm·London Stock Exchange",
+          "published_at": "2026-12-18",
+          "url": "https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=1323-6425545-791GOVDJ5QHOFS0T4R4F0PG1SE",
+          "verification": "public_primary",
+          "verified_at": "2026-12-20T09:51:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "Reuters 보도는 규제 공시의 핵심 내용을 2026-12-18 07:22:45 UTC(16:22:45 KST)에 공개했다. Daily Desk 아카이브에는 관련 보도가 2026-12-19T14:26:50.760+09:00 수집됐고, 공시 원문의 5% 감축·인수 근거 유지 문구와 일치해 2026-12-20 09:30 KST 마감 전 공개를 확인했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "no_eligible_candidate",
+        "note": "2026-12 아카이브의 마감 전 72시간 구간과 리벨리온·딥엑스·퓨리오사AI·모빌린트·하이퍼엑셀 공식 뉴스룸을 확인했다. 모빌린트 Ray 통합 기사는 12월 19일 재노출됐지만 원 사건은 11월 4일 보도와 8월 코드 반영이어서 제외했다. 딥엑스 CES 패널은 12월 18일 공개된 행사예고로 전일 회차에서 이미 검토·제외됐고 새 고객·실증·양산 사실이 추가되지 않았다. 최신 collection 결과는 2026-12-20 07:32:55 KST였으며 09:20·09:27 완료 기록은 없어 보완 검색을 수행했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIPA·IITP와 중앙부처, 지자체·공공기관의 NPU 도입·조달·실증·예산 및 반도체 산업기반 후보를 확인했다. 당진 AI 데이터센터 실제 착공을 기사 1로, 충북도·3개 시군·5개 기업의 반도체 클러스터 공동대응을 기사 2로 선정했다. 12월 17일 공공 CCTV NPU 성과와 12월 16일 K-Perf·예산 발표는 최근 회차 게재 또는 48시간 밖 사건이었고, 별도 신규 정부·지자체 NPU 구매계약은 확인되지 않았다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "NVIDIA·AMD·TPU·Trainium·커스텀 ASIC과 수출통제·조달구조를 점검했다. 엔비디아의 하위 고객 심사 요구를 기사 3으로, 브로드컴 XPU 양산과 3분기 팹리스 매출구조를 기사 4로 선정했다. 메가스피드·유비투스 제재는 12월 19일 원고와 같은 사건이고, 엔비디아 아시아 임대·수익배분안은 12월 12일 임대모델 보도와 사건이 겹치며 최초 공개시각의 48시간 충족 근거가 불충분해 제외했다."
+      },
+      "operating_software": {
+        "result": "no_eligible_candidate",
+        "note": "CUDA·ROCm·vLLM·SGLang·OpenVINO·MAX·Mojo와 국산 NPU 컴파일러·런타임을 검색했다. Infinity Ignition과 LiteRT 이기종 백엔드는 12월 18일 원고, QVAC Grid는 12월 19일 원고에서 이미 다뤘다. Modular Alliance의 ai& 참여는 ai& 공식 발표일이 12월 15일로 48시간 밖이며 12월 18일 재게시에서 실질적 새 사실이 확인되지 않아 선정하지 않았다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·인터커넥트와 데이터센터 전력·투자·금융구조를 확인했다. 당진 100MW 첫 동 착공을 기사 1로, 브로드컴 XPU와 네트워킹 매출구조를 기사 4로, 퀄컴의 알파웨이브 통합계획 변경을 기사 5로 선정했다. 마이크론 250억달러 HBM 패키징 투자는 12월 18일 원고에서 이미 다뤘고, 한미반도체 수혜 보도는 신규 주문이 아닌 전망이어서 제외했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "충남의 민간 AIDC 협약 가운데 첫 실제 착공이며 100MW 첫 동에서 300MW 캠퍼스로 확대하는 부지·전력·인허가 실행단계를 확인할 수 있다."
+      },
+      {
+        "article_number": 2,
+        "reason": "메모리·파운드리·패키징·소부장 기업과 지자체가 반도체 클러스터 지정에 공동 대응하는 구체적 협력구조를 출범시켜 지역 산업기반 정책의 새 단계를 보여준다."
+      },
+      {
+        "article_number": 3,
+        "reason": "GPU 수출통제의 책임이 공급사 직접 고객에서 클라우드 하위 임차인 심사와 기록제출까지 확장돼 해외 가속기 접근성과 운영비에 직접 영향을 주는 변화다."
+      },
+      {
+        "article_number": 4,
+        "reason": "브로드컴의 복수 XPU 양산과 AI반도체 매출구조가 공개돼 커스텀 ASIC·네트워킹이 실제 매출과 반복 생산으로 성장하는 시장변화를 정량적으로 확인할 수 있다."
+      },
+      {
+        "article_number": 5,
+        "reason": "퀄컴이 데이터센터 전략을 위해 인수한 알파웨이브의 비감원 계획을 수정해 핵심 기술인수 이후 조직통합과 제품 실행력을 점검할 새 신호가 생겼다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "모빌린트 NPU, 글로벌 AI 프레임워크 Ray 공식 코드에 반영",
+        "url": "https://www.etnews.com/20261104000146",
+        "reason": "12월 19일 다시 노출됐지만 원문은 11월 4일 보도이고 실제 코드 반영은 8월로, 48시간 안의 새 사건이나 실질적 추가 사실이 아니었다."
+      },
+      {
+        "title": "딥엑스, CES 2027 피지컬 AI 패널·풀스택 전시 예고",
+        "url": "https://deepx.ai/ces-on/",
+        "reason": "12월 18일 공개된 향후 행사예고로 전일 회차에서 이미 검토·제외됐으며, 이번 마감 전 새 고객·공동개발·실증·구매 사실이 추가되지 않았다."
+      },
+      {
+        "title": "마이크론, 미국 첫 HBM 첨단패키징 시설에 250억달러 투자",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+        "reason": "12월 18일 원고에서 같은 투자·파일럿라인·패키징 공급망 사건을 이미 다뤘고, 이번 회차의 국내 장비 수혜 보도는 확정 주문이 아니라 전망이어서 중복 선정하지 않았다."
+      },
+      {
+        "title": "ai&, Modular Alliance 창립 파트너 참여",
+        "url": "https://www.aiand.com/newsroom/modular-alliance",
+        "reason": "Modular가 12월 18일 재게시했지만 ai& 공식 발표는 12월 15일이며, 재게시 본문에 48시간 안의 새 계약·지원칩·운영성과가 확인되지 않았다."
+      },
+      {
+        "title": "NVIDIA, 아시아 AI칩 판매 대신 임대·시간당 수익배분 제안",
+        "url": "https://finance.yahoo.com/technology/articles/nvidia-reportedly-wants-first-5-133625484.html",
+        "reason": "12월 12일 원고의 엔비디아 보유형 임대모델과 같은 사건의 조건 후속으로 검토했으나 최초 보도시각이 48시간 범위 안이라는 근거가 불충분하고 확정계약도 아니어서 제외했다."
+      },
+      {
+        "title": "켄텍, 가상송전선로 연구단 주관기관 선정",
+        "url": "https://www.yna.co.kr/view/AKR20261215054000054",
+        "reason": "AI 데이터센터 전력과 직접 관련되지만 사건 최초 발표가 12월 15일로 48시간 보완범위를 벗어났고 12월 19일 후속 보도에 실질적 새 사실이 없었다."
+      }
+    ],
+    "count_reason": "2026-12-17 09:30부터 2026-12-20 09:30까지 아카이브 38개 조각의 3,800건을 읽고 최근 14개 ready 원고와 사건 단위 중복을 대조했다. 07:32 KST 이후 09:20·09:27 수집 완료 기록이 없어 다섯 영역의 공식자료·공개 전문을 직접 보완 검색했다. 검증 가능한 독립 변화는 국내 AIDC 착공, 반도체 산업기반 공동신청, GPU 최종이용자 준법, 커스텀 ASIC 시장, 전략인수 통합계획의 5건이었다. 국내 NPU·운영 SW에서는 오래된 재노출과 최근 게재 사건만 확인돼 기본 6건을 중복·행사예고·전망으로 채우지 않고 5건으로 마감했다.",
+    "company_overlap_review": "선정 기사에서 중심 기업집단이 두 번 이상 반복되지 않는다. 당진시·민간 AIDC 사업자, 충북도·5개 반도체 기업, NVIDIA, Broadcom, Qualcomm·Alphawave는 각각 인프라 착공, 지역 산업기반, 수출통제 운영, 커스텀 가속기 시장, 전략인수 통합이라는 독립 사건의 주체다. SK하이닉스는 기사 2의 참여기업으로만, NVIDIA는 기사 4의 비교대상으로만 추가 언급돼 중심 사건 중복이 아니다.",
+    "candidate_counts": {
+      "discovered": 3653,
+      "time_eligible": 1857,
+      "independent_events": 12,
+      "verified": 9,
+      "selected": 5,
+      "basis": "docs/data/archive/2026-12/part-001.json부터 part-038.json까지 3,800건을 읽어 2026-12-17 09:30 초과~12월 20일 09:30 이하 발행 3,653건을 72시간 발견 후보로, 그중 12월 18일 09:30 초과 발행 1,857건을 48시간 시간요건 후보로 집계했다. 업무 관련 유력 보도를 12개 독립 사건으로 묶어 공개 전문·공식자료를 대조했고 9개를 검증해 5개를 선정했다. collection의 최신 실제 저장시각은 2026-12-20 07:32:55 KST이며 09:20·09:27 완료 기록이 없어 직접 보완 검색 결과를 별도로 포함했다."
+    },
+    "history_review": {
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-19",
+      "checked_dates": [
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "note": "14개 ready 원고의 제목·주요 내용·event_id·원문과 출처를 읽었다. 당진 착공, 충북 클러스터 협약, 엔비디아 하위 고객 심사, 트렌드포스 3분기 XPU 집계, 퀄컴의 알파웨이브 인력계획 변경은 기존 원고에 없는 새 사건이다. 마이크론 HBM 패키징, 공공 CCTV NPU, K-Perf, Infinity·LiteRT·QVAC, 엔비디아 임대모델과 수출제재는 최근 게재사건 또는 같은 사건 후속으로 제외했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "당진 100MW 첫 동의 실제 착공과 300MW 단계계획은 최근 14일 원고에 없는 독립 인프라 실행 사건이다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "충북도·3개 시군·5개 기업의 반도체 클러스터 지정 공동협약과 건의문은 최근 14일 원고에 없는 지역 산업기반 정책 사건이다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "네오클라우드가 하위 이용자까지 계속 심사하고 기록을 제출하도록 한 엔비디아 준법요건은 12월 19일의 미국 47개 단체 제재와 구별되는 공급사 운영규칙 변화다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "2026년 3분기 팹리스 매출과 브로드컴 XPU 매출비중·3개 설계 양산을 함께 공개한 트렌드포스 집계는 최근 14일 원고에 없는 시장 데이터다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "퀄컴이 인수 당시의 알파웨이브 비감원 계획을 수정해 데이터센터 인력 5% 감축을 공시한 사건은 최근 14일 원고에 없다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "no_eligible_candidate",
+          "queries": "2026년 12월 19일 국산 NPU 고객 도입 공동개발 실증 매출; 리벨리온 딥엑스 퓨리오사AI 모빌린트 하이퍼엑셀 공식 뉴스룸; NPU Ray 통합 원 발표일",
+          "official_sources": "리벨리온 https://kr.rebellions.ai/newsroom, 딥엑스 https://newsroom.deepx.ai/, 퓨리오사AI https://furiosa.ai/newsroom, 전자신문 모빌린트 원문 https://www.etnews.com/20261104000146 를 확인했다.",
+          "result": "마감 전 24시간의 신규 고객·유상 PoC·양산·반복구매·현장 실증은 공개 원문에서 확인되지 않았다. 모빌린트 Ray 기사는 오래된 사건의 재노출, 딥엑스 CES는 전일 검토된 행사예고라 제외했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr NPU AI반도체 2026년 12월 19일; 지자체 NPU 국비 지방비 실증센터 조달; 당진 AI 데이터센터 착공; 충북 반도체 클러스터 지정",
+          "official_sources": "연합뉴스 당진 https://www.yna.co.kr/amp/view/AKR20261218124000063, 전자신문 충북 https://www.etnews.com/20261218000128, 산업통상부 클러스터 지정계획 공고를 확인했다.",
+          "result": "당진 AIDC 실제 착공과 충북 민관 클러스터 공동대응을 선정했다. 신규 정부·지자체 NPU 구매계약은 확인되지 않았고 최근 회차의 공공 CCTV·K-Perf 발표는 중복 또는 기간 밖이었다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 18-19 2026 NVIDIA AMD TPU Trainium custom ASIC export control; Nvidia customers customers neocloud compliance; TrendForce Broadcom XPU Q3 2026",
+          "official_sources": "TNW https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc, Anadolu 공개 재배포, TrendForce https://www.trendforce.com/presscenter/news/20261218-13365.html 를 확인했다.",
+          "result": "엔비디아의 하위 고객 심사 운영요건과 브로드컴 XPU 양산·매출구조를 선정했다. 메가스피드·유비투스 제재와 엔비디아 임대모델은 최근 게재 사건과 중복돼 제외했다."
+        },
+        "operating_software": {
+          "status": "no_eligible_candidate",
+          "queries": "December 19 2026 CUDA ROCm vLLM SGLang compiler runtime heterogeneous accelerator; 국산 NPU 커널 런타임 운영 SW; Modular Alliance ai& publication date",
+          "official_sources": "Modular 블로그 https://www.modular.com/blog, ai& 원 발표 https://www.aiand.com/newsroom/modular-alliance, 최근 ready의 Infinity·LiteRT·QVAC 출처를 확인했다.",
+          "result": "Infinity Ignition·LiteRT·QVAC는 최근 회차에 이미 게재됐다. ai& 참여는 12월 15일 원 사건의 재게시로 48시간 안의 새 기능·지원칩·운영성과가 없어 선정하지 않았다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 12월 19일 HBM 첨단패키징 인터커넥트 AI 데이터센터 전력 투자; 당진 300MW; Micron HBM packaging; Qualcomm Alphawave data center 5 percent",
+          "official_sources": "당진 공개전문, Micron 공식 발표, Qualcomm·LSE 공시 공개본 https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=1323-6425545-791GOVDJ5QHOFS0T4R4F0PG1SE, Reuters 공개 재배포를 확인했다.",
+          "result": "당진 착공과 퀄컴의 알파웨이브 통합계획 변경을 선정했다. 마이크론 250억달러 패키징 투자는 최근 회차 중복이고 한미반도체 보도는 확정 주문이 아닌 수혜 전망이라 제외했다."
+        }
+      },
+      "alternative_sources": "최종 5건은 Daily Desk 아카이브의 실제 firstSeenAt을 collected_at에 보존하고 공개 전문·조사기관 원문·규제 공시를 직접 대조했다. 2026-12-20 collection은 07:32:55 KST까지만 완료기록이 있고 09:20·09:27 실행 완료가 없어 다섯 영역을 웹 공개 검색으로 보완했다. Reuters 직접 페이지 접근이 제한된 퀄컴 기사는 Reuters 공개 재배포와 런던증권거래소 공시를 교차확인했다. 날짜만 표시된 TrendForce·Qualcomm 공시는 동시 보도의 시각과 아카이브 최초 수집시각으로 마감 전 공개를 확인해 cutoff_evidence를 기록했다."
+    }
+  }
+}
