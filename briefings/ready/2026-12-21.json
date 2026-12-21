@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-21",
+  "cutoff_at": "2026-12-21T09:30:00+09:00",
+  "window_start": "2026-12-20T09:30:00+09:00",
+  "created_at": "2026-12-21T09:51:07+09:00",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "과기정통부·NIA 사업으로 경남·울산에 공급된 리벨리온 아톰맥스 서버가 폐쇄망의 30B VLM과 4,000개 이상 CCTV 채널을 운영하며 오탐 감소 결과를 공개했다.",
+        "국산 NPU 검증이 단일칩 성능에서 대규모 영상관제의 장기 운영·납기·유지보수·클러스터 확장 역량으로 이동하고 있다."
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "LG전자 SoC센터가 메타와 인스타그램 영상 트랜스코딩용 ASIC을 개발 중이며, 보도에 따르면 이르면 2027년 하반기 개발 완료를 목표로 한다.",
+        "가전용 내재화 칩을 설계해 온 국내 기업이 글로벌 플랫폼의 맞춤형 데이터센터 칩 공동개발로 영역을 넓히는 사례가 나왔다."
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "산업은행과 8개 은행이 현대차그룹 AI팩토리의 약 2만개 GPU 구입에 총사업비 2조2,041억원, 대출 1조7,633억원 규모의 금융구조를 마련했다.",
+        "GPU 사용계약 현금흐름을 상환재원으로 삼고 정책펀드와 민간은행을 결합한 국내 첫 대형 GPU 금융이 연산장비를 독립 인프라 자산으로 다루기 시작했다."
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "네이버는 풍력발전 SPC 지분 30%에 질권을 설정하고 2028년 상반기부터 25년간 연 180GWh를 받는 직접전력거래계약을 데이터센터 전력원으로 추진한다.",
+        "AIDC 전력조달이 단기 구매에서 발전사업 지분투자·프로젝트금융·장기 PPA를 묶는 구조로 확장돼 전력비와 탄소관리의 장기 고정성이 중요해졌다."
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "Xorbits Inference 5.1.0은 vLLM·SGLang·TensorRT-LLM 전반에 다중 GPU KV 캐시 공유, prefill/decode 분리, 캐시·부하 인지 스케줄링을 추가했다.",
+        "이기종 추론 운영 SW의 경쟁축이 모델 실행 지원에서 GPU 간 캐시 이동·재사용과 대기열 진단을 통한 클러스터 효율 최적화로 옮겨가고 있다."
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "미국 상원은 중국 등 우려국 대상 AI칩 수출심사, 칩 위치확인, 동맹국 장비통제 정합화를 담은 3개 법안을 만장일치로 통과시켰다.",
+        "첨단칩 통제가 허가 기준뿐 아니라 장비 위치 추적과 동맹국의 반도체 제조장비 규제까지 하나의 집행망으로 연결되는 방향이 뚜렷해졌다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "리벨리온 NPU, 4,000개 CCTV 채널 운영…지자체 오탐 90% 이상 감소",
+      "category": "국내 NPU 현장도입·운영검증",
+      "collected_at": "2026-12-20T22:13:26.755+09:00",
+      "original_published_at": "2026-12-20T17:00:00+09:00",
+      "original_url": "https://www.etnews.com/20261220000007",
+      "event_id": "rebellions-atom-max-public-cctv-field-operation-results-2026-12-20",
+      "event_first_published_at": "2026-12-20T17:00:00+09:00",
+      "event_evidence_url": "https://www.etnews.com/20261220000007",
+      "selection_tier": "primary",
+      "main_points": [
+        "리벨리온은 과학기술정보통신부와 한국지능정보사회진흥원의 공공부문 초거대 AI 활용사업을 통해 경남과 울산의 CCTV 영상관제에 국산 NPU 서버를 공급했다. 회사 설명에 따르면 아톰맥스 기반 서버는 폐쇄망에서 300억 매개변수 규모의 비전언어모델을 구동하며 4,000개가 넘는 CCTV 채널을 실시간 분석한다.",
+        "경남 관제환경에서는 월 약 60만건이던 오탐 알림이 약 700건으로, 울산에서는 915건이 66건으로 줄었다고 리벨리온은 밝혔다. 이는 사업 참여기업 인터뷰에서 공개한 운영수치로, 동일 조건의 독립 평가나 전체 사업 성과보고서가 아니라 공급사와 현장의 적용 결과라는 범위를 구분해 볼 필요가 있다.",
+        "리벨리온은 vLLM 지원, 통상 한 달 안의 납품, 전국 유지보수 체계를 현장 경쟁력으로 제시했다. 다음 단계로 개별 서버 성능보다 랙·클러스터 단위의 확장성과 장기 운영 안정성을 입증하는 데 초점을 맞추고 있다."
+      ],
+      "importance": [
+        "국산 NPU 사업화가 벤치마크와 시범연산을 넘어 대규모 공공 영상관제의 상시 운영과 오탐 감소라는 수요기관 지표로 연결됐다. 특히 폐쇄망, 수천 채널, 30B급 VLM은 칩 성능뿐 아니라 서버 통합·모델 최적화·유지보수 역량을 함께 검증하는 조건이다.",
+        "공공 실증의 성패를 납품 건수보다 장기 가동률, 오탐·미탐, 채널당 비용과 장애대응으로 판단할 수 있는 사례가 생겼다는 점도 중요하다. 이 지표가 반복 도입과 다른 지자체 조달로 이어지는지가 매출과 수익성 검증의 다음 관문이다."
+      ],
+      "implications": [
+        "후속 평가는 공급사가 제시한 오탐 감소 수치의 산정기간과 기준, 미탐률, GPU 대비 전력·총소유비용, 장애복구 시간을 함께 공개할 때 더 정교해질 수 있다. 같은 모델과 영상 조건에서 K-Perf 같은 표준 검증과 실제 관제 성과를 연결하면 성능평가와 조달 판단의 간극을 줄일 수 있다.",
+        "수천 채널 관제는 여러 NPU를 묶는 스케줄링과 모델 배포, 모니터링, 원격 유지보수가 제품 경쟁력에 직접 영향을 준다. 국내 NPU 기업에는 단일 카드 판매보다 서버·운영 SW·유지보수를 결합한 반복 가능한 납품모델이 중요해진다.",
+        "지자체 확산 여부는 초기 실증성과뿐 아니라 예산주기, 기존 관제시스템 연동, 현장 인력의 운영부담과 장기 서비스 수준계약에 좌우될 전망이다. 공공 수요가 안정적인 반복구매로 전환되는지를 계약과 운영자료에서 계속 확인할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "[국산 NPU 기반 AI CCTV 전환]김성혜 리벨리온 B2G 리드 “국산 NPU, 성능 넘어 장기 운영 역량 입증해야”",
+          "publisher": "전자신문",
+          "published_at": "2026-12-20T17:00:00+09:00",
+          "url": "https://www.etnews.com/20261220000007",
+          "verification": "full_text",
+          "verified_at": "2026-12-21T09:47:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "LG전자, 메타 인스타그램 영상처리용 맞춤형 ASIC 개발",
+      "category": "글로벌 협력·커스텀 AI반도체",
+      "collected_at": "2026-12-20T22:13:26.755+09:00",
+      "original_published_at": "2026-12-20T16:55:00+09:00",
+      "original_url": "https://www.hankyung.com/article/202612201143i",
+      "event_id": "lg-electronics-meta-instagram-transcoding-asic-development-2026-12-20",
+      "event_first_published_at": "2026-12-20T16:55:00+09:00",
+      "event_evidence_url": "https://www.hankyung.com/article/202612201143i",
+      "selection_tier": "primary",
+      "main_points": [
+        "LG전자 SoC센터가 메타와 인스타그램의 동영상 트랜스코딩을 처리하는 맞춤형 ASIC을 개발 중이라고 한국경제가 보도했다. 개발 완료 목표는 이르면 2027년 하반기로 전해졌으며, 영상 업로드 이후 해상도·비트레이트별 변환을 전용칩으로 처리해 데이터센터의 전력과 비용을 낮추는 용도다.",
+        "보도에 따르면 메타는 저전력 설계와 영상처리 경험을 평가해 브로드컴 대신 LG전자를 개발 파트너로 선택했다. 계약금액, 생산 파운드리, 목표 물량과 양산 일정은 공개되지 않았으므로 현재 확인되는 단계는 공동개발이다.",
+        "LG전자는 가전·TV용 시스템반도체를 자체 설계해 온 SoC센터를 기반으로 외부 고객용 맞춤형 칩 사업을 넓히고 있다. 차량용 AI 칩렛과 차세대 가전용 DQ-C2 개발도 병행하면서 내부 제품용 칩 설계 역량을 데이터센터·모빌리티 분야로 확장하는 흐름이다."
+      ],
+      "importance": [
+        "국내 대기업의 시스템반도체 역량이 자사 완제품용 내재화에서 글로벌 플랫폼의 특정 워크로드를 위한 외부 공동개발로 이동했다. 대규모 영상서비스는 반복적이고 전력비 민감도가 높아 커스텀 ASIC의 경제성을 검증하기 좋은 시장이다.",
+        "브로드컴이 주도해 온 빅테크 맞춤형 칩 설계시장에 한국 기업이 개발 파트너로 진입한 사례라는 점에서 설계서비스, IP, 검증과 후속 양산을 잇는 새로운 사업 경로가 열릴 수 있다. 다만 사업성은 개발 완료와 양산 전환, 물량·마진 구조가 확인돼야 평가할 수 있다."
+      ],
+      "implications": [
+        "플랫폼별 영상·추천·추론 워크로드가 전용칩으로 세분화되면 GPU와 범용 NPU만으로 설명하기 어려운 커스텀 실리콘 시장이 커진다. 성능당 전력, 코덱·메모리 대역폭, 소프트웨어 통합과 빠른 설계변경 능력이 공급사 선정의 핵심이 된다.",
+        "국내 생태계에는 대형 고객과의 공동설계 경험이 설계 IP, 검증, 첨단패키징과 파운드리 수요로 이어질 가능성이 있다. 개발 파트너 선정이 일회성 프로젝트에 그치지 않고 후속 세대와 다른 서비스로 확장되는지가 장기 경쟁력을 가른다.",
+        "관찰할 지표는 2027년 개발 일정, 테이프아웃과 양산 파운드리, 데이터센터 적용 범위, 기존 가속기 대비 전력·비용 절감과 후속 수주다. 이 지표가 공개되면 가전용 반도체 조직이 외부 고객 사업으로 전환하는 속도와 수익성을 판단할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "[단독] LG전자, 메타 인스타그램 전용칩 개발",
+          "publisher": "한국경제",
+          "published_at": "2026-12-20T16:55:00+09:00",
+          "url": "https://www.hankyung.com/article/202612201143i",
+          "verification": "full_text",
+          "verified_at": "2026-12-21T09:47:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "현대차 AI팩토리 GPU 2만개에 1.76조원 금융…9개 은행 참여",
+      "category": "AI 인프라 투자·GPU 금융구조",
+      "collected_at": "2026-12-21T09:42:00+09:00",
+      "original_published_at": "2026-12-20T14:12:24+09:00",
+      "original_url": "https://en.sedaily.com/market/2026/12/20/nine-banks-join-hyundai-motors-first-korean-gpu-financing",
+      "event_id": "hyundai-ai-factory-nine-bank-gpu-financing-structure-update-2026-12-20",
+      "event_first_published_at": "2026-12-20T14:12:24+09:00",
+      "event_evidence_url": "https://en.sedaily.com/market/2026/12/20/nine-banks-join-hyundai-motors-first-korean-gpu-financing",
+      "selection_tier": "primary",
+      "main_points": [
+        "산업은행을 주선기관으로 KB국민·신한·하나·우리·NH농협·IBK기업·수협·SC제일은행 등 9개 은행이 현대차그룹 AI팩토리의 GPU 구입금융에 참여한다. 5대 시중은행은 각각 1,000억원씩 총 5,000억원을 공급하며, 특수목적법인 HMG AI Factory는 약 2만개의 GPU를 확보해 현대차·기아 등 그룹사에 GPUaaS 형태로 제공할 계획이다.",
+        "총사업비는 2조2,041억원, 대출은 약 80%인 1조7,633억원으로 구성됐다. 대출 중 1조원은 첨단전략산업기금, 나머지 7,633억원은 민간 금융기관이 부담하는 구조로 보도됐다.",
+        "상환재원은 그룹 계열사와 체결한 GPU 사용계약에서 발생하는 현금흐름이다. 모회사 일반신용만으로 자금을 빌리는 방식보다 GPU 이용계약과 정책성 자금으로 프로젝트 위험을 분리하면서 대규모 연산장비를 금융 가능한 인프라 자산으로 구조화했다."
+      ],
+      "importance": [
+        "12월 19일 공개된 새만금 AI 데이터센터 투자협약에서 한 단계 더 나아가 실제 GPU 구입 주체, 참여은행, 대출비율과 상환재원이 구체화됐다. 서버·GPU의 빠른 감가상각과 기술교체 위험에도 장기 사용계약을 기반으로 대규모 프로젝트금융을 설계한 국내 선례다.",
+        "정책펀드 1조원이 민간은행 7,633억원과 함께 들어가면서 AI 연산자원 확대에서 정책금융이 초기 위험을 흡수하고 민간자금을 끌어오는 구조가 확인됐다. 향후 데이터센터와 GPUaaS 사업의 자본비용·요금·장비 갱신 방식에 영향을 줄 수 있다."
+      ],
+      "implications": [
+        "GPU 금융의 건전성은 장비의 잔존가치보다 사용계약의 기간·최소이용량·가격조정 조건과 고객 집중도에 달려 있다. 계열사 수요가 계획대로 발생하는지, 가동률과 서비스 매출이 원리금 상환을 안정적으로 뒷받침하는지가 핵심 지표다.",
+        "가속기 교체주기가 대출만기보다 짧아질 경우 추가 투자와 담보가치 하락 위험이 생긴다. 금융기관과 운영사는 GPU 세대교체, 중고 처분, 유지보수, 전력비 변동과 공급계약을 하나의 현금흐름 모델로 관리해야 한다.",
+        "이 구조가 다른 기업과 국산 NPU로 확장되려면 수요기관의 장기 구매·사용계약, 성능·가동률 검증과 재판매 가치에 대한 데이터가 필요하다. GPU 중심 선례가 이기종 가속기 금융으로 이어지는지 여부도 국내 연산자원 시장의 중요한 관찰점이다."
+      ],
+      "sources": [
+        {
+          "title": "Nine Banks Join Hyundai Motor's First Korean GPU Financing",
+          "publisher": "서울경제 영문판",
+          "published_at": "2026-12-20T14:12:24+09:00",
+          "url": "https://en.sedaily.com/market/2026/12/20/nine-banks-join-hyundai-motors-first-korean-gpu-financing",
+          "verification": "full_text",
+          "verified_at": "2026-12-21T09:47:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "원문에 2026-12-20 14:12:24 KST 발행시각이 표시돼 2026-12-21 09:30 KST 마감 전에 공개됐음을 확인했다. 공개 본문에서 9개 참여은행, 총사업비 2조2,041억원, 대출 1조7,633억원, 정책기금 1조원과 계열사 GPU 사용계약 기반 상환구조를 직접 대조했고 별도 수정시각 표시는 없었다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "네이버, AIDC 전력에 풍력 지분투자·25년 PPA 결합",
+      "category": "AI 데이터센터 전력·인프라 투자",
+      "collected_at": "2026-12-20T22:13:26.755+09:00",
+      "original_published_at": "2026-12-20T18:28:00+09:00",
+      "original_url": "https://www.fnnews.com/news/202612201828530526",
+      "event_id": "naver-aidc-wind-project-equity-pf-longterm-ppa-2026-12-20",
+      "event_first_published_at": "2026-12-20T18:28:00+09:00",
+      "event_evidence_url": "https://www.fnnews.com/news/202612201828530526",
+      "selection_tier": "primary",
+      "main_points": [
+        "네이버는 풍력발전 사업법인 AWP의 보유주식 162만1,500주 전부를 프로젝트금융 대주단에 담보로 제공했다. 지난 6월 약 192억원을 투자해 지분 30%를 확보한 뒤, 발전사업의 금융조달과 장기 전력구매를 묶어 데이터센터 전력원을 선점하는 구조다.",
+        "네이버는 GS풍력발전과 직접전력거래계약을 체결해 2028년 상반기부터 25년간 연간 약 180GWh의 전력을 공급받을 계획이다. 전력은 각 세종과 춘천 데이터센터 등에 활용하며, 2029년 재생에너지 사용비중을 약 46%까지 높이는 목표를 제시했다.",
+        "회사는 전남 진도의 216MW 태양광 프로젝트에도 지분투자와 장기 전력구매를 검토하는 업무협약을 맺었다. 풍력은 지분·담보·PPA가 구체화된 반면 진도 태양광은 투자와 구매를 검토하는 협력 단계로 구분된다."
+      ],
+      "importance": [
+        "AI 데이터센터의 전력조달이 전력시장 구매를 넘어 발전사업 지분투자, 프로젝트금융 담보와 25년 직접 PPA를 결합하는 장기 구조로 전환되고 있다. 전력 확보와 탄소감축을 동시에 고정하려는 수요기업의 전략이 금융조달 단계까지 들어간 사례다.",
+        "대규모 AIDC의 경쟁력은 GPU 수량뿐 아니라 장기간 예측 가능한 전력량·가격과 재생에너지 조달능력에 좌우된다. 네이버의 구조는 데이터센터 운영사가 발전사업 위험 일부를 부담하는 대신 안정적 전력과 환경가치를 확보하는 방식이다."
+      ],
+      "implications": [
+        "장기 PPA의 실제 효과는 발전소 준공, 계통접속, 발전량 변동, 정산가격과 데이터센터 부하의 시간대 일치에 달려 있다. 연 180GWh의 계약량이 각 데이터센터 수요에서 차지하는 비중과 부족분 조달비용을 함께 봐야 한다.",
+        "발전사업 지분을 담보로 한 프로젝트금융은 데이터센터와 재생에너지 개발의 자본구조를 연결한다. 전력계통 지연이나 발전량 부족이 발생하면 조달비용과 탄소목표에 동시에 영향을 줄 수 있어 금융계약과 운영계획의 연계가 중요하다.",
+        "국내 AIDC 확산에서는 전력망 증설만큼 수요기업의 장기 구매계약과 발전사업 참여가 새로운 투자모델로 자리 잡을 가능성이 있다. 다른 데이터센터 운영사도 자체 투자, PPA, 녹색요금제 가운데 비용·위험을 어떻게 배분할지 비교하게 될 전망이다."
+      ],
+      "sources": [
+        {
+          "title": "\"AIDC 전력 수요 선점\"… 풍력발전사업 판 키우는 네이버",
+          "publisher": "파이낸셜뉴스",
+          "published_at": "2026-12-20T18:28:00+09:00",
+          "url": "https://www.fnnews.com/news/202612201828530526",
+          "verification": "full_text",
+          "verified_at": "2026-12-21T09:47:30+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Xorbits Inference 5.1, 다중 GPU KV 캐시 공유·분산 추론 고도화",
+      "category": "이기종 가속기·추론 운영 SW",
+      "collected_at": "2026-12-21T09:43:00+09:00",
+      "original_published_at": "2026-12-20T12:26:00+09:00",
+      "original_url": "https://github.com/xorbitsai/inference/releases/tag/v5.1.0",
+      "event_id": "xorbits-inference-v5-1-xavier-multigpu-kv-cache-release-2026-12-20",
+      "event_first_published_at": "2026-12-20T12:26:00+09:00",
+      "event_evidence_url": "https://github.com/xorbitsai/inference/releases/tag/v5.1.0",
+      "selection_tier": "primary",
+      "main_points": [
+        "오픈소스 추론 플랫폼 Xorbits Inference 5.1.0이 Xavier 분산추론 엔진을 중심으로 vLLM·SGLang·TensorRT-LLM의 다중 GPU 운영기능을 확장했다. vLLM에서는 NIXL을 이용해 동료 GPU의 KV 캐시를 실시간으로 읽고, DeepSeek V4 같은 복수 KV 그룹 모델을 지원한다.",
+        "새 버전은 캐시·부하 인지 스케줄링, 공유 프리픽스와 진행 중인 prefill 결과 재사용, prefill/decode 분리 배치를 추가했다. 동일 프롬프트나 긴 컨텍스트가 반복되는 환경에서 GPU 간 중복연산과 캐시 복사를 줄이는 데 초점이 있다.",
+        "대기·실행 요청 수, KV 캐시 사용률과 워커 상태를 보여주는 진단지표도 강화했고 Transformers 5 백엔드에는 chunked prefill과 동적 배칭을 넣었다. 기능은 프로젝트 릴리스 노트에서 확인되며, 독립 벤치마크나 실제 비용절감 수치는 아직 제시되지 않았다."
+      ],
+      "importance": [
+        "추론비용 경쟁이 모델과 칩의 최고 처리량에서 여러 GPU의 KV 캐시를 얼마나 재사용하고 prefill·decode를 효율적으로 배치하는지로 이동하고 있다. 서로 다른 추론백엔드를 하나의 운영계층에서 다루는 기능은 이기종 클러스터의 활용률과 응답지연에 직접 영향을 준다.",
+        "하드웨어 공급이 다양해질수록 운영 SW가 캐시 이동, 스케줄링, 관측성과 장애진단을 표준화하는 역할이 커진다. 특정 GPU 최적화에 머물지 않고 여러 엔진을 연결하는 오픈소스 계층이 가속기 선택의 전환비용을 낮출 수 있다."
+      ],
+      "implications": [
+        "실제 도입에서는 캐시 적중률, 첫 토큰 지연, 처리량, GPU 간 네트워크 비용과 장애 시 복구를 워크로드별로 검증해야 한다. 릴리스 기능이 대화형·에이전트·긴 문맥 추론에서 얼마나 안정적으로 비용을 줄이는지 독립 측정이 필요하다.",
+        "국산 NPU와 운영 SW 기업에도 vLLM 호환만으로는 부족하고 분산 캐시, 배칭, 관측성 API와 멀티테넌트 자원관리를 함께 제공해야 한다는 신호다. 기존 오픈소스 도구와의 연동 범위가 고객의 전환비용과 생태계 접근성을 좌우한다.",
+        "향후 경쟁은 지원모델 수보다 실제 클러스터 가동률과 서비스 수준을 높이는 스케줄러·캐시 계층에서 심화될 가능성이 크다. Xavier의 기능이 다른 가속기 백엔드와 운영환경으로 확장되는지를 지켜볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "Xorbits Inference v5.1.0",
+          "publisher": "Xorbits Inference·GitHub",
+          "published_at": "2026-12-20T12:26:00+09:00",
+          "url": "https://github.com/xorbitsai/inference/releases/tag/v5.1.0",
+          "verification": "public_primary",
+          "verified_at": "2026-12-21T09:47:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "GitHub 릴리스 페이지에 v5.1.0이 2026-12-20 03:26 UTC(12:26 KST)에 공개됐고 서명된 커밋 9aab192와 전체 릴리스 노트가 남아 있어 2026-12-21 09:30 KST 마감 전 공개를 확인했다. 페이지에서 이후 수정 표시 없이 Xavier의 다중 GPU 캐시·스케줄링·진단 기능을 직접 대조했다."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "미 상원, AI칩 수출·위치추적·동맹 장비통제 3법 만장일치 통과",
+      "category": "글로벌 AI반도체 정책·수출통제",
+      "collected_at": "2026-12-21T07:51:24.751+09:00",
+      "original_published_at": "2026-12-21T04:46:38+09:00",
+      "original_url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "event_id": "us-senate-ai-chip-export-location-allied-controls-package-2026-12-20",
+      "event_first_published_at": "2026-12-21T04:46:38+09:00",
+      "event_evidence_url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "selection_tier": "primary",
+      "main_points": [
+        "미국 상원이 첨단 AI칩과 반도체 제조장비의 대중국 유출을 막기 위한 3개 법안을 만장일치로 통과시켰다. 하원은 유사한 패키지를 검토할 예정이며, 양원을 통과한 뒤 대통령 서명을 거쳐야 법률로 확정된다.",
+        "AI OVERWATCH 법안은 중국 등 우려국으로 향하는 첨단 AI칩의 수출심사를 강화하고, Chip Security 법안은 수출된 칩의 위치확인과 우회반출 방지를 위한 추적기능을 요구한다. MATCH 법안은 미국의 반도체 제조장비 통제를 동맹국 규제와 맞추도록 하는 내용을 담았다.",
+        "상원 은행위원회 공식 발표도 세 법안의 만장일치 통과와 각각의 수출심사·위치검증·동맹 정합화 목적을 확인했다. 이번 표결은 행정부 규칙에 의존해 온 통제를 법률과 기술적 집행수단으로 보강하려는 의회의 움직임이다."
+      ],
+      "importance": [
+        "첨단칩 수출통제가 허가대상 목록에서 실제 장비의 위치와 이동을 확인하는 집행체계로 확장되고 있다. 칩 자체의 추적기능이 법적 요구로 이어지면 공급사, 클라우드 사업자와 데이터센터 운영자의 준법 시스템까지 바뀔 수 있다.",
+        "반도체 제조장비 통제를 동맹국과 정합화하려는 조항은 미국 단독 규제의 우회경로를 줄이는 동시에 한국·일본·네덜란드 기업의 수출정책과 공급망에 직접 영향을 줄 수 있다. 최종 법률 문구와 동맹 협의가 장비업체의 시장접근 범위를 결정한다."
+      ],
+      "implications": [
+        "칩 위치확인은 펌웨어·원격관리·네트워크 인증과 고객확인 절차를 결합할 가능성이 있다. 보안성과 사생활, 오탐으로 인한 서비스중단, 해외 고객의 데이터주권 요구를 함께 해결해야 실제 집행수단으로 작동한다.",
+        "가속기 공급사는 판매 이후의 위치·사용자 기록까지 관리해야 하고, 재판매·클라우드 임대사업자는 추적정보 제공과 감사에 대응해야 할 수 있다. 수출통제가 제품 사양뿐 아니라 운영 SW와 계약조건의 경쟁요소가 되는 흐름이다.",
+        "한국 기업에는 첨단칩과 제조장비의 미국 규정뿐 아니라 동맹국 간 허가 기준의 변화가 중요하다. 하원 심의와 최종 조문, 적용 대상 칩·장비, 위치확인 기술요건과 유예기간을 확인해야 공급계약과 해외 고객지원에 미치는 영향을 판단할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "US Senate unanimously passes three bills tightening AI chip export controls",
+          "publisher": "AP",
+          "published_at": "2026-12-21T04:46:38+09:00",
+          "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+          "verification": "full_text",
+          "verified_at": "2026-12-21T09:47:30+09:00"
+        },
+        {
+          "title": "Warren Statement on Passage of Export Control Bills",
+          "publisher": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+          "published_at": "2026-12-20",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-21T09:47:30+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "상원 은행위원회가 2026-12-20자로 세 법안의 만장일치 통과를 공식 발표했고, AP가 동일 표결과 법안 내용을 2026-12-20 19:46:38 UTC(2026-12-21 04:46:38 KST)에 보도했다. AP 원문은 Daily Desk 아카이브에 07:51:24 KST 수집돼 09:30 마감 전 공개 사실과 핵심 내용이 일치함을 확인했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "2026-12-21 마감 전 72시간 전체 아카이브와 리벨리온·딥엑스·퓨리오사AI·모빌린트·하이퍼엑셀의 공개자료를 확인했다. 리벨리온 아톰맥스의 경남·울산 CCTV 4,000개 이상 채널 운영과 공급사가 공개한 오탐 감소 결과를 기사 1로 선정했다. 다른 국내 NPU 기업에서는 같은 기간 신규 유상 PoC·양산·반복구매·해외 고객계약을 공개 본문으로 추가 확인하지 못했다. collection의 최신 실제 저장시각은 2026-12-21 07:51:21 KST이며 09:20·09:27 수집 완료기록이 없어 직접 보완 검색했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIA·NIPA·IITP와 중앙부처, 지자체·공공기관의 NPU 도입·조달·실증·예산, K-Perf 연계와 GPU/NPU 지원사업 집행을 확인했다. 과기정통부·NIA 공공부문 사업의 경남·울산 CCTV 현장성과를 기사 1로, 정책금융이 결합된 현대차 AI팩토리 GPU 금융을 기사 3으로 선정했다. 신규 지자체 NPU 구매·공모선정·예산집행은 별도 공식자료에서 확인되지 않았으며, 수집 공백은 후보 없음으로 간주하지 않고 보완 검색 결과를 기록했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "NVIDIA·AMD·TPU·Trainium·커스텀 ASIC, 전략적 공동개발과 수출통제를 점검했다. LG전자와 메타의 인스타그램 트랜스코딩 ASIC 공동개발을 기사 2로, 미국 상원의 AI칩 수출·위치추적·동맹 장비통제 패키지를 기사 6으로 선정했다. 삼성전자 HBM 수익전망은 확정 주문이 아닌 전망이며, 과거 NVIDIA·Reflection AI·기존 수출제재 재서술은 새 사건이 아니어서 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "CUDA·ROCm·vLLM·SGLang·TensorRT-LLM·OpenVINO와 국산 NPU 컴파일러·런타임을 검색했다. Xorbits Inference 5.1.0의 다중 GPU KV 캐시 공유, prefill/decode 분리와 캐시·부하 인지 스케줄링을 기사 5로 선정했다. 독립 벤치마크는 없다는 한계를 본문에 밝혔고, 최근 회차에 다룬 Infinity·LiteRT·QVAC Grid는 중복 선정하지 않았다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·인터커넥트, AIDC 전력·투자와 가속기 금융구조를 확인했다. 현대차 AI팩토리 9개 은행 GPU 금융의 새 구조를 기사 3으로, 네이버의 풍력발전 지분·PF 담보·25년 직접 PPA를 기사 4로 선정했다. 마이크론 250억달러 HBM 패키징은 최초 공식발표가 12월 17일로 보완범위 밖이며 최근 원고와 사건이 겹쳐 제외했다. 일반 HBM 가격·수혜 전망은 확정 계약이나 산업기반의 새 실행변화가 없어 후순위로 판단했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국산 NPU가 수천개 공공 CCTV 채널의 폐쇄망 VLM을 상시 운영하고 오탐 감소 수치를 공개해 벤치마크 이후 현장 성능·유지보수·확장성을 판단할 자료가 생겼다."
+      },
+      {
+        "article_number": 2,
+        "reason": "국내 가전용 SoC 설계조직이 글로벌 플랫폼의 영상 트랜스코딩 ASIC 공동개발에 진입해 커스텀 실리콘과 글로벌 고객 사업의 구체적 확장을 보여준다."
+      },
+      {
+        "article_number": 3,
+        "reason": "9개 은행, 2만개 GPU, 80% 대출비율과 사용계약 상환구조가 새로 공개돼 대규모 연산자원 투자의 정책·민간 혼합 금융모델을 검증할 수 있다."
+      },
+      {
+        "article_number": 4,
+        "reason": "AIDC 전력조달에 발전사업 지분투자·PF 담보·25년 직접 PPA를 결합해 데이터센터 전력과 금융구조가 장기적으로 연결되는 변화를 보여준다."
+      },
+      {
+        "article_number": 5,
+        "reason": "여러 추론엔진에서 다중 GPU KV 캐시와 prefill/decode 운영을 고도화해 이기종 가속기 활용률을 좌우하는 운영 SW의 구체적 새 기능을 확인할 수 있다."
+      },
+      {
+        "article_number": 6,
+        "reason": "미국의 AI칩 규제가 수출허가에서 위치추적과 동맹국 장비통제 정합화로 확대돼 가속기·제조장비·클라우드 운영 전반에 영향을 주는 입법 변화다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "삼성전자 HBM, 2027년 100조원 순이익 전망",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/20/KQ7EESRPEZESLNXJAI4VAW7JME/",
+        "reason": "증권가와 업계의 수익·가격 전망을 재구성한 기사로 신규 확정 주문, 투자집행이나 공급계약이 확인되지 않아 고객·현장·인프라 실행변화보다 후순위로 판단했다."
+      },
+      {
+        "title": "마이크론, 미국 HBM 첨단패키징에 250억달러 투자",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+        "reason": "공식 발표일이 12월 17일로 48시간 보완범위를 벗어났고 최근 원고에서 같은 투자사건을 이미 다뤄 재노출 기사로 다시 선정하지 않았다."
+      },
+      {
+        "title": "네이버-엔비디아, 기가와트급 AI 팩토리 추진",
+        "url": "https://www.inews24.com/view/1923621",
+        "reason": "본문의 핵심 협력구상은 이전에 공개된 네이버·엔비디아 AI 인프라 계획의 재서술이며 이번 마감 전 새 계약·전력확보·집행일정이 확인되지 않았다."
+      },
+      {
+        "title": "삼성전자, 텐스토렌트·엘리얀·아비세나 인수 후보 거론",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=649773",
+        "reason": "시장 관측과 후보기업 분석 중심으로 실제 협상·제안·이사회 결정의 새 증거가 없어 전략적 인수 후보로 검증하지 못했다."
+      },
+      {
+        "title": "모듈형 AI 데이터센터, 국내외 사업 확대",
+        "url": "https://www.etnews.com/20261220000025",
+        "reason": "히타치·LG전자 등 과거 발표를 묶은 종합기사로 24시간 안의 독립된 신규 계약·착공·고객확약이 확인되지 않아 사건 신규성이 부족했다."
+      },
+      {
+        "title": "국가 AI 전략 제품·사업 성과 소개",
+        "url": "https://www.etnews.com/20261220000013",
+        "reason": "본문의 주요 제품 지정과 사업내용이 8월·11월 발표를 재정리한 것으로 이번 분석기간의 새 선정·실증·구매 사실이 아니었다."
+      }
+    ],
+    "count_reason": "docs/data/archive/index.json의 2026-12월 part-001부터 part-260까지 25,982건을 모두 읽고, 마감 전 72시간 firstSeenAt 후보 3,366건과 발행시각 기준 48시간 후보 1,019건을 대조했다. 아카이브 밖 최종 보완 검색에서 마감 전 공개된 GPU 금융과 Xorbits Inference 릴리스 2건을 추가 발견해 총 3,368건 발견·1,021건 시간요건 후보로 집계했다. 최근 14일 원고와 사건 중복을 비교하고 공개 전문·공식자료를 확인한 12개 독립사건 중 국내 NPU 현장운영, 커스텀 ASIC 공동개발, GPU 금융, AIDC 전력, 운영 SW, 수출통제 입법의 6건을 선정했다. 일반 HBM 전망·과거 발표 재서술로 수를 늘리지 않았다.",
+    "company_overlap_review": "선정 기사에서 중심 기업집단이 두 번 이상 반복되지 않는다. 리벨리온, LG전자·Meta, 현대차그룹·금융기관, 네이버, Xorbits, 미국 의회는 각각 현장운영, 커스텀 칩 공동개발, 가속기 금융, 전력조달, 운영 SW, 수출통제라는 독립 사건의 주체다. NVIDIA는 기사 6의 규제 배경과 비교대상으로만 언급돼 중심 사건 중복이 아니다.",
+    "candidate_counts": {
+      "discovered": 3368,
+      "time_eligible": 1021,
+      "independent_events": 12,
+      "verified": 12,
+      "selected": 6,
+      "basis": "2026-12월 아카이브 260개 조각 25,982건 전체에서 firstSeenAt이 2026-12-18 09:30 초과~12월 21일 09:30 이하인 3,366건을 발견 후보로, publishedAt이 2026-12-19 09:30 초과~12월 21일 09:30 이하인 1,019건을 48시간 시간요건 후보로 집계했다. 직접 보완 검색에서 마감 전 공개된 서울경제 GPU 금융과 Xorbits Inference 릴리스 2건을 별도로 더했다. 업무 관련 유력 보도를 12개 독립사건으로 묶어 12개 공개 전문·공식자료를 검증하고 6개를 선정했다. collection은 2026-12-21 07:51:21 KST 실행 1건만 있으며 09:20·09:27 완료 기록이 없어 보완 검색을 수행했다."
+    },
+    "history_review": {
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-20",
+      "checked_dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "note": "14개 ready 원고의 제목·주요 내용·event_id·원문과 출처를 읽었다. 기사 1·2·4·5·6은 최근 14일에 없는 새 사건이다. 기사 3은 12월 19일 새만금 AI 데이터센터 투자협약의 후속이지만 9개 참여은행, 2만개 GPU 구입주체, 1조7,633억원 대출과 사용계약 상환구조가 새로 공개된 실질적 변화로 구분했다. 최근 원고의 마이크론 HBM 패키징, 엔비디아 네오클라우드 심사, 브로드컴 XPU, Infinity·LiteRT·QVAC는 중복 선정하지 않았다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "경남·울산 공공 CCTV에서 아톰맥스가 4,000개 이상 채널과 30B VLM을 운영하고 오탐 감소 수치가 공개된 사건은 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "LG전자와 Meta의 인스타그램 트랜스코딩 ASIC 공동개발은 최근 14일 원고에 없는 글로벌 고객·커스텀 실리콘 사건이다."
+      },
+      {
+        "article_number": 3,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-19"
+        ],
+        "new_fact": "12월 19일 원고의 새만금 AIDC 투자협약 이후 9개 참여은행, 약 2만개 GPU 구입주체, 총사업비 2조2,041억원·대출 1조7,633억원, 정책기금 1조원과 GPU 사용계약 상환구조가 새로 공개됐다.",
+        "evidence_url": "https://en.sedaily.com/market/2026/12/20/nine-banks-join-hyundai-motors-first-korean-gpu-financing",
+        "note": "같은 현대차 AI팩토리 사업이지만 이번 선정은 부지·투자협약이 아니라 공개된 대주단과 GPU 자산금융 구조라는 실질적 후속 변화에 한정했다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "네이버가 풍력발전 지분 전부를 PF 담보로 제공하고 25년 직접 PPA로 AIDC 전력을 조달하는 구조는 최근 14일 원고에 없다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "Xorbits Inference 5.1.0의 Xavier 다중 GPU 캐시·스케줄링 기능은 최근 14일 원고에 없는 새 운영 SW 릴리스다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "미 상원이 AI칩 수출심사·위치확인·동맹국 제조장비 통제 정합화 3법을 만장일치로 통과시킨 입법사건은 최근 14일 원고에 없다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 20일~21일 국산 NPU 고객 도입 공동개발 실증 매출; 리벨리온 딥엑스 퓨리오사AI 모빌린트 하이퍼엑셀 공식 뉴스룸; 공공 CCTV NPU 오탐 운영성과",
+          "official_sources": "전자신문 리벨리온 공개본문 https://www.etnews.com/20261220000007, 과기정통부·NIA 사업 맥락과 국내 NPU 기업 공개 뉴스룸을 확인했다.",
+          "result": "리벨리온 아톰맥스의 경남·울산 CCTV 4,000개 이상 채널 운영과 공급사 공개 오탐 감소 결과를 선정했다. 다른 국내 NPU 기업의 마감 전 신규 유상 PoC·양산·반복구매는 공개 원문에서 확인되지 않았다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nia.or.kr OR site:nipa.kr OR site:iitp.kr NPU AI반도체 2026년 12월 20일; 지자체 NPU 국비 지방비 실증센터 조달; GPU NPU 지원사업 배정 활용; 현대차 GPU 금융",
+          "official_sources": "전자신문 공공 CCTV 공개본문, 서울경제 GPU 금융 https://en.sedaily.com/market/2026/12/20/nine-banks-join-hyundai-motors-first-korean-gpu-financing, 과기정통부·NIA·NIPA·IITP 공개자료를 확인했다.",
+          "result": "공공 NPU 현장운영과 정책·민간 혼합 GPU 금융을 선정했다. 별도 신규 지자체 NPU 구매·공모선정·예산집행은 확인되지 않았으며 07:51 이후 수집 공백은 직접 공개 검색으로 보완했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 20-21 2026 NVIDIA AMD TPU Trainium custom ASIC export control; Meta Instagram transcoding ASIC LG; US Senate AI OVERWATCH Chip Security MATCH bills",
+          "official_sources": "한국경제 LG·Meta 원문 https://www.hankyung.com/article/202612201143i, AP 상원 보도 https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac, 미국 상원 은행위원회 공식 발표 https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/ 를 확인했다.",
+          "result": "LG전자·Meta 커스텀 ASIC 공동개발과 미국 상원의 수출·위치·동맹통제 패키지를 선정했다. 과거 수출제재 재서술과 확정 주문 없는 HBM 수익전망은 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 20 2026 CUDA ROCm vLLM SGLang TensorRT-LLM compiler runtime heterogeneous accelerator; GitHub inference release; 국산 NPU 커널 런타임 운영 SW",
+          "official_sources": "Xorbits Inference v5.1.0 공식 릴리스 https://github.com/xorbitsai/inference/releases/tag/v5.1.0 과 최근 ready의 Infinity·LiteRT·QVAC 출처를 확인했다.",
+          "result": "Xorbits Inference 5.1.0의 다중 GPU KV 캐시 공유와 분산 스케줄링을 선정했다. 기능은 공식 릴리스로 확인했으나 독립 벤치마크가 없다는 점을 본문에 구분했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 12월 20일 HBM 첨단패키징 인터커넥트 AI 데이터센터 전력 투자 금융; Naver wind PPA AIDC; Hyundai GPU financing; Micron HBM packaging",
+          "official_sources": "파이낸셜뉴스 네이버 전력 원문 https://www.fnnews.com/news/202612201828530526, 서울경제 GPU 금융 원문, Micron 공식 발표와 최근 ready 원고를 대조했다.",
+          "result": "현대차 GPU 금융과 네이버 풍력 지분·PF·25년 PPA를 선정했다. 마이크론 HBM 패키징은 기간 밖·최근 원고 중복이고 일반 HBM 가격·수혜 보도는 확정 실행변화가 아니어서 제외했다."
+        }
+      },
+      "alternative_sources": "2026-12-21 collection은 07:51:21 KST 실행 한 건만 있고 09:20·09:27 완료기록이 없어 다섯 영역을 직접 보완 검색했다. 최종 기사 모두 공개 전문 또는 공식 원문을 읽었다. 아카이브에 마감 뒤 수집됐거나 직접 검색으로 처음 읽은 기사는 실제 collected_at을 보존하고, 마감 전 발행시각·원문 URL·수정 여부 대조를 source.cutoff_evidence에 기록했다. 날짜만 표시된 미국 상원 공식자료는 AP의 04:46:38 KST 보도와 07:51:24 KST 아카이브 수집으로 마감 전 공개를 교차확인했다."
+    }
+  }
+}
