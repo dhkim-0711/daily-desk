@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "cutoff_at": "2026-12-22T09:30:00+09:00",
+  "window_start": "2026-12-21T09:30:00+09:00",
+  "created_at": "2026-12-22T09:56:14+09:00",
+  "status": "ready",
+  "summary_groups": [
+    {
+      "article_numbers": [1],
+      "bullets": [
+        "모빌린트는 한국도로공사 고속도로 CCTV 약 4,000대의 국산 NPU 전환에 참여해 서버당 평균 180여 채널을 지원하고, 사고 대응시간을 6분 31초에서 1분 20초 이내로 줄이는 것을 목표로 제시했다.",
+        "공공 실증의 초점이 단일 칩 성능에서 기존 관제환경 호환성, 채널당 전력·비용, 유상 해외계약까지 포함하는 현장 사업성 검증으로 이동하고 있다."
+      ]
+    },
+    {
+      "article_numbers": [2],
+      "bullets": [
+        "딥엑스의 5나노 DX-M1은 10여 개국에서 100건이 넘는 상업용 구매 주문을 확보했고, 삼성 2나노 GAA와 램버스 LPDDR5X를 적용한 DX-M2는 2027년 1분기 첫 실리콘을 목표로 한다.",
+        "국내 NPU의 경쟁축이 시제품 제작을 넘어 파운드리·메모리 IP·투자가 결합된 반복 가능한 제품화 생태계와 차세대 칩 전환 역량으로 확대됐다."
+      ]
+    },
+    {
+      "article_numbers": [3],
+      "bullets": [
+        "피지컬 AI 얼라이언스는 참여 기관을 출범 초기 120여 곳에서 490곳으로 늘리고, 데이터 기본 가이드라인 초안과 22개 중소 제조기업의 도입 컨설팅, 30여 개 사업화 후보과제를 공개했다.",
+        "정책 협력의 무게중심이 의제 제안에서 수요·공급기업 프로젝트, 스마트공장 연계, 국민성장펀드 추천을 잇는 실증·투자·사업화 경로로 옮겨가고 있다."
+      ]
+    },
+    {
+      "article_numbers": [4],
+      "bullets": [
+        "NIA와 ETRI는 대전·광주에 GH200 기반 ARC-OTA와 RTX PRO 4500 기반 ARC-PRO를 도입한 AI-RAN 연구실증망을 가동하고 시험 컨설팅·성적서 발급 체계를 마련한다.",
+        "피지컬 AI 검증이 로봇이나 모델 단품에서 추론 지연, 무선망 영향, 장애 복원성, 에너지 효율을 함께 평가하는 네트워크·엣지 통합 시험으로 확장됐다."
+      ]
+    },
+    {
+      "article_numbers": [5],
+      "bullets": [
+        "미 하원은 첨단 AI칩 수출 허가, 위치추적, 동맹국 장비통제를 묶은 수출통제 현대화법을 331대 0으로 통과시켜 대통령에게 보냈다.",
+        "통제가 미국산 가속기 판매를 넘어 네덜란드·일본의 제조장비 정책까지 연동하는 구조로 확대되면서 글로벌 반도체 공급망의 규정 준수 범위가 넓어졌다."
+      ]
+    },
+    {
+      "article_numbers": [6],
+      "bullets": [
+        "트레인 테크놀로지스는 데이터센터용 열배출 설비 업체 볼티모어 에어코일을 67억5,000만달러에 인수하는 계약을 체결했으며 2027년 2분기 말 거래 종결을 예상한다.",
+        "대형 냉각기업이 기계식 냉각·공조·제어에 냉각탑과 하이브리드 열배출 기술을 결합하면서 AI 데이터센터 경쟁이 전력과 물 제약을 함께 다루는 통합 열관리로 이동하고 있다."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "모빌린트 NPU, 도로공사 CCTV 4,000대 전환…UAE 유상계약도 확보",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-21T18:42:22.070+09:00",
+      "original_published_at": "2026-12-21T16:00:00+09:00",
+      "original_url": "https://www.etnews.com/20261221000129",
+      "event_id": "mobilint-korea-expressway-4000-cctv-npu-field-deployment-2026-12-21",
+      "event_first_published_at": "2026-12-21T16:00:00+09:00",
+      "event_evidence_url": "https://www.etnews.com/20261221000129",
+      "selection_tier": "primary",
+      "main_points": [
+        "모빌린트는 과학기술정보통신부와 한국지능정보사회진흥원이 추진하는 국산 NPU 기반 AI CCTV 전환 사업에서 한국도로공사 고속도로 CCTV 약 4,000대의 AI 관제 전환에 참여하고 있다. 기존 영상인식 AI가 이상 상황을 1차 감지하면 비전언어모델이 정체와 실제 사고·고장을 구분하며, 서버 한 대당 평균 180여 채널을 지원하도록 구성했다.",
+        "한국도로공사는 기존 6분 31초 수준인 사고 대응시간을 1분 20초 이내로 줄이는 것을 목표로 한다. 모빌린트는 별도 영상분석 실증에서 GPU 대비 전력소비를 70~90% 줄였고, 자체 SDK qb로 490개 이상 모델을 검증해 일반 모델을 통상 1~2일 안에 이식하고 정확도 차이를 1% 이내로 유지한 사례가 많다고 설명했다.",
+        "회사는 MLA100, MLX-A1, MLS-H106을 조달청 혁신장터에 등록했으며 올해 다수 국방 영상감시 사업에 NPU를 공급했다고 밝혔다. 해외에서는 노타와 협력해 아부다비 교통청 본부에 NPU 서버를 설치한 뒤 유상 계약으로 연결했다."
+      ],
+      "importance": [
+        "국산 NPU의 고객 검증이 단기 성능시험을 넘어 수천 대 CCTV, 윈도 기반 기존 관제환경, VLM 2단계 분석을 함께 처리하는 실제 운영 조건으로 확장됐다. 사고 대응시간, 서버당 채널 수, 이식기간과 전력소비처럼 수요기관이 도입비용과 운영효과를 비교할 수 있는 지표가 공개됐다는 점이 중요하다.",
+        "아부다비 교통청 설치가 유상 계약으로 이어졌다는 사실은 해외 실증이 매출로 전환되는 초기 경로도 보여준다. 다만 전력 절감과 모델 이식 성능은 회사가 별도 실증에서 제시한 수치이므로 동일 조건의 독립 비교와 장기 운영자료가 후속 판단의 기준이 된다."
+      ],
+      "implications": [
+        "영상관제 NPU 시장에서는 TOPS보다 기존 운영체계와의 호환성, 채널당 총소유비용, 모델 전환 속도와 유지보수 역량이 수주 경쟁력을 좌우할 가능성이 커졌다. 칩·서버·SDK를 한 묶음으로 제공하고 현장별 모델을 빠르게 이식하는 역량이 반복 구매의 핵심이 된다.",
+        "도로공사 사업은 고속도로 환경에서 오탐·미탐, 야간·악천후 성능, 장애복구 시간과 전력소비를 장기간 비교할 수 있는 대규모 레퍼런스가 될 수 있다. 목표 대응시간이 실제 운영성과로 이어지는지, GPU 대비 절감 수치가 같은 모델·영상·정확도 조건에서 재현되는지를 함께 봐야 한다.",
+        "해외 유상 계약이 후속 물량과 유지보수 매출로 확대되면 국내 NPU 기업의 수출모델도 장비 판매에서 현장 통합과 운영서비스를 결합하는 방향으로 발전할 수 있다. 국내 공공 레퍼런스와 해외 계약 사이의 기술·인증 요구 차이를 줄이는 운영 소프트웨어와 파트너 체계가 중요해진다."
+      ],
+      "sources": [
+        {
+          "title": "[국산 NPU 기반 AI CCTV 전환]〈2〉신동주 모빌린트 대표 ‘NPU, 기존 현장 호환성과 전력 효율로 승부’",
+          "publisher": "전자신문",
+          "published_at": "2026-12-21T16:00:00+09:00",
+          "url": "https://www.etnews.com/20261221000129",
+          "verification": "full_text",
+          "verified_at": "2026-12-22T09:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "딥엑스 5나노 NPU 상업주문 100건 돌파…2나노 DX-M2로 협력 확대",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-22T06:39:35.447+09:00",
+      "original_published_at": "2026-12-22T06:30:00+09:00",
+      "original_url": "https://www.yna.co.kr/view/AKR20261221120000017?section=industry/technology-science",
+      "event_id": "deepx-samsung-rambus-dxm1-commercial-orders-dxm2-first-silicon-2026-12-22",
+      "event_first_published_at": "2026-12-22T06:30:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261221120000017?section=industry/technology-science",
+      "selection_tier": "primary",
+      "main_points": [
+        "삼성전자는 딥엑스와 램버스의 협업을 자사 파운드리 생태계 프로그램 SAFE의 성공사례로 소개했다. 삼성 5나노 공정과 램버스 LPDDR5 메모리 IP를 적용한 딥엑스 DX-M1은 로봇, AI 서비스, 공장자동화에 활용되고 있으며 양산 이후 10여 개국에서 100건이 넘는 상업용 구매 주문을 확보했다.",
+        "3사는 차세대 생성형 AI 반도체 DX-M2로 협력을 확대하고 있다. DX-M2에는 삼성 2나노 GAA 공정과 최대 9.6Gbps를 지원하는 램버스 LPDDR5X IP가 적용되며, 딥엑스는 5W 수준에서 온디바이스 생성형 AI를 구동하고 2027년 1분기 첫 실리콘을 확보하는 것을 목표로 한다.",
+        "협력은 제조와 IP를 넘어 투자로 이어졌다. 삼성벤처투자가 운용하는 투자조합과 삼성증권은 2026년 10월 딥엑스의 147억원 규모 유상증자에 참여하기로 했다."
+      ],
+      "importance": [
+        "국내 NPU 기업이 해외 데모와 개발협약을 넘어 10여 개국 100건 이상의 상업용 주문을 공개하고, 같은 파트너 구조로 2나노 차세대 제품을 개발한다는 점에서 사업화와 기술 전환이 한 흐름으로 연결됐다. 파운드리 공정, 메모리 IP, 팹리스 설계를 함께 최적화하는 협력은 제품 출시기간과 설계위험을 줄이는 생태계 역량을 보여준다.",
+        "DX-M2는 저전력 엣지 NPU가 비전 중심 추론에서 생성형 AI로 확장되는 시험대다. 2나노 GAA와 LPDDR5X 채택이 실제 5W 목표, 첫 실리콘 일정, 고객 샘플과 양산으로 이어지는지가 차세대 매출의 핵심 검증 항목이다."
+      ],
+      "implications": [
+        "상업용 주문 100건은 단일 대형 고객 매출과는 다른 지표이지만, 국가와 응용분야가 분산된 초기 고객 기반을 뜻한다. 주문의 유상 규모, 반복 구매율, 양산 출하와 고객 제품 통합 비중이 공개되면 사업화의 질을 더 정확히 판단할 수 있다.",
+        "2나노 제품 개발은 국내 파운드리와 AI반도체 팹리스가 공동으로 공정 전환 경험을 축적하는 기회다. 첫 실리콘 이후 수율, 메모리 대역폭 활용, 컴파일러·런타임 완성도와 실제 생성형 모델 성능이 함께 검증돼야 저전력 목표가 제품 경쟁력으로 전환된다.",
+        "삼성의 투자와 SAFE 협력은 자본·설계지원·제조를 묶는 구조를 만들지만, 특정 파운드리 의존과 첨단공정 비용도 함께 커질 수 있다. 고객 주문이 양산 물량과 반복 매출로 이어지는 속도, DX-M1에서 DX-M2로 소프트웨어와 고객 자산을 얼마나 원활히 이전하는지가 향후 관전점이다."
+      ],
+      "sources": [
+        {
+          "title": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…‘성공사례’ 소개",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-22T06:30:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261221120000017?section=industry/technology-science",
+          "verification": "full_text",
+          "verified_at": "2026-12-22T09:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "피지컬 AI 얼라이언스 490곳으로 확대…실증·정책금융 연계 구체화",
+      "category": "NIPA·과기정통부 정책",
+      "collected_at": "2026-12-21T14:53:51.613+09:00",
+      "original_published_at": "2026-12-21T13:25:28+09:00",
+      "original_url": "https://mobile.newsis.com/view/NISX20261221_0003917429",
+      "event_id": "korea-physical-ai-alliance-490-data-guideline-growth-fund-projects-2026-12-21",
+      "event_first_published_at": "2026-12-21T13:25:28+09:00",
+      "event_evidence_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794655&pWise=mSub&pWiseSub=C1",
+      "selection_tier": "primary",
+      "main_points": [
+        "과학기술정보통신부는 피지컬 AI 얼라이언스 참여 기관·기업이 출범 초기 120여 곳에서 490곳으로 늘었다고 밝혔다. 얼라이언스는 3개 분과와 15개 액션그룹을 중심으로 핵심기술 공동기획, 산업별 실증·사업화 과제, 데이터·표준과 글로벌 협력 기반을 마련해 왔다.",
+        "이번 총회에서는 피지컬 AI 데이터의 양·품질·상호운용성과 재사용성을 다루는 기본 가이드라인 초안이 공개됐다. 과기정통부와 중소벤처기업부는 올해 22개 중소 제조기업을 교육·컨설팅해 병목 공정과 적정 로봇 도입 대수·구간을 분석했고, 내년에는 스마트공장 구축 지원사업과 연계할 계획이다.",
+        "얼라이언스는 올해 발굴한 30여 개 사업화 후보과제 중 투자계획이 구체화한 프로젝트를 금융위원회에 추천했다. 2027년에는 수요·공급기업의 중점 협력 프로젝트와 정책금융을 연결하고, 분야별 규제 실태를 토대로 법·제도 정비 로드맵을 마련하며 해외 공동실증과 시장 진출을 지원할 계획이다."
+      ],
+      "importance": [
+        "피지컬 AI 정책 협력이 참여기관 확대에 그치지 않고 데이터 가이드라인, 제조기업 도입 컨설팅, 사업화 과제와 정책금융 추천이라는 실행도구로 구체화됐다. 기술개발·실증·투자·양산 사이의 단절을 하나의 얼라이언스 안에서 연결하려는 구조가 드러났다는 점이 기존 의제 중심 협의체와 다르다.",
+        "특히 22개 중소 제조기업의 공정 분석과 30여 개 사업화 후보는 수요기업의 실제 도입조건과 자금수요를 정책사업에 반영할 수 있는 초기 데이터다. 향후 구축·투자·생산성 개선으로 전환되는 비율이 얼라이언스의 성과를 가르는 지표가 된다."
+      ],
+      "implications": [
+        "데이터 가이드라인이 산업별 센서·로봇 데이터의 품질, 권리, 상호운용성과 재사용 기준을 실제로 통일하면 모델 개발비용과 현장 전환기간을 줄일 수 있다. 초안 보완 과정에서 제조·물류·의료 등 서로 다른 현장의 데이터 요구를 어디까지 공통화할지가 중요하다.",
+        "모두의 AI 공장장 컨설팅을 스마트공장 구축과 연결하는 방식은 진단에서 장비·소프트웨어 도입으로 이어지는 수요창출 경로를 만든다. 컨설팅 기업의 후속 구축률, 도입한 로봇·가속기와 생산성 변화가 공개돼야 실증과 상용화의 간극을 평가할 수 있다.",
+        "국민성장펀드 추천과 해외 공동실증은 기술기업의 자금과 판로 문제를 함께 다루는 수단이 될 수 있다. 추천 과제가 최종 투자와 양산으로 이어지는지, 정책금융이 민간투자와 수요기업 계약을 끌어내는지를 사업 단계별로 추적할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "피지컬 AI 얼라이언스, 민관 협력의 결실을 넘어 산업 현장 혁신 본격화",
+          "publisher": "과학기술정보통신부·대한민국 정책브리핑",
+          "published_at": "2026-12-21",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794655&pWise=mSub&pWiseSub=C1",
+          "verification": "public_primary",
+          "verified_at": "2026-12-22T09:50:00+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "과기정통부 원문은 2026-12-21자로 공개됐고 첨부파일명이 ‘261221 석간’으로 표시된다. 같은 행사와 490개 참여기관을 보도한 뉴시스 기사는 2026-12-21 13:25:28 KST에 발행돼 아카이브에 14:53:51 KST 최초 수집됐으며, 원문 핵심 사실은 12월 22일 09:30 KST 마감 전에 공개돼 있었다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "NIA, 대전·광주 AI-RAN 실증망 가동…피지컬 AI 통합시험 확대",
+      "category": "해외 빅테크 국내 보도",
+      "collected_at": "2026-12-21T18:42:22.070+09:00",
+      "original_published_at": "2026-12-21T14:17:00+09:00",
+      "original_url": "https://www.etnews.com/20261221000276",
+      "event_id": "nia-etri-arc-pro-ai-ran-testbed-operation-2026-12-21",
+      "event_first_published_at": "2026-12-21T14:17:00+09:00",
+      "event_evidence_url": "https://www.etnews.com/20261221000276",
+      "selection_tier": "primary",
+      "main_points": [
+        "한국지능정보사회진흥원은 대전과 광주의 한국전자통신연구원 거점에 엔비디아 ARC-PRO가 적용된 AI-RAN 연구실증망을 구축해 가동한다고 밝혔다. 대전에는 LG전자가 공급한 GH200 기반 ARC-OTA 서버와 RTX PRO 4500 GPU 기반 ARC-PRO를 도입해 피지컬 AI와 지능형 기지국 연구를 지원한다.",
+        "광주 거점에는 디바이스·무선망·엣지를 통합하는 DRANE 환경을 지원하는 ARC-OTA 기반 플랫폼을 구축했다. NIA는 AI 추론 지연, 컴퓨팅 부하, 무선망 영향, QoS·QoE, 장애 복원성, 에너지 효율을 시험 지표로 정하고 응용서비스별 절차와 실제 트래픽·전파환경을 반영한 시험 컨설팅·성적서 발급 체계를 마련할 계획이다.",
+        "NIA와 과기정통부는 총 172억원 규모 하이퍼AI 네트워크 기반조성 사업을 추진하며 조선소와 제조공장에 AI-RAN 선도망을 구축해 용접·도장·순찰 로봇을 실증하고 있다. 서울대·KAIST·연세대를 잇는 실증망도 추진해 산업현장과 대학의 시험환경을 확대하고 있다."
+      ],
+      "importance": [
+        "피지컬 AI 시험이 개별 로봇이나 모델의 정확도에서 네트워크 지연, 무선망 영향, 복원성, 에너지 효율을 함께 보는 시스템 검증으로 확대됐다. 고가 장비를 산학연이 공동 활용하고 성적서까지 연결하면 AI-RAN과 엣지 AI 기업이 자체 인프라 없이도 상용화 전 검증을 수행할 수 있다.",
+        "대전·광주 거점의 역할 분담은 중앙 연산, 무선접속망, 디바이스를 아우르는 이기종 컴퓨팅 시험기반을 만든다. 다만 이번 인프라는 엔비디아 GPU 중심이므로 국산 NPU와 네트워크 장비가 같은 시험절차와 상호운용성 검증에 참여하는 범위가 생태계 파급을 좌우한다."
+      ],
+      "implications": [
+        "AI-RAN은 통신망 제어와 AI 추론이 자원을 공유하므로 모델 성능만으로 현장 적용성을 판단하기 어렵다. 실제 트래픽에서 지연과 통신품질, 에너지 소비가 어떻게 상충하는지를 표준화된 절차로 측정하면 장비·소프트웨어 비교와 수요기관 도입 판단이 정교해질 수 있다.",
+        "시험 컨설팅과 성적서 발급이 조달, 실증사업 선정, 통신사·제조기업의 구매요건으로 이어지면 공용 인프라의 사업화 효과가 커진다. 시험 지표와 결과의 공개 수준, 반복 측정 가능성, 국제 O-RAN 체계와의 정합성이 중요하다.",
+        "향후 국산 NPU, RAN 소프트웨어, 로봇과 엣지 서버를 같은 망에서 조합해 검증할 수 있다면 특정 GPU 도입을 넘어 국내 공급망의 통합 역량을 확인하는 장이 된다. 현장 실증 결과가 장비 개선과 상용 계약으로 환류되는 구조를 함께 볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "국내 최초 엔비디아 ARC-프로 적용 AI-RAN 연구 실증망 가동",
+          "publisher": "전자신문",
+          "published_at": "2026-12-21T14:17:00+09:00",
+          "url": "https://www.etnews.com/20261221000276",
+          "verification": "full_text",
+          "verified_at": "2026-12-22T09:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "미 하원, AI칩 수출통제법 331대 0 통과…대통령 서명만 남아",
+      "category": "NVIDIA 이슈",
+      "collected_at": "2026-12-22T06:39:35.447+09:00",
+      "original_published_at": "2026-12-22T06:11:06+09:00",
+      "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2c0N2h2dzdyaVoxTHFidUhaNjFtTWNyTDI4dVRTekE1S0lvTzJaQzdGNmg0MVE2NmdSQUVndFBrOFp0eUN6aGZqZ1VaWlRHSmgxb0d1ZU1MR1hRWnVJVXdWMlBNaDNST2RITlNLVXVpTkdZd2k5TjBkbFhBSlRGVW1WdEJ0bU1sdDNLZVA4Z0hERUN1RTlaVlFsbWQybG9GVTNJSWJNUU1JVE4tYndNbWtR?oc=5",
+      "event_id": "us-senate-ai-chip-export-location-allied-controls-package-2026-12-20",
+      "event_first_published_at": "2026-12-22T00:27:30+09:00",
+      "event_evidence_url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+      "selection_tier": "primary",
+      "main_points": [
+        "미국 하원은 수출통제 현대화법을 331대 0으로 통과시켜 도널드 트럼프 대통령에게 보냈다. 전날 상원이 만장일치로 통과시킨 법안에 하원이 동의하면서 첨단 AI칩 수출에 대한 의회 감독, 위치추적과 밀수 방지, 동맹국의 반도체 장비 통제를 묶은 입법 절차가 의회에서 마무리됐다.",
+        "법안은 AI OVERWATCH Act, Chip Security Act, MATCH Act의 내용을 포함한다. 네덜란드와 일본 등 동맹국이 대중국 장비통제를 강화하지 않으면 미국이 ASML의 침지형 DUV 노광장비 등을 포함해 일방적 제한을 적용할 수 있는 구조다.",
+        "유럽연합과 네덜란드 정부는 역외적 통제와 동맹국 정책에 대한 영향력 확대를 비판했다. 미국 반도체산업협회도 제도가 첨단 반도체·제조장비·고성능 컴퓨팅의 수출규제 방식을 크게 바꿀 것이라며, 시행요건이 기술 변화에 맞고 경쟁력을 해치지 않도록 설계돼야 한다고 밝혔다."
+      ],
+      "importance": [
+        "상원 통과 단계였던 수출통제 패키지가 하원 331대 0 표결을 거쳐 대통령에게 이송되면서 정책 논의가 최종 입법 직전 단계로 이동했다. 가속기 제조사의 판매규정뿐 아니라 칩 추적, 고객 확인, 제조장비 서비스와 동맹국 규제까지 하나의 통제체계로 연결된다는 점이 기존 개별 품목규제와 다르다.",
+        "동맹국 규제의 불일치에 미국이 직접 제한을 부과할 수 있는 구조는 네덜란드·일본 장비기업과 글로벌 팹의 공급계약에 새로운 불확실성을 만든다. 유럽의 반발은 시행령과 외교협의 과정에서 적용범위가 조정될 가능성도 보여준다."
+      ],
+      "implications": [
+        "AI 가속기 공급망은 제품 성능과 가격뿐 아니라 최종사용자 확인, 재수출·이전 기록, 위치추적과 고객의 고객 심사까지 운영체계에 내장해야 하는 방향으로 움직이고 있다. 클라우드와 데이터센터 사업자는 장비 조달 이후의 이용자 통제와 로그 보존 부담도 함께 고려해야 한다.",
+        "MATCH 조항의 동맹국 장비통제 연계는 노광·식각·계측 장비의 판매와 유지보수에 영향을 줄 수 있다. 한국 기업에도 미국산 기술 비중과 고객 지역에 따라 계약 검토, 서비스 제공, 공급망 문서화 요구가 달라질 가능성이 있다.",
+        "대통령 서명과 시행규칙이 남아 있어 실제 허가대상, 추적기술 요건, 동맹국 예외가 최종 변수다. 법안 문구와 향후 상무부 규정, 유럽·일본과의 협의 결과를 분리해 보면서 확정 의무와 정치적 압박을 구분할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+          "publisher": "Reuters",
+          "published_at": "2026-12-22T00:27:30+09:00",
+          "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+          "verification": "full_text",
+          "verified_at": "2026-12-22T09:50:00+09:00"
+        },
+        {
+          "title": "Roll Call 382 | Bill Number: S. 6088",
+          "publisher": "Office of the Clerk, U.S. House of Representatives",
+          "published_at": "2026-12-21T16:33:00-05:00",
+          "url": "https://clerk.house.gov/Votes/2026382",
+          "verification": "public_primary",
+          "verified_at": "2026-12-22T09:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "트레인, 데이터센터 냉각업체 BAC 67억5,000만달러 인수",
+      "category": "AI 데이터센터 인프라",
+      "collected_at": "2026-12-22T09:50:11+09:00",
+      "original_published_at": "2026-12-21T22:12:54+09:00",
+      "original_url": "https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/",
+      "event_id": "trane-acquires-baltimore-aircoil-data-center-thermal-management-2026-12-21",
+      "event_first_published_at": "2026-12-21T22:12:54+09:00",
+      "event_evidence_url": "https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/",
+      "selection_tier": "primary",
+      "main_points": [
+        "트레인 테크놀로지스는 암스테드 인더스트리로부터 볼티모어 에어코일 컴퍼니를 67억5,000만달러, 세제혜택 반영 순매입가 62억3,000만달러에 인수하는 확정계약을 체결했다. 거래는 규제승인과 통상 조건을 거쳐 2027년 2분기 말 종결될 예정이며 현금과 부채로 자금을 조달한다.",
+        "BAC는 냉각탑, 산업용 응축기, 건식·단열식·하이브리드 쿨러 등 열배출 설비를 공급하고 주요 하이퍼스케일러와 데이터센터 운영사를 고객으로 둔다. 인수 대상에는 3,500명이 넘는 인력과 글로벌 사업이 포함된다.",
+        "트레인은 기존 기계식 냉각, 공기조화, 지능형 제어에 BAC의 열배출 기술을 결합해 기후, 전력 제약, 물 절감 요구에 맞춘 통합 열관리 솔루션을 제공할 계획이다. 회사는 2026년에 리퀴드스택, 스텔라에너지, 캔코일 등을 인수한 데 이어 냉각 포트폴리오를 다시 확대했다."
+      ],
+      "importance": [
+        "67억5,000만달러 규모의 확정 인수는 AI 데이터센터 냉각 수요가 개별 장비 판매를 넘어 대형 산업재 기업의 포트폴리오 재편을 촉발하고 있음을 보여준다. 기계식 냉각과 제어, 냉각탑·열배출을 한 회사가 묶으면 설계·운영 최적화와 대형 고객 대응 범위가 넓어진다.",
+        "AI 클러스터의 전력밀도 상승과 지역별 물 제약이 동시에 커지면서 공랭·수랭 중 하나를 고르는 문제보다 현장 조건에 따라 여러 방식을 조합하는 하이브리드 열관리가 중요해졌다. 냉각설비의 기술·서비스 역량이 데이터센터 투자 경쟁의 핵심 인프라 자산으로 평가받는 흐름이다."
+      ],
+      "implications": [
+        "대형 냉각기업의 연속 인수는 칩과 서버 증설이 냉각·전력·물 설비 시장의 통합과 규모화를 함께 이끌고 있다는 신호다. 데이터센터 사업자는 초기 장비비뿐 아니라 에너지효율, 물 사용, 유지보수와 제어 소프트웨어를 묶은 장기 성능을 비교하게 된다.",
+        "BAC의 열배출 기술이 트레인의 기계식 냉각·제어와 실제로 통합되면 지역 기후와 전력망 조건에 맞춘 설계 선택지가 늘어날 수 있다. 반대로 공급업체 집중은 특정 벤더 의존과 가격협상, 개방형 제어 연동 문제를 키울 가능성도 있다.",
+        "거래 종결과 통합 이후에는 데이터센터 수주 증가, 제품 간 교차판매, 연구개발 투자와 서비스망 확장이 실질적 성과를 가른다. 국내 AI 데이터센터 프로젝트도 냉각설비 조달을 전력·용수·인허가와 분리하지 않고 전체 수명주기 비용과 운영탄력성 관점에서 볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "Trane bets on AI data center demand with $6.75 billion Baltimore Aircoil buyout",
+          "publisher": "Reuters",
+          "published_at": "2026-12-21T22:12:54+09:00",
+          "url": "https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/",
+          "verification": "full_text",
+          "verified_at": "2026-12-22T09:50:11+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "Reuters 원문은 2026-12-21 13:12:54 UTC, 즉 12월 21일 22:12:54 KST에 공개돼 12월 22일 09:30 KST 마감보다 앞섰다. 회사 발표도 12월 21일자이며 당일 10:30 ET 투자자 설명회를 명시한다. 09:50:11 KST 직접 확인 시 핵심 계약금액·대상·종결일정은 두 원문에서 일치했고 마감 뒤 수정으로 추가된 사실은 사용하지 않았다."
+        },
+        {
+          "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+          "publisher": "Trane Technologies",
+          "published_at": "2026-12-21",
+          "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx",
+          "verification": "public_primary",
+          "verified_at": "2026-12-22T09:50:11+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "회사 발표는 2026-12-21자로 게시됐고 본문에 같은 날 10:30 ET 투자자 설명회를 개최한다고 명시한다. 이는 12월 22일 00:30 KST로 마감 전이며, Reuters가 12월 21일 22:12:54 KST에 동일 계약을 보도해 발표의 마감 전 공개를 교차확인했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "12월 19일 09:30 KST 이후 아카이브의 리벨리온·딥엑스·퓨리오사AI·모빌린트·하이퍼엑셀 후보와 기업·협력사 공개자료를 확인했다. 모빌린트의 도로공사 4,000대 전환·UAE 유상계약과 딥엑스의 10여 개국 100건 이상 주문·2나노 전환을 선정했다. 전날 리벨리온 CCTV 기사는 공급사·수요처·운영수치가 다른 별도 사건으로 비교했으며, 퓨리오사AI 복지 실증 보도는 12월 19일 원고와 같은 12월 17일 MOU의 재보도라 제외했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "과기정통부·NIA·NIPA·IITP의 정책뉴스·사업공고와 중앙부처, 지자체·지역기관의 NPU 국비·지방비, 구매·조달, 실증센터·데이터센터, 집행 지연 후보를 아카이브와 직접 검색으로 확인했다. 피지컬 AI 얼라이언스의 490개 기관, 22개 제조기업 컨설팅, 30여 개 사업화 후보와 NIA의 AI-RAN 실증망 가동을 선정했다. 별도 신규 지자체 NPU 구매·예산 확정·공모 선정은 확인되지 않았고, 12월 22일 collection에는 04:30·06:39 KST 실행만 있어 09:20·09:27 수집 공백을 다섯 영역 공개검색으로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "NVIDIA·AMD·TPU·Trainium·중국 가속기와 미국·유럽의 수출통제 보도를 확인했다. 미 상원의 수출통제 패키지는 12월 21일 원고와 중복이지만 하원 331대 0 통과와 대통령 이송, EU·네덜란드 반응이 새로 확인돼 material_update로 선정했다. 화웨이 Ascend 960 사양 보도는 vLLM 코드에서 추론한 내용으로 제조사 확인이 없어 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "CUDA·ROCm·vLLM·SGLang·TensorRT-LLM·컴파일러·런타임과 국산 NPU 커널·오케스트레이션의 48시간 후보 및 공식 저장소를 확인했다. vLLM Semantic Router 레시피 페이지는 날짜만 12월 21일로 표시되고 09:30 이후 처음 발견돼 마감 전 공개 근거를 충분히 확보하지 못해 제외했다. Huawei Ascend 960 관련 보도도 코드 단서 외 공식 사양 검증이 없어 선정하지 않았으며, 검증 가능한 운영 SW 신규 사건이 최종 6건보다 우선할 수준으로 확인되지 않았다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "HBM·첨단패키징·CXL·광인터커넥트, 데이터센터 전력·용수·냉각, 인프라 금융과 전략적 인수 후보를 확인했다. 트레인의 BAC 67억5,000만달러 확정 인수는 냉각·열배출·제어를 통합하는 구조 변화라 선정했다. ST마이크로의 PICadvanced 인수 종결과 통상적인 HBM 전망·패키지 기판 샘플 보도는 별도 비교했으나 산업 파급과 검증 강도에서 후순위로 제외했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국산 NPU가 도로공사 4,000대 CCTV의 VLM 분석에 투입되고 UAE 설치가 유상계약으로 전환된 사실은 현장 도입, 운영지표, 해외 매출 검증을 동시에 보여준다."
+      },
+      {
+        "article_number": 2,
+        "reason": "딥엑스가 10여 개국 100건 이상의 상업용 주문을 공개하고 2나노 GAA 차세대 제품으로 파운드리·메모리 IP 협력을 이어간다는 점이 사업화와 칩 전환 역량을 함께 보여준다."
+      },
+      {
+        "article_number": 3,
+        "reason": "피지컬 AI 얼라이언스가 데이터 가이드라인, 제조기업 컨설팅, 사업화 과제와 정책금융 추천을 연결해 정책 의제에서 현장 실행으로 이동한 변화가 확인됐다."
+      },
+      {
+        "article_number": 4,
+        "reason": "NIA의 AI-RAN 실증망 가동은 피지컬 AI와 네트워크·엣지 연산을 함께 시험하고 성적서까지 연결하는 공용 검증 인프라의 구체적 운영 변화다."
+      },
+      {
+        "article_number": 5,
+        "reason": "전날 상원 통과에 이어 하원 331대 0 표결로 법안이 대통령에게 이송돼 수출통제가 칩 추적과 동맹국 장비정책까지 확대되는 단계 변화가 확정됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "67억5,000만달러 규모 냉각기업 인수는 AI 데이터센터의 전력·물 제약이 통합 열관리 포트폴리오와 산업재 M&A를 재편하는 구조적 변화를 보여준다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "한국사회보장정보원-퓨리오사AI, 공공복지 AX 가속화 협력",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyMmItR3ZSblJydHFzeDljZDNkcWFDRVNrYTdrV1lmeXNJaG92dDJtdjdHVjJiT0YtRUV3Tm9heFFrS3FhcHhrdHVkb051M2lkUGE4LWRMM2U5LTNpeFdESDNDRFgtbmQ40gFsQVVfeXFMUEs3anVEZFFvWmJwZDFJMVF5TUwtNWV4MmlIOEgyTzdXdFRGSi0tZFE1NWtSRW1rS20tbGpMMjZKQkxUTDlRa190QUVQWVhSUUlpb0k3QXBRekhDeGg3WE96Z2U2d3ViUDB3VjU0?oc=5",
+        "reason": "12월 21일 재보도됐지만 중심 사건은 12월 17일 사회보장정보원과 퓨리오사AI의 MOU이며 12월 19일 원고에 이미 포함됐다. 신규 예산·계약·운영성과는 확인되지 않았다."
+      },
+      {
+        "title": "현대건설, 현대차그룹 새만금 AI 데이터센터 법인에 555억원 출자",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zdG9hcG9VcXI2S25JR3ZPZVo4aF9ISmw1cDFNWTg5QUoyRUdUa3NzcUttVXBMM21TNEU2U090SHJSaV9HVlRyNFVHVWdGUzRjWm9OWlZMR1d2OFNHckE0U0owYko1QdIBakFVX3lxTE9Ta0paYlpvMzBaS1dBNTFUQ05DM2F3N1h0cmV4TE9yS3J4QURFZi1NWHd3V3NDeExlSjlMZkRkNnBadXNadFd4bF9SaldGUjExWHRnUUxCTzU5UGlTcm1sdmRkakxMMFRPenc?oc=5",
+        "reason": "555억5,000만원 출자는 새만금 AI 데이터센터의 구체적 자금집행 추가 사실이지만 12월 19일 세부협약과 12월 21일 GPU 금융에 이어 같은 사업집단 보도가 반복돼, 다른 산업축의 신규 사건보다 우선순위를 낮췄다."
+      },
+      {
+        "title": "vLLM Semantic Router Recipes 공개",
+        "url": "https://vllm.ai/blog/2026-12-21-vllm-sr-recipes",
+        "reason": "공식 페이지의 표기일은 12월 21일이지만 12월 22일 09:30 이후 직접 발견했고, 공개 시각이나 마감 전 커밋을 확인하지 못했다. 마감 전 핵심 사실 검증이 부족해 다음 회차 비교대상으로 남겼다."
+      },
+      {
+        "title": "Huawei Ascend 960 Specs Surface in vLLM Code",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfdF92MWpuT2NxMU9BeHQzM0FtRm5oR2FRZU9QYnJSWE5BS3BXSG5FY2drcVh2UEVfYUY5SUFpMmpJeUs5ZTBpbVJwV0tXdnVrM2F3U3JsREUxZDZ2TXoyelRqTC1sTGZweEpTOGJ3aUNoVGkxQWc?oc=5",
+        "reason": "vLLM 코드 단서에서 사양을 추론한 2차 보도이며 화웨이의 제품 발표나 고객 샘플링 자료로 핵심 수치를 확인하지 못했다. 확정 사양과 출시단계를 구분하기 어려워 제외했다."
+      },
+      {
+        "title": "STMicroelectronics expands silicon-photonics design and production capacity with acquisition of PICadvanced",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPQnRrVzg0Wlk4RFplRVpvcllUMG1nMUtmVUxWSWJlMW5QSzFGbkZpX3hYamREZWROLXNMWEhwSHVRYkRMdHM3QW03ejBsVXhXRko5M0VHODI5TDRGakdydnEtSEx3bG9sRGl5OXV4bUNmc2RPWkVXclppWTU2SVpHSzMxNGl3SjA2Qk9UaG14ZFQ3U2lHYXM4cXp5bGJ5cWVkS1lWYkxkaG82TjFIek9UcnU5eE5naW9HTWJueDJfR0Z1QVI1eVVRMEZsZlFOcEhhQmFaa3JYa0pvYWVmS1hjMmNwTGZXalhKZGFkUlhGVU5xWEJaRlRoQjVlUzdhNjh4TTgzTXlpSkVBUlB4b3RfQVdsR3hPNjdwODZRTXpZUWp3SHRlWXc?oc=5",
+        "reason": "실리콘 포토닉 설계·패키징 역량 확보라는 전략적 의미는 있으나 거래 종결의 규모와 AI 데이터센터 매출 영향이 공개되지 않아, 확정 금액과 통합 범위가 확인된 트레인-BAC 인수보다 후순위로 판단했다."
+      }
+    ],
+    "count_reason": "국내 NPU의 현장 도입·해외 유상계약, 상업 주문·차세대 공정 전환, 정부의 피지컬 AI 실증·정책금융, AI-RAN 공용 검증 인프라, 글로벌 수출통제의 최종 의회 통과, 데이터센터 냉각산업의 대형 M&A라는 서로 다른 여섯 산업변화를 선정했다. 검증 가능한 7번째 이슈가 이 여섯 축과 구별되는 추가 가치를 충분히 제공하지 않아 기본 6건을 유지했다.",
+    "company_overlap_review": "최종 기사에서 같은 중심 기업집단이 2건 이상 반복되지 않는다. 기사 1과 전날 리벨리온 보도는 같은 정부 CCTV 전환사업 계열이지만 모빌린트·한국도로공사와 리벨리온·지자체로 공급사·수요처·기술구성·운영지표가 달라 독립 사건으로 확인했다. 기사 2의 삼성전자와 기사 6의 트레인은 서로 다른 파운드리 협력과 냉각 인프라 사건이다.",
+    "candidate_counts": {
+      "discovered": 3231,
+      "time_eligible": 2015,
+      "independent_events": 14,
+      "verified": 12,
+      "selected": 6,
+      "basis": "2026-12월 아카이브 277개 조각 27,690건 전체에서 firstSeenAt이 2026-12-19 09:30 KST 초과부터 작성 시점까지인 3,230건을 발견 후보로, publishedAt이 2026-12-20 09:30 KST 초과부터 12월 22일 09:30 KST 이하인 2,014건을 48시간 시간요건 후보로 집계했다. 직접 보완 검색에서 마감 전 공개된 트레인-BAC 인수 1건을 추가해 각각 3,231건과 2,015건으로 기록했다. 업무 관련 유력 보도를 14개 독립사건으로 묶고 12개 공개 전문·공식자료를 검증해 6개를 선정했다. 당일 collection의 최신 실제 저장은 06:39:31 KST이며 09:20·09:27 완료 기록이 없어 수집 공백을 직접 검색으로 보완했다."
+    },
+    "history_review": {
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-21",
+      "checked_dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "note": "2026-12-08부터 2026-12-21까지 존재하는 ready 14개를 제목뿐 아니라 주요 사실·출처·event_id까지 읽고 사건 단위로 대조했다. 미 하원 법안은 12월 21일 상원 통과 기사와 같은 event_id를 유지하고 새 표결·대통령 이송을 material_update로 기록했다. 퓨리오사AI 복지 MOU는 12월 19일과 동일해 제외했고, 딥엑스·모빌린트·피지컬 AI 얼라이언스·AI-RAN·트레인 인수는 최근 14일 원고에 같은 사건이 없었다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 21일 리벨리온의 지자체 CCTV 운영 보도와 같은 공공 전환사업 계열이지만, 모빌린트가 한국도로공사 4,000대와 UAE 유상계약을 새로 공개한 별도 공급사·수요처 사건이다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 원고의 딥엑스 정책금융과 산업용 엣지 양산협력과 달리, 삼성·램버스 협력에서 100건 이상 상업 주문과 DX-M2 첫 실리콘 일정을 처음 공개한 사건이다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "피지컬 AI 얼라이언스 총회에서 490개 참여기관, 데이터 가이드라인 초안, 22개 제조기업 컨설팅과 30여 개 사업화 후보를 함께 공개한 신규 정책·사업화 사건이다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "대전·광주 ARC-PRO 기반 AI-RAN 연구실증망의 실제 가동과 시험·성적서 체계가 새로 발표됐으며 최근 14일 원고에 같은 사건이 없다."
+      },
+      {
+        "article_number": 5,
+        "result": "material_update",
+        "previous_editions": ["2026-12-21"],
+        "note": "12월 21일 원고는 상원 만장일치 통과 단계였다. 오늘은 하원 331대 0 통과로 의회 절차가 끝나 대통령에게 이송됐고 EU·네덜란드의 공식 반발도 확인됐다.",
+        "new_fact": "미 하원이 수출통제 현대화법을 331대 0으로 통과시켜 대통령에게 이송했으며, 동맹국 장비통제 조항에 EU와 네덜란드 정부가 반발했다.",
+        "evidence_url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "트레인의 BAC 67억5,000만달러 확정 인수는 최근 14일의 삼성-모덱서스 인수와 대상 기업·기술·시장·거래가 다른 독립 냉각 인프라 사건이다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 21~22일 국산 NPU 고객 도입 공동개발 실증 유상계약 매출; 리벨리온 딥엑스 퓨리오사AI 모빌린트 하이퍼엑셀 공식 뉴스룸; 한국도로공사 CCTV NPU 4000대; 딥엑스 삼성 램버스 2나노 DX-M2",
+          "official_sources": "모빌린트 현장 인터뷰 공개본문 https://www.etnews.com/20261221000129, 연합뉴스 딥엑스 협력 전문 https://www.yna.co.kr/view/AKR20261221120000017?section=industry/technology-science, 삼성 SAFE 협력 기술블로그를 대조했다.",
+          "result": "모빌린트의 도로공사 4,000대 전환·UAE 유상계약과 딥엑스의 100건 이상 상업 주문·2나노 전환을 선정했다. 퓨리오사AI 복지 MOU 재보도는 최근 원고 중복으로 제외했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:korea.kr OR site:nia.or.kr OR site:nipa.kr OR site:iitp.kr 2026 12 21 NPU AI반도체 피지컬 AI 실증 조달 정책금융; 지자체 NPU 국비 지방비 도입 구매 공모 집행; AI-RAN ARC-PRO 실증망",
+          "official_sources": "과기정통부 정책브리핑 https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794655&pWise=mSub&pWiseSub=C1, NIA 발표를 전재한 전자신문 전문 https://www.etnews.com/20261221000276, 과기정통부·NIA·NIPA·IITP 공개 뉴스와 공고를 확인했다.",
+          "result": "피지컬 AI 얼라이언스의 실증·정책금융 연계와 NIA AI-RAN 실증망 가동을 선정했다. 별도 신규 지자체 NPU 구매·예산확정은 확인되지 않았으며, 09:20·09:27 collection 공백은 지역·기관명 조합 검색으로 보완했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 21-22 2026 NVIDIA AMD TPU Trainium Huawei Ascend AI chip export controls; House 331-0 Export Controls Modernization Act AI OVERWATCH Chip Security MATCH; allied lithography controls",
+          "official_sources": "미 하원 Clerk 표결 https://clerk.house.gov/Votes/2026382, 법안 원문 https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html, Reuters 전문 https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/ 을 확인했다.",
+          "result": "하원 331대 0 통과와 대통령 이송을 전날 상원 기사 후속으로 선정했다. Huawei Ascend 960 코드 유출성 보도는 제조사 검증이 없어 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 21-22 2026 CUDA ROCm vLLM SGLang TensorRT-LLM compiler runtime kernel heterogeneous accelerator; site:github.com vLLM Semantic Router recipes; 국산 NPU 운영 SW 오케스트레이션",
+          "official_sources": "vLLM Semantic Router 저장소 https://github.com/vllm-project/semantic-router/ 와 레시피 페이지 https://vllm.ai/blog/2026-12-21-vllm-sr-recipes 를 확인하고 최근 14일 LiteRT·Infinity·QVAC·Xorbits 원고와 대조했다.",
+          "result": "레시피 페이지는 마감 뒤 처음 발견했고 마감 전 커밋 근거를 확보하지 못해 제외했다. 다른 신규 운영 SW 후보도 공식 릴리스와 독립 검증을 함께 충족하지 못해 최종 선정하지 않았다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "December 21-22 2026 HBM advanced packaging CXL optical interconnect AI data center cooling power water financing acquisition; Trane Baltimore Aircoil 6.75 billion; STMicro PICadvanced acquisition",
+          "official_sources": "트레인 공식 발표 https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx 와 Reuters 전문 https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/ 을 확인했다.",
+          "result": "트레인-BAC 확정 인수를 데이터센터 열관리 산업의 구조적 변화로 선정했다. ST-PICadvanced 거래 종결, HBM 전망과 패키지 기판 샘플 보도는 거래규모·산업파급 또는 실행단계에서 후순위로 제외했다."
+        }
+      },
+      "alternative_sources": "2026-12-22 collection은 04:30:24와 06:39:31 KST 두 실행만 있고 09:20·09:27 완료기록이 없어 다섯 영역을 직접 보완 검색했다. 최종 기사 모두 공개 전문 또는 공식자료를 읽었다. 트레인 인수는 마감 뒤 처음 직접 읽어 실제 collected_at 09:50:11 KST를 보존하고 Reuters의 12월 21일 22:12:54 KST 보도와 같은 날 회사 발표·10:30 ET 설명회로 마감 전 공개를 검증했다. 유료벽 때문에 핵심 사실을 확인하지 못한 후보는 선정하지 않았고, 전자신문·연합뉴스·Reuters·정부·기업 원문으로 최종 사실을 대조했다."
+    }
+  }
+}
