@@ -1,7 +1,218 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-23T06:14:41.585Z",
+  "updatedAt": "2026-12-23T06:24:47.800Z",
   "articles": [
+    {
+      "title": "[미국 특징주] 머스크, 스페이스X의 브로드컴 협력 AI 칩 개발 보도 부인 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcW9SWXJlYVJsZHF6bkU0NW9sM1hxUnlabDZOeE9Dbl9lb3lFcjBTQTdfdmZQelhVUHBPWnJMdWlqcFk2SXZxZHN6VUtFc3pSdzRfTWtpYXNlci1h?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:57:00 GMT",
+      "summary": "[미국 특징주] 머스크, 스페이스X의 브로드컴 협력 AI 칩 개발 보도 부인 &nbsp;&nbsp; 뉴스핌",
+      "outlet": "뉴스핌",
+      "outletUrl": "https://www.newspim.com",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-17T10:33:21.335Z",
+      "lastSeenAt": "2026-12-17T18:21:40.852Z"
+    },
+    {
+      "title": "S&P 500 to Hit 10,000 by 2027? Bullish Call Cites AI Infrastructure Spillover and Attractive Valuation - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qWGZwZEhxdEZmd1k1RnVXbVg3Y1NuR183bnpNUUZ6M3ZtbHZ4X1F3RFprU00tVkhVYmZVS3VfUTQzZFVkMlFHWTg5cTZZUVNfQzlKWVlsTUdBQ0R4bGQxZDVRSnMyQ2ZVVDlvTm40N0o5UUpDMEE?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:56:00 GMT",
+      "summary": "S&P 500 to Hit 10,000 by 2027? Bullish Call Cites AI Infrastructure Spillover and Attractive Valuation &nbsp;&nbsp; BigGo Finance",
+      "outlet": "BigGo Finance",
+      "outletUrl": "https://finance.biggo.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-17T10:33:21.335Z",
+      "lastSeenAt": "2026-12-20T06:11:11.295Z"
+    },
+    {
+      "title": "SK하이닉스, AI 서버 성능 예측하는 차세대 HBM 연구 공개 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50X3FtcnN3MjAxZXpFN1liMmI2YmRmRnNXRmFuNms1aUpWUHB0dWlVdmt3YXRZamJRYkYtb1VRR1FOYzVFV2NIWHdxSm5OLUZoNkxNOGMwOTRpZw?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:55:11 GMT",
+      "summary": "SK하이닉스, AI 서버 성능 예측하는 차세대 HBM 연구 공개 &nbsp;&nbsp; 파이낸셜뉴스",
+      "outlet": "파이낸셜뉴스",
+      "outletUrl": "https://www.fnnews.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-17T10:33:21.335Z",
+      "lastSeenAt": "2026-12-20T06:11:11.295Z"
+    },
+    {
+      "title": "SK hynix Unveils HBM Platform to Predict AI Server Performance - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04OUVydjEycWZOM0p5aGpER01kWmtHNVNpTHdaUE9yOTYyQU9weXpaYVBoT3RnVG52SVY4U3EyR1M3Q0J1TjJMcmRGZEZZbFhOQ2tWY1lac3c?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:55:11 GMT",
+      "summary": "SK hynix Unveils HBM Platform to Predict AI Server Performance &nbsp;&nbsp; 파이낸셜뉴스",
+      "outlet": "파이낸셜뉴스",
+      "outletUrl": "https://en.fnnews.com",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-20T06:11:11.295Z"
+    },
+    {
+      "title": "\"AI별로 맞는 메모리가 있다\"…SK하이닉스, 최적 HBM 설계 플랫폼 공개 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NY2g4WWkwX2JSM242VmI3LUp6aGlyczZ4djVwQmNjQ3RocVBaUUJ1MkdadVZXd3dHSEdEalFxQjhOY09Zc19PeVVCUjZXaTkwUzgyWkRiQ3NBa2dhM0lXRWxGc0o1bGpKNElzbmNqWG0?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:54:53 GMT",
+      "summary": "\"AI별로 맞는 메모리가 있다\"…SK하이닉스, 최적 HBM 설계 플랫폼 공개 &nbsp;&nbsp; 연합인포맥스",
+      "outlet": "연합인포맥스",
+      "outletUrl": "https://news.einfomax.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-17T10:33:21.335Z",
+      "lastSeenAt": "2026-12-20T06:11:11.295Z"
+    },
+    {
+      "title": "AI 반도체가 수출 견인…2년 연속 1조 달러 청신호 - 산업인뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rVHZJTEI4bXhVdzVIS25lT2NVVlZWX203WjlndDd6RzZqUk1mZHdoSEY3eUdzN29nVGRUTnVyS2k1Vnk5cG5EdkQwLW1uc2lzRl9YTEJKVUc2Ukt6WVkwczV2VTAwQlF3VUVSMmpB?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:54:10 GMT",
+      "summary": "AI 반도체가 수출 견인…2년 연속 1조 달러 청신호 &nbsp;&nbsp; 산업인뉴스",
+      "outlet": "산업인뉴스",
+      "outletUrl": "https://www.sanupin-news.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-18T01:27:42.781Z"
+    },
+    {
+      "title": "LPL Financial Says Slower AI Investment Could Boost Midterm US Treasuries - bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kWkxvXzRzajhKZzFDZWthbkh1OGx2UlozRnhoUTFqMmtqRUR6WDl2Tk5OX3BFaTkzOEVYR3cwc1ctSnJKVXJoWm0xZllLend3c3k0Vg?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:54:06 GMT",
+      "summary": "LPL Financial Says Slower AI Investment Could Boost Midterm US Treasuries &nbsp;&nbsp; bloomingbit",
+      "outlet": "bloomingbit",
+      "outletUrl": "https://en.bloomingbit.io",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-17T10:33:21.335Z",
+      "lastSeenAt": "2026-12-18T01:01:15.721Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 수주 확대 나선다…전력·냉각 기술 강화 - m.thepowernews.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYNDdNTlNiYzFxQVYtTllWdmM0Zi1CaGZNVHNUZ1VERlVGMWFYS1RaUDQweDdMSHVSUmZldFpFSHAxay1CRm1vaG1lckVWdGZRUThUMzZrMlBUWEpKcUFMUEhuelpMSmFiZkNMY3lhalRnUUpHNGVNX3UyNVlyUQ?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:54:02 GMT",
+      "summary": "한화 건설부문, 데이터센터 수주 확대 나선다…전력·냉각 기술 강화 &nbsp;&nbsp; m.thepowernews.co.kr",
+      "outlet": "m.thepowernews.co.kr",
+      "outletUrl": "https://www.thepowernews.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 11,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-18T01:27:42.781Z"
+    },
+    {
+      "title": "美 AI 반도체 강세에 코스피 5150선…코스닥도 1.4↑ [MTN 마감시황] - MTN 머니투데이방송",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JRnNuaGhvWkxsZFI4Rk1aeGZwM3ZmUzZyVW13UjRlNG5oZlQtaDhGNDhGSndtQmtzcFdjcjNDV3hMQmE4NFhmMGJpNExqMTl0NEZRZ2JaZ1FuM0VVVkdJ?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:54:01 GMT",
+      "summary": "美 AI 반도체 강세에 코스피 5150선…코스닥도 1.4↑ [MTN 마감시황] &nbsp;&nbsp; MTN 머니투데이방송",
+      "outlet": "MTN 머니투데이방송",
+      "outletUrl": "https://news.mtn.co.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko",
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-17T10:33:21.335Z",
+      "lastSeenAt": "2026-12-20T06:11:11.295Z"
+    },
+    {
+      "title": "Musk denies report that SpaceX is building an AI chip with Broadcom - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFFWaGNOSHkxamEyY2lMT0JxRkstT3Bka3JSREpST01vMWxRNTlQcDZ0ZFV4WDE2czhCM2Q4Wi1NSG1jTVNldjRkeFU5SFVndkVnTTVvWHc5M1h4bWpMclQ0NHB2NHVuRlY4LTJCU3M0YTBFdzhycjdpSGZPU0pheEpwRXlpX1d0a0E?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 06:54:00 GMT",
+      "summary": "Musk denies report that SpaceX is building an AI chip with Broadcom &nbsp;&nbsp; MLQ.ai",
+      "outlet": "MLQ.ai",
+      "outletUrl": "https://mlq.ai",
+      "source": "글로벌 가속기 전략적 거래",
+      "sourceIds": [
+        "accelerator-strategic-deals-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 17,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-18T10:32:17.142Z"
+    },
     {
       "title": "올 4분기 테마형 ETF 신상 쏟아졌지만…자금은 ‘단기채·커버드콜’ 몰려 - 마켓인",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PQlBFZE4zYThtYTBGbTZ2UjRyVnRvUkxfd0hKZ1UxdC1VUFpjLUZybGlDQUE4QWxMNVE3QU9YVnZyNzNQMFNiN1B6NXhOZHZiTm8wOXhVRUMzWHJIalUxLWZWcExLRWRrZ2R1aEFlc0lZR2s?oc=5",
@@ -2032,241 +2243,6 @@
       "score": 20,
       "firstSeenAt": "2026-12-17T10:33:21.335Z",
       "lastSeenAt": "2026-12-17T10:55:15.224Z"
-    },
-    {
-      "title": "Trump wants to sell China more AI chips. Nvidia’s halt shows how tough that is - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTG03cjBjMTdlc082M0NIbE9ULXJodzBOVmhQdlR1RXQybW1ZTVhkcHNnem5OcEFNeDVHVnYwNUNFdmVMT2V0ZXFZUjJyNko1WFhhelBqSGZNS09UN0pCMTY2S0N4QWhmZ0ptVWdqZndweWdfZVFIR1lXdzQ1MEtyQ2liOF9Rb1BiSF9qRmkxcC1pM0pNNDRxSDJwaWt6VGp3UzQwTkpWMnVPZGg2TmQ4aVJNY1REMk9KTzZUaXVJRXNaTWNvaWY4ckI0RWlJeGFkUWNv0gHTAUFVX3lxTE9MbTdyMGMxN2VzTzYzQ0hsT1Qtcmh3ME5WaFB2VHVFdDJtbVlNWGRwc2d6bk5wQU14NUdWdjA1Q0V2ZUxPZXRlcVlSMnI2SjVYWGF6UGpIZk1LT1Q3SkIxNjZLQ3hBaGZnSm1VZ2pmd3B5Z19lUUhHWVd3NDUwS3JDaWI4X1FvUGJIX2pGaTFwLWkzSk00NHFIMnBpa3pUandTNDBOSlYydU9kaDZOZDhpUk1jVEQyT0pPNlRpdUlFc1pNY29pZjhyQjRFaUl4YWRRY28?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 06:02:26 GMT",
-      "summary": "Trump wants to sell China more AI chips. Nvidia’s halt shows how tough that is &nbsp;&nbsp; South China Morning Post",
-      "outlet": "South China Morning Post",
-      "outletUrl": "https://amp.scmp.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 23,
-      "firstSeenAt": "2026-12-17T10:33:21.335Z",
-      "lastSeenAt": "2026-12-17T10:33:21.335Z"
-    },
-    {
-      "title": "Google will let schools using its search tool opt out of AI - timesdaily.com",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVU5wR0sycno1eTl0aFhQWTgtdm50eElBRlFmZGNNa3pwQlF4SURkVzFvVS1GU29ERDhRc3dIVEVTdHNyVzU2MkxPV0RXSjhlQ0RXdjI2SjljRVZHQU9vTnFDbHdSUTBMWFFrTFFSSTI0YzhwdTJYX1Z6ZVFkZ2daZEpYTGN0cnBqWUNnZkNQR0FEU0pVUkVGZk9mdVlVRnRsTGdpVS1DRi10WERGODZvbDI4ZDZYX3FuQmRVSnJLZ1NmaFY3RmgzM2hqMEZGT05GVnRwc2k5cG9tOEZQSUE?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 06:00:00 GMT",
-      "summary": "Google will let schools using its search tool opt out of AI &nbsp;&nbsp; timesdaily.com",
-      "outlet": "timesdaily.com",
-      "outletUrl": "https://www.timesdaily.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-17T06:23:06.629Z",
-      "lastSeenAt": "2026-12-17T06:23:06.629Z"
-    },
-    {
-      "title": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wNndObjRVemlmT3JnOU9GMUlqems2Y1Z3M2ZTYWd5RUFkbkZjSjBVVDU2akp4aDJNcWliLVZRUWR1V3ZqekhzcnR3U252RzB5WG1mWVZrdw?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:59:48 GMT",
-      "summary": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC &nbsp;&nbsp; The Korea Herald",
-      "outlet": "The Korea Herald",
-      "outletUrl": "https://www.koreaherald.com",
-      "source": "해외 AI반도체",
-      "sourceIds": [
-        "global-ai-chip"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "TSMC",
-        "Samsung"
-      ],
-      "taxonomyHits": [
-        "파운드리·패키징",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 22,
-      "firstSeenAt": "2026-12-17T06:23:06.629Z",
-      "lastSeenAt": "2026-12-20T05:16:53.072Z"
-    },
-    {
-      "title": "에이전트형 공급망을 보호하는 VirusTotal 및 Wiz - Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWhVbDlTbUJrSFU1MjBoZElxQ0NCUEdqUExtRlZnR053eDRqaW9CcVZGZHRNTHViUFpGVEI1SEdhUjRtOFlhWndONTdoLWtTRWxpZ0Y5X0xEOHBoeWZJYlRaZzhibXJheFI3WkRXc0FtZjExLXM2R2dpUVZqS3lsRlBkUHhTendlQXBaRHRaeGFjRGZFUHlIUGFZak1raFV0em9LSjhSVVJhT2p0Xzc2REt3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:58:59 GMT",
-      "summary": "에이전트형 공급망을 보호하는 VirusTotal 및 Wiz &nbsp;&nbsp; Google Cloud",
-      "outlet": "Google Cloud",
-      "outletUrl": "https://cloud.google.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "AI인프라",
-        "Google",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 24,
-      "firstSeenAt": "2026-12-17T10:55:15.224Z",
-      "lastSeenAt": "2026-12-17T18:21:40.852Z"
-    },
-    {
-      "title": "\"모든 AI에 똑같은 메모리는 없다\"…SK하이닉스, 서비스별 최적 HBM 설계 제시 - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YVHAtZE9sUDY1V2ZZNXZCS01QRlAxTzFfUm1fUDI0bmtabWI1QUdaeEgycnktY2FUMlQyeHBjUHppQ3Q2R0Zxckd3QUQ5ZmNZOHBJWXhreFZ2TVJadksxdQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:58:36 GMT",
-      "summary": "\"모든 AI에 똑같은 메모리는 없다\"…SK하이닉스, 서비스별 최적 HBM 설계 제시 &nbsp;&nbsp; 아시아경제",
-      "outlet": "아시아경제",
-      "outletUrl": "https://www.asiae.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-17T06:05:52.419Z",
-      "lastSeenAt": "2026-12-17T18:21:40.852Z"
-    },
-    {
-      "title": "\"There Is No One-Size-Fits-All Memory for AI\"... SK hynix Proposes HBM Designs Tailored to Each Service - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oa2RWQ3FnVE1jS05XRmRMbFIyRG1QenVkMC1WUzlBUGt5bzJYTl9NU3FPZ2xMR0ZGUzU3WHZibHNFSXM1ZGcyOWN3R1VaUkdYTmpZQnNtSUtLX0FBMG9JSmxnbzE?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:58:36 GMT",
-      "summary": "\"There Is No One-Size-Fits-All Memory for AI\"... SK hynix Proposes HBM Designs Tailored to Each Service &nbsp;&nbsp; 아시아경제",
-      "outlet": "아시아경제",
-      "outletUrl": "https://www.asiae.co.kr",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-17T06:23:06.629Z",
-      "lastSeenAt": "2026-12-20T05:16:53.072Z"
-    },
-    {
-      "title": "Gemini의 최신 거버넌스, 비용 효율성, 플랫폼 업데이트 - Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5ZWWVoTkhaTms1aEJ2SDVOVGVHY1ZhcW9YMEdVNFVWVFM0WHBhSmZ6cjJDOWNuTlFUcU1tN2JnNXFHZkRKRUtMQXp0azlkWThid0s2Y29sM2xxR1BVU3hPWjFvLUlvMHFOMXo5MEFXR3VnUXd4RmpVMUtRUF9HS3puMWpHdE5UYkc3cG1XM2NRT0VoWmV0RjJsTkw5Z0Q3MThhSlBleVBIblVuOHc?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:58:17 GMT",
-      "summary": "Gemini의 최신 거버넌스, 비용 효율성, 플랫폼 업데이트 &nbsp;&nbsp; Google Cloud",
-      "outlet": "Google Cloud",
-      "outletUrl": "https://cloud.google.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 18,
-      "firstSeenAt": "2026-12-18T01:27:42.781Z",
-      "lastSeenAt": "2026-12-18T01:27:42.781Z"
-    },
-    {
-      "title": "AI칩 팔려 돈까지 빌려주는 엔비디아…삼성전자·SK하이닉스엔 호재 - 중앙이코노미뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QQ3llNGlTaF9TY3h3X2dNOU9SbklzdkJwSUI1LWtmVDU2WkhqekVwdU5fcXpJbVQxOEcxWTREZGNDSUxMSXlpXzlVWmM1NHB1OGJHVHhEX0xuekRoMk82cVJvUEZGVV93aWlsdW5wSlRUQQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:58:08 GMT",
-      "summary": "AI칩 팔려 돈까지 빌려주는 엔비디아…삼성전자·SK하이닉스엔 호재 &nbsp;&nbsp; 중앙이코노미뉴스",
-      "outlet": "중앙이코노미뉴스",
-      "outletUrl": "https://www.joongangenews.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-17T06:23:06.629Z",
-      "lastSeenAt": "2026-12-17T06:23:06.629Z"
-    },
-    {
-      "title": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRU1odEUxcmtpemNjMDgxX1piUkhmTDNvRUZFLVJMRHV4dTNlWmJGU3dQZzNodldsak9VUUwyMXdjblVJRl9GZFJ6TlVkanA1MVYtai1qSkVNN0hlQXctS3JfMnN0RzctRTY1WGt0Si1URl9KYXd6MVE3WEZaOWFkSE1tX3FnNEk2R3ZPLXVFTnd0cEhXZEFGczVsZ0toVmlSbjNVT1RnYXZ4U2NqcGRSbGNsZ0xud2w1bTAxdFpqdEcyOXVVbEYtZGZRQlQzSTBXaFNZYnVoTzl3RkxsSk96NFlVeklFMWw4bl9TR1BDYVdpU1ZqeGZwTFgzWQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:57:57 GMT",
-      "summary": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now? &nbsp;&nbsp; The Globe and Mail",
-      "outlet": "The Globe and Mail",
-      "outletUrl": "https://www.theglobeandmail.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-12-17T06:05:52.419Z",
-      "lastSeenAt": "2026-12-17T16:57:14.704Z"
-    },
-    {
-      "title": "Generative AI in Primary Care: What to Delegate and Review - Medscape",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnFMbm5qa1N5SUp1SVB4bGVpTTFOLWhOX3VHbFJLZEFyQjJCUnE0MkNYWmNnT0FESnJQY0ZlUTFLQzhaUjhqMmJYQjhTRmxsQVlnN1BTSGhla3QySnEzdmdlOGhTWEd6blotbFJMQW16bGRpWUxJQXdDVjNrQ1F5VjJvVnVDbVF2elJuSUtfcTFELUVfZHVycDloQUwwV0Z0QkpF?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:56:23 GMT",
-      "summary": "Generative AI in Primary Care: What to Delegate and Review &nbsp;&nbsp; Medscape",
-      "outlet": "Medscape",
-      "outletUrl": "https://www.medscape.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-17T10:33:21.335Z",
-      "lastSeenAt": "2026-12-18T14:24:37.694Z"
     }
   ]
 }
