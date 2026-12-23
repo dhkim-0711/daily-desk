@@ -1,5 +1,5 @@
 window.__DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-23T10:55:36.215Z",
+  "generatedAt": "2026-12-23T11:24:26.611Z",
   "news": {
     "articles": [
       {
@@ -825,6 +825,26 @@ window.__DASHBOARD_DATA__ = {
         "score": 26
       },
       {
+        "title": "이스트소프트, ‘K-FAST’ AI 더빙 공로로 과기정통부 장관 표창 - 직썰",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhSHhQNmc1SWZiVFNqVzZURGRsdGJqaWp1VUc4cGVkUU9INzYzN2hCMzRkeWMxOGlvOGQ5bFdyVWlpeVotVDNiaFE1T0pnOEhvS0Q1NjZsV3RINjFnMVdqNVhHampxREsz0gFsQVVfeXFMTzNrY1JmR1pDSEtFN3ZIMmZSZ2d6N01pLWJtdlJIdDBCWnAzYzBfVTZLTjEweWtCM25jVXVKNXdveEhzVzVYdjRQalpxS3Y0STNpbHBWVTdQblcybm9PREVjT1YzNnRLQXlSbUFX?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 09:13:04 GMT",
+        "summary": "이스트소프트, ‘K-FAST’ AI 더빙 공로로 과기정통부 장관 표창 &nbsp;&nbsp; 직썰",
+        "outlet": "직썰",
+        "outletUrl": "https://www.ziksir.com",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "",
+        "score": 26
+      },
+      {
         "title": "과학기술정보통신부, AI 기반 연구 지원 플랫폼 ‘과학 AI-Lab’ 공개 - 웹이코노미",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0anozWDVqM0hSaEtaWUcwZEhPX3loM2dmMjRaQ2FKamd1RGpFNFFlcjdZbVpiYVlSYjRSQWE1anJwa2prbmhiVGFIMGVDZHVkMmhGb1V4ZmRhOFl3STR5NzlBNUpYdGxCRVF0NzIxaGU3dw?oc=5",
         "publishedAt": "Wed, 23 Dec 2026 08:38:53 GMT",
@@ -1158,7 +1178,6 @@ window.__DASHBOARD_DATA__ = {
         "source": "국내 NPU 기업",
         "sourceIds": [
           "korea-npu",
-          "furiosa",
           "npu-commercialization"
         ],
         "sourceLang": "ko",
@@ -1321,6 +1340,26 @@ window.__DASHBOARD_DATA__ = {
         "summary": "이스트소프트, AI 더빙으로 K-콘텐츠 해외 확산…과기정통부 장관 표창 &nbsp;&nbsp; 팝콘뉴스",
         "outlet": "팝콘뉴스",
         "outletUrl": "https://www.popcornnews.net",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "",
+        "score": 26
+      },
+      {
+        "title": "과기정통부, 오늘(22일)부터 이틀간 첫 ‘인공지능 안전 주간’…국민 참여 레드티밍·딥페이크 탐지 성과 공개 - 한국미디어창업뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rRE1qZ1gzZTI0dkVlb0stdGhTN25ncmpOR0xYeWVVUHh3YzR2UzVKeU5EdTlqTGJGLXlkeEduYmRDV2FjNnMzZU5rRU5sUDJWVmFYSVlvVjJ4ckExeERWTDM5RWtWbUJOVHc3TNIBcEFVX3lxTE9EQjNONDh2cTh0OGwwaG0zZW9NN0ppV282NWhZVjUyQXdzV1dCdlUtajZkeEJCQ1U2YmhXWFdkLU9MOVg3UUw3OHRMRTJUYm95aXNad085bk10UjdoWnhyTXVUV0otSVBiZUEzOU05ZDk?oc=5",
+        "publishedAt": "Tue, 22 Dec 2026 23:12:17 GMT",
+        "summary": "과기정통부, 오늘(22일)부터 이틀간 첫 ‘인공지능 안전 주간’…국민 참여 레드티밍·딥페이크 탐지 성과 공개 &nbsp;&nbsp; 한국미디어창업뉴스",
+        "outlet": "한국미디어창업뉴스",
+        "outletUrl": "http://www.kmedia-news.com",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -1841,7 +1880,8 @@ window.__DASHBOARD_DATA__ = {
         "source": "국내 NPU 기업",
         "sourceIds": [
           "korea-npu",
-          "deepx"
+          "deepx",
+          "korea-ai-market"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -2290,26 +2330,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
-        "title": "사람 움직임 데이터, AI·로봇 학습에 쓴다…NIPA 공유 서비스 시작 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aR1AteGZIV001WHlsS3BqQnVZVWVmU0ZiVFFOR201bUFBSGxxRDBDLXU4a3ZHTXNQWFNtd0MtWnlEZThxZkViTWVvVFEzdw?oc=5",
-        "publishedAt": "Mon, 21 Dec 2026 05:35:13 GMT",
-        "summary": "사람 움직임 데이터, AI·로봇 학습에 쓴다…NIPA 공유 서비스 시작 &nbsp;&nbsp; 전자신문",
-        "outlet": "전자신문",
-        "outletUrl": "https://www.etnews.com",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
-        "score": 24
-      },
-      {
         "title": "미 상원, 중 겨냥 첨단 AI반도체 수출통제법 통과…“엔비디아 신뢰 못해” - 한겨레",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWl6OF9ocWllMWZBZXJuLVFjU0xQWndWa0ZrY1d3aWFkTzM0N29pU0pPNUNqdW5oSkJ6TzJaVjc3QUpTbGFZM20tdU4zY2R5cjg5NUhQaDRIbWFUNVZ5Z0FUbU43UWZPUGpSdkFhQmRkRXRQY0V0WDd4c3RwVzN6eWpB?oc=5",
         "publishedAt": "Mon, 21 Dec 2026 05:24:00 GMT",
@@ -2382,26 +2402,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
-        "title": "LG 멀티 브이 아이 전 모델 22종, 과기정통부 AI 확인서 취득 - ER 이코노믹리뷰",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OG5CRW1lQUd0elI5aW5VSHlwbG9QeUdqRXdjczE5TUxkOXJ1THM4dHRLaGNtaHdiNzhEVWg4VGdBLW11MVJKcXNSQTlGU2xySXhOWFY5WWFEVG9BM04zQVFlWkoyLS1paVh2YQ?oc=5",
-        "publishedAt": "Mon, 21 Dec 2026 02:14:13 GMT",
-        "summary": "LG 멀티 브이 아이 전 모델 22종, 과기정통부 AI 확인서 취득 &nbsp;&nbsp; ER 이코노믹리뷰",
-        "outlet": "ER 이코노믹리뷰",
-        "outletUrl": "https://www.econovill.com",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
-        "score": 24
-      },
-      {
         "title": "[주간 클라우드 동향/12월③] 데이터센터 짓는 구글·메타, 왜 오라클 GPU도 빌릴까 - 디지털데일리",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uRlNyeENkcmc4ZHdXN3lCS0N5eHMxd0gwTV81aTVramlyLXBCWjZXUzZsRExITHFacFBuSUhVNjdWQ0tFVkVaV05jemJNR084NDAtN2hIMkROSTRfdERzZl9R?oc=5",
         "publishedAt": "Mon, 21 Dec 2026 01:00:38 GMT",
@@ -2426,6 +2426,52 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
+        "title": "Meta and Google's AI Agents Battle on Your Face - The Tech Buzz",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXdRYTY2Ylh2alpJcEYyZ25qdGtsQjBKMkFFQk12eHFWMTc2a3Zwb3ByQmgxYk1tNl9INDkzdVBZblZOVERRZlpmUWFnc1ZLRG16NGJ0dlNMdDVack1xOGVkRW5FNl9peTVzMnQ0TWFGNjVtQUxpVGRRTlV0cHRlOHdKWFd4T1U?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 10:59:58 GMT",
+        "summary": "Meta and Google's AI Agents Battle on Your Face &nbsp;&nbsp; The Tech Buzz",
+        "outlet": "The Tech Buzz",
+        "outletUrl": "https://www.techbuzz.ai",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI에이전트",
+          "Google"
+        ],
+        "issueCategory": "AI에이전트",
+        "score": 23
+      },
+      {
+        "title": "Dealroom: Nvidia Backed 148 Funding Rounds in 2026 and Bought $58B of Equity Through Q3 - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3dRX3M4V2s3YnZQdTE0TXY1cUMtRVNqcTNyeGJOTkJPUk02RGhndzl6Qmo5TnRBSUpzTXZKbkVLQVEyWGRVR1ZWcUtqQUVkZWdRQzdtZzBQb1ZzMXh0MG5iWVRqQ2JBanVaLXo5aHNyTXFyVFYtZkZFMWZlbFhYZEpNZTg0YU1GT0Y2QXVsVGN5MG5xNzFyQ1FRYWNtdzFyanFR?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 10:58:51 GMT",
+        "summary": "Dealroom: Nvidia Backed 148 Funding Rounds in 2026 and Bought $58B of Equity Through Q3 &nbsp;&nbsp; AI Weekly",
+        "outlet": "AI Weekly",
+        "outletUrl": "https://aiweekly.co",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 23
+      },
+      {
         "title": "How the Nvidia scandal rattled the US in the AI race with China - Modern Ghana",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOExIYzRUejdONFBrbkNhOGJZLVZBZFNCSWxQbEZiNWdKRGFCQ3Z3M2MzdFFUMmZIWkQ3UXdYNFVSa21lZ084NXBJaXdqVHpMdjMtbVd3UUpWSnZlU2xHamNRelBSY2ZqWi1GNGlPd3JSeGdGQWlyM2NhSGtWOUlTbEtES3hXd1BWWXNITEpnODZ0eGlGRVF6TNIBlwFBVV95cUxQeU5PdzRnV0g0dlVJb2E5VDhpTWViaXBHdF82UGFDeWFqYm1RVmVJSkFOQ3NGdTVUamZPYjQzejI2b1lqWElxelA1VG45UU5Cb0RTcmJPWFp6MEZoQjN4RkxEOHFURGlXM3QyN0ptMmZHVE1jaVgtVllibVJHaWQ3eG5LYzYyRXRDdHp1OTQtNG50TEJqbUQ4?oc=5",
         "publishedAt": "Wed, 23 Dec 2026 10:36:00 GMT",
@@ -2446,6 +2492,29 @@ window.__DASHBOARD_DATA__ = {
           "수출통제·공급망"
         ],
         "issueCategory": "수출통제·공급망",
+        "score": 23
+      },
+      {
+        "title": "Google DeepMind Supervisor Shields AI Agents From Attacks - Meteora Web",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQzh6alNwREw1WjV6UzRFRWR2bk96OE1HdUI2TFZLY1NTWUxVQ2VTVWJwLVFIdWxuX3hpYmxfOHY5dXdTUkt6WjZubktGV3NFMWU5SFl1NUVRWkxBSHpzVThLSnlHVlN5RXFtNnF5aFN6N2x2d2hDZ0NPek1taWgyQy1vYllkaGJUUFpv?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 10:14:11 GMT",
+        "summary": "Google DeepMind Supervisor Shields AI Agents From Attacks &nbsp;&nbsp; Meteora Web",
+        "outlet": "Meteora Web",
+        "outletUrl": "https://meteoraweb.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI에이전트",
+          "Google"
+        ],
+        "issueCategory": "AI에이전트",
         "score": 23
       },
       {
@@ -2653,30 +2722,6 @@ window.__DASHBOARD_DATA__ = {
           "수출통제·공급망"
         ],
         "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "동일한 GPU로 GKE에서 강화 학습 시간을 2.7배 단축한 Snap의 비결 - Google Cloud",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaWxYbE9XUVd4bjNYYXlnZW9LV2tET3JJZGYtdkZVZTFvQWZBcFRlTWFlT1h0M3NkMlJnTEZNME9YcTRUSFNHaWpkVllHUVVNNEhBOEpGdzFNY3pGNzhUSGZRSUllZE94dUx3NWp6TGdSSWtSVHJhLUFVTDV5STMyaEpGNzM1RGFBVXRGZUF6NGNtb01uaG5taG8zSThfV2ZkTHBrdldZYzBXZE5VU1BoYWVfRW85TU01TTI2Tlk0eERQVFc0ZG5PRDln?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 07:17:02 GMT",
-        "summary": "동일한 GPU로 GKE에서 강화 학습 시간을 2.7배 단축한 Snap의 비결 &nbsp;&nbsp; Google Cloud",
-        "outlet": "Google Cloud",
-        "outletUrl": "https://cloud.google.com",
-        "source": "해외 빅테크 국내 보도",
-        "sourceIds": [
-          "korea-global-ai-companies",
-          "accelerator-software-ko"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "AI인프라",
-          "Google"
-        ],
-        "issueCategory": "AI인프라",
         "score": 23
       },
       {
@@ -2961,29 +3006,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 03:08:08 GMT",
-        "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters &nbsp;&nbsp; Reuters",
-        "outlet": "Reuters",
-        "outletUrl": "https://www.reuters.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
         "title": "[마케팅 브리프] 일본 구글 ‘제로 클릭’ 71.3% 돌파… AI 에이전트 광고·협업 네트워크 확산 - 산업종합저널",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04ekR4UzN3RkdtQm9neWRYTlNhM0VKNmJnQVRyQWM0N0RjNUJyTDZkRW5iOHp0R2J2R01GZlY3cWRpMXJSV0NxQ3Ria3J4RERZMHV3?oc=5",
         "publishedAt": "Wed, 23 Dec 2026 02:49:39 GMT",
@@ -3029,29 +3051,6 @@ window.__DASHBOARD_DATA__ = {
           "모빌린트"
         ],
         "issueCategory": "NPU",
-        "score": 23
-      },
-      {
-        "title": "China’s scrappy AI industry rewires for a world without Nvidia chips - The Japan Times",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWQwUWhoLUh6czhHRGd5SU83b3NrbmVQcjFMeUloVzJwRXgtWEJ6Z3p5c05jSXZ5TEhUNENUamZJb0xkT0xKYzFaV2I3NE9FbjN2QlFDUUNyajZicE5SdGo3RGN3clJxcnFWSlJwWnFISWtsVHR3MjRMbTFyUmhwUUlDaHI5V2lnbXRLTjFrbWQ?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 01:47:00 GMT",
-        "summary": "China’s scrappy AI industry rewires for a world without Nvidia chips &nbsp;&nbsp; The Japan Times",
-        "outlet": "The Japan Times",
-        "outletUrl": "https://www.japantimes.co.jp",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
         "score": 23
       },
       {
@@ -3198,52 +3197,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall - digitimes",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXhPREN5S1Z2ZFpZVmFqcHR3SFU1ZkY1VW85ZVlMWV8xazJlLTVxUFA1WUNoNnpIeTN3ZGtFUGhPNHdiaGp3b1RPTkZxYlZva3hDMDkyWWxrbHowMGtwdWhHWUozMnNxQXJRRzVqVUtpWENBZFNfNGxVRERHQWdyNnc2c3RGelp1U2xPa1pqRQ?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 00:32:06 GMT",
-        "summary": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall &nbsp;&nbsp; digitimes",
-        "outlet": "digitimes",
-        "outletUrl": "https://www.digitimes.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "Google Antigravity arrives in Workspace: AI agents seek to carve out a place in daily work - Marketing4eCommerce",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zZ2VQSWJTemwyWVZYSHdocEM0d0tFRDcyVUpCV3dleXdPaGdtLTBpQ3lTMnVkTzEyQ3daTmgwVldwVXRLVnI5aWlLRGQ4S2J4c2Y1cUZTV3dSLWw5TTc5UTVxRktEOHZlOHNXYVI0d0xKQVlqOFlueHpWR090VHM?oc=5",
-        "publishedAt": "Tue, 22 Dec 2026 23:19:12 GMT",
-        "summary": "Google Antigravity arrives in Workspace: AI agents seek to carve out a place in daily work &nbsp;&nbsp; Marketing4eCommerce",
-        "outlet": "Marketing4eCommerce",
-        "outletUrl": "https://marketing4ecommerce.net",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "AI에이전트",
-          "Google"
-        ],
-        "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
         "title": "엔비디아 신용등급 강등…AI 클라우드 돈줄 조이나 - 글로벌이코노믹",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHI4QUw2T0hPbGNGb0VQd2xxTldvYTlDRHhYY1FHVWxjc3Yzb0YxdkZHTlktbzVZZUwzcHhOWHZ2TUxXZHlST2hBOS1DQ2JWcnJUUWpNQ1BkRTVkdHFIRG5zZWFiQUphN2ZnMXp1U2FZQ0hmazB6UkFwcjUxdmZFUkp3?oc=5",
         "publishedAt": "Tue, 22 Dec 2026 22:43:26 GMT",
@@ -3268,34 +3221,11 @@ window.__DASHBOARD_DATA__ = {
       },
       {
         "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzg0aS1IZnhBSDJWRGFsVWhuSU12LVdiemJLQ0xUemkzYkhOcjFWdEJ0ZUJPYWV6T2lQQ3d5NGlaaXNGODVveC1ONzV3Ul9XQ21JZ2ZJdmhpWk8wMFFkMk5JN2EwTV9fMnJDV091d2phNHd0QkNzb3pjUTYxbkZyTmF1UUhRUm9vRlRvVU9iT0JpR3A5N0h0SU9pUEdJbWM4cFU1UlItUjItOFNJY0tRUzU4WWxEMmpVdXhWaDA2UzR4OGtpYXBRdkR4aUV4QkpaQVpUOA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
         "publishedAt": "Tue, 22 Dec 2026 22:00:00 GMT",
         "summary": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips &nbsp;&nbsp; Bloomberg.com",
         "outlet": "Bloomberg.com",
         "outletUrl": "https://www.bloomberg.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2lGcGV6UFNoZ25oV0QtWWd5UVppRTNqSVh6dENod04td0NZZWpmWTd6TnJxcVdvMko2cDJLZ2xiQVB1LU5BZldaU0RnbTdlNGsyRkJkaEZ4R2dTejlDY0dIc3FLYjk3bkpNemx2aVhlb05yN1ZvTldPRUFPTlMtMzlLV1UzQmtfd2ZWaFczQkJyMGJWd3ZKd1pVdkxEQQ?oc=5",
-        "publishedAt": "Tue, 22 Dec 2026 22:00:00 GMT",
-        "summary": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips &nbsp;&nbsp; Yahoo Finance",
-        "outlet": "Yahoo Finance",
-        "outletUrl": "https://finance.yahoo.com",
         "source": "NVIDIA 이슈",
         "sourceIds": [
           "nvidia-ai"
@@ -3529,8 +3459,7 @@ window.__DASHBOARD_DATA__ = {
         "outletUrl": "https://www.moomoo.com",
         "source": "AI 서비스·클라우드",
         "sourceIds": [
-          "ai-agents-cloud",
-          "google-ai"
+          "ai-agents-cloud"
         ],
         "sourceLang": "en",
         "region": "global",
@@ -3542,29 +3471,6 @@ window.__DASHBOARD_DATA__ = {
           "Google"
         ],
         "issueCategory": "AI에이전트",
-        "score": 23
-      },
-      {
-        "title": "Jensen Huang Promises Reforms To Keep Track Of Nvidia AI Chips - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1dkVUtFc1Y0bTVnVnhSRllLalNDNVladk04dU1HdnVsRVpLbTU5MTRwU0NvTmZoRFBLN2ZMNXBlWk51amVkNTNFRFYwT0cyM3A4YVBWQ0lqWFNzUGpoM0FheW5VcUlzUFNmbTJlbFRidE5hcTBpWUlIa0VfRzM5S20waGFlMjR2QndSNXJWU1R1Sk8xS1V5OE9HRnA1dXloOC1aR0RB0gGuAUFVX3lxTFBQQTczZnlzeENjcFoyWnBkZ2ZURjZuWG5vcjFNVXliQW5qTW96WTdVLTZfUWhQbHJJZlEzc1lmQndzQ0E0VkE3aVN6aHFyMTJLajZYc0NJeHptLVRyWnVzWVhmSm9oLW9tSllKSDNlV1RxR3d1am1kUHJYVkJacm81OGN6SlpHQTRtWjBJMVVPU0szcHF0ZU1ieGFxeFNwM0pTakkxbllKOXAwd09RQQ?oc=5",
-        "publishedAt": "Tue, 22 Dec 2026 17:40:33 GMT",
-        "summary": "Jensen Huang Promises Reforms To Keep Track Of Nvidia AI Chips &nbsp;&nbsp; NDTV",
-        "outlet": "NDTV",
-        "outletUrl": "https://www.ndtv.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "데이터센터",
-          "NVIDIA"
-        ],
-        "issueCategory": "데이터센터",
         "score": 23
       },
       {
@@ -3611,29 +3517,6 @@ window.__DASHBOARD_DATA__ = {
           "수출통제·공급망"
         ],
         "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
-        "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain - www.pottsmerc.com",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtZ2hoNG5PUnozYWpNcWxubUE3anlLY3V4OXJfUUlTQkNBdHpOdmUzNXlYM0lEdDZiMXUwcHFPNy0xRzR5U1o4Vk5kS1dxUFh5a1V2QklsM1NpejRjV2FQS0trWk9Cc1Exd3liYnJLZk0tNXd1SjNZX3lEYw?oc=5",
-        "publishedAt": "Tue, 22 Dec 2026 16:22:22 GMT",
-        "summary": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain &nbsp;&nbsp; www.pottsmerc.com",
-        "outlet": "www.pottsmerc.com",
-        "outletUrl": "https://www.pottsmerc.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "AI시장",
         "score": 23
       },
       {
@@ -3890,29 +3773,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil - Sky News",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXlpb085Z3hVWGljNVVLdHJiZ2daN0V0WjhPV3JCVkh1cHVYSktES25aR3VtSmRJc2VjeEl3eUQ3NElYaHVrTjM1WlNLc3VJdWdEX2Z6VFV5dFREWWV6Rmx6cGpRakY5OW1HLW9DSkttZVpQUVU1NTlNQ2tTWGVhTDJhdkd0TjROenFZaW81Ry1nTVlPSmtLbnR1RldIbU1jUlN6a0R0ZFVPLU5jckZLZg?oc=5",
-        "publishedAt": "Tue, 22 Dec 2026 11:23:14 GMT",
-        "summary": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil &nbsp;&nbsp; Sky News",
-        "outlet": "Sky News",
-        "outletUrl": "https://news.sky.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
-        "score": 23
-      },
-      {
         "title": "과기정통부, SKB 분할 조건부 인가…5년간 통신망에 4조1700억원 투자 - 이투데이",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlLWpFTmw4akZTRUM4ZEpmY1YtaWQ3TzFzRF9yTW1tU21vSXNCb3ZFSFZaY1FtNEdaWU9ZZGRXY1FFM0g2TmcwVHQ5TFVDb3lCWG52dg?oc=5",
         "publishedAt": "Tue, 22 Dec 2026 09:14:00 GMT",
@@ -3999,6 +3859,54 @@ window.__DASHBOARD_DATA__ = {
         ],
         "issueCategory": "AI시장",
         "score": 23
+      },
+      {
+        "title": "Google, Amazon, Nvidia — the companies other companies talked about the most this year - Yahoo Finance Singapore",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc29IZ01PV2ppLTNBZ01YdXNWRGRnaE9ua3N5NFlZZ0lya3d3bkR1dnRPQ1JqVUlKNGFqRHRDb2xuWGM3bi1zVUp1NGpwZ3ZWbVBFazlwZ1dQZHVlOXZSZDlFa2N6Zk9RTGltT2NUWTY0aWs4WF9TXzdtVllZSmFHTU53dV9SSlVKbHlRSmJ4UGVGSDFSS0dKV1BWZ3QtUEJVU19pVE1OdGUzVEZ4YnRXRWozTEdPc29WNHc5cWFmV21vZGZ3MDl6M01aRnM?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 11:00:00 GMT",
+        "summary": "Google, Amazon, Nvidia — the companies other companies talked about the most this year &nbsp;&nbsp; Yahoo Finance Singapore",
+        "outlet": "Yahoo Finance Singapore",
+        "outletUrl": "https://sg.finance.yahoo.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA",
+          "Google"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "Google"
+        ],
+        "issueCategory": "NVIDIA",
+        "score": 22
+      },
+      {
+        "title": "Google, Amazon, Nvidia — the companies other companies talked about the most this year - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWXo4bWhWQTl5QUdKM3k2d2x5VEMwYTJDZnlGUUg3aGo4Q0dvN1d4TnFva2prV0RHVy1rcDFURHExOGxrQ0h5NzVaZVZJY0dOck9aV29EVWhEWTQ4Mlg5NjJxMkF4OUZWZ3RVVFZpSElQVU5WZkF0Yi1uZ3IxUFpma3A3OXYza3Fub1ptYWFObGJJejlzZVA4TmtheU5obFNxVndacHhXbDJoTWo5Z3FpRndyZ3FUZ3ZVYXZ3dzRUZk5OY2R2Q1lrcTJPRkM3bExiVVFUa0ZVWGxlMUk?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 11:00:00 GMT",
+        "summary": "Google, Amazon, Nvidia — the companies other companies talked about the most this year &nbsp;&nbsp; Yahoo Finance",
+        "outlet": "Yahoo Finance",
+        "outletUrl": "https://finance.yahoo.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA",
+          "Google"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "Google"
+        ],
+        "issueCategory": "NVIDIA",
+        "score": 22
       },
       {
         "title": "Goldman Sachs Partner Mark Wilson: Consumer Staples Valuations at 20.8x Overtake Hyperscale Cloud Providers, as AI Capex Faces a \"Payer\" Reckoning in 2027 - BigGo Finance",
@@ -4090,6 +3998,98 @@ window.__DASHBOARD_DATA__ = {
           "투자·M&A"
         ],
         "issueCategory": "AI시장",
+        "score": 22
+      },
+      {
+        "title": "Google and Nvidia in the Race for Global HBM Memory - KarloBag.eu",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTh5ZkQ0NnIzcFQySl9NY0NLRFlnMlV4R1dad2pOX0loaEZYOWVFTFZlR3N1emNYSmF1cU53X2JqZjJ1a0psYWZjalAzU1l5WFBxTHpZdnlKeERJcTk4d1RsSmV0OV9CUzRNcjdiMm8zYVYzeDhYdHVNYWlEcXhUYjZyNGZ4RFRXV2d6NU1GU2hnTGRMR0pDaHNZa2V6dVQyZUVJZ3VIbGRXb0hqeThqVWtxTk44S3lCeTZScHV3?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 00:54:30 GMT",
+        "summary": "Google and Nvidia in the Race for Global HBM Memory &nbsp;&nbsp; KarloBag.eu",
+        "outlet": "KarloBag.eu",
+        "outletUrl": "https://karlobag.eu",
+        "source": "메모리·패키징·인터커넥트",
+        "sourceIds": [
+          "memory-packaging"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA",
+          "Google"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "Google"
+        ],
+        "issueCategory": "NVIDIA",
+        "score": 22
+      },
+      {
+        "title": "Beyond the AI Hype: How Gaming Startups Build Products That Last - AI Funding Tracker",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsVnp0T2R3SHRZTGp1UlVWQU03S3l0UUF1QkZBaUJZVjBNNUJuRm5rZ3Z0THluYUpYWUtJS2pjRFE0dlcxOVVTeDJpaXNGbzU4TUtfMnFQaERwVl9MUThNZHlzZ1JnYWRUSWF1ZVJJMnVSM3lqVmw3TjMxWldIQXc?oc=5",
+        "publishedAt": "Tue, 22 Dec 2026 14:57:52 GMT",
+        "summary": "Beyond the AI Hype: How Gaming Startups Build Products That Last &nbsp;&nbsp; AI Funding Tracker",
+        "outlet": "AI Funding Tracker",
+        "outletUrl": "https://aifundingtracker.com",
+        "source": "AI 투자·자본시장",
+        "sourceIds": [
+          "ai-investment-market"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [],
+        "taxonomyHits": [
+          "AI시장",
+          "데이터센터",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 22
+      },
+      {
+        "title": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions - TrendForce",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWmg3Vzg1UlBBaU9TNzVHbVJrd2hNYk10cTNSUzZyV1hyWWlKTFFpT2hxS3gzbkpReVdjaDJlc3A2d2lWWkExRHlUMW5OQnJhYUt4Z2hxbjRMVVExM2FpZ1h5OTVlWENmVEpCTFBMci1BZG12am9va1FiX3I3LUZrWWhTaDM4ZVJqZ1dJVjUzVUJtU21PVTJQY0FnOEtoeVQ5aVVHV1NkMU1MVmJURC1kLWJZT2NHcXpIQnhpZF83QjVoMGJXZlp4VnBEUm1VYmxZeW9QTDEzQUE0ZmhpUjNjMA?oc=5",
+        "publishedAt": "Tue, 22 Dec 2026 10:23:15 GMT",
+        "summary": "[News] Intel Reportedly Secures Up to US$22B in China AI Chip Commitments amid NVIDIA Shipment Disruptions &nbsp;&nbsp; TrendForce",
+        "outlet": "TrendForce",
+        "outletUrl": "https://www.trendforce.com",
+        "source": "해외 AI반도체",
+        "sourceIds": [
+          "global-ai-chip"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
+        "score": 22
+      },
+      {
+        "title": "Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like - Business Insider",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHlBM2tnb1AtY1UybGZvWE52VFVHTXJFMXNMVUp2VktzaXd3bTVWVk5OQ3hjUFZKakRBM1N6RWtyMDUybkg2NHpjYmxac29Ob2N5VXNITnViTzRfeVNKMWhQVGl5a1FTb2JDV0VKTVRnOWhpTzdpcndQRnhhZlhOVnRpNmV3THJfX0U5ejBwaEFpWnRKMUpKTVhRc2duZUhRbHNjbldwNGtVcHdK?oc=5",
+        "publishedAt": "Tue, 22 Dec 2026 10:00:00 GMT",
+        "summary": "Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like &nbsp;&nbsp; Business Insider",
+        "outlet": "Business Insider",
+        "outletUrl": "https://www.businessinsider.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "데이터센터",
+          "Google"
+        ],
+        "issueCategory": "데이터센터",
         "score": 22
       }
     ],
@@ -6785,13 +6785,13 @@ window.__DASHBOARD_DATA__ = {
         ]
       }
     ],
-    "generatedAt": "2026-12-23T10:55:34.195Z"
+    "generatedAt": "2026-12-23T11:24:21.835Z"
   },
   "briefing": {
     "date": "2026년 12월 23일 수요일",
     "summary": [
       "오늘의 최상위 이슈: 과학기술정보통신부, 국산 AI반도체 금융권 첫 도입…‘신뢰성 실증’ 본격화 - CWN",
-      "강한 기술·시장 신호: NPU 20, AI인프라 13, 데이터센터 8, 온디바이스AI 4, 추론 3",
+      "강한 기술·시장 신호: NPU 20, AI인프라 12, 데이터센터 9, 온디바이스AI 4, 추론 3",
       "주요 기업 신호: 리벨리온 5, 딥엑스 5, 퓨리오사AI 3, 모빌린트 2, 하이퍼엑셀 1"
     ],
     "leadArticles": [
@@ -7064,11 +7064,11 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "AI인프라",
-          13
+          12
         ],
         [
           "데이터센터",
-          8
+          9
         ],
         [
           "온디바이스AI",
@@ -7080,7 +7080,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "AI에이전트",
-          15
+          16
         ],
         [
           "파운드리·패키징",
@@ -7110,11 +7110,11 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "NVIDIA",
-          63
+          61
         ],
         [
           "Google",
-          32
+          36
         ],
         [
           "AMD",
@@ -7237,11 +7237,11 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "국내 기사",
-          107
+          106
         ],
         [
           "해외 기사",
-          73
+          74
         ]
       ],
       "sections": [
