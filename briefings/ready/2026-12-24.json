@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "cutoff_at": "2026-12-24T09:30:00+09:00",
+  "window_start": "2026-12-23T09:30:00+09:00",
+  "created_at": "2026-12-24T00:42:36Z",
+  "status": "ready",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "과기정통부 간담회에 금융사 11곳과 국산 AI반도체 기업 5곳 등 20개 기관이 참여. BNK금융은 퓨리오사AI NPU 서버 구매에 나섰고 KB금융은 9개 계열사 공용 인프라에 리벨리온 서버 도입 추진.",
+        "금융결제원과 NIPA는 은행권 공동 이상거래 탐지에 하이퍼엑셀 서버 적용을 실증할 계획. 금융업무의 보안·안정성과 GPU 환경 호환성이 도입 검증의 핵심으로 부상."
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "과기정통부·NIPA·서울시 미래한강본부가 반포대교에서 음원 감지, CCTV 분석, 드론 출동, 119 연계까지 이어지는 구조 체계의 시연 계획 발표.",
+        "리벨리온 아톰 맥스 탑재 서버가 현장 추론을 담당. 관제 결과를 구조 장비와 인력의 대응으로 연결하는 통합 실증으로 확대."
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "한국남동발전은 제2차 AX전략위원회에서 2027년 국산 NPU 기반 대국민 서비스 확대와 임직원 개발 플랫폼 AI-MyLab 구축을 중점 과제로 제시.",
+        "발전설비 데이터와 디지털트윈을 활용하는 내부 과제와 대국민 추론 서비스 수요가 함께 제시돼 적용 업무별 운영 요건을 비교할 수 있는 사례."
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "파네시아와 AMD가 PCIe 6.4·CXL 3.2 퓨전 스위치와 6세대 EPYC를 연계하는 데이터센터 메모리 확장 협력 추진.",
+        "여러 랙의 CPU가 메모리 풀을 공유하는 구성에서 개방형 연결 기술의 상호운용성과 랙 규모 확장 가능성 검토."
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "인텔은 양산 전 D270 한 장에서 Qwen4-35B-A3B를 구동해 평균 토큰 간 지연 8ms 미만에서 초당 출력 약 1,000토큰을 자체 시험으로 보고.",
+        "vLLM·SGLang의 XPU 백엔드에 저정밀 커널과 캐시 관리를 통합해 기존 오픈소스 서빙 환경에서 신형 가속기를 평가할 수 있는 경로 제시."
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "로이터에 따르면 SK하이닉스 이사회가 2027년 AI·반도체에 100억달러를 투자하는 펀드 계획을 승인. 분기별 현금 출자와 외부 운용사 선정 추진.",
+        "메모리 업체가 펀드를 통해 AI 가치사슬에 자금을 투입하는 구조로, 운용 대상과 기술협력 조건이 산업 파급 범위를 가를 전망."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "금융권 국산 NPU 도입 구체화…BNK 구매 추진·공동 이상거래 탐지 실증",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-23T02:12:21.968Z",
+      "original_published_at": "2026-12-23T01:30:01.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uaWNxWHV4LXVaejZxeS1zMlpYU2c5REZHUDR6Vm9EWEUyazdybUtiWUpsN3dZMHF6R1c2cGxGN0JtQmY3VXpCT2xlMmQyU2h0OUZaX29PTUNpd0k?oc=5",
+      "event_id": "msit-finance-domestic-npu-adoption-roundtable-2026-12-23",
+      "event_first_published_at": "2026-12-23T10:30:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261222163500017",
+      "selection_tier": "primary",
+      "main_points": [
+        "과기정통부는 23일 한국지능정보사회진흥원 서울사무소에서 금융권과 국산 AI반도체 기업의 간담회를 열었다. BNK금융은 퓨리오사AI 레니게이드를 탑재한 서버 구매에 나섰고, KB금융은 리벨리온과 제휴해 9개 계열사의 공용 GPU 인프라에 NPU 서버를 추가하는 방안을 추진하고 있다.",
+        "금융결제원은 NIPA와 협력해 은행권 공동 이상거래 탐지 시스템에 하이퍼엑셀 서버를 적용하는 실증을 추진한다. 회의에서는 기존 GPU 환경과의 호환성과 운영인력 확보, 여신 심사·이상거래 탐지에 맞춘 성능과 안정성 검증이 논의됐다. 과기정통부는 2027년 칩·서버·SW·서비스를 통합하는 풀스택 레퍼런스 사업을 추진할 계획이다."
+      ],
+      "importance": [
+        "금융기관이 국산 가속기에 대한 투자와 기술 검토에서 구체적인 서버 구매·공용 인프라 통합·업무 실증으로 접점을 넓혔다. 여러 계열사나 은행이 함께 쓰는 인프라에 적용하는 사례는 단일 기관 실증보다 운영 표준과 장애 대응 체계를 더 구체적으로 드러낼 수 있다."
+      ],
+      "implications": [
+        "기존 GPU 인프라와 병행하는 환경에서는 모델 변환 이후의 정확도와 응답 지연, 데이터 반출 통제, 장애 상황의 업무 연속성을 함께 검증하는 편이 실서비스 요구에 맞는다. K-Perf 결과와 금융기관 자체 시험 간에 어떤 운영조건을 연결할 수 있는지도 도입 검토에 중요하다.",
+        "은행 공동 이상거래 탐지는 여러 기관이 공유하는 실제 업무를 대상으로 한다. 실증에서 금융사별 모델 변경·운영 비용과 장애 책임 범위를 확인하면 비슷한 업종 내 확산 여건을 판단할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-23T10:30:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261222163500017",
+          "verification": "full_text",
+          "verified_at": "2026-12-24T09:39:28+09:00"
+        },
+        {
+          "title": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발",
+          "publisher": "과학기술정보통신부",
+          "published_at": "2026-12-23",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795100",
+          "verification": "public_primary",
+          "verified_at": "2026-12-24T09:39:28+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "12월 23일 10:30 KST 연합뉴스(https://www.yna.co.kr/view/AKR20261222163500017)와 같은 시각 공개된 이데일리 보도가 과기정통부의 간담회 개최와 지원 방향을 전했다. 정책브리핑에 12월 23일자 보도자료가 게시돼 있으며 본문은 양쪽 보도에서 일치하는 사실을 사용했다."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "반포대교 수난 구조 실증 추진…국산 NPU로 음원·영상 분석",
+      "category": "리벨리온",
+      "collected_at": "2026-12-23T06:14:41.585Z",
+      "original_published_at": "2026-12-23T03:00:03.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01Q0FHTHZWZDh4UF80M1ZRamRvaGRnYl9XT29XaDVVa0xDdUVfT3ROU0hsWjhEbVJIaGJOSW1YRVNMOXZiWGd4MkVwR0s2WGxreFl0TWRKdkpmUFHSAWBBVV95cUxQX1NLX2lZRXltQVVaNWZZaUJxUTJkbUxJVzFzWDlPODhxX1hidGRRTHR0a2o5RHIxNmJGa0FlLXBZaHE5QjR0U3FHLUp2M29SUmEyMVdsYWpFWHpFSjNwa2E?oc=5",
+      "event_id": "msit-seoul-banpo-physical-ai-water-rescue-demo-plan-2026-12-23",
+      "event_first_published_at": "2026-12-23T12:00:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261223043700017?section=safe%2Fnews",
+      "selection_tier": "primary",
+      "main_points": [
+        "과기정통부는 NIPA·서울시 미래한강본부와 함께 24일 반포대교 세빛섬에서 수난 구조 피지컬 AI 서비스를 시연할 계획이라고 23일 밝혔다. 교각에 설치된 센서가 입수음·충격음 등을 감지하면 CCTV 영상과 결합해 이상 상황과 위치를 추정하는 구조다.",
+        "리벨리온 아톰 맥스 NPU 서버의 추론 결과를 드론과 서울시 119특수구조단에 동시에 전달하도록 설계했다. 드론은 구명 튜브를 투하하고 조명으로 현장을 비춰 구조대 활동을 보조한다. 광진교에서 진행한 학습·개발을 바탕으로 반포대교에서 실증을 본격화할 계획이다."
+      ],
+      "importance": [
+        "기존 CCTV 관제는 이상 상황을 식별해 운영자에게 알리는 데 중심을 뒀다. 이번 사업은 여러 센서의 탐지 신호를 물리적 출동과 기관 간 대응에 연결해 국산 NPU가 맡는 추론 구간을 전체 구조 시간과 함께 평가할 수 있다."
+      ],
+      "implications": [
+        "실증의 운영 지표는 탐지 정확도와 함께 신호 감지부터 출동까지 걸리는 시간, 위치 오차, 야간·악천후에서의 재현성을 포함할 수 있다. 탐지 모델과 현장 대응 절차가 각각 어디에서 지연되는지를 확인하면 개선의 우선순위를 잡을 수 있다.",
+        "비슷한 수변지역으로 확장할 때는 센서 설치 여건, 통신 음영, 드론 운항 조건과 구조대의 관제 절차가 지역마다 달라진다. NPU 서버와 장비·관제 SW를 연동한 결과가 축적되면 현장별 구축 범위를 산정하는 근거가 된다."
+      ],
+      "sources": [
+        {
+          "title": "한강 입수음 들리면 드론 보내 구명튜브…AI 인명구조 시연",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-23T12:00:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261223043700017?section=safe%2Fnews",
+          "verification": "full_text",
+          "verified_at": "2026-12-24T09:39:28+09:00"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "한국남동발전, 2027년 국산 NPU 기반 대국민 서비스 확대 추진",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-23T10:55:36.215Z",
+      "original_published_at": "2026-12-23T06:49:52.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1bTh0d2NyOU9FcXR5a3d2bS1xMktnRTdYeXZ0cmtZcUVGMVAxbVMzZDN1bzZkNEVLbmlIdFh2M3ZjUmZ4WHlNSHpqUU5TSXZjNS1rWExCeVBhLWRxbG1kNFVGZ1Y?oc=5",
+      "event_id": "koenergy-ax-committee-npu-public-service-roadmap-2026-12-23",
+      "event_first_published_at": "2026-12-23T15:49:52+09:00",
+      "event_evidence_url": "https://www.betanews.net/article/view/beta202612230125",
+      "selection_tier": "primary",
+      "main_points": [
+        "한국남동발전은 23일 경남 진주 본사에서 제2차 AX전략위원회를 열어 올해 AI 전환 성과와 2027년 중점 과제를 공유했다. 내년 과제에는 국산 AI반도체 기반 대국민 서비스 확대와 임직원용 개발 플랫폼 AI-MyLab 구축, 발전 빅데이터·디지털트윈 고도화가 포함됐다.",
+        "회의에 앞서 회사는 업무 지원 AI 에이전트 5종과 안전관리 플랫폼, 차단기 조작 로봇 등을 전시했다. 사족보행 로봇과 휴머노이드 시연을 통해 설비 점검과 위험 작업에 피지컬 AI를 적용할 가능성도 살폈다. 국산 NPU 활용이 명시된 범위는 대국민 서비스 확대 계획이다."
+      ],
+      "importance": [
+        "발전 공기업이 자체 AI 전환 계획에 국산 가속기의 활용 업무를 명시했다. 공공 서비스의 응답 품질과 가동률을 먼저 검증할 수 있는 수요처라는 점에서 의미가 있으며, 발전설비 제어·안전 업무에는 별도의 현장 요건이 적용된다."
+      ],
+      "implications": [
+        "대국민 서비스 확대가 구체화되면 처리 대상 모델과 피크 시간대 동시 요청, 기존 SW 연동, 운영 인력과 비용이 실제 도입 규모를 가늠할 지표가 된다.",
+        "설비 점검과 디지털트윈에서는 데이터 접근권한, 연산 위치와 검증 절차가 대국민 서비스와 다르다. 업무별로 하드웨어 선택 조건을 구분한 사례가 쌓이면 발전 공기업의 후속 AI 도입 과제도 구체화될 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "국산 NPU·AI-MyLab 시동 거는 남동발전…내년 디지털트윈 고도화",
+          "publisher": "베타뉴스",
+          "published_at": "2026-12-23T15:49:52+09:00",
+          "url": "https://www.betanews.net/article/view/beta202612230125",
+          "verification": "full_text",
+          "verified_at": "2026-12-24T09:39:28+09:00"
+        },
+        {
+          "title": "남동발전, AX전략위서 휴머노이드 시연… 내년 NPU·피지컬AI 확대",
+          "publisher": "에너지코리아뉴스",
+          "published_at": "2026-12-23T15:54:07+09:00",
+          "url": "https://www.energykorea.co.kr/news/articleView.html?idxno=67526",
+          "verification": "full_text",
+          "verified_at": "2026-12-24T09:39:28+09:00"
+        },
+        {
+          "title": "한국남동발전, 현업 주도 'AI 대전환' 가속…업무 단축·현장 안전 높인다",
+          "publisher": "컨슈머타임스",
+          "published_at": "2026-12-23",
+          "url": "https://www.cstimes.com/news/articleViewAmp.html?idxno=733192",
+          "verification": "full_text",
+          "verified_at": "2026-12-24T09:39:28+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "12월 23일 15:49:52 KST 베타뉴스(https://www.betanews.net/article/view/beta202612230125)와 15:54 에너지코리아에서 같은 전략위원회 결과와 NPU·AI-MyLab 계획을 확인했다. 컨슈머타임스 본문은 독립적인 시각을 표시하지 않아 날짜만 유지하고 같은 날의 시각이 확인된 보도와 일치하는 내용만 사용했다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "파네시아·AMD, EPYC와 CXL 스위치로 멀티랙 메모리 공유 협력",
+      "category": "글로벌 기업·한국 반도체 협력",
+      "collected_at": "2026-12-23T06:14:41.585Z",
+      "original_published_at": "2026-12-23T05:00:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54T2F4OEotNGVsdjBXUjFXa0tzdk5zS01KRG9MUEN1RlowRG05SGdyeEJSb1ZVaWVOMmJTdXZubXJQbU41TUpnbzlxUzVzb0cxYVJvOGJn?oc=5",
+      "event_id": "panmnesia-amd-epyc-cxl-multirack-memory-collaboration-2026-12-23",
+      "event_first_published_at": "2026-12-23T14:00:00+09:00",
+      "event_evidence_url": "https://www.etnews.com/20261223000066",
+      "selection_tier": "primary",
+      "main_points": [
+        "파네시아는 AMD와 CXL 기반 AI 데이터센터 메모리 확장 협력을 추진한다고 23일 발표했다. 파네시아의 PCIe 6.4·CXL 3.2 퓨전 스위치와 CXL 3.1을 지원하는 AMD 6세대 EPYC 9006 서버 프로세서를 연계하는 방안을 모색한다.",
+        "퓨전 스위치는 여러 랙에 걸쳐 메모리 풀을 구성하고 호스트 CPU가 메모리를 공유하도록 설계됐다. 포트 기반 라우팅을 지원해 장치 배치를 응용에 맞춰 구성할 수 있다. 스위치는 출시 전 실리콘 단계이며 파네시아는 생태계 파트너와 상호운용성 및 장비 통합을 검증하고 있다."
+      ],
+      "importance": [
+        "국내 인터커넥트 기업이 시스템 제조사와의 스위치 트레이 공동개발에 이어 CPU 공급사와 호스트 호환성까지 협력 범위를 넓혔다. 랙을 넘는 메모리 확장에는 스위치뿐 아니라 CPU·메모리 장치와 운영 SW가 함께 동작해야 하므로 호스트 플랫폼 검증이 상용화를 가르는 단계다."
+      ],
+      "implications": [
+        "CXL 메모리의 적합성은 실제 워크로드의 접근 패턴과 랙 간 지연에 좌우된다. 추론 서비스에서는 로컬 메모리와 공유 풀 사이에 캐시나 데이터를 어떻게 배치할 때 지연·처리량의 균형이 맞는지가 관찰 지점이다.",
+        "개방형 구성에서 장치 조합의 폭이 넓어지면 데이터센터의 설비 조달 선택지도 늘어날 수 있다. 서버·메모리 장치별 호환 목록, 장애 시 격리 범위, 운영 도구 지원이 공개될수록 조달 단계의 비교가 가능해진다."
+      ],
+      "sources": [
+        {
+          "title": "파네시아, AMD와 손잡고 AI 데이터센터 CXL 메모리 확장 시장 공략",
+          "publisher": "전자신문",
+          "published_at": "2026-12-23T14:00:00+09:00",
+          "url": "https://www.etnews.com/20261223000066",
+          "verification": "full_text",
+          "verified_at": "2026-12-24T09:39:28+09:00"
+        },
+        {
+          "title": "Panmnesia Collaborates with AMD to Advance CXL-Based AI Data Centers",
+          "publisher": "파네시아",
+          "published_at": "2026-12-23",
+          "url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-24T09:39:28+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "12월 23일 14:00 KST 전자신문(https://www.etnews.com/20261223000066)과 같은 시점의 e4ds 보도에서 EPYC·퓨전 스위치 협력과 멀티랙 메모리 공유 구상을 확인했다. 파네시아 공식 발표와 두 보도가 일치하는 범위를 사용했다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "인텔, D270에서 vLLM·SGLang 추론 공개…Qwen4 단일 GPU 시험",
+      "category": "가속기 운영 SW",
+      "collected_at": "2026-12-23T18:13:46.997Z",
+      "original_published_at": "2026-12-23T16:53:45.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGZ5VHItblkyWm1kQU83QlAtSGo4bTVveVU2Qk5xVUdrNlRVYS1BaFM0ZGIzSE82X3hDT18zcGpONHRMVG00TU9WZ0REQzdoRE1ZX3owVDJBMEcwb2tOZEpza2lNcjcydS1XdWdkTWpIMmlpMEs0b2xvTUtBQ0lDUmRWNmMyVmlkb2tZWjB3UURIRDJnNzR1SjJ1QXVwQjk1bmhUMUZBWWxmSHlPNHRR?oc=5",
+      "event_id": "intel-d270-qwen4-sglang-vllm-early-benchmark-2026-12-23",
+      "event_first_published_at": "2026-12-23T16:53:45Z",
+      "event_evidence_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "selection_tier": "primary",
+      "main_points": [
+        "인텔은 D270의 Qwen4-35B-A3B 자체 시험 결과를 공개했다. 양산 전 GPU 한 장, MXFP4 양자화, 입력 8,192·출력 1,024토큰, 다중 토큰 예측을 적용한 조건에서 평균 출력 토큰당 지연 8ms 미만에 전체 출력량 초당 약 1,000토큰을 보고했다. 처리량 중심 설정에서는 평균 토큰당 30ms 미만에 초당 2,000토큰을 넘었다.",
+        "인텔은 두 서빙 엔진의 XPU 백엔드에서 전문가 혼합 모델의 커널을 결합하고 양자화된 KV 캐시를 직접 읽도록 최적화했다. 별도로 메타의 멀티모달 모델 Muse Glimmer 1.5가 두 프레임워크를 통해 단일 D270에서 동작함을 검증했다고 밝혔다."
+      ],
+      "importance": [
+        "새 가속기 도입의 초기 비용은 기존 모델과 서빙 도구를 옮기는 작업에서 크게 발생한다. 인텔은 같은 모델을 두 오픈소스 프레임워크에서 시험해 고객이 기존 배포 방식을 활용하면서 칩 후보를 평가할 수 있는 경로를 제시했다."
+      ],
+      "implications": [
+        "개발 단계 벤치마크의 합산 처리량은 개별 사용자 속도와 지연 분포를 함께 봐야 현장 비용으로 해석할 수 있다. 모델의 입력 길이·동시성·추론 정확도를 고정한 비교가 후속 제품 평가에 유용하다.",
+        "가속기 공급사의 커널 개선이 오픈소스 상위 프로젝트와 정식 배포판에 얼마나 빨리 반영되는지가 운영 부담을 좌우한다. 모델 지원 범위뿐 아니라 업데이트 주기와 재현 가능한 컨테이너의 제공 여부도 추론 플랫폼 채택에 영향을 미칠 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Intel® GPU D270: Software Ready for Evolving AI Models",
+          "publisher": "Intel",
+          "published_at": "2026-12-23",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-24T09:39:28+09:00",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "인텔 원문은 날짜를 12월 23일로 표시한다. 동일 공식 게시물의 RSS 발행 메타데이터는 12월 23일 16:53:45 UTC(12월 24일 01:53:45 KST), Daily Desk 최초 저장은 12월 24일 03:13:46.997 KST다. 공개 본문의 시험 설정과 수치를 읽어 대조했으며 원문에 별도 수정시각은 표시되지 않았다."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "SK하이닉스, 2027년 AI·반도체 펀드에 100억달러 출자 계획",
+      "category": "해외 AI반도체",
+      "collected_at": "2026-12-23T23:32:06.541Z",
+      "original_published_at": "2026-12-23T22:49:54.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWxHMjgwNnhMWnQtSE9zdm5zS3BTalpoazRlVmxzX2hOYlVmcGttNThtY1NlT000b1RGV1RXcGFyMHNsTTBSbG5uTl9HQ252d2Q2dmRRd1F0N2JLMHl3LTRielRFLTIzb2ZVNHZIdC1MQVA1TW8wNUViRlBNdkQ3RjBqeWFLMktPVWVkNEZoYUE?oc=5",
+      "event_id": "sk-hynix-ai-semiconductor-external-fund-board-approval-2026-12-23",
+      "event_first_published_at": "2026-12-23T22:48:59Z",
+      "event_evidence_url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+      "selection_tier": "primary",
+      "main_points": [
+        "로이터는 SK하이닉스가 24일 공시를 통해 2027년 AI와 반도체에 투자할 펀드를 조성하고 100억달러를 출자할 계획이라고 밝혔다고 보도했다. 회사 발표에 따르면 이사회는 23일 해당 투자 계획을 승인했다.",
+        "회사는 2027년 분기별로 현금을 납입하고 외부 자산운용사를 선정할 예정이다. 로이터가 전한 회사 설명은 기업가치 제고를 투자 목적으로 제시했으며 기존 주주환원 정책을 유지한다는 내용도 담았다."
+      ],
+      "importance": [
+        "메모리 제조사의 자본배분이 생산시설·연구거점과 함께 외부 운용 펀드까지 넓어지는 사례다. 분기별 납입 방식을 명시한 만큼 자금 투입 시점과 피투자 기업으로 자금이 흘러가는 경로를 구분해 볼 수 있다."
+      ],
+      "implications": [
+        "펀드가 실제로 어떤 분야에 투자하는지에 따라 메모리 고객, 가속기 설계사, 운영 SW·인터커넥트 기업의 협력 기회가 달라질 수 있다. 투자 대상과 초기 포트폴리오가 공개되면 기술협력 또는 장기 자본 공급의 비중을 판단할 수 있다.",
+        "생산능력에 대한 직접 투자와 펀드 출자는 수익 회수 및 위험 구조가 다르다. 운용사 선정과 분기별 납입, 개별 투자 집행을 각각 확인하면 이사회가 승인한 계획이 산업 생태계에 미치는 효과를 추적할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+          "publisher": "Reuters",
+          "published_at": "2026-12-23T22:48:59Z",
+          "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+          "verification": "full_text",
+          "verified_at": "2026-12-24T09:39:28+09:00"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "금융권 구매·실증, 반포대교 계획, 남동발전의 적용 계획을 확인했다. hyperaccel-global 빈 결과는 외교부 발표와 이데일리 취재로 보완했다. 멕시코에서 소개한 칩과 후속 협의 상대는 새로 확인했으나 24시간 우선 구간보다 일찍 공개됐다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "금융 간담회·서울 반포 현장 실증 방향·경남 발전 공기업의 서비스 계획을 비교했다. 전남광주 전체 사업비와 지역 기사 내 NPU 개별 예산을 분리했으며 AX 실증밸리 수치는 앞선 공개의 재보도였다. 검색과 기간 내 관련 아카이브에서 신규 GPU 배정·지방의회 NPU 예산 확정·조달 결과는 추가 확인되지 않았다. 당일 collection 기록은 03:13:44, 04:34:16, 08:32:01 KST로 09:20·09:27 저장 완료는 확인되지 않았다. 각 회차 44개 ok, 하이퍼엑셀 공식 도메인 1개 empty, failed 0개였으며 공개 원문 검색으로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "D270 한국시간 24일 새벽 공개 기록과 모델 지원을 확인했다. 인텔 중국 구매 의향과 AMD 허브는 48시간 후보로 비교했고 확정수주로 표현하지 않았다. 미국 수출통제 의회 통과는 12월 22일 원고와 같은 사건이다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "인텔 자사 시험의 합산 출력량·평균 지연과 모델 조건을 함께 확인했다. ROCm 10.2 자체 발표는 기간 밖이며 HCLTech의 ROCm 활용은 별도 신규 런타임 공개가 아닌 통합 검증시설 개설이다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "AMD 호스트 플랫폼 협력과 SK하이닉스 펀드의 분기별 자본 투입을 선정했다. 1월 AI Co. 출자 발표와 이번 펀드 금액을 합산하지 않았다. KEC 구미 MOU, 호남권 기반시설 재보도, AWS 광레이저 계약을 비교했고 광레이저는 공식 최초 발표일이 12월 16일이었다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "금융지주 구매·그룹 공용 인프라 도입 추진·은행 공동 업무 실증이 한 자리에서 공개돼 국산 칩의 고객 수요와 전환 요건을 비교할 수 있다."
+      },
+      {
+        "article_number": 2,
+        "reason": "서울시·119 구조 절차와 국산 NPU의 구체적인 통합 구성을 확인할 수 있는 공공 안전 수요다."
+      },
+      {
+        "article_number": 3,
+        "reason": "전력 공기업이 국산 NPU의 적용 범위를 대국민 서비스로 명시한 수요 측 계획이다."
+      },
+      {
+        "article_number": 4,
+        "reason": "국내 스위치와 글로벌 CPU 플랫폼의 협력을 통해 랙 간 메모리 공유의 상호운용성 검증 경로가 구체화됐다."
+      },
+      {
+        "article_number": 5,
+        "reason": "양산 전 하드웨어에서 커널·캐시와 두 오픈소스 엔진의 통합 결과를 시험조건과 함께 확인할 수 있다."
+      },
+      {
+        "article_number": 6,
+        "reason": "100억달러 기업 자본의 투자 방식과 분기별 집행 구조가 공개돼 업계 자금 흐름에 독립적 의미가 있다. 달러 금액은 로이터 원문 USD 10 billion 그대로 사용했다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "경북도·구미시·KEC, '5천억원 반도체 파운드리' 협력…국가산단 새 전환점 기대 - CWN",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IMzE3QXJqZk1QdzNSMjN2dGdSNEk2RVJxNjNDTWNhNVlpVnVjX3RmVGk0R1BFWGN4bE9sZVJuSUVDSTNrd3lSeWZRTHRKRjJrNDBXUHNhQXlCc3lOVnFCaEZB?oc=5",
+        "reason": "구미시 공개자료에서 12월 23일 경북도·구미시·KEC·지역활성화투자개발원이 최대 5,000억원 규모 MOU를 체결했다고 확인했다. 전력·국방용 반도체와 시제품 제작을 중심으로 한 산업기반 후보로 비교했으며 이날 구체적 AI 수요·실증 또는 운영 변화가 확인된 6건을 우선했다."
+      },
+      {
+        "title": "하이퍼엑셀, 멕시코 AI 인프라 시장 공략…국산 AI 반도체 소개 - 이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalA1RFNuaFh0TWFvTzZwTndfMWZQTEhiX1M3bmFpdS1naG5idk5SUjBNcjd5ZU9RT2l0WXg1RmhwTlVNdWI3Yi1ZeHc0Rld3NTNZeTJTRmNWd3FNYUY3X2FfMXNEUHJYWm5mREdTZkZmbFFPS2VZbWg0WXAxdEpGTA?oc=5",
+        "reason": "외교부 12월 14일 파견 예고 이후 실제 포럼 발표와 노바콤프·인트코멕스 후속 협의 계획이 확인됐다. 이데일리 보도는 12월 23일 08:11 KST이며 회사는 22일 공개했다고 전해 24시간 우선 구간 밖이다. 24시간 내 후보를 확보해 보완 선정하지 않았다."
+      },
+      {
+        "title": "ST마이크로, AWS와 수십억 달러 규모 계약… AI 데이터센터용 광 인터커넥트 레이저 공급 - 아이씨엔매거진",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNUNtLXZnUWdmS0llQnVJOVBDVzRyZXpteDlfS09JYTlnQjUwQTVkTEtEbFV4dXBnWnFfVHBlalpWeWEyc1J4UWl6VXluQ2dSNzM4SzVIdFNBRFJ0ckVtQU1wdGd6U0VMeEgtdTg4cHpjdHZTSXkxaWJ1VU9LUjNMdW12aktBQWR0UlhHN1E4VVIzdFBmMUE0RUc3R2VqM0Z5cFB0N2tLOUgzMkJsaURsTkxUeHNBZHQ1RDFscmppMkxhbkV2V1FSVjFGeFJfWDRUbGt1MU1PaTBaSDVseUwyQzF2S0M0SDYxZHVkUTJWNDRIcm81WGprZDNUaDJYVVBXYURtcXdBT01BekE1Qmg3MDFyVjRZYzVnazdJZ3BaQWQxUW12Z2hNRUMySDA0ODV0ZGNn?oc=5",
+        "reason": "ST 공식 발표 및 SEC 제출 문서에서 AWS 광인터커넥트 레이저 계약의 공개일은 12월 16일로 확인했다. 23일자 수집 기사에서 48시간 내 새 계약 사실을 찾지 못했다."
+      },
+      {
+        "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters By Reuters - Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYTdkbUhtVnRBcGFQM1dOdU8yd0h4dHN4Z3d1UHdPMnB1c3REMGg4Zjhpb0JYNkhMeXRRdjFMamxtaUxKUnY0LUNISWtndnlsTTRXTDdhTzdBMFNYR3hFLWd2Qm5KWl9NclNvZmpfMnpoeGpjZzhxWjJySjBoeThTZjVDUmRYZVBReVVqV0dUeXcxZlBwS3VuVjI0eHpKNlpHdzMtbU1qazNFVWFqZVU2Uk9qSHBodTRsYmRfWVM3M1lZdnB3?oc=5",
+        "reason": "로이터는 인텔의 중국 잠재 고객 구매 의향을 취재했으나 확정 주문은 없다고 밝혔다. 12월 22일 공개로 24시간 우선 구간 밖이며 오늘의 확정·검증된 주요 변화 6건을 우선했다."
+      },
+      {
+        "title": "HCLTech and Advanced Micro Devices Open Chennai Artificial Intelligence Hub - GK Today",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMEtoaTlIVkhMRWQySFQxVG9hTUlCUzZkOWlhX1JSTjVxU1RYUVQ3UmJRUS1NZ0pYcWNCM0Q0SmNtTWpMbWJOeURZaEpROVlVVFl4N3RWZ3JXN0xMbUVSdjFBanhJa2FfNmZ3TzlPNFJGMlMzRmhOYktIUXp4V3NzQTJtQlh1MTFNbU56bThqOXlSX0hhUXMycUN2bTE4MDFJ?oc=5",
+        "reason": "HCLTech 공식 발표에서 AMD의 첸나이 AI 팩토리 허브 개설을 확인했다. 발표는 현지 12월 22일자이며 시각을 특정하지 못했다. 24시간이 확인되는 인텔의 정량 시험 결과와 파네시아의 구체적인 호스트 연계를 우선했다."
+      },
+      {
+        "title": "안도걸, 4557억 규모 AX 실증밸리 뒷받침 - 광주타임즈",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZcjRPVXFVZ29rTk5aaUhfSXJWQy1KMHJPTTlHWTBHVXdWdkkxN1UwTXYyQVlZbDdnWk1SSUpGUm9iWHRkNVVtS0Frbndmam0tcFN4cjNYTnR6dHQtejRmdW9fczRHdDdfNEE?oc=5",
+        "reason": "전남광주 AX 실증밸리 착수토론회와 26개 과제, 총사업비 4,557억원은 12월 17일 보도에서 이미 공개됐다. 12월 23일에 확인된 새 국비·NPU 구매 단계는 없어 제외했다."
+      }
+    ],
+    "count_reason": "24시간 신규 사실 가운데 금융권 도입, 수난 대응의 NPU 통합, 발전 공기업의 신규 활용 계획, 국내 인터커넥트 기업과 AMD 협력, D270 서빙 검증, 메모리 기업의 펀드 출자가 각각 독립적인 변화로 확인돼 기본 6건을 선정했다.",
+    "company_overlap_review": "리벨리온은 기사 1에서 KB금융의 공급 협력사이고 기사 2에서는 서울시 수난 실증에서 사용할 추론 서버의 공급사다. 사업 주체, 적용 업무, 운영 요구조건이 달라 각각 비교 가치가 있다. 기사 4의 AMD는 호스트 플랫폼 협력사이며 기사 5는 인텔 자체 GPU 시험이다.",
+    "candidate_counts": {
+      "discovered": 4907,
+      "time_eligible": 2804,
+      "independent_events": 12,
+      "verified": 6,
+      "selected": 6,
+      "basis": "12월 아카이브 309개 조각 30,889건 전체를 읽었다. candidates.py 기준 72시간 수집 범위 4,907건 중 48시간 발행 요건에 해당한 2,804건을 집계했다. 기록에 남긴 상세 비교 대상은 선정 6개와 제외 6개로, 최종 6개 사건의 본문과 수치를 검증했다. 직접 보완 검색은 기존 후보의 공식·대체 원문 확인에 사용했으며 신규 선정 후보를 추가하지 않았다."
+    },
+    "history_review": {
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-23",
+      "checked_dates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "note": "최근 14일 실제 원고 14개에서 제목·핵심 사실·출처를 대조했다. 12월 10일 파네시아·OSS, 12월 17일 K-Perf, 12월 23일 합동 성과공유회·메모리 테스트베드 등 유사 분야의 이전 보도와 오늘 확인된 사업 상대 및 신규 사실을 비교했다. 같은 수출통제 법안 경과의 재보도는 재선정하지 않았다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 17일 K-Perf 인증 출범 보도와 별개인 금융권 간담회 결과다. NIPA·금융결제원의 11월 협약은 선행 배경으로 보고 이번 회의에서 구체화된 서버·업무와 금융그룹 수요를 다뤘다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 23일 회차의 39개 과제 합동 성과공유회와 별도로 23일 정오 발표된 반포대교 현장 시연·실증 계획이다. 시연 결과는 마감 전 확인되지 않아 계획 단계로 작성했다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "한국전력 변전소의 리벨리온 관제(12월 11일)와 수요기관·업무·공개 단계가 다르다. 남동발전의 NPU 서비스 확대 계획과 로봇 시연을 구분했다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 10일 OSS와의 트레이 공동개발과 제품은 같지만 협력 상대·검증 범위가 다르다. AMD와 EPYC 호스트 연계를 모색하는 새 협력을 독립 사건으로 비교했다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 23일 구글 TPU의 다른 모델 분리 서빙과 구별되는 인텔 D270·Qwen4 단일 GPU의 초기 시험이다. 12월 16일 인텔 파운드리 설계지원과도 별개다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 23일 산호세 테스트베드와 별개인 펀드 이사회 결정이다. 1월 미국 AI Co. 발표는 같은 액수지만 별도 자회사 출자 구상으로 공개됐다. 두 자금의 관계나 합산 규모는 확정하지 않고 이번에 보도된 외부 운용·분기별 출자 계획만 기록했다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "국산 NPU·리벨리온·퓨리오사AI·딥엑스·모빌린트·하이퍼엑셀 실증 고객 공급 공동개발, 남동발전 NPU AI-MyLab, 하이퍼엑셀 멕시코 중남미 사절단",
+          "official_sources": "과기정통부 금융 간담회 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795100 및 외교부 파견 계획 https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377890, 멕시코 실제 논의 보도 https://m.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02709286645681472, 남동발전 공개 취재 https://www.cstimes.com/news/articleViewAmp.html?idxno=733192",
+          "result": "금융권 구매·실증, 반포대교 계획, 남동발전의 적용 계획을 확인했다. hyperaccel-global 빈 결과는 외교부 발표와 이데일리 취재로 보완했다. 멕시코에서 소개한 칩과 후속 협의 상대는 새로 확인했으나 24시간 우선 구간보다 일찍 공개됐다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "site:msit.go.kr OR site:nipa.kr OR site:iitp.kr 국산 NPU AI반도체 GPU 배정 공고 실증, 2026 12 23 광주 전남 경남 대구 부산 테크노파크 지방의회 국비 AI반도체 NPU 도입 실증 조달 데이터센터 전력, 한강 피지컬 AI 반포, 안도걸 AX 실증밸리 4557억",
+          "official_sources": "NIPA 금융결제원 선행 협약 https://www.nipa.kr/home/4-4-1/17012, 과기정통부 반포 발표 https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188144&sCode=user, 정부 고성능컴퓨팅 공고 https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120382, 구미시 투자 협약 목록 https://www.gumi.go.kr/portal/board/post/list.do?bcIdx=211&mid=0504020000&token=1796354974839",
+          "result": "금융 간담회·서울 반포 현장 실증 방향·경남 발전 공기업의 서비스 계획을 비교했다. 전남광주 전체 사업비와 지역 기사 내 NPU 개별 예산을 분리했으며 AX 실증밸리 수치는 앞선 공개의 재보도였다. 검색과 기간 내 관련 아카이브에서 신규 GPU 배정·지방의회 NPU 예산 확정·조달 결과는 추가 확인되지 않았다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 23 2026 AI chip accelerator Nvidia AMD Google TPU Trainium strategic acquisition licensing Reuters, Intel GPU D270 Software Ready, HCLTech AMD Chennai official",
+          "official_sources": "인텔 D270 공식 기술글 https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html, HCLTech 공식 발표 https://www.hcltech.com/en-us/press-releases/hcltech-launches-amd-ai-factory-hub, 중국 고객 보도 https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+          "result": "D270 한국시간 24일 새벽 공개 기록과 모델 지원을 확인했다. 인텔 중국 구매 의향과 AMD 허브는 48시간 후보로 비교했고 확정수주로 표현하지 않았다. 미국 수출통제 의회 통과는 12월 22일 원고와 같은 사건이다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 23 2026 ROCm vLLM SGLang inference runtime kernel compiler GPU GitHub, Intel GPU D270 Software Ready for Evolving AI Models December 23 2026, Advanced Micro Devices HCLTech Chennai official",
+          "official_sources": "인텔 D270 기술글의 XPU 백엔드·두 서빙 엔진의 시험 설정과 AMD ROCm 10.2 공식 블로그 https://rocm.blogs.amd.com/ecosystems-and-partners/rocm-10.2-blog/README.html 을 확인했다.",
+          "result": "인텔 자사 시험의 합산 출력량·평균 지연과 모델 조건을 함께 확인했다. ROCm 10.2 자체 발표는 기간 밖이며 HCLTech의 ROCm 활용은 별도 신규 런타임 공개가 아닌 통합 검증시설 개설이다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "December 23 2026 HBM advanced packaging optical interconnect data center power financing chip Reuters, 2026 12 23 반도체 클러스터 전력 용수 인허가 AIDC 데이터센터 투자, 파네시아 AMD CXL 3.2, SK하이닉스 100억달러 펀드",
+          "official_sources": "파네시아 https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/, ST https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html, SK하이닉스 공시를 인용한 로이터 https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/, 1월 회사 발표 https://news.skhynix.com/en/sk-hynix-to-establish-ai-solutions-arm-in-us/",
+          "result": "AMD 호스트 플랫폼 협력과 SK하이닉스 펀드의 분기별 자본 투입을 선정했다. 1월 AI Co. 출자 발표와 이번 펀드 금액을 합산하지 않았다. KEC 구미 MOU, 호남권 기반시설 재보도, AWS 광레이저 계약을 비교했고 광레이저는 공식 최초 발표일이 12월 16일이었다."
+        }
+      },
+      "alternative_sources": "수집 최신 기록은 08:32:01 KST이며 09:20·09:27 완료 기록은 없다. 보완 검색은 09:30 이후 수행했다. 베타뉴스 원문 열기 제한은 검색에 표시된 공개 본문과 에너지코리아·컨슈머타임스의 독립 공개 기사로 대조했다. e4ds는 파네시아 공식 전문과 동시 전자신문 보도로 대체했다. 한강 부처 보도자료의 첨부는 열리지 않아 연합뉴스 공개 전문으로 음원·CCTV·드론·NPU 구성을 확인했다. SK하이닉스 펀드 공시 원문은 찾지 못해 공시·회사 발표를 인용한 로이터 전문 범위로 사실을 한정했다."
+    }
+  }
+}
