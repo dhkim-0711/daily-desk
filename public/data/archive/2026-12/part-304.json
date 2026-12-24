@@ -1,7 +1,126 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-24T06:21:52.415Z",
+  "updatedAt": "2026-12-24T06:34:17.954Z",
   "articles": [
+    {
+      "title": "엔비디아, 'AI 반도체 경쟁사' 세레브라스와 손잡았다…추론 시장 공략 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sdU9PZ2gwcUppNlNCTzZTNXNEajNBOWRIdWhHblBnSV9PdUE5VEZBSnVhOUx6NjNPYlVMNWh3SUw4VkZaVmdqSFo4dTgxMHA1bHZjZFdnYlRMTmxB?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 11:50:00 GMT",
+      "summary": "엔비디아, 'AI 반도체 경쟁사' 세레브라스와 손잡았다…추론 시장 공략 &nbsp;&nbsp; 뉴스핌",
+      "outlet": "뉴스핌",
+      "outletUrl": "https://www.newspim.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies",
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "추론",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-12-01T16:15:44.587Z",
+      "lastSeenAt": "2026-12-04T11:01:19.839Z"
+    },
+    {
+      "title": "Madison schools hope to keep using Google search while blocking mandated AI - Wisconsin State Journal",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMk0yeVdQNm9XQy1nZHoyWk02SHpZeHdwNU9YbzV1Mm9xSS1TWjJ0U0FCUllNYW9xQ1FIYUNCdU5fMDRHLW9zSVFDY1BZYTVlRmRKUlZ3TTdEYmR3SWNMRFJvc2ZqWExmQmN4cGxmYUdKWDc4aHE5bm4wT2pUQXJCRFdQM05sSm1xNnVQSXpKSXpBTldxeFVMWU9ISEdkQUE4WGhzbmg4WQ?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 11:50:00 GMT",
+      "summary": "Madison schools hope to keep using Google search while blocking mandated AI &nbsp;&nbsp; Wisconsin State Journal",
+      "outlet": "Wisconsin State Journal",
+      "outletUrl": "https://madison.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-01T16:15:44.587Z",
+      "lastSeenAt": "2026-12-01T16:28:35.218Z"
+    },
+    {
+      "title": "Akamai launches Agent Security to track and protect enterprise AI agents - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYUNNY0gtZzZ5RlJjY3NwREREQUxOODhEMVdSNUtTLTVuT3AxSDhNVVp4Y1luX0toMkNBSnJfeWQzcWpwV0l3VnNWUXdZYU92R0V3UGxMQ1FHV1pGVnlLUlc2dTk3aS1LcERJZG5rZHItUVB2Vzhv?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 11:47:41 GMT",
+      "summary": "Akamai launches Agent Security to track and protect enterprise AI agents &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "AI에이전트",
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 22,
+      "firstSeenAt": "2026-12-01T16:15:44.587Z",
+      "lastSeenAt": "2026-12-02T00:21:45.931Z"
+    },
+    {
+      "title": "Nvidia's Rise: 33 Years From Start-Up to Trillions - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRlFLOEpXdUdPMTZhcDM4YTZqeVlKVHlLTWVKLTdtNnRMYzBzZW9DWXVsUmNYd0VHdzNtN2d2VGJ4eWZ6UWNnSFFmU0YtTG9BYUFTSHZYVHg1ZmRBVDdIY2VWQVcyZDc2UGFoaFdPOVprTGtYVnMyTFdPamd0TTA0OC1FVGNZeXpWb3UxWjdoT3AzQQ?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 11:45:28 GMT",
+      "summary": "Nvidia's Rise: 33 Years From Start-Up to Trillions &nbsp;&nbsp; shattered.io",
+      "outlet": "shattered.io",
+      "outletUrl": "https://shattered.io",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-01T16:15:44.587Z",
+      "lastSeenAt": "2026-12-01T16:28:35.218Z"
+    },
+    {
+      "title": "Space and Nuclear Brands in AI Search: 24 Logged Runs - Everything-PR",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xUS1jZThGRXFpNnpmRXBIbnFRdGFoaU15T05TWFdyQWJHSG9DeDZjNjNsekNJSjMzb1RtMVdhN2dtQVF4a084VWNJTzR2cjh0cUpBZmtCdXpHMkt2bFpXcWxkajRZQQ?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 11:45:00 GMT",
+      "summary": "Space and Nuclear Brands in AI Search: 24 Logged Runs &nbsp;&nbsp; Everything-PR",
+      "outlet": "Everything-PR",
+      "outletUrl": "https://everything-pr.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-01T16:28:35.218Z",
+      "lastSeenAt": "2026-12-02T00:21:45.931Z"
+    },
     {
       "title": "Google workers join parents in rally against AI in schools - PIX11",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHNKeTRNVGxHeDlNelMwRVZ2X0RPRDZqVFo1eG1BTnJ3cXlaR0JTdUs2Rm1haW5idEtBNlREMWl1d2R1ZUxIV0ZLY3BIV2REdUdqN0JQYjZ0TUFrV1lUS2ViT1paeTBTYmRVdkViMk5oVGpOb3FRM3h1clVDenpLQ3A2LTFwanpoMzJuVG1TdmhWRDdBRjdN?oc=5",
@@ -1361,7 +1480,7 @@
       "issueCategory": "",
       "score": 8,
       "firstSeenAt": "2026-12-01T16:28:35.218Z",
-      "lastSeenAt": "2026-12-24T06:21:52.415Z"
+      "lastSeenAt": "2026-12-24T06:34:17.954Z"
     },
     {
       "title": "Tecan : advances secure agentic control of lab automation with NVIDIA OpenShell - www.marketscreener.com",
@@ -2221,128 +2340,6 @@
       "score": 23,
       "firstSeenAt": "2026-12-01T16:15:44.587Z",
       "lastSeenAt": "2026-12-01T16:15:44.587Z"
-    },
-    {
-      "title": "Sigzen AI Publishes Its Method for Measuring Brand Visibility in ChatGPT, Gemini, Microsoft Copilot and Google AI - AiThority",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQkNRaVRLNjBmVUxUWkh2bzR6c2NhTDVCZHZ0Q2ZjUDA0UEpNblZuV2NQdTRUMUx5Z0JPWlg1b1I5eHdGazdDQWhoWnFUeGRHQkRYQmJXaEhBZ0s2T05MZmgydmZibXdtVHJTWWFISUxWSU9WbElRMjlLSGhRWlJKdEgwVjNQeTRVSjZ4RWt0a2V2azVvQ0lVM0I2TzUyRkh4WjF0TGN2em1LbnpvdWJOVlRoY3Y1UEtwNXA1Q3VPQVZWdkc3UnBacE0yMVhVR2lsd1VsN1F1UGJ5Z2c2WDI3UjBrNkVlQQ?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 10:26:43 GMT",
-      "summary": "Sigzen AI Publishes Its Method for Measuring Brand Visibility in ChatGPT, Gemini, Microsoft Copilot and Google AI &nbsp;&nbsp; AiThority",
-      "outlet": "AiThority",
-      "outletUrl": "https://aithority.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google",
-        "실증·조달"
-      ],
-      "issueCategory": "실증·조달",
-      "score": 23,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-02T00:21:45.931Z"
-    },
-    {
-      "title": "Synopsys and NVIDIA show AI, digital twin gains at GTC DC - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjBZbFVjVmxCcFhUazBYb1VXY1ZIbHFQc052ekZjVHJTNkg4QU1uNE5ZY0JVSEladWRtbk82RHA5MFQwTG52QUQ1R2s2U2wxdTdlS2QyNGlOcE8zT0lhM1RSdHI0dWE2dHRiRnlLOC0xRXZhSVZ3Y24xTnowR3k2TDhGc0dLdmJKb3VRSXdnNm1iZEk3cHFCSGo4emtWaV9Cd24yU0pFTGc3Yjg2TEJSLXA2UQ?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 10:26:06 GMT",
-      "summary": "Synopsys and NVIDIA show AI, digital twin gains at GTC DC &nbsp;&nbsp; Investing.com",
-      "outlet": "Investing.com",
-      "outletUrl": "https://www.investing.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-01T10:46:43.265Z"
-    },
-    {
-      "title": "NVIDIA Expands Local AI Tools With OpenShell and DGX Spark Clusters - www.tokenpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15M0xLenRObE5lbDZTb05ZR21CbUtaUDE4T2Rja2NFRjh4bzhLc1FBa01RcVBlWXNMYXJaV0xKRTZQUUlZNHdVcGd5b2x0X0ItMm9FUDgwaDRId0E?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 10:25:47 GMT",
-      "summary": "NVIDIA Expands Local AI Tools With OpenShell and DGX Spark Clusters &nbsp;&nbsp; www.tokenpost.com",
-      "outlet": "www.tokenpost.com",
-      "outletUrl": "https://www.tokenpost.com",
-      "source": "가속기 운영 SW",
-      "sourceIds": [
-        "accelerator-software"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-01T16:15:44.587Z",
-      "lastSeenAt": "2026-12-04T01:21:32.710Z"
-    },
-    {
-      "title": "Nvidia expands its open AI model lineup for enterprises and industries - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWkNaaHJXMlplZ2k4NFRVN0ZXOURGYkdIOFpwTXRvZk5oWkROdlVSM18xTk53YzRZTmExcXAwcFRXSDNnT25RaHA0ZUZzWGFqdk16SFc4ZHphODRYWFdYSkxMSmJTX1hmOVV6cGlGTERiaVlCa3JwXw?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 10:25:32 GMT",
-      "summary": "Nvidia expands its open AI model lineup for enterprises and industries &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-01T10:46:43.265Z"
-    },
-    {
-      "title": "NVIDIA goes looking for where GPU prices went, announces GPUs for space data centers - VideoCardz.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVHdNTkZrT0ZXRTg5Y2R1OVlndXVfQ2tHZHBpeVJ0VEJVdjMtZlFUOUxhTVpvYXh3TVlQSXZhTzFnVXE3WE5nQ2tFYXVYOXJDQ0FiNjVabDlRVGE4bVBNcUIzVzVjNzh2aUgwSllhWTdCN3lFN0ViZjVGTEpmNGFXLVBISVZYdlY5dEp1SEN2TTY1OUFZZ3JONExOZGtXZUgwMHlDdGN1dUY1aFJJc3JXOA?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 10:24:14 GMT",
-      "summary": "NVIDIA goes looking for where GPU prices went, announces GPUs for space data centers &nbsp;&nbsp; VideoCardz.com",
-      "outlet": "VideoCardz.com",
-      "outletUrl": "https://videocardz.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "데이터센터",
-        "NVIDIA"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 23,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-01T10:46:43.265Z"
     }
   ]
 }

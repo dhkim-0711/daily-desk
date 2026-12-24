@@ -1,7 +1,129 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-24T06:21:52.415Z",
+  "updatedAt": "2026-12-24T06:34:17.954Z",
   "articles": [
+    {
+      "title": "IBM and AWS Enterprise AI and Post-Quantum Plans - NeoTeo",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdjQ0N2ZNOHBzZW5rbG5HWU50MkZvQnlNYTA2ZVYxYnBmOW9SMDgwRVJpOWFxX0xCYl9DdVRuS0ZPczhlMWYtbURMUFpfYnVyRVo5RUJ6c3BJSHRxdVdKUGxfTDBDSGM3dllsSHBQTVJSSnV1eGR5SjJwbE4tbzJra2dDLXJOUWpJUkVBWE9Wcm1JOXhDbHc?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:26:25 GMT",
+      "summary": "IBM and AWS Enterprise AI and Post-Quantum Plans &nbsp;&nbsp; NeoTeo",
+      "outlet": "NeoTeo",
+      "outletUrl": "https://www.neoteo.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-09T22:20:37.153Z"
+    },
+    {
+      "title": "Google DeepMind, 암 연구 AI 도구 개발 위한 펠로십 지원 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ21BOG1mTjRYMGhWVVNCT3E2NnF1SG5QdEFLRlc3ZTk5VF93UmpCejRxMFlFYWJrR1VRdlZlNWtCbTB3dkRlYThaZ0liTmJGdnFzaWp2ZUJodklDUXdHaS1tYk1SSm1pX1g4OWkyc0Z0QUZ6em1PNlMyVHBZQ1c4djN5OEFiTFY5aWhFOFRxQ1JCRXRUNHptZW80WQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:26:01 GMT",
+      "summary": "Google DeepMind, 암 연구 AI 도구 개발 위한 펠로십 지원 &nbsp;&nbsp; Unite.AI",
+      "outlet": "Unite.AI",
+      "outletUrl": "https://www.unite.ai",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-09T22:20:37.153Z"
+    },
+    {
+      "title": "Understanding your Bigtable traffic with Bigtable access patterns - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDN2aWxnek9JMnRHcXNqSGFhZkk4aDJMckxCNjFnQU15QWlwSkpHakNrUWZHV0RjWXAzTWtRYkJyZmZRa1dpNUstUF90ZUVQeVdlaDZUcmZJQlZiUVNBMURyWVRyWkJ5Y0RDc3hFUzQ4ZUg2aGRPYUJOcGpkLXJVNThEMUxtNm11WWFPaTQ3Q2h1Q0tGVnZ2M21peUNkUGFqNmJhY2VKQmxnSk4tM0lNYWlMVFY?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:25:44 GMT",
+      "summary": "Understanding your Bigtable traffic with Bigtable access patterns &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
+    {
+      "title": "Continuous change data synchronization for Delta Lake - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0xXQXFQbjctMkpHVWt5WURaS3lpNTRZcHBzdjExNHJuRkp0RjZtWUtDbXZ6U0kwQ3JRWklYektEZndWbmxBWjQtNmthal92Uk1Sdkp0WmFCRlV1VDNuRVczTzdYSTg5MnVia2x5T1gtUnZzVjJJNTVtY281d05hb2hwOTlyWTdmT1VBT2NtY0hkRy1NMFNRTHIwWVNqZktNbTB6LWRQLWFWWUk?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:24:21 GMT",
+      "summary": "Continuous change data synchronization for Delta Lake &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
+    {
+      "title": "Using OKF with Apache Ossie to model business metrics - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnpzTVkxWnRENzBBNk1YSHZXSE1uNkxhV2dGT3hWekFqNHgzUGlKdXJGS0Q3WmJ0OEloU3FBU3FLMktNS0hEWkRwclV0ei11MmVhcDY3ckNSQUFURV8wSlljaV92cTdGVWNqd1JGTndnUWNfWUQyNDU1QjE3MFF6b1VXN1pYRE9aYWxkZ3Z3TmtwaTZSdmg5M0Z5djBmcGprR2JzRDBkTWF4MzA?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:24:21 GMT",
+      "summary": "Using OKF with Apache Ossie to model business metrics &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
     {
       "title": "Brooklyn AI startup Zo raises $20 million as New York challenges Silicon Valley - The American Bazaar",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmJhcXVIV1JSb1JmVmc4cU5qY0RDSEZrT0lTazdtbktUNmxvQ0RrSWdwd0ZsWU5ZYnU4a21RcVotWTNkVjladlBidGdwV2RrLTRUdm55WThsaGw3X2E4S2xnTkNJUUNxMjdDN0VHdHd6VGpvQkRhdk9oaWcxak1VZnJSUVRyUTJPUTBrZTNENWp1OEpjVW9ubzlTb29ybngzT1R3X2hVVnZET19mR0t6NG43Umg?oc=5",
@@ -2211,114 +2333,6 @@
       "score": 16,
       "firstSeenAt": "2026-12-09T21:43:09.767Z",
       "lastSeenAt": "2026-12-10T09:59:27.031Z"
-    },
-    {
-      "title": "관광·1차산업 편중 제주경제, AI로 산업구조 바꾼다… ‘AX 대전환’에 1조2천억 규모 국책사업 추진 - 제주뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54alFTbTJPX3ZCQzV5ako1UXNaNEhyeEMxMldQS282UlBILWFXYnNMSXFKc1Z0NldzVWwtV2I2SnpaSEtOa0otS3I1dVhUcFY0b2hza2E5X3ZmckRuV0N5cEhyMVlrVEVfNlHSAW5BVV95cUxQLWhDdzRlS3FnZUFKeGVsNWxBSllydmkwSFFTREtJelZ5bUJkYkhBNThNV0lVeVRxbFBLMFhOVnhTT3ZsQnJFLWdrcU15VEc5SGdTNmxRa2F6QjJnYU95QjBmMDM0bW9zMHQzNlZNQQ?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:27:10 GMT",
-      "summary": "관광·1차산업 편중 제주경제, AI로 산업구조 바꾼다… ‘AX 대전환’에 1조2천억 규모 국책사업 추진 &nbsp;&nbsp; 제주뉴스",
-      "outlet": "제주뉴스",
-      "outletUrl": "http://www.jejunews.biz",
-      "source": "지역 AI·반도체 산업금융",
-      "sourceIds": [
-        "regional-industry-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 11,
-      "firstSeenAt": "2026-12-12T14:55:24.974Z",
-      "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "Zenity Expands AI Agent Supply Chain Security with New Skills and Software Package Protections - TMCnet",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXFualBPT1NvcDJVNzdnZHR1UC16bnhFQ20tZlJIWTJsM3pDVE9lNXN1S1FiZVhNamsxSko3a0dHYU0yT0VxSC10SjNnZFlHckM4YnZNQUppYXEzLXhYbmlaV2NGNGxFWkFXM2tUWWxLOXJhRkxDek85amFzeEx6ZzJJb1hMeHJfU0JCNnFsTVdzUTFVSXFYMUNzR040M19TM3pLX183S0Y?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:26:04 GMT",
-      "summary": "Zenity Expands AI Agent Supply Chain Security with New Skills and Software Package Protections &nbsp;&nbsp; TMCnet",
-      "outlet": "TMCnet",
-      "outletUrl": "https://www.tmcnet.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-11T03:52:20.483Z"
-    },
-    {
-      "title": "Generative AI Extracts Twist Angles In Bilayer Graphene Samples - Quantum Zeitgeist",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDBjWjFfRndPX2h2ZU14bUUtRmdDSFJHRWNhZTVFeWVFclVHTkhLTUJBc0VaMW1tc1RocW9mZ1hHNzBtUVF5dmVaNG1la2JQQUR0cUdPV3hNQXdHN1lONkNneUEzbGY3SnliLUxDN3hfNWM5WVhUTThOM3pZbnlPN1JXYUFJdzAzOU9WTw?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:24:36 GMT",
-      "summary": "Generative AI Extracts Twist Angles In Bilayer Graphene Samples &nbsp;&nbsp; Quantum Zeitgeist",
-      "outlet": "Quantum Zeitgeist",
-      "outletUrl": "https://quantumzeitgeist.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-09T22:20:37.153Z"
-    },
-    {
-      "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps - Salesforce",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3TEpBR1F2WER5UE51ZE9zdmVILTBJWHlMV20yQUluYU5LdE1HOUJaRW9xQkpOU1VtSnpNb01LeElxNUJ1RTVwOWtnRFZDcUtOMTFNRFlGTktMZmdqOTlValBPUnlJdlVtU0ljMzVzaTdkYm8?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:24:24 GMT",
-      "summary": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps &nbsp;&nbsp; Salesforce",
-      "outlet": "Salesforce",
-      "outletUrl": "https://www.salesforce.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI시장",
-      "score": 18,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "137명 중 30명 뽑혔다…AI 시대 '올해의 과학교사상' - 국민기자뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95VUJVVGFsd3dkYUs0dVJrQ2NUZFl3enlSek53by1oR29ZRml1WjFBd21IdVRYQ0FmV3dtRmJhRVN3SHYwSmpVNFMyRVhHZHVaU00yWWRrTWU5WEJuajJRT0dGRFctdTDSAWdBVV95cUxPeVVCVVRhbHd3ZGFLNHVSa0NjVGRZd3p5UnpOd28taEdvWUZpdVoxQXdtSHVUWENBZld3bUZiYUVTd0h2MEpqVTRTMkVYR2R1WlNNMllka01lOVhCbmoyUU9HRkRXLXUw?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:22:18 GMT",
-      "summary": "137명 중 30명 뽑혔다…AI 시대 '올해의 과학교사상' &nbsp;&nbsp; 국민기자뉴스",
-      "outlet": "국민기자뉴스",
-      "outletUrl": "http://www.kmkj.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-12T14:55:24.974Z"
     }
   ]
 }

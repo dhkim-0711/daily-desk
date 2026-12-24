@@ -1,7 +1,126 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-24T06:21:52.415Z",
+  "updatedAt": "2026-12-24T06:34:17.954Z",
   "articles": [
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DV3lvbE51U3FSNU9VMGpscmxoY29fMFU3eUVTZ0J1YnN6RmEyZVhESk11dHFMdGVWVmNSWHhVdE54QTdVNmtEYzI1UTF5RERZeXhXTkF1cWRhVnc?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "summary": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China &nbsp;&nbsp; BBC",
+      "outlet": "BBC",
+      "outletUrl": "https://www.bbc.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 18,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T06:09:27.781Z"
+    },
+    {
+      "title": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA - Amazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZXJ4OHhOTEUwLUdZVHVNeU1ReWU5bnAwem1wUGZfRlBrQjZRYnhoMmRoQy02MVhXcHNkV05qTkFtbTNiUWU5bHNGaHg1M0JwaFJielF1bUI1WklNNFJiOHpla3hNNDR4c2VSOXZadzk0OWRlal9QNlN5YUNKTVhKSWMwX21JUzU4bUlXa0p6V2dhcC04WUtqNGVzdVlTamx0WEc2dWNwSnZSRXVGcFowRlRZQlQ1Z2M?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 18:57:09 GMT",
+      "summary": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "outlet": "Amazon Web Services (AWS)",
+      "outletUrl": "https://aws.amazon.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "추론",
+        "NVIDIA"
+      ],
+      "issueCategory": "추론",
+      "score": 23,
+      "firstSeenAt": "2026-12-09T06:09:27.781Z",
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
+    },
+    {
+      "title": "IQM And AMD Link Quantum, GPU Resources For Chemistry Problems - Quantum Zeitgeist",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiTWNqR183YW1UZllqdm9nVkFFRjhZclpxM1FTbTk4MDJzajJ6TGVxUUx6WkREMk1QNy1sREptN2ZFNUMybVVQSWhLbml4bjU1ejZjY0FSTUludGQ3dGlTYV9SRTBhREo5a042VmVzSzVwZw?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 18:56:57 GMT",
+      "summary": "IQM And AMD Link Quantum, GPU Resources For Chemistry Problems &nbsp;&nbsp; Quantum Zeitgeist",
+      "outlet": "Quantum Zeitgeist",
+      "outletUrl": "https://quantumzeitgeist.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 17,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T22:20:37.153Z"
+    },
+    {
+      "title": "Signage: Screenrig launches free AI-agent-based CMS - Sixteen:Nine",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXpqVGlab21zOVlBclIxYklvMVZNRFFIa2c5cDdFNjJHRE5sMWRTV3FGbU1EdGJURTUxbDh0YUFkLTRqRVpTaThjS3FUbWFHVk9WZGNTM09qTHo5dFFtWEtqTVVXcTdYeldwU3lNQUQ2ZldrLWpGR196Vk9kaFdaYzBaOUQyYjZ0RjJrYg?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 18:54:16 GMT",
+      "summary": "Signage: Screenrig launches free AI-agent-based CMS &nbsp;&nbsp; Sixteen:Nine",
+      "outlet": "Sixteen:Nine",
+      "outletUrl": "https://invidis.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-09T11:52:06.749Z"
+    },
+    {
+      "title": "Nvidia board faces shareholder lawsuit over Jensen Huang’s reinstatement - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXVZd2RrZWlNSDVycW9ma3ZzXzNGX3NDQWtJa3BHWThWZ3V5bGtjcnd4NFRPT2FpWk9tUjRKVFZZUDFubFVfbzR4dTR2bFI2MENYSEc0SDFYb1pkX0FNY0VzczJDNXpZWW1pdElZTS1KNmdlTkpkc0dMR0E0Rk80ZHptQjJqMXJaZ2JBajZtcnZRT2xqbjVObFp6emFwTnM?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 18:53:02 GMT",
+      "summary": "Nvidia board faces shareholder lawsuit over Jensen Huang’s reinstatement &nbsp;&nbsp; Beinsure",
+      "outlet": "Beinsure",
+      "outletUrl": "https://beinsure.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-08T20:52:39.267Z",
+      "lastSeenAt": "2026-12-08T20:52:39.267Z"
+    },
     {
       "title": "Canva is launching a new AI agent it says will cut AI costs by 90% - Quartz",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4clhGUVdFeE54ZE9OVlp0YmxWTzNoZS1Yazlhd0VnOTBqU19PZW5DS0tLV0tXOEFRWjdnTjlGWDZtUjZ2TGlRVXdMRXNVWWJRc1ppVjFIRGhvX3RySklZ?oc=5",
@@ -2197,118 +2316,6 @@
       "score": 15,
       "firstSeenAt": "2026-12-08T20:52:39.267Z",
       "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027 - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSk9QclMzR1FVelE2U2U0TjVaOUpwbjMxSHU1ejRfb19IMU16YjROUG1JcmthQnppcnJHTmNvN05iZVZoU1VPXzRXOXdvS2pudUlyMDFZZzM5OE9QS281RnF5SG9FU1lYNUJDeDFYWWlSLXFUZzlvOHRGMHU2UmpfRnRtSnE3M3hLTU1lQTQ5UUNfSUdLT2ZTSFVn?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 17:34:00 GMT",
-      "summary": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027 &nbsp;&nbsp; digitimes",
-      "outlet": "digitimes",
-      "outletUrl": "https://www.digitimes.com",
-      "source": "해외 AI반도체",
-      "sourceIds": [
-        "global-ai-chip"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 16,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-09T06:40:49.638Z"
-    },
-    {
-      "title": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process - CNET",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNXy1nWUpEM0tfUmhQNjRfZG1NY0Z2Mk1udGxwMzdpaHlhS1NkNnFuMDBuZUVRQXlPcldaZGNoWWhQZHdnTEoyOFBnXzZFaFA4Y0xDRTdKS0VQdlVmN2wyQVFhZnVPYnpfUXFQdlQyaHk4V2tKY1l1aFF3VDBhVmt6M0x2WVdNb0pxamF0MldDVXoyM1pHeGVXem9aOUVYQ2NHZ29Gd29zV1BORG5vNmgxanI2WGJjUGhqM3RpcU9pNjBiQQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 17:32:33 GMT",
-      "summary": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process &nbsp;&nbsp; CNET",
-      "outlet": "CNET",
-      "outletUrl": "https://www.cnet.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google",
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 23,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-10T15:18:58.997Z"
-    },
-    {
-      "title": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14eENQbUFmLXU3Z2QyUmFvQzdkQ2xWYzYwa0VfbzR6aUhZVlVhMndOczl4cjNGUmc1dm1NRDBGc2ctRGxsZnpBTHlnUGtPVXRxYXZKRVJ6aWdWUFlMSXN5UmhnYlk3YVhRUjh3eVo0Nl8yRXR0NElJ0gF3QVVfeXFMTXh4Q1BtQWYtdTdnZDJSYW9DN2RDbFZjNjBrRV9vNHppSFlWVWEyd05zOXhyM0ZSZzV2bU1EMEZzZy1EbGxmekFMeWdQa09VdHFhdkpFUnppZ1ZQWUxJc3lSaGdiWTdhWFFSOHd5WjQ2XzJFdHQ0SUk?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 17:32:01 GMT",
-      "summary": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability &nbsp;&nbsp; CyberSecurityNews",
-      "outlet": "CyberSecurityNews",
-      "outletUrl": "https://cybersecuritynews.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T20:52:39.267Z"
-    },
-    {
-      "title": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQl9nNkNsMUtVbVpxT0VPTC10UGk3Y1pBSngxRHZ4WjJNdTJOVEJLbTE3clBLTXJURU5qZkU5N2NjcWx0Q285bzhYeURyalprQ010eDNrVF8tbkIzcTI3RGZPVjRsVEhIdFlfcEw3V1BGSEw2aE9hdGs4cEs1ZTlHcFgtMG1YQ3FNcVJ6blRrbTh4dw?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 17:30:57 GMT",
-      "summary": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "Study: 65% of Top-Ranking Local Plumbers Are Invisible in AI Search - Contractor Magazine",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2JEV3ptTXZxSXl4Y09ZVHlQdXBfaHdwNGNGY2N5SkU0RGs4cGlmQlJodDF3UUxIenVBZUlscll5bFQ5MWx4VXlHSFlLRVhfWXZHdGRCcVRnT1BoNkRfb2FzZ25lbHR0T29RaWxIdW5VZnBjNnpPX2d0RnhfQjlXT3FQT25RNnNrbFIyMXpfT1l5NVRYT0ZXa05IdFdJYXFNT2FfRk4xNFF6RWZub2I5N2I4X3ZLWWdDUHppRA?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 17:30:12 GMT",
-      "summary": "Study: 65% of Top-Ranking Local Plumbers Are Invisible in AI Search &nbsp;&nbsp; Contractor Magazine",
-      "outlet": "Contractor Magazine",
-      "outletUrl": "https://www.contractormag.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-12-08T20:52:39.267Z",
-      "lastSeenAt": "2026-12-11T03:52:20.483Z"
     }
   ]
 }
