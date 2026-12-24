@@ -1,7 +1,408 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-24T10:58:03.426Z",
+  "updatedAt": "2026-12-24T11:24:26.539Z",
   "articles": [
+    {
+      "title": "Google AI Studio Adds Managed Agent Controls - remio",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYndMYmZQLU9PNFZHSzB3SkdJelpfQjJJMG1Ja2lFN1dfZDVobVpNNG1FeTNidjEzdHpwYk44TTNBYW5fSDhzb05yNjN5d2dCekhQUks3azJOQ3pRNlEwZVA2TkM3X2NFQWtlUmdNX3Jab0I0U0JPU0J6dWJibmM?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:31:08 GMT",
+      "summary": "Google AI Studio Adds Managed Agent Controls &nbsp;&nbsp; remio",
+      "outlet": "remio",
+      "outletUrl": "https://www.remio.ai",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "Google"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 23,
+      "firstSeenAt": "2026-12-18T07:12:44.141Z",
+      "lastSeenAt": "2026-12-18T14:24:37.694Z"
+    },
+    {
+      "title": "SK하이닉스, 정부 · 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약 체결 - SK hynix",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcWUtbGNYcnZRUV9OVHNwbC1zLXpxZ1FxdDhfSEpEWHQ5Q3pGajhSNHM1X21mNlVjeUxMVjZ0RjFpUXRDRk5tS2ttcVlqU2pmQ0tvdF9hMXZ1UWVuY1haV00xWjYxRWN6eW5EWkFqV2ZhWmxHdmdv?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:54 GMT",
+      "summary": "SK하이닉스, 정부 · 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약 체결 &nbsp;&nbsp; SK hynix",
+      "outlet": "SK hynix",
+      "outletUrl": "https://news.skhynix.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T07:12:44.141Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Outlook 2027: On the next phase of AI adoption in pharma - Express Pharma",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmJmRlA0Q0Y0UkJBZVdGdmtrQkVEdTd3X1VzQ2VMVUY3UndWZVBSbERFYzN5Q1Q2bzM5d3lHcmVOMnhuaHVkYl9BaUN6M0dqX2JIa3dKMGpCWXZOcE1wVnJfVEJzT1VhQmJHWmpyRUpEWFJhOUNPWUR1M2tXVFFMSFBKZUxOS0dNbzJLV1hn?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:45 GMT",
+      "summary": "Outlook 2027: On the next phase of AI adoption in pharma &nbsp;&nbsp; Express Pharma",
+      "outlet": "Express Pharma",
+      "outletUrl": "https://www.expresspharma.in",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Arm"
+      ],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-18T10:32:17.142Z",
+      "lastSeenAt": "2026-12-18T10:32:17.142Z"
+    },
+    {
+      "title": "Google AI Search Controls Are Coming to Schools - remio",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSzJvRFZjdUJqNlprX25Za25zdVNXVm5xc0taUFhwbGdyVFdmTXRuMnZtRC1nb0lJUWlQN2Rrc1J1RmNfTjhWbHpWOFUxQkplNldyaXJxMnZwOUp3QWQ2S29zd3BQX0h5ZWhDbXRsLTRpa2JKVjBlVkRJSXVUcXo0WmxaRQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:01 GMT",
+      "summary": "Google AI Search Controls Are Coming to Schools &nbsp;&nbsp; remio",
+      "outlet": "remio",
+      "outletUrl": "https://www.remio.ai",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud",
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화…정부와 협약 체결 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85bDFYMjNHUVlxdE5XWnNKSWFZNk5TejUzWEJ2WlZCSURtR2JMZFpDM3YzSHAzTmlZbkdPMXVvTDNHa0ZyVHpOa3NGWkdqQ1VPODRIRzlB?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:01 GMT",
+      "summary": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화…정부와 협약 체결 &nbsp;&nbsp; 지디넷코리아",
+      "outlet": "지디넷코리아",
+      "outletUrl": "https://zdnet.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "과기정통부, 공공·민생 AI 혁신 성과 공유…서비스 확산 본격화 - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMazdRZGFtUnpWUC1oaDFvRWEweGtzZWcxZ2tvMFJPTzI5WnFXcG1VSXVVeEt2N3hWRHU3LXhJZnh1Q0U2UDJYUFJhZ3pJemFIV2hYaTlkcEZlbllhS1BELUNib1BOdkhpZ2VvN1I4VnRFZ2M?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "과기정통부, 공공·민생 AI 혁신 성과 공유…서비스 확산 본격화 &nbsp;&nbsp; 디지털투데이",
+      "outlet": "디지털투데이",
+      "outletUrl": "https://www.digitaltoday.co.kr",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "",
+      "score": 26,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "공공 AI 서비스 올해 22개 선봬…'모두의 AI'서 다 찾아 쓴다 - www.ebn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Oa2d3SWVWOGt5N09pcm9USFVDWFZIX182SDhoT3RXeFhhbExRaFNzZXExZlQzUEk0SF9rT1YyMGRBQVNuQlZyQUU3bm14ZE90MXlrZTk4R0pkNUxSZklwY0NzZ1U2OE9P?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "공공 AI 서비스 올해 22개 선봬…'모두의 AI'서 다 찾아 쓴다 &nbsp;&nbsp; www.ebn.co.kr",
+      "outlet": "www.ebn.co.kr",
+      "outletUrl": "https://www.ebn.co.kr",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화···600조 투자로 AI 메모리 거점 구축 - 스마트비즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HSXNCZTl4SzJxSnI2MF9tTFRTd2RNMEhOWWEwTjZEb1FCaDRMTWg3bXV4OTZqNnZuejc1d25oMEJhcU9Da29pS2o1OS1scmVmR291NFRNejRVajU5OUFqS2VTYTg3T3VFY0ZNbQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화···600조 투자로 AI 메모리 거점 구축 &nbsp;&nbsp; 스마트비즈",
+      "outlet": "스마트비즈",
+      "outletUrl": "https://www.smartbizn.com",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "[테크스냅] 정부, 공공 AI 8개 추가…모두의 AI 연동 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91T1dpYlA3ai1qb0lVelBXcGNKUmdNcVFZdnNMM3o2VGRLSGp1SHBySGE4eS1sN1cwOWF1ZWFhMWtWUHc2SkdiVEF1eUMxTlRJYVE?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "[테크스냅] 정부, 공공 AI 8개 추가…모두의 AI 연동 &nbsp;&nbsp; 매일경제 마켓",
+      "outlet": "매일경제 마켓",
+      "outletUrl": "https://stock.mk.co.kr",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "\"아프면 AI가 챙기고, 가게 상권도 분석\"… '모두의 AI', 생활 밀착형 공공 AI 30종 쓴다 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FbGhBM0FpVmdMY2d3aFI4bVJZZnhNZjFGclRqdzJVOXFRZHlrb0FtbndIc2pTSFl1TmxMbGdfQ0FQOTkzT1huZExpdHNTME80bEdUamoyeDExUlJzQW9oTdIBeEFVX3lxTFA1RENuWVJsV216blJPYzNMNlRXNzZ6cFFJM3FqdVdUbmRLUm1WTkVyNUxabTZRVGNnYjJ6NldEYnBSY2FjT2ZVdUpCX3pER3Q1c1dJNWw5OVpFRDlCTzRhODRKeG45MG5Gajc3V0EzWjBDSzdMNmhuWQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "\"아프면 AI가 챙기고, 가게 상권도 분석\"… '모두의 AI', 생활 밀착형 공공 AI 30종 쓴다 &nbsp;&nbsp; 뉴시스",
+      "outlet": "뉴시스",
+      "outletUrl": "https://www.newsis.com",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 11,
+      "firstSeenAt": "2026-12-20T22:51:24.751Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스, 정부·안성시와 반도체 클러스터 상생협력 강화 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wakpyN2Z3RFZZYTFkbWNRMjRNRWNxbWlJZFBQQk8xb3paeXZpM0tYVXdNOEs0aU1oT1h5dE4tNmZLcWFiMkFQb2doRThSZw?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 정부·안성시와 반도체 클러스터 상생협력 강화 &nbsp;&nbsp; 전자신문",
+      "outlet": "전자신문",
+      "outletUrl": "https://www.etnews.com",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스, 정부·안성시 용인 반도체 클러스터 상생협력 강화 협약 체결 - 데일리e뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14dGdZQnc5cHJ4Z3B2ejhad1AwbmF2R1c3XzBud1oySkY2b1dlNVhsQi1IdGNoVnBaZGQ5bmpydmtVc29YeXpPVWlpc1RKbFVScU8wN0lISnk3M25ncmJ6REhCM2FZUTBxZGcxeW5Ubw?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 정부·안성시 용인 반도체 클러스터 상생협력 강화 협약 체결 &nbsp;&nbsp; 데일리e뉴스",
+      "outlet": "데일리e뉴스",
+      "outletUrl": "https://www.dailyenews.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-18T05:47:00.502Z"
+    },
+    {
+      "title": "SK하이닉스, 환경 보호도 앞장…정부·지자체와 ‘용인 반도체 클러스터’ 방류수 상생협력 - 아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1enUxbjZkMFBFNXNDek5Zazl4dDJfWlBYblBOOUZOYm9GNEZNQTlRTVMyOGJVNk5aeVlIUUNzc1hsNDZ2Mk1lNlF5ZzJRZkRUcmxuMV9yTkRIU2NIUl9lSVgxeXYwclJ4czA2VjJ3?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 환경 보호도 앞장…정부·지자체와 ‘용인 반도체 클러스터’ 방류수 상생협력 &nbsp;&nbsp; 아시아투데이",
+      "outlet": "아시아투데이",
+      "outletUrl": "https://www.asiatoday.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스, 정부·안성시 등과 상생협력 협약…용인 반도체 클러스터 방류수 관리 강화 - 이코노뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9od2JWZjNQczdaZG1INTgxOFMxbWN6UTFzZHA4clpwR2NkT2VMQ2hKeW9Jcm0xSmZhRE01TURBSWlKVHRMRXhhY0Nnc1RTdW9pa2hxT3RmQ2IxWS0zM3RXOHhLOW9zWk9RUlhKUm5R?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 정부·안성시 등과 상생협력 협약…용인 반도체 클러스터 방류수 관리 강화 &nbsp;&nbsp; 이코노뉴스",
+      "outlet": "이코노뉴스",
+      "outletUrl": "http://www.econonews.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-18T18:04:41.048Z"
+    },
+    {
+      "title": "SK하이닉스, 정부·안성시 등과 용인 클러스터 상생협력 강화… 고삼저수지 우회 방류 추진 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WbjVvR01CVURMWGQzYUJiYkY4Z1ZPT3lXcGRSMi1nMF8zaFRBYW96LTcyN2I5ajF2a2dOSmxRcVBLWGRHdDJWQmFjZUcwRV94RndVNFcwZ0RYQzZBaTlLYTBxY1I?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 정부·안성시 등과 용인 클러스터 상생협력 강화… 고삼저수지 우회 방류 추진 &nbsp;&nbsp; 디지털데일리",
+      "outlet": "디지털데일리",
+      "outletUrl": "https://www.ddaily.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스, 용인 클러스터 방류수 관리 강화…정부·지자체와 협약 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QaDZFNkR0bmNhdTcyemh0WjZmQ1l5bExzVktteGZQZnF5QXlscExydzZFcG0zTDN3YUVnRTJqSGVkS0s1T0piRU1paFlLWEFkSTl6X2hxS1dOWXRUQ3pWeFpaNDB3d1BKdW1oRNIBckFVX3lxTFBjVVRYSmx1eDlfaFd3cVQ5Uy1kTFQwcXprRkx2VkZxRXVRNGlvczFzakZLeXpOQVRDMExMNEM2M2x3Xzl6aHlEZDRMQ3M5aVVjdlYwXzV3clBtTDZoUHJfWTZJZTVHZHh0bTNnZk1BYjQ3QQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 용인 클러스터 방류수 관리 강화…정부·지자체와 협약 &nbsp;&nbsp; 머니투데이",
+      "outlet": "머니투데이",
+      "outletUrl": "https://www.mt.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스·SK이노베이션, 용인 반도체 클러스터 상생협력 강화 MOU·비톨과 SK인천석유화학 공동경영 - 여성소비자신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Dai1hWVR4MXFMUkN1bUJrUzV3U0lJNWRGMXFKei0yaXlHUVd3U1pOQS1yMGJOWUo2THZaVXBSYUMxV05YUGUzSGJWdkV6dnV0cXQyNGxpVkwtV1lqUEl1VXVteFJGTzg?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스·SK이노베이션, 용인 반도체 클러스터 상생협력 강화 MOU·비톨과 SK인천석유화학 공동경영 &nbsp;&nbsp; 여성소비자신문",
+      "outlet": "여성소비자신문",
+      "outletUrl": "https://www.wsobi.com",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-20T22:51:24.751Z"
+    },
+    {
+      "title": "정부, 용인 반도체 산단 방류수 관리 강화…농작물 피해 보상체계 마련 - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaUVqRGdpNTJ1bWxrbW5scnZJVjRuMlNFMWNZVmFtcEZfVVFqQjk1N3JUaXdzUGJ4bVo2VDlCOENJQTRFWDA5ZnZZZEF1dHpHZk5VZFM4c3dmai1Rd1pPaWNLbFM3dGRWRGlhRUNEVFJQX1pBQWRFVEZVMlZaU09lalFKVDF4UHhVelBkM3k2NllLWXk3ZXhkNmdkTEJGWTdlZ2pmWEZKVlBpTmVIZkFCeG01bGN3azdjRnFLaEkycDBPRmg4YWpFTTZhVENHU1ppeDlpQ2l2dmpUbUZJX0liNjhIRDRPWkRORk5Cb2NVZ0ktaHYxWkpZaFk5VHhFQnpRY0YyeVByUnJyLUFV?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "정부, 용인 반도체 산단 방류수 관리 강화…농작물 피해 보상체계 마련 &nbsp;&nbsp; 데일리안",
+      "outlet": "데일리안",
+      "outletUrl": "https://www.dailian.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "SK하이닉스, 용인 반도체 클러스터 방류수 관리 강화 … 안성 주민과 상생협력 - 워크투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yZ2VEaDdkeUZnQlFMUkM2SEJrcWVZRXppdTVaek0tNEJ4cUg0VUlrbnhrRm80MEVCVXhlS3ZoYjl1MDRpZkNCYzFpbkN3MWloVVVOVDFKUXA4ZGFfbE9QOHAyS0swem9WSVVSaA?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "summary": "SK하이닉스, 용인 반도체 클러스터 방류수 관리 강화 … 안성 주민과 상생협력 &nbsp;&nbsp; 워크투데이",
+      "outlet": "워크투데이",
+      "outletUrl": "http://www.worktoday.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-18T23:05:36.473Z"
+    },
     {
       "title": "정부·지자체·기업, 용인 반도체 클러스터 방류수 관리 위해 ‘맞손’ - 전기신문",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrelRPV2RnMmNsWDl0eHlJRWlGRXJ2YTdMalhoTUtBN2lLdlV0Vjg5dGFxWmk1WTRUcU1XZ1R5X280RWFzLXYxanZLdEZhNkZ6ak1NbmozR29qM1E5MjN4QVpWV3U1b1ItVmFCWNIBcEFVX3lxTE1zdnVHNmFMcU1IbDh1THZfU1NZN1VIQmc1YWFwOTJHWGt0V0xQb1FkS0JlbW1lNUItaHh4V3k2emlQc2tHTDlOQU1vQXdEanZ2ZEtWaUtiTHRiQlZxSmxNb0VOM0w1U2hPM2dQSWxOc2E?oc=5",
@@ -1823,433 +2224,6 @@
       "score": 20,
       "firstSeenAt": "2026-12-18T05:36:05.479Z",
       "lastSeenAt": "2026-12-21T01:12:02.793Z"
-    },
-    {
-      "title": "“감곡을 특화단지로!”…음성군, 충북 반도체 클러스터 지정 공동 건의 - 음성타임즈",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FNDgtMEhWZk9Pd3RaeGw2elJMUEpla29DNDJtSzl6S0NnODlTb3lISFE4bWo5OXRjckxGWFV0R3NwT0lSSm1xc24xTmpOUkhDUGNDSldOVGx0MlgwQ1QteXRUNGVrYThhdWc?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:09:11 GMT",
-      "summary": "“감곡을 특화단지로!”…음성군, 충북 반도체 클러스터 지정 공동 건의 &nbsp;&nbsp; 음성타임즈",
-      "outlet": "음성타임즈",
-      "outletUrl": "http://www.estimes.co.kr",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-18T10:32:17.142Z",
-      "lastSeenAt": "2026-12-18T14:24:37.694Z"
-    },
-    {
-      "title": "Google Agrees to $1 Billion Settlement Over Children's Access to Gemini AI - Medtruth",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51QWNlWllrTVVmWlR1bld0MFdHUHc1TGR0bVJuZS1pdzZWUEJyZW42dHA2bFhoX21HdU51Q0NLRUFDeTFTVnAtR0VDUDRXaFJOS2VPSy1DRVIyTmZMVXdMMkNrb0hfZjEwN1ZQUnlyVzg?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:08:26 GMT",
-      "summary": "Google Agrees to $1 Billion Settlement Over Children's Access to Gemini AI &nbsp;&nbsp; Medtruth",
-      "outlet": "Medtruth",
-      "outletUrl": "https://medtruth.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T23:05:36.473Z"
-    },
-    {
-      "title": "현대차그룹, 새만금 AI데이터센터 10조 투자… 내년3월 첫삽 - 문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15d2d3dXFuMER6dXZ0NVR6eXp3UThUTm9fSkJTcTJNaGZURWtuS3BmbnVfeXZIanUtb1J1OFRVV2MxZG9OUXVfdXBRN0NJd2pv?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:08:17 GMT",
-      "summary": "현대차그룹, 새만금 AI데이터센터 10조 투자… 내년3월 첫삽 &nbsp;&nbsp; 문화일보",
-      "outlet": "문화일보",
-      "outletUrl": "https://www.munhwa.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-21T01:12:02.793Z"
-    },
-    {
-      "title": "현대차그룹, 새만금 AI 데이터센터에 ‘10조 원’ 투자한다 - 데이터뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BZE5GcEFUdE05ZUwtcXU1VzFxLWdPeFI2Q3B2ZG5aakxFVnQtQnRwbF9jV1VTYVcwT0RJYXlUb3RYZmhwZHNxVGxwV2E4cGh5dE5yR0JNcHprcWxRc3ln?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:08:09 GMT",
-      "summary": "현대차그룹, 새만금 AI 데이터센터에 ‘10조 원’ 투자한다 &nbsp;&nbsp; 데이터뉴스",
-      "outlet": "데이터뉴스",
-      "outletUrl": "https://datanews.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
-    },
-    {
-      "title": "인공지능 학습을 통해 지자체의 재난·안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. - 서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEYmQ2RjljUkxkRTRZQ3VQWV9UZGtNWnlWU0thQ2otR1Z5aXpOLUdzOU5ZZXNBY2VHUkVfak9ZdU9mNk5La285ZW80SFdDX2hsMTREbkF2VVJPa2ItZFlCWENR?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:07:04 GMT",
-      "summary": "인공지능 학습을 통해 지자체의 재난·안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. &nbsp;&nbsp; 서울Pn",
-      "outlet": "서울Pn",
-      "outletUrl": "https://go.seoul.co.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T07:12:44.141Z"
-    },
-    {
-      "title": "타임X AI, 반도체 장비 리퍼비시 사업 첫 납품 완료 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83RGg1QnpyZjVNUXM2TnRtZkUzYmMyV2x0ekZDUk8wU3ZUYWNLNWo2akZSZEJCUVF3RzF0eE5PdW1kRS1qNDd3NGxZSEE5QQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:06:03 GMT",
-      "summary": "타임X AI, 반도체 장비 리퍼비시 사업 첫 납품 완료 &nbsp;&nbsp; 전자신문",
-      "outlet": "전자신문",
-      "outletUrl": "https://www.etnews.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-20T22:51:24.751Z"
-    },
-    {
-      "title": "김민석 \"호남 메가프로젝트 당력 집중…내란 청산 한 길로\" - 남도일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZEdlNE54bUY2bXB2c0VxVkh6ZlBUQURuQ0RqNk5nVkN2alRnTzNMdWxKaU1zYlI4dEhIdzFIR0VPMHAtbGctQWRXcWlnMDcyQUNFQW9YMFZ0NnVOTWNuZ2k3bEFaRDBBcTFJQdIBcEFVX3lxTE1na1h4Z1k2eEM0N3p0UW9TUlZZQWpqZDJKM0tpUUNCNlQyVmVDSTNQZnBQd1FwXzQ3NmkxOGFRLXNCMm1Nb0I5NUNUNVVmNU4yVnFWQlluNFgxQjRLN2F1VFNFcExxd0NCbDlRLTc2MXc?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:06:00 GMT",
-      "summary": "김민석 \"호남 메가프로젝트 당력 집중…내란 청산 한 길로\" &nbsp;&nbsp; 남도일보",
-      "outlet": "남도일보",
-      "outletUrl": "https://www.namdonews.com",
-      "source": "지자체 NPU 정책·사업",
-      "sourceIds": [
-        "local-government-npu",
-        "government-npu-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 7,
-      "firstSeenAt": "2026-12-19T14:39:20.724Z",
-      "lastSeenAt": "2026-12-21T01:12:02.793Z"
-    },
-    {
-      "title": "충북 지자체-반도체 선도기업, ‘충북 반도체 클러스터 지정’ 본격 시동 - https://www.kgdm.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12MGlfaEdLTU9NWGFxR1pWTEZkTUNUWGdCMzdJbmk4UF9CVk1SaTI2RG9iVzcwU2NvZ3FPVndNR3NDdUpxY1VLUHdXUmpUQkVkVVRfZG45c2lQRFZSSWVEQU5NckdUZw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:04:33 GMT",
-      "summary": "충북 지자체-반도체 선도기업, ‘충북 반도체 클러스터 지정’ 본격 시동 &nbsp;&nbsp; https://www.kgdm.kr/",
-      "outlet": "https://www.kgdm.kr/",
-      "outletUrl": "https://www.kgdm.kr",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-22T06:57:23.206Z"
-    },
-    {
-      "title": "[CES 2027] 딥엑스, AWS·에릭슨·가와사키·리퀴드 AI 모은다…김녹원 대표가 좌장 선다 - 테크수다",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRlRYSWdmRjFMYldKbUVHNVR0UXpIdTBqdmg4VHJPSEk5VWpSNjlqbWRUV0VwOUY1LWk1YVpKNFY2MXRySGUxTC1YMGFqSEVwWHJhOEdkam9NTEprX21oRll6c2F6U0dqa1pEVEJnNEQ3VXQ1WV9xODV0MlQyNUU1dG85S0VNZjRXTV9sdEFaTWZ4dmcxcVVRaUFJSUJucEFaX19R0gGoAUFVX3lxTE5OMzNCN3lRM3N1R3NYcWpqNEZmOFZHOE1aUk91M1M4UWhlZFpmd0c2R1JHNDZjYW53MUdFNnFKbzBRNTRLMmdaNTJLcDZIOVhMY3F6VW1fdmpuTkZNTUFPSUJSVGNZVVpmS2xkaHN2Tno0VWVaVHZKbDhudDBtN3VaV1dyS09fM2JGMHZxbjVCdl81T2NmRVFSYkFlSXpheUY2d3l6MXppWg?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:02:08 GMT",
-      "summary": "[CES 2027] 딥엑스, AWS·에릭슨·가와사키·리퀴드 AI 모은다…김녹원 대표가 좌장 선다 &nbsp;&nbsp; 테크수다",
-      "outlet": "테크수다",
-      "outletUrl": "https://www.techsuda.com",
-      "source": "딥엑스",
-      "sourceIds": [
-        "deepx",
-        "korea-npu",
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "딥엑스"
-      ],
-      "taxonomyHits": [
-        "딥엑스"
-      ],
-      "issueCategory": "NPU",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T07:12:44.141Z",
-      "lastSeenAt": "2026-12-19T08:37:06.530Z"
-    },
-    {
-      "title": "현대차그룹, 새만금 AI 밸리 사업 본격화…AI 데이터센터·태양광 투자협약 체결 - 이코노뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwM1VrZU1KRmY5TWszMjR5NE9OX0JaMnJPUi00elpmV2ZsM1RYRDI3QkZsN2FxS0JxX3BoM3NCeFJiVVFMdE8zd01nb2VCNXBHZEpWVUVLb1llQ0M5cEppQU1HaHhQbWR1dmNiWFdoaw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:02:04 GMT",
-      "summary": "현대차그룹, 새만금 AI 밸리 사업 본격화…AI 데이터센터·태양광 투자협약 체결 &nbsp;&nbsp; 이코노뉴스",
-      "outlet": "이코노뉴스",
-      "outletUrl": "https://www.econonews.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T05:47:00.502Z"
-    },
-    {
-      "title": "中으로 빼돌려진 엔비디아 AI칩 100개…폭스콘 직원들까지 연루 의혹 - 데일리안",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX1NlbHpEMVVFaC1SQ3B2RFF3NGxSOWxsbVJvLUJ2MmZOYnpxdnJmXzFnYTg1Mm1tVUFRREdoSjh6a2pxRTBzU004T1JjamJ5cFpiSmY4ZTFKZTg1Zlo2cmEwSHhnMFRNUkFwRjBLOUw5NGZIWlZZSENOYlJBTWg0M3VFdnNoM1o0NWI1VW5hWmpGYlZqaVZhZDh0MDFWakI3aXNiT0h4NlFKanJrR3QxaE1IV1Zpd3NVZ3JwWld4UkhxdXJCNHhTUk9Dd3ZQUUtpZjYzRXFLYjYwejYtZV8zbXFibWNmNk1hYmN3RWt3?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:00:00 GMT",
-      "summary": "中으로 빼돌려진 엔비디아 AI칩 100개…폭스콘 직원들까지 연루 의혹 &nbsp;&nbsp; 데일리안",
-      "outlet": "데일리안",
-      "outletUrl": "https://www.dailian.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T05:47:00.502Z"
-    },
-    {
-      "title": "中에 빼돌려진 엔비디아 AI칩 100개…폭스콘 직원들까지 연루 의혹 - 데일리안",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX1NlbHpEMVVFaC1SQ3B2RFF3NGxSOWxsbVJvLUJ2MmZOYnpxdnJmXzFnYTg1Mm1tVUFRREdoSjh6a2pxRTBzU004T1JjamJ5cFpiSmY4ZTFKZTg1Zlo2cmEwSHhnMFRNUkFwRjBLOUw5NGZIWlZZSENOYlJBTWg0M3VFdnNoM1o0NWI1VW5hWmpGYlZqaVZhZDh0MDFWakI3aXNiT0h4NlFKanJrR3QxaE1IV1Zpd3NVZ3JwWld4UkhxdXJCNHhTUk9Dd3ZQUUtpZjYzRXFLYjYwejYtZV8zbXFibWNmNk1hYmN3RWt3?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:00:00 GMT",
-      "summary": "中에 빼돌려진 엔비디아 AI칩 100개…폭스콘 직원들까지 연루 의혹 &nbsp;&nbsp; 데일리안",
-      "outlet": "데일리안",
-      "outletUrl": "https://www.dailian.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies",
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T07:12:44.141Z",
-      "lastSeenAt": "2026-12-20T22:51:24.751Z"
-    },
-    {
-      "title": "The Indonesian AI startup that won’t die - Tech in Asia",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2Jkel9kU2J2RXExR3JDUXpuU2g5MmVXdm5GOHVQcnVJUG9QckF4OUg3MXN3MXVtc256QWJCOGVzY3BjUXdvcGVwS01taFBwU2Nac19zNGNKbFhVUnBXSTRBVUtFQ0p2ekRnWFZ2ZHg0OU80VWdxaWtIRVdjVk01NVMzNkw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 03:00:00 GMT",
-      "summary": "The Indonesian AI startup that won’t die &nbsp;&nbsp; Tech in Asia",
-      "outlet": "Tech in Asia",
-      "outletUrl": "https://www.techinasia.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-18T05:47:00.502Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
-    },
-    {
-      "title": "해커 잡는 '특사경' 생긴다…과기정통부·KISA에 수사권 부여 추진 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CMnVRbjlxZlhWX2lMTF8wQUw5T3lTbzBhREFsVWZtZEktTmF4ZzgySlYwb051Q3RjaW5adm5BblNRTzNEb0hFUG9xSTdkeGtPcGUtTG5wZnprY2lvMTNwMXRxcjM0Zms?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 02:59:31 GMT",
-      "summary": "해커 잡는 '특사경' 생긴다…과기정통부·KISA에 수사권 부여 추진 &nbsp;&nbsp; 뉴스1",
-      "outlet": "뉴스1",
-      "outletUrl": "https://www.news1.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "",
-      "score": 21,
-      "firstSeenAt": "2026-12-18T07:12:44.141Z",
-      "lastSeenAt": "2026-12-21T01:12:02.793Z"
-    },
-    {
-      "title": "현대차그룹 ‘새만금 AI데이터센터’ 투자 10조원으로 늘렸다 - 뉴스;트리",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uX3lsQ1FiVENMZ1U0X3NVWVB1amVoVVp5cy1HR0FiWUdWR3J1clcyOVcwM0NYYWhwLVNhM2RuOUpIMWRJT3AtRVF1LU5VZVZhZ1FZd2lrRGFDTnFSbFBzMFdn?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 02:58:48 GMT",
-      "summary": "현대차그룹 ‘새만금 AI데이터센터’ 투자 10조원으로 늘렸다 &nbsp;&nbsp; 뉴스;트리",
-      "outlet": "뉴스;트리",
-      "outletUrl": "https://www.newstree.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-21T01:12:02.793Z"
-    },
-    {
-      "title": "Micron Posts Record Operating Profit of 70 Trillion Won on AI Demand - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEFOdEV1RVl2RkNXZWZ6RV8wNVowOGFDNzlIc3dJb0J2RFp4LUI4TGJJOWF6QkhpLU8zZUxxQy12Z01Ja0R0LWFPRExFbFVPU1FPZEdqMVZyazFpZzJNR29rRHBDUkdYOHAzYmVqSEpBVE5PeDVZZjUyd2JjTURTMTI1azFIempE?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 02:56:40 GMT",
-      "summary": "Micron Posts Record Operating Profit of 70 Trillion Won on AI Demand &nbsp;&nbsp; 조선일보",
-      "outlet": "조선일보",
-      "outletUrl": "https://www.chosun.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global",
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-21T01:12:02.793Z"
-    },
-    {
-      "title": "삼성전자, 2027년 HBM 출하량 1위 전망…점유율 40% - Counterpoint Research",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOWowTGZ3ZTR0Q2ZsYmpHRU5oRHhWeVBrZjZTR2hoQzBQWmNkM3lGY0wwU3o3OFBxSklydHlxV1dUeEo0LWY0RUlxWkJaMzhISUgyVlU5WDJGcGNlbFlNZUw3Y0pfUkZYc0o3M2ZlV0ZQRnpFQUctZ0lwYTNwZGlBZlBYRFhabzVr?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 02:56:36 GMT",
-      "summary": "삼성전자, 2027년 HBM 출하량 1위 전망…점유율 40% &nbsp;&nbsp; Counterpoint Research",
-      "outlet": "Counterpoint Research",
-      "outletUrl": "https://counterpointresearch.com",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T07:12:44.141Z"
-    },
-    {
-      "title": "Google ignored internal safety warnings before launching AI chatbot for children: Report - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWRIcDNrYXpuREhKd09vTFNleGVqVmRoUWlfel9MQ1J6aHZZVWNURkFQZG41MDFNLXdTa19WZ091Vi1UVW5pdnVpVm1PRFFnV0ZxNGxrZGx4SHBmRWpIRU9UVVFLTnVNOTBJWnp1S3otRXlPdFVoYmRjWEZEUXFzS3ZrWXBrVVQyUmp4Z1NLVFpBbF9ONHZiZ055UTgzUHhud0gySlY0dDFEUXFUWUlIRUJSTTBRU183UnptOUp5Y1ZFQWFXbVREZF85akVDWlVH?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 02:56:34 GMT",
-      "summary": "Google ignored internal safety warnings before launching AI chatbot for children: Report &nbsp;&nbsp; Anadolu Ajansı",
-      "outlet": "Anadolu Ajansı",
-      "outletUrl": "https://aa.com.tr",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T07:12:44.141Z"
-    },
-    {
-      "title": "“中 기업, 엔비디아칩 밀반입 새 우회로로 한국”…동남아 막히자 한국·동유럽으로 경로 변경 - 미주중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DeU5KSWt6Y1RDWDRTMlJDMzhRa0RIRkRDdml3V1hYOE5SZFp5TnBJNWlQLWxHcXFpRlREeGY3Rms2NmtQX2p2Wi1JVmIzNHpPUFZvNjcxS2RsMVpvYkw3Ykp3?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 02:56:00 GMT",
-      "summary": "“中 기업, 엔비디아칩 밀반입 새 우회로로 한국”…동남아 막히자 한국·동유럽으로 경로 변경 &nbsp;&nbsp; 미주중앙일보",
-      "outlet": "미주중앙일보",
-      "outletUrl": "https://www.koreadaily.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
     }
   ]
 }

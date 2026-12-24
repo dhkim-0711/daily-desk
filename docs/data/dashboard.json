@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:58:03.426Z",
+  "generatedAt": "2026-12-24T11:24:26.539Z",
   "news": {
     "articles": [
       {
@@ -153,27 +153,6 @@
         "score": 29
       },
       {
-        "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 - 과학기술정보통신부",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hM1RqeUFUS3RVcTZMTXZ5WHB2X1ZCbE9xWGZ2RjMycThnTVJsWVh1V3BpRFEwdk5VdmpRSDQwTzZFUnUxbjRaRHZ5LUxFRUl5MnhnNDZOYzRPV1IwTldtaFJNYnJQNUFJZkF6eUF4NTZBOE1BaGIyUFg2YkhVbDA?oc=5",
-        "publishedAt": "Thu, 24 Dec 2026 06:15:11 GMT",
-        "summary": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 &nbsp;&nbsp; 과학기술정보통신부",
-        "outlet": "과학기술정보통신부",
-        "outletUrl": "https://www.msit.go.kr",
-        "source": "정부·공공기관 공식자료",
-        "sourceIds": [
-          "official-korea-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책",
-          "투자·M&A"
-        ],
-        "issueCategory": "AI시장",
-        "score": 29
-      },
-      {
         "title": "제논, 코스닥 상장 첫날 공모가 대비 250% ↑…AI 플랫폼 사업 확대 - 테크월드",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HMjA3enpydmpSMWpwVDdYUGVqRFB2VGlrd1ZqUEtqVUdLcjYwQTVzN1JlcVlYYThKOXlJeVo3ZmlOQlFqYWpTR3RoeC04TjFqVV8xcWFYd214UEhjMC1yQldxeDcyYWV3?oc=5",
         "publishedAt": "Thu, 24 Dec 2026 04:40:37 GMT",
@@ -268,10 +247,10 @@
         "summary": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발 &nbsp;&nbsp; 한국시사경제",
         "outlet": "한국시사경제",
         "outletUrl": "https://www.hksisaeconomy.com",
-        "source": "NIPA·과기정통부 정책",
+        "source": "국내 NPU 기업",
         "sourceIds": [
+          "korea-npu",
           "nipa-msit-policy",
-          "government-npu-policy",
           "npu-commercialization"
         ],
         "sourceLang": "ko",
@@ -291,12 +270,12 @@
         "summary": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발 &nbsp;&nbsp; 아시아통신",
         "outlet": "아시아통신",
         "outletUrl": "https://newsasia.kr",
-        "source": "국내 NPU 기업",
+        "source": "리벨리온",
         "sourceIds": [
-          "korea-npu",
           "rebellions",
           "msit-ai-chip",
-          "ai-chip-public-program"
+          "ai-chip-public-program",
+          "government-npu-policy"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -306,6 +285,27 @@
           "NPU"
         ],
         "issueCategory": "NPU",
+        "score": 28
+      },
+      {
+        "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 - 과학기술정보통신부",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGFvUXhHTnZnSG00SU16X3F2SThXTTlTYUhXSTdjOVgwdklydWMySTVBREpudVBfa2N2aVB6OVBWMEJRSGJZNDRvWVRYalM3VmRybjB2RXFyNjhnZDlienFMMk9YeGFDYk5LbWhuMHcxRWxTLXByN2JqUFFIQnJ6c1JNZE5VbkpNNzRjSlRkY1NhdzEwVHc?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 04:34:08 GMT",
+        "summary": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 &nbsp;&nbsp; 과학기술정보통신부",
+        "outlet": "과학기술정보통신부",
+        "outletUrl": "https://www.msit.go.kr",
+        "source": "정부·공공기관 공식자료",
+        "sourceIds": [
+          "official-korea-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
         "score": 28
       },
       {
@@ -462,27 +462,6 @@
         "score": 27
       },
       {
-        "title": "국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 - 과학기술정보통신부",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0g3Z3pwSnpvSmFyZ3VKWkpDendaYkZlQzFNcFVnaUllUTZ3TnZrc0c2YzhnUWlmeUZaRzZzZUFpWnNKWXRkeFh2X0tCbDRsNGNQRUNDc2Vrc3lZYTFJcFlqZVhnNzlmWm5XV0FQZGpZb1p5elJpUVVQejZfREZ3MEtlNUFFT0MtV1VabXhUbjM3aTZSWWc?oc=5",
-        "publishedAt": "Tue, 22 Dec 2026 07:49:11 GMT",
-        "summary": "국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 &nbsp;&nbsp; 과학기술정보통신부",
-        "outlet": "과학기술정보통신부",
-        "outletUrl": "https://www.msit.go.kr",
-        "source": "정부·공공기관 공식자료",
-        "sourceIds": [
-          "official-korea-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책",
-          "NPU"
-        ],
-        "issueCategory": "NPU",
-        "score": 27
-      },
-      {
         "title": "과기정통부, SKB AI 인프라 분할 인가 … 통신망 4.17조 투자 조건 - 뉴데일리 경제",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80MUNGbmk2bmFxNkE0WTFHZDZGV2UwRmR5cTgtV0V4eTB2OEdiOEs3TnhXUG52Nk9EaFhyT2Fla1pUdUJfTWVkUzgxSzIwREMzUERkRE1PMUVySU02dmNjVllLRWtsOVp5TzhCS0dJbXFULWdVQ0NHN09DTdIBgAFBVV95cUxQSjhqNGVraUE3RDk2OWExM0dINlpRWmVrcm15VDdNLUJZU1IwZTRad1BKQWJDaWx5OHcxVWo5UHBzRDNaRjN5T3JqdU9XcVJWWWZkc29jRjcwMmU4Y3lFYkNYUUpYUHB1c1d0MkI5Mk5LTWdidUx6cjF0LWNENWw0QQ?oc=5",
         "publishedAt": "Tue, 22 Dec 2026 07:17:13 GMT",
@@ -504,15 +483,36 @@
         "score": 27
       },
       {
+        "title": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 - 글로컬저널",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vaktMLTBrUFdscklVeEdQZWN4aXY4UXQ4dXJwMEIwX2dsNXlGWDc1UEQwM3ZOV09vNGhVY0JaVHBBenhEZEFNT0l1LXJtUDYybHh6dGxVWXAzY3RCMDFYMzZSMmExNVR1LTBN0gFvQVVfeXFMTjVUMlJFeHQ3aHJUZEVoRW52QTV4aFVYVWlQaXVWc0loU2tZNGd6aWFUNllxZ3kzaTdSMzlMWnk5dkdEa1ZtOC0zYkstQ01NSmVQbGZPV3hEYWE0REIxaVBMQnVuSTdia3ZnYW83bG84?oc=5",
+        "publishedAt": "Tue, 22 Dec 2026 05:19:15 GMT",
+        "summary": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 &nbsp;&nbsp; 글로컬저널",
+        "outlet": "글로컬저널",
+        "outletUrl": "http://www.glcjournal.com",
+        "source": "AI반도체 공공사업",
+        "sourceIds": [
+          "ai-chip-public-program",
+          "government-npu-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책",
+          "NPU"
+        ],
+        "issueCategory": "NPU",
+        "score": 27
+      },
+      {
         "title": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 - https://www.climatepol.com/",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNcE5IQXl1NmxhNmlSX0l0QllWYmgzNWxyS3VjazZ5VHBGbk85R3lRNlZveTlNSnZFN2UzZmRDbU5haG9Hdm1RMUJwNjFEazl4SGZlYjNGUTdnc2t5V1FDSDJQdmNxaXdzSzFLSg?oc=5",
         "publishedAt": "Tue, 22 Dec 2026 05:19:15 GMT",
         "summary": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 &nbsp;&nbsp; https://www.climatepol.com/",
         "outlet": "https://www.climatepol.com/",
         "outletUrl": "https://www.climatepol.com",
-        "source": "정부 NPU 정책·예산",
+        "source": "지자체 NPU 정책·사업",
         "sourceIds": [
-          "government-npu-policy",
           "local-government-npu"
         ],
         "sourceLang": "ko",
@@ -526,15 +526,15 @@
         "score": 27
       },
       {
-        "title": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 - 글로컬저널",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vaktMLTBrUFdscklVeEdQZWN4aXY4UXQ4dXJwMEIwX2dsNXlGWDc1UEQwM3ZOV09vNGhVY0JaVHBBenhEZEFNT0l1LXJtUDYybHh6dGxVWXAzY3RCMDFYMzZSMmExNVR1LTBN0gFvQVVfeXFMTjVUMlJFeHQ3aHJUZEVoRW52QTV4aFVYVWlQaXVWc0loU2tZNGd6aWFUNllxZ3kzaTdSMzlMWnk5dkdEa1ZtOC0zYkstQ01NSmVQbGZPV3hEYWE0REIxaVBMQnVuSTdia3ZnYW83bG84?oc=5",
-        "publishedAt": "Tue, 22 Dec 2026 05:19:15 GMT",
-        "summary": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 &nbsp;&nbsp; 글로컬저널",
-        "outlet": "글로컬저널",
-        "outletUrl": "http://www.glcjournal.com",
-        "source": "AI반도체 공공사업",
+        "title": "국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 - 과학기술정보통신부",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLTFTVjJsR3preXExemJhMmZYZW54X0U1RDBNNDl6UDFLbW5RNWlKUzNZaWF1MHAxZF9UcElUVG1lSFlzOUFiRXdnSW1LQWFId2E3MVd2WUJpLVRhUXloa3ZKNzI3bUxhNVZxWDNSLUxWc2owbVJOMl9PMjBEX1lZNWw0SmprcUVaMjVmdmFteXZsaTRvaFE?oc=5",
+        "publishedAt": "Tue, 22 Dec 2026 02:56:05 GMT",
+        "summary": "국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 &nbsp;&nbsp; 과학기술정보통신부",
+        "outlet": "과학기술정보통신부",
+        "outletUrl": "https://www.msit.go.kr",
+        "source": "정부·공공기관 공식자료",
         "sourceIds": [
-          "ai-chip-public-program"
+          "official-korea-policy"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -590,6 +590,30 @@
         ],
         "issueCategory": "정책",
         "score": 27
+      },
+      {
+        "title": "Fujitsu to support Google Cloud air-gapped playbook for offline AI and sovereign cloud workloads - Telecompaper",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaW9VN0FDdWNJa3JxM0NSTlFoRDhpZlp6UTlTb2dLSTYyVC1nRkEySDdRczZSTmpZTldWWVRqaC1FWkNyYkhPbUVJUzhNa1FLamdUTGNXdF93TXVPYktKUTF4QnJrU3ZfMWs0UHJTeWlqOTA1Z3BwYVZIU1hPWmdzUk1rTmExdE1BdE1wUXlKWk5qLW1oQjlrdzk1X3dNSG11N3RuR3dBZFRFWm52SmRlT0ROTXZOWkJock5Zd3VWUWdiNlRZT3RSLUtqcnprbGQtTEhZVGxR?oc=5",
+        "publishedAt": "Thu, 24 Dec 2026 11:21:20 GMT",
+        "summary": "Fujitsu to support Google Cloud air-gapped playbook for offline AI and sovereign cloud workloads &nbsp;&nbsp; Telecompaper",
+        "outlet": "Telecompaper",
+        "outletUrl": "https://www.telecompaper.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI인프라",
+          "Google",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "AI인프라",
+        "score": 26
       },
       {
         "title": "Japan's Mercari Moves AI Inference to TPUs, Cutting Batch Processing Costs 9% and Building in 2 Weeks Instead of 6 Months - BigGo Finance",
@@ -894,8 +918,9 @@
         "summary": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박 &nbsp;&nbsp; AI타임스",
         "outlet": "AI타임스",
         "outletUrl": "https://www.aitimes.com",
-        "source": "국내 메모리·AI 인프라",
+        "source": "해외 빅테크 국내 보도",
         "sourceIds": [
+          "korea-global-ai-companies",
           "korea-infrastructure"
         ],
         "sourceLang": "ko",
@@ -1879,6 +1904,29 @@
         "score": 24
       },
       {
+        "title": "Micron vs. AMD vs. Nvidia: Which AI Stock Delivered the Best Returns in 2026? - CryptoRank",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGItelNfcTNrYXpXY01tcHlGYmZaVW4zMWpRV1lQdk5QRVdhVFBEQy13RDUzRHlwZTVRVzB4SVBIMXBpU2hhTWtCYUhqX1NlaHRhT2xVaVFlbkpSdFozNTVVZEQwSnZuTGJEaDNhOFF3VTNNWkxDV2xvZnNfQlR6UVQ0a3ZKbGRubktXSzhGdnBwV3VDMnJaN0k3XzhNcUZ2V1ZtSkxUallYdUFDQTFFYw?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 22:29:49 GMT",
+        "summary": "Micron vs. AMD vs. Nvidia: Which AI Stock Delivered the Best Returns in 2026? &nbsp;&nbsp; CryptoRank",
+        "outlet": "CryptoRank",
+        "outletUrl": "https://cryptorank.io",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA",
+          "AMD"
+        ],
+        "taxonomyHits": [
+          "NVIDIA"
+        ],
+        "issueCategory": "AI시장",
+        "score": 24
+      },
+      {
         "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027? - 24/7 Wall St.",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeUZqZzBmR0J2Vi1oeUpSMUNYeDJvRC1JZ29XNWFHN0E4dVk0clJZYUhHazVLaU8xbXZiUElRZlhvUGZneE5DLXpxV000VllISjRiY1FoX21nOGFKd2dUMzJSR1Q0MmRtTkRVRklmeVREV1VEVzhUSVlIZC0zYXAyVHZEdXdPc2F3M0pUeFBQZzZjNWg4VlFVV2NOUGV1ZG4xSHRGSjBUbTUxeEVGdWdrcTNSOWtUbGVLLXlnMUhKRkUtYkhaYTFkOXRuWEZ2QWx3aGdHZVdB?oc=5",
         "publishedAt": "Wed, 23 Dec 2026 18:00:00 GMT",
@@ -2348,7 +2396,6 @@
         "source": "국내 NPU 기업",
         "sourceIds": [
           "korea-npu",
-          "korea-ai-market",
           "npu-commercialization"
         ],
         "sourceLang": "ko",
@@ -2412,6 +2459,29 @@
         ],
         "issueCategory": "AI시장",
         "score": 24
+      },
+      {
+        "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup - Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQa0I5UlVNODM2LUhxYUthWXN6RTBEQTFxOTk2VW5MdjdXSlp2ekQySVpoMVRMSFBaNFRQdXB0ZWV1SjJUd0FMRVlwSklQNFgxY2lGdUltTHdBeDZjd1NQOUM4ZFMxUDhDWnU2NzdiLXVMUGJ3TzQzMVlKQXJnUXFaQnI1TlRreXh5ZzFFaGxsMWxmUVlsWk9KT2ZMZUtyajJJNHNkRnNPNmROYzdMTDJlUTVpZE8tYXlhM1Z2Y0xQdko3ZFpmZnJUcFZpVmdpSE5Rb3JfTkhxeXlrTDkydXhqMjZ4X1JXVXR2NmpJM1VKRDF4dDEtUHhWQVZPSWpHUUJmRlh6RW5FbHM2RVUzdEdQMDBvbHYyOUZpZnJuanRhaFB6M1lOOW9oNTQ1WTg?oc=5",
+        "publishedAt": "Thu, 24 Dec 2026 11:00:00 GMT",
+        "summary": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup &nbsp;&nbsp; Tom's Hardware",
+        "outlet": "Tom's Hardware",
+        "outletUrl": "https://www.tomshardware.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
+        "score": 23
       },
       {
         "title": "Google unveils a supervisor that checks every move AI agents make - Pasquale Pillitteri",
@@ -2483,12 +2553,12 @@
         "score": 23
       },
       {
-        "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth - Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbzhKUlFzYWpkTlEyRTItUzZvV3pfVF85dXNpZlVUV01Jckh2cVBkUEJHMGJ2Z3F4dVlkb1M0Si1Hci1LMFVCOXZja0tUM0NUajhMdGJ6U1p4WGtkRXlEWWpyMFNkVnk5c21KcWx2ZTFZTmI0dXRMa25sX2NIc0NHY2ZCQUxIQ2oxS0dKcGdSYy1PWFIzb1E?oc=5",
+        "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth - Proactive financial news",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPd2Rfcjg4WXExX3FIY3pscDc0d0FjSXMyOW5QLWlDYURiWVVzb2hMUktoOHczMll3VWkxblhjS3VEbVlvYnZkZGNBUFlaUHgzc3dOVlItQVJ6clFqM19jREwxQkg2a2Z5SkdZZ3NtanlpcmxWbjNNLURlSzFXVTNQdkFwUjR5T0hxcnJlTmhXeEdNNnNTekV6YXVJM0ZodFVrOFdzUU1tMEVySEpqMGlKWmxpRGRmdmkwRFBkY1V2XzBEU0xtN3JvUmZ5NEZ4Y2pLQWZjeExKRkNyOWc4R2NKRzFlQ2hDa1BBcjdNY18xZXB3ZVpITS12ZlZGdVUyR1B6ZkE?oc=5",
         "publishedAt": "Thu, 24 Dec 2026 10:30:00 GMT",
-        "summary": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth &nbsp;&nbsp; Yahoo! Finance Canada",
-        "outlet": "Yahoo! Finance Canada",
-        "outletUrl": "https://ca.finance.yahoo.com",
+        "summary": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth &nbsp;&nbsp; Proactive financial news",
+        "outlet": "Proactive financial news",
+        "outletUrl": "https://www.proactiveinvestors.com",
         "source": "Google AI 이슈",
         "sourceIds": [
           "google-ai"
@@ -3062,12 +3132,12 @@
         "score": 23
       },
       {
-        "title": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan - StreetInsider",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMDhUa3c5cXloU0hKSkt6WE5pdzNKYl9VMDFjU0NTa3EtM0hzMGl6NnBlU1FPaGtMXzU2M1pxbTdzcTBYakI1bGJhcFhTMktnSU1zaGFPckdnSFctV01VX1dRTFBGcEdSVlQ3Wng1TUR3OEhWQk1QWnI3U3BudDRtalQyX0pFa2RaemN0UldMWWxTXy1SY2ZwU2JCdVNnamFsalFxWW9zYWM1aVU4UU00YXkyQzdFZUVBQzlGdzFEcTg0VWZ6S0dmZXVXQnZhZms3ZE1UdS1WTXpFR25Fdi16QkJvZ0JsOHJtVWFwQXZBbkNpdGNyVVlGSTZ3?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 21:13:20 GMT",
-        "summary": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan &nbsp;&nbsp; StreetInsider",
-        "outlet": "StreetInsider",
-        "outletUrl": "https://www.streetinsider.com",
+        "title": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan - Yahoo Finance Australia",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDJITXZpT3M5MHhaVFpPYmJhc2JUdF9FWEhuNTVSTko2d3Y2LXhiUnZ5QnJ6U0puNUhWNXU5ejdiT0NlY08wcm1JM1RndkRwQUk0SkF2Y2hOM0w3TEdlOWJhc1h6blN4YTVURDI2ZVFwSGNjeFhlbnpFY1lSXzBidHcyX3hvTFNUUUJWTlVn?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 21:06:00 GMT",
+        "summary": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan &nbsp;&nbsp; Yahoo Finance Australia",
+        "outlet": "Yahoo Finance Australia",
+        "outletUrl": "https://au.finance.yahoo.com",
         "source": "해외 정책·투자",
         "sourceIds": [
           "global-policy"
@@ -3432,29 +3502,6 @@
         "score": 23
       },
       {
-        "title": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 10 Years? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTBMMElteUQwM3UwSjFJM1ZqRjE3U3Z6clJSTG0wVENFak1PT0d5T2wtWGUzVkRRQmlzUkRWenFlcmZPYXNnYkMzWmQ0MDJyMDJIX2dyYXZsN2NiTC1WN2hwOEZfYzlwVHVhbkRRYUNlUWh5bjFzMkhZSU4xLTVDUkdhaEJMU2RwWUhDYXFKSEhhcGtqdXU4?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 15:20:02 GMT",
-        "summary": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 10 Years? &nbsp;&nbsp; Yahoo Finance",
-        "outlet": "Yahoo Finance",
-        "outletUrl": "https://finance.yahoo.com",
-        "source": "AI 서비스·클라우드",
-        "sourceIds": [
-          "ai-agents-cloud"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "AI인프라",
-          "Google"
-        ],
-        "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
         "title": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 10 Years? - Nasdaq",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnU2aVc5cEZMOUhtZFVDTEl0anRCdFFEc1dUU1ZpbTI1QlM4Zy13T19XaFd4LXFVblByM25MdWFIRUlGSGpMcGdHMzJuRWNUTlZrWjFJTHl1ZGlUVGRYaGhEWXVidUlJWFNReXI4ckhuSFhNMWNXZDBVRUJ6Ym9seGpFZnJjTVNpZ0hwQVVUMVdwZjRfY2d1dk1Wa1c?oc=5",
         "publishedAt": "Wed, 23 Dec 2026 15:20:00 GMT",
@@ -3613,29 +3660,6 @@
           "Google"
         ],
         "issueCategory": "AI인프라",
-        "score": 23
-      },
-      {
-        "title": "Smugglers ship Nvidia Blackwell GPUs to China as 'e-waste scrap - Dealroom",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzM0U29VMVhZd084bktNQ0NHZl9aSWZ4UGQzSTdBVnlEWVVCeEpKaVRxZ3RPRmRYYjBBd2ZsbkZhQlhXSDZrSnZWQ2c5a1R0TUw5d1VLcHItLVJDWEwtLVdDYXZ5S25sRzdNcWRIcTl0TDQtTDh0V0RLSzJFQTBDTnppS3lNM2F6QjFXX0pOSXhYYmxNYTZKSEtmNjE?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 13:03:50 GMT",
-        "summary": "Smugglers ship Nvidia Blackwell GPUs to China as 'e-waste scrap &nbsp;&nbsp; Dealroom",
-        "outlet": "Dealroom",
-        "outletUrl": "https://app.dealroom.co",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "수출통제·공급망",
         "score": 23
       },
       {
@@ -4005,29 +4029,6 @@
           "Google"
         ],
         "issueCategory": "AI인프라",
-        "score": 22
-      },
-      {
-        "title": "A Google DeepMind Leader Explains His Beef With Personal AI Agents - Business Insider",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWMzUmpLbVhBbWpiZk1faVBNdWJKQzJ5OXVseEdPODR0dElFVHZBS3o5YmpnMlAwTU1qaWZRUkdrdDcxR2U4MkhZZFRZLTMxUjJSTDR6emswcGEtak5NQWw1QVVWblRRWDFSQnZEZ05qQUl0aXZwT2llS1hjOVJtUTRzR29Ld2dDX3dmSGRYRFc1di1VZndIVGMtc3pZNnBKRUh2VlU5RjJtZG80bHc?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 06:52:00 GMT",
-        "summary": "A Google DeepMind Leader Explains His Beef With Personal AI Agents &nbsp;&nbsp; Business Insider",
-        "outlet": "Business Insider",
-        "outletUrl": "https://www.businessinsider.com",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "AI에이전트",
-          "Google"
-        ],
-        "issueCategory": "AI에이전트",
         "score": 22
       }
     ],
@@ -6827,7 +6828,7 @@
         ]
       }
     ],
-    "generatedAt": "2026-12-24T10:58:00.066Z"
+    "generatedAt": "2026-12-24T11:24:24.228Z"
   },
   "briefing": {
     "date": "2026년 12월 24일 목요일",
@@ -6988,27 +6989,6 @@
         "score": 29
       },
       {
-        "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 - 과학기술정보통신부",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hM1RqeUFUS3RVcTZMTXZ5WHB2X1ZCbE9xWGZ2RjMycThnTVJsWVh1V3BpRFEwdk5VdmpRSDQwTzZFUnUxbjRaRHZ5LUxFRUl5MnhnNDZOYzRPV1IwTldtaFJNYnJQNUFJZkF6eUF4NTZBOE1BaGIyUFg2YkhVbDA?oc=5",
-        "publishedAt": "Thu, 24 Dec 2026 06:15:11 GMT",
-        "summary": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 &nbsp;&nbsp; 과학기술정보통신부",
-        "outlet": "과학기술정보통신부",
-        "outletUrl": "https://www.msit.go.kr",
-        "source": "정부·공공기관 공식자료",
-        "sourceIds": [
-          "official-korea-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책",
-          "투자·M&A"
-        ],
-        "issueCategory": "AI시장",
-        "score": 29
-      },
-      {
         "title": "제논, 코스닥 상장 첫날 공모가 대비 250% ↑…AI 플랫폼 사업 확대 - 테크월드",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HMjA3enpydmpSMWpwVDdYUGVqRFB2VGlrd1ZqUEtqVUdLcjYwQTVzN1JlcVlYYThKOXlJeVo3ZmlOQlFqYWpTR3RoeC04TjFqVV8xcWFYd214UEhjMC1yQldxeDcyYWV3?oc=5",
         "publishedAt": "Thu, 24 Dec 2026 04:40:37 GMT",
@@ -7070,6 +7050,31 @@
         ],
         "issueCategory": "AI에이전트",
         "score": 28
+      },
+      {
+        "title": "Galaxies Funding: BRL 23M Seed Led by Google AI Futures Fund, Monashees and DGF for Synthetic Personas - AI Funding Tracker",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5URGlQbExtR3RTcThCNFNwVUlETjg4ZG5ub1AtWWRqLUpxYW9xcnF1TlRuS3NncHAxN2F0eTZQb2tCdHZ3TGZURU81bjdwM2pabHl0VHVnMk95QQ?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 10:30:00 GMT",
+        "summary": "Galaxies Funding: BRL 23M Seed Led by Google AI Futures Fund, Monashees and DGF for Synthetic Personas &nbsp;&nbsp; AI Funding Tracker",
+        "outlet": "AI Funding Tracker",
+        "outletUrl": "https://aifundingtracker.com",
+        "source": "AI 투자·자본시장",
+        "sourceIds": [
+          "ai-investment-market"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI시장",
+          "데이터센터",
+          "Google",
+          "투자·M&A"
+        ],
+        "issueCategory": "AI시장",
+        "score": 28
       }
     ],
     "signals": {
@@ -7096,7 +7101,7 @@
         ],
         [
           "AI에이전트",
-          28
+          27
         ],
         [
           "파운드리·패키징",
@@ -7126,15 +7131,15 @@
         ],
         [
           "Google",
-          46
+          45
         ],
         [
           "NVIDIA",
-          43
+          44
         ],
         [
           "AMD",
-          5
+          6
         ],
         [
           "Broadcom",

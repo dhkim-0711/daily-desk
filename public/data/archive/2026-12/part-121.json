@@ -1,7 +1,457 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-24T10:58:03.426Z",
+  "updatedAt": "2026-12-24T11:24:26.539Z",
   "articles": [
+    {
+      "title": "AMD brings its AI inference-tuning tool to select Radeon GPUs and Ryzen AI Max - Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkJjT0JfQmpqRlFvQm0xRU10dENaeEZoelFxY0l0cVA0NVdfMnpLS0gzT1R6MTl5dmM2UkpZMWFJczhlRk13SWM1YlFCeTNDb3lmM2JDXzdJVVRPM3U0Q3VyeWlDeG8tOHdYei1sMlJ5cmhpTjRPMWFxcFhab3JyeTR1RVhyX2Jvak52M2c5eFJTVmJUUTVoNkE0eW1VcUVteXNqSWZxMkxRUENrWndKMS13?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:48:18 GMT",
+      "summary": "AMD brings its AI inference-tuning tool to select Radeon GPUs and Ryzen AI Max &nbsp;&nbsp; Superpower Daily",
+      "outlet": "Superpower Daily",
+      "outletUrl": "https://superpowerdaily.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "추론"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-18T07:12:44.141Z"
+    },
+    {
+      "title": "마이크론·AMD 웃고 엔비디아·샌디스크 울고…엇갈린 반도체주 무슨 이슈 있나 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRTTNEei01UmpwU2VSMlUwanVBWDQza0h3OU9wanZ0cGtkN3lYUHl5WWlOOVlzX1JnQ08xTDBHb2M1RmoxYlRJQ2lhZGVDQktld1lPUGhMRjR5NHh0NV8wdFhvdjUwT0wtc1REVW5iN0p4SlHSAXdBVV95cUxPWDZ1N3UzWXhHekkyMlJ0TlZNanBOUVRkQWRTSkZrdVZkU0g5UWtpZVNWYnNkRzM1Q3RORWRfZjZKTkZaZDBJOVNOUXZsV1lwUFVydFgydlBWY0N2RmthU01QaVZDRENEU0RDX18zX1hVZ0hiZWxTYw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:48:08 GMT",
+      "summary": "마이크론·AMD 웃고 엔비디아·샌디스크 울고…엇갈린 반도체주 무슨 이슈 있나 &nbsp;&nbsp; 핀포인트뉴스",
+      "outlet": "핀포인트뉴스",
+      "outletUrl": "https://www.pinpointnews.co.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA",
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-17T02:17:58.685Z"
+    },
+    {
+      "title": "Five questions enterprise leaders should ask about AI agent governance - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNE51eUowT29xZWZnZDZSb1RVTVF2dWt2amw1MlBHNEFzdXhkMUJPODZTeDViR3VRbUFKSlp0SFB2dVd4c2RqeWRGam5oTUlIbGxRa0l0QkhrcUlpLXlLeVdReDRKQmN0M0RwTl8tUVc4SVUzWnhjbkVIZFhkMXBJRnV0MlZrN20xOXd2dVMzcV8wRzBSbjQ0bmlJLVJvRlAtSDl0cQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:42:37 GMT",
+      "summary": "Five questions enterprise leaders should ask about AI agent governance &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 26,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "Google Rolls Out Free Gemini Computer Use on Mac in Four Countries - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXd3blBqc1NrM1N0NkFrYXBCT0xHYjFGRk1Ed3hpV0pldWlJX0RFYlNqaFNKVjM4cXZmMlZ0SlpvRkZvZHRzYW1SWFZIM2dEMnJwLTd0V0E2R0tNUmszelNadVpjQndLTm40QXFZam8tVFdkZDlNRkIya0EyOGQ1ekw3SXJpMWFDN0dtdXZDc2ZEQQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:40:07 GMT",
+      "summary": "Google Rolls Out Free Gemini Computer Use on Mac in Four Countries &nbsp;&nbsp; Unite.AI",
+      "outlet": "Unite.AI",
+      "outletUrl": "https://www.unite.ai",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T01:35:09.068Z"
+    },
+    {
+      "title": "Nvidia seen offering Amazon BNPL as AI spending strains cash - Capital Brief",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnpXU1RsT2Z5clk1WGVMMXJndm54M0Y3ZnBaeldYdnVxX2cySEhuYTg2Y3ZsYVI0NFpBQXNiRDl2bDUxSy11RHRGWGExcHVjS1VsTGM0NV9KX3Vvdi1yN2h2dWE4UVh5WkluaXpkWktxMFkyb2FGa0FpMzYtaWlPOERYOGRnTlBkeERTc3ZKNERScEF0dnNZOFJDQW5qaGxMd0JrajRXNlJaQV9lMzdLQW5BeWlqcmF1OFZmUTlRMHVSSGV6ckxSVk9yWQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:39:31 GMT",
+      "summary": "Nvidia seen offering Amazon BNPL as AI spending strains cash &nbsp;&nbsp; Capital Brief",
+      "outlet": "Capital Brief",
+      "outletUrl": "https://www.capitalbrief.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI시장",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
+    {
+      "title": "Pueblo D60 students explored AI with Google experts - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1d6UnZiblg4Z0RaNnk0OUM1aUdCa2RzSUZjZzZSSVkwWnhkbGI3cEd0T0Uxb3haYXZjZ0pIN1cxQjAzRXhKY1hmY1NFZm95OUVYRUl5NnpsUmlHRHNpanhoRzc4Xy1OUjZDUGttUUQ2M1VVYS1IMGxfWUY5cXFSMkhtcllZNXVaVHR6R1MtSEtaNXFZ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:36:16 GMT",
+      "summary": "Pueblo D60 students explored AI with Google experts &nbsp;&nbsp; Yahoo",
+      "outlet": "Yahoo",
+      "outletUrl": "https://www.yahoo.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T04:45:10.350Z"
+    },
+    {
+      "title": "EU businesses see surge in AI adoption, doubling growth within a year - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB6VW9BSzZOWWVkRlUxM1NDdXVsb1VabmhTUkhmQW9KUDU5MkhZN2g2akN4LVZVeWdfN2NF?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:34:13 GMT",
+      "summary": "EU businesses see surge in AI adoption, doubling growth within a year &nbsp;&nbsp; Howl.Link",
+      "outlet": "Howl.Link",
+      "outletUrl": "https://t.co",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
+    {
+      "title": "2 AI Stocks That Could Be the Next NVIDIA by 2027 - Zacks Investment Research",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUt5ZllUY09WV3VZd3hVZmxHbFRBZHp2c1AyN3ZBRl9ZV0RucTJPeG02cS12SzR5U0pXdVVKMC13V2JfSC1BMjJqZjVXNXVxWktvNFZCa1lnZ0ZRRmo2ZDVTRmlsd0F4WlZxRnNILXY2UzJ1WFdZSHF4MEpqTjhRZ2d5dUx4TGhyUVpsV0VMSWh0TVY0?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:33:25 GMT",
+      "summary": "2 AI Stocks That Could Be the Next NVIDIA by 2027 &nbsp;&nbsp; Zacks Investment Research",
+      "outlet": "Zacks Investment Research",
+      "outletUrl": "https://www.zacks.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-17T10:55:15.224Z"
+    },
+    {
+      "title": "New York Times Enters AI Content Partnership With Google - Engadget",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd0ZDNWM3eVRSbldRRkVyNzAyd013WlBqZUdldEJSNFVnOF9ScjZ4cDNVanBpRTlNSUw1S3d0c1lEczBJM2RfZmYtOHVESlMxbklWOHltZ1NKVFZMblBEZ21jT2g2UVFjeEJlVVpZOWI3Q1pFYml0enYxWU1CV2d4NzVEbjFGak1FVlROQ1lyRG5uX1VW?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:30:36 GMT",
+      "summary": "New York Times Enters AI Content Partnership With Google &nbsp;&nbsp; Engadget",
+      "outlet": "Engadget",
+      "outletUrl": "https://www.engadget.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-15T19:46:35.108Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
+    {
+      "title": "Nvidia Falls Below $120 as AI Bubble Odds Hit 86% - NVIDIA (NASDAQ:NVDA) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlEtOTFmUktRMHNDVm5JczZTSkQ0bFpYRUVmQUw5VVJyZmtzeFVMN1RseFFGTjlPRVNjTUdyeVFOenE3VS1OU09KcTA0TVNMMXRCdTZ1aHBDTVEtRDFwVnVQMzZGZjBTWGJpZWZ2bjdKeUJCREh2QWl3b2xsckk5Y01TaTlfbWdNdk01cWEyUV9qQQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:30:07 GMT",
+      "summary": "Nvidia Falls Below $120 as AI Bubble Odds Hit 86% - NVIDIA (NASDAQ:NVDA) &nbsp;&nbsp; Benzinga",
+      "outlet": "Benzinga",
+      "outletUrl": "https://www.benzinga.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-15T19:46:35.108Z"
+    },
+    {
+      "title": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86% - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlEtOTFmUktRMHNDVm5JczZTSkQ0bFpYRUVmQUw5VVJyZmtzeFVMN1RseFFGTjlPRVNjTUdyeVFOenE3VS1OU09KcTA0TVNMMXRCdTZ1aHBDTVEtRDFwVnVQMzZGZjBTWGJpZWZ2bjdKeUJCREh2QWl3b2xsckk5Y01TaTlfbWdNdk01cWEyUV9qQQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:30:07 GMT",
+      "summary": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86% &nbsp;&nbsp; Benzinga",
+      "outlet": "Benzinga",
+      "outletUrl": "https://www.benzinga.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "Aurascape raises $55 mn in Series B to expand enterprise AI and agent cybersecurity - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rM0hBUWtiNzVXdTVHdVdwUzROcVlKVHVnWTFoRlhSaWZldm5VQXRoTHh1UkhkUkhWZnV5dUJMNFpoN1lWcXFUNTF3WXgtZkFFT1AtbnN6YzA1QkUwOWdyUjViU3d4clBn?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:27:25 GMT",
+      "summary": "Aurascape raises $55 mn in Series B to expand enterprise AI and agent cybersecurity &nbsp;&nbsp; Beinsure",
+      "outlet": "Beinsure",
+      "outletUrl": "https://beinsure.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "AI에이전트"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "美中 반도체 갈등 다시 불붙나…삼성전자·SK하이닉스 주가 주목 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lV0NVWmUwS2dZTTNTYU00RG5FNnRiM3JUd1FlZ0xwZlp1LXBHSDNqX1RuYldLWC1vWkZUVE1zVERPQmxIMHg5bkxIVWRYVHZaVk9reFlZNGFaLWVlb0lSRU0tb3V3dy1LMGZKbDBXVjB0THPSAXdBVV95cUxNdnVRS1ZhME1kbGVQSm5kRFI4Y1k3VE1ic25FOHBOT2tTbHpoeVVEM2FpVmMyTGU5Yk40LWhKMGNOUkxzZ1c5UVZMRGhfbFpkc3d6aDFEWl90OXpkVlJrMEJZSFFSWXRabnVfREh2UWMteTZITUFUVQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:25:25 GMT",
+      "summary": "美中 반도체 갈등 다시 불붙나…삼성전자·SK하이닉스 주가 주목 &nbsp;&nbsp; 핀포인트뉴스",
+      "outlet": "핀포인트뉴스",
+      "outletUrl": "https://www.pinpointnews.co.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
+    {
+      "title": "Google Cloud says Gemini 4 gains traction in enterprise - IT Brief Australia",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDZFemduaUNUWU9GRjlVSjViYmdRcHptMXoxdmpSX1VJTloxSk5EUjVVZ2lPUlFVWGstZmllZXF5c1A0cEtTczlZMThpckZqRjNpdGo5Ny1FcERqSUNOVmR6SVJsaDdEOE5yNXN3SDMyQUt4MENXdWluR2I1bHYzblRsNWgybHVoUTVqTw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:24:00 GMT",
+      "summary": "Google Cloud says Gemini 4 gains traction in enterprise &nbsp;&nbsp; IT Brief Australia",
+      "outlet": "IT Brief Australia",
+      "outletUrl": "https://itbrief.com.au",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-16T04:45:10.350Z"
+    },
+    {
+      "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZDY1a0NyaEt1aXQ5cHYwU3c1bXVFRkZGbUlfVVZ3eGhPd0JBMkd1cFhCdUZ4MmdrUjNCUHJrYXl5LV82eEo1T3VwN3NFLVlHNWRFczd3US1vMHJLeFQ1d3VsSHBFc2k1TlJnZHZmU29oeldKRXNtWWJwTnpFUC05Vk1FUmlzaVJfNEpDNlVmTElnSXhMaXZTRzZqczc2aFE0djFUZE12RTh2QjV0eFdKdkV0dndsak04V3lIUS00TjRTVk50ejVOZkg1V1phRDNYVUgxMW5BWUw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:23:05 GMT",
+      "summary": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? &nbsp;&nbsp; The Globe and Mail",
+      "outlet": "The Globe and Mail",
+      "outletUrl": "https://www.theglobeandmail.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA",
+        "Broadcom"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 24,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
+    {
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer - Amazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYWVYVjlCU2EtV0VjZm5hb3p4VnNuYUM1REtxUGRERjNsV0VlR3VXdHY0YlQ1UFljdE5TMUV5MVM2dEY2Z282TlpNSW5ySmMxbF9VUUxZaWVzZkowaG9GTjRkZFU0TDA3dV91cVJCbFZkMGFvYWtxUGdtYnR1ZkhIV01FYXQtWjJJczBVVGF3ZUJ3WHhYdVBrdkt5cDVCdUl4ek9RUVQySTJlR0llMzdGb3BJX3JfWkF2X2dncExPcHdjSE5xU3BQS1JEUVl6T1lCSzduOFE1cDd2bjVTN3hvS21wUlg?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:22:56 GMT",
+      "summary": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "outlet": "Amazon Web Services (AWS)",
+      "outletUrl": "https://aws.amazon.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "MarketPilot Expands Global AI Agent as Brands From Seven Countries Target Korea - azcentral.com and The Arizona Republic",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUWVGLUlzVDJTallaYXRaa0R5MFdOWTRmS2NkNUNERjVQbElqdzFSMndVNG5mTENIVkVOTFVqTDNHUjhXM0RIMXVzWldiOW1lalRhTWpGel9rMXFQeDRYY201UVVNRXRLWDhzMGhicjJ4WDJLdHZWNm1nSklIRkxVeTlmdzFMWFV5anRxbVNEMUx4cVowRS1nWkRWX0ZMSUc2R3lMU29DQlVpZVRPYTZKYTl0VzB4bEd0ZngtY0d1U0VMbkNyT2lrdWVVdHhxUQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:22:42 GMT",
+      "summary": "MarketPilot Expands Global AI Agent as Brands From Seven Countries Target Korea &nbsp;&nbsp; azcentral.com and The Arizona Republic",
+      "outlet": "azcentral.com and The Arizona Republic",
+      "outletUrl": "https://www.azcentral.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트",
+        "실증·조달"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-16T04:45:10.350Z"
+    },
+    {
+      "title": "StudioX AI Adds BPMN 2.0 and DMN Import for AI Agent Teams - Democrat and Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVjhXd2RLSk1ZZDV3UFpRZ1JhUGNTcFJ6eUNUdDBmbVQwNll2bDY1dFRZcE0zeFU4Mm90bkI3ZUFTVzM2TjExSFFzZHpGSHhxQTFvQXlySFRLbVB6QlpxMndYNER0TTA5VVhieW1kT2ozQkNVQ0VKVGozSDFyV0pfTjZKNG10d01xcmhWSld5RmZ1ZjFVWXlHSEhvYWNPTFhqMVNfU3l5emZjX2hTOHdlZmZzNUpUYU5sRDlOTEp6RUk?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:22:05 GMT",
+      "summary": "StudioX AI Adds BPMN 2.0 and DMN Import for AI Agent Teams &nbsp;&nbsp; Democrat and Chronicle",
+      "outlet": "Democrat and Chronicle",
+      "outletUrl": "https://www.democratandchronicle.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-15T19:39:37.556Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "Anthropic says its AI agent work hours rose 500-fold since late 2025 - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yVUVYMU51ZFVLYnF5bnVuUUxKOEtPQWRhcnVmaDZnenBIT2ZhYUxiOFlJNmRyc2R2SS03Ykd0UzYzODBtY1hLdzhPc2U1amxuWjdZQ2stNlpmdm5vV2FrWHVzWmtHcFVZZzIxVjc3MjhYVm5y?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 19:18:40 GMT",
+      "summary": "Anthropic says its AI agent work hours rose 500-fold since late 2025 &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T01:35:09.068Z"
+    },
     {
       "title": "Watch G20 Sounds Alarm on AI as Nvidia Shares Slide - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkRZOW1IdTBSaXZaa2NGT294QjkxaHFEWTNaLW9HLXQ1V1hxSU1fWWRzY3NnOUc0WlpOQ2RXSzBSQ1ZFa3BuVllWcXZFUUg3MnlmYndKcGFZWTVoVXhsNVhvYnJqa1AwajEwQkJpTDQxVThLdGVGekQyUXQ1T3NnbUlMSy1rVUk?oc=5",
@@ -1903,458 +2353,6 @@
       "score": 13,
       "firstSeenAt": "2026-12-15T19:39:37.556Z",
       "lastSeenAt": "2026-12-16T17:55:26.210Z"
-    },
-    {
-      "title": "NVIDIA, 구조화된 에이전트 의사결정을 위한 Nemotron 3.5 Decision 출시 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdVRXLTVxLURkSUpaWnRQUjFHcGo5ZF9raG5xYzJsM0VlSE5sX2ZYanNVZE90ZXVtZmJ3QWNfWENQd1dZWE1SRVZ6T1JheVFCM3pzejI5U05DUmxZbi1fbW5uc0hyd20xS3JWbHdaamQ2VWJGQjNNUk45enAwZk4tbXZVM3d1M3NHM2UxeVBvajNaZ0lJakE?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:45:03 GMT",
-      "summary": "NVIDIA, 구조화된 에이전트 의사결정을 위한 Nemotron 3.5 Decision 출시 &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 23,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-15T19:39:37.556Z"
-    },
-    {
-      "title": "Buy Broadcom Under $350: Anthropic and Alphabet Orders Are Pulling Share From Nvidia—Target $410 - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEoxTDJMcWI2YklvLVNRWmFpaFFtSkc2UndvUW8tUk9TcWpudVIwc09OS25xbzNGNVdtQzF1Mjh6VWhkY2FuZWpaczF5V2F5ajBDb3ZyNGE1VWgyNmVkbDdKcXp6UjZKcktkbk9FVDNFVjc4Tmc5dHR3RkZNUEFDVzByTVAyZF9xUXdFLXZvTUhiMXBrLVg4UkVpSkp1dWlHbGtuMFp3RHRJNnRfYmYzaUtUTC1nbGF0V2xtU0tjNGxVNXJfRmRoc2l6UzdmMWl3UDU0?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:45:00 GMT",
-      "summary": "Buy Broadcom Under $350: Anthropic and Alphabet Orders Are Pulling Share From Nvidia—Target $410 &nbsp;&nbsp; 24/7 Wall St.",
-      "outlet": "24/7 Wall St.",
-      "outletUrl": "https://247wallst.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "Google",
-        "Broadcom"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "Google"
-      ],
-      "issueCategory": "AI시장",
-      "score": 26,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-15T19:46:35.108Z"
-    },
-    {
-      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills - Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkJUc2MxdkRXamd5WDM4Q0x6bk9MUFRyT0tiTkJRM0VIM2lTOVJZREFTQ3RIclpXUjlYYTFWLXF1WXN4YmFsRlRPY3ZrdWZ1bUxfRDJPbDhiamhldmN1UUpiLUZ4WmhRZW9xTUM5S3k0T1JBeHNtWnBsbmdaMDJQNTNQcDRHak0yZWhjWGlFVWdHSlZYaXRpOTNMQ202Z1NnMGc5OVJsOGpBSG5DSG52RGJR?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:43:04 GMT",
-      "summary": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills &nbsp;&nbsp; Google Cloud",
-      "outlet": "Google Cloud",
-      "outletUrl": "https://cloud.google.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 26,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-17T02:17:58.685Z"
-    },
-    {
-      "title": "Airia Launches Governance Action Center to Reduce Manual Reviews and Accelerate AI Adoption - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTWtlbnprZ3ZVb3htZnduQ2lnQ0dUYzkwcTV0dGotVm5EMkllUlhFU2todU1UNzVBSnVRWXg3NnY2WGFzMmtYOGJHaW5HMGpiV1prV19yaDFUaWM0SDZMdi1ScDhLRkc3RXluVm1GMkxNRFJ4NUhleGN3UXdCWkNVMWYtUzMxMnVYem5WV3lrWUl5UVRPT3c2Ull0R2ZLdFNRVjBpY2x3?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:43:00 GMT",
-      "summary": "Airia Launches Governance Action Center to Reduce Manual Reviews and Accelerate AI Adoption &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-16T11:48:41.076Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
-    },
-    {
-      "title": "Google Cloud shuts down blockchain node services amid institutional push - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGRaLXNjZ3c4LUluX3R3cFBabUlqaUxlRXA4VkdaZGcwTFdycFJVUFlWelpPbHZXNkN6b0tlaVpXUlV3LUduZFZmQ1RiSmEyUEhjSjc0QnRGdUwwNFlTbWl1Wmc3Zjhic2h6eEwxaV9sbEotbkk3RjJFaEFod2dHaWF5ZGxxaURMWXFrbUJrLWtua2xvRFRrS3o5UUh5TEw2RzVBWFhpNzV0YVV2X05wZG9QSUdscTVVSlZXWnZacFR6RktrZ3pUTTdiM1U2bW95NWc?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:38:26 GMT",
-      "summary": "Google Cloud shuts down blockchain node services amid institutional push &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 18,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "NVIDIA Plans To Supply AI and Accelerated Computing Technologies to Chinese-Owned Volvo - Torque News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2NYVTd3Nmp3aDl5V2FTZWtuVFZHSk9aZjRqZEVHY3FQdkI0QmJTc2FmcXdOLVFEUzgxeHF6U1lQT1dvcUhiOHpNXzQxWWFEZnV2Y2lRQlI4SlZ6VER0eGZhdEVva3c5V1ZxUG0zWW5IdXhoSHFKWHhPWWw2YnRUSzZRUmR1LWtObHo4REJYaTVGd2R1dXlYZnduNTBqd1JVdHh6OHpKS2pQU3lQV24wT3VCbw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:37:06 GMT",
-      "summary": "NVIDIA Plans To Supply AI and Accelerated Computing Technologies to Chinese-Owned Volvo &nbsp;&nbsp; Torque News",
-      "outlet": "Torque News",
-      "outletUrl": "https://www.torquenews.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T01:35:09.068Z"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research - blog.google",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:35:52 GMT",
-      "summary": "How Gemini 4 is helping scientists accelerate their research &nbsp;&nbsp; blog.google",
-      "outlet": "blog.google",
-      "outletUrl": "https://blog.google",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 15,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
-    },
-    {
-      "title": "New York Times Expands Google AI Licensing Deal While Pursuing SpaceXSI Copyright Suit - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92azUwV09sVnYyMWNzUG8waUVGc28xV19FbWRyUjBrcmZSSHlLYjJSeUF4azF5T3FIVXN2ejZmMWN5X2dUNm9QdWdGdXVDUDNqVWJ6aXhJMmtEMVNDOU5lUzA2M3JOQUxQQ2J6eW1EbHpzU3pPbHc?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:35:00 GMT",
-      "summary": "New York Times Expands Google AI Licensing Deal While Pursuing SpaceXSI Copyright Suit &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-15T19:46:35.108Z"
-    },
-    {
-      "title": "Agentic AI Adoption: AvePoint CRO Taylor Davenport and Chief Strategy & Customer Officer Ali Rohani, Live at NYSE - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFRXMjE0RFJXVERPSklMY2YzZmFiUzFYX1RYT0JOU1Q0LUFzNHhRWGV0WGotSkZpNm1YMW1BNExLRWRxelowT0tlQVlIMVNJUmRNd1hXeVcwQmhMYW1vNFhoR29yUHhsdGdCcjBVMG4xMDBFZ1V2M0VqSU9VUkRscHpUYlRjSjItWFpuOUFYc2cyOHZvR2JMaG9ZN1U?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:34:03 GMT",
-      "summary": "Agentic AI Adoption: AvePoint CRO Taylor Davenport and Chief Strategy & Customer Officer Ali Rohani, Live at NYSE &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
-    },
-    {
-      "title": "Zacks Investment Ideas feature highlights: Meta Platforms, Alphabet, Tesla, Oracle and Nvidia - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZXdPOGRJQzB0X2tGWDItTWVSb0lZdy1FY2dhWEFhcFE3aGRjWlNVNTlhYVZDRnRwbkl5SE8tNXQxM0dqZEEwTjVGT2JnS19zN21zczRvalREWlhsM3dQQ1hveTA2Ti1tLWd4MEluWjZJeURpb2NETjBTSzBRUGNvVVNTRWR6VHdjRWtMN2VhNnQwNFN6Qms1YVF5dGxOQVc1T3pNeEZrNEE?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:33:00 GMT",
-      "summary": "Zacks Investment Ideas feature highlights: Meta Platforms, Alphabet, Tesla, Oracle and Nvidia &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "Google"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "Google",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 25,
-      "firstSeenAt": "2026-12-15T19:46:35.108Z",
-      "lastSeenAt": "2026-12-16T01:35:09.068Z"
-    },
-    {
-      "title": "KLA Stock Rises 16% in a Year: Here is Why You Should Buy the Stock - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWZMSk1GSC03WGw3akhLcDdDZzdnSjFGMld2T18zZW81QkJSbG5RdUtaUkZxdHIwNWkwOXVQWDRSSlNoNC1ac1cwSl91eENHN0FfYTNWT0UwNnA4QkJmX1JzNFFBT3hqNU81ZGhmN3RKbE9qaVZvN1B2UGlob0RIY01tcW00MmJROEhuMzliY0cxWmhGblFsb1V4VE1Gc1FLVHptUThPaXF3NENoN0ZUbWFTSUJaXzNOdmk3dElB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:33:00 GMT",
-      "summary": "KLA Stock Rises 16% in a Year: Here is Why You Should Buy the Stock &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 8,
-      "firstSeenAt": "2026-12-16T01:35:09.068Z",
-      "lastSeenAt": "2026-12-17T06:05:52.419Z"
-    },
-    {
-      "title": "VideoProc Converter AI V9.0 Launches with Redesigned UI, AI Agent & MCP, and Enhanced GPU Acceleration - The Journal News | lohud.com",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQenBGMW1NU2ZXbzhTMGJOeWtDMllzZEFEOWdka2dGTWxOLXQ4OFVTY05FQ21MYVhXRE5KUDExZ29FX3h0RkUyWEkwcFlxRnVSUWFlWDNESTB5V1FJbVNldXlnOWdrUlJ0WFJMempSWlJpUmc3VS1EX284N2NWTFpIZW82Wk5NY2d5VVRQTE5LMTVZRFQ0SVdOWUlETzhwYUdmUnpGdDBUb0laMUo1X3BHQWdoX2RoYVNvX0VwdkFMbXdCclVMU2NORGhXeWV1UC1namptZ3U1ZVpEWXV4Z1ZCQlBn?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:31:50 GMT",
-      "summary": "VideoProc Converter AI V9.0 Launches with Redesigned UI, AI Agent & MCP, and Enhanced GPU Acceleration &nbsp;&nbsp; The Journal News | lohud.com",
-      "outlet": "The Journal News | lohud.com",
-      "outletUrl": "https://www.lohud.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1BxSmc3NUFXS1R2eXEybG9TUVl5MjlRNkdVZXBDdUpObGRyUWRNMmlzRUVtTGRISlJCNEozM1VmNlZab3BoUTh3cUxBQVF3ZXlScFJfUlhXZmFkVV90THdna2ZYY3FxLUpYVE5uR0hMY3lPd3BXcVVCTE9LMHlNY3dVQ3Ntb0hIbmlabHhmbw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:31:00 GMT",
-      "summary": "Nvidia Stock Hits New Low On Relaxed Chip Financing &nbsp;&nbsp; Investor's Business Daily",
-      "outlet": "Investor's Business Daily",
-      "outletUrl": "https://www.investors.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Nvidia Reportedly Pausing Legal AI Chip Sales to China Amid Congressional Scrutiny - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjFoVmN4RlJLN1NhSXZ5d05kb3ZUM1lMYm5iTDh4Z0ltLTA1MkRQc2s2OWN1ekVMTjhSRjRaSVh2cVFkVFZ0akkzSEZHYzlLZmV4NUNPaUFwcTZta1hRdllvcHNmNWNYcGg4RXpPX0E2TTVnM0Z2bUtpcklnc05CeXB5cXVvdEFkTEJXeG1nMFV2LW1IdmU1WV9PYm9HUVc3X0lwM0F1RGx5Z1ZYSTduRzJ0aw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:30:38 GMT",
-      "summary": "Nvidia Reportedly Pausing Legal AI Chip Sales to China Amid Congressional Scrutiny &nbsp;&nbsp; Gizmodo",
-      "outlet": "Gizmodo",
-      "outletUrl": "https://gizmodo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
-    },
-    {
-      "title": "AI startup Mistral receives France guarantee for €229 million infrastructure loan - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOay1GSjBZZTFsLVJra3FWUUFOQ1BQRXhwR1NDdUNpU3RrT2xKQ1FvMXE2TXp3ajhQVkZaTGZuRGdLS09QNWtFRXJTWEhfcG01ZXNFZnBQQzVJZWlOT3hsa0h3OHVmUFc0X2xZV3FKSUZpQnAxRWZRSUpUT2t6RkJfTGVHLVFJWWRBWFQyTWVHcklNb2pmZjd0ZXZhb1lpTDdxbHpaM184T0NEMHVncHJFQV9kczU5dnVLclozOVdRUzk4aW15NTJhNDZMYjhBeG1yall3dXdzTzBUWUJVN1lvZWI0Y3V3bDdCSzM4clQzSkZYbUNWZ2fSAfsBQVVfeXFMUFh0Y0I4N3lrcXBtLW9rXy1udWgzRW5rdzVKc0NSWlFfOVpFc2ExSnJwN2R3cF9mYXVsS1J1LTM4cEN3bGV4aDlwSG5JS2F3d2VzU0F6cVZuUDc2b1dTMlYwN0JXRWJJOTV3U3JybWR2S191WW52cjUzQmlld05PQzRsbkdjQmw2ZjdwV0RYOU5OcUdvZVEybGpocW1ic1J5MHVKTm5aVk9USGIwcFgyMVBIYmIyclJWNjlmQWwwMnN6Uk5nZGJyTnBWOHZFNXkzVGlIV05Pa1FfMjlLR3NLOTVGOFpJUVBxNkFkb1VnbW9yYmFIVEs5RVdUTXM?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:29:58 GMT",
-      "summary": "AI startup Mistral receives France guarantee for €229 million infrastructure loan &nbsp;&nbsp; The Economic Times",
-      "outlet": "The Economic Times",
-      "outletUrl": "https://m.economictimes.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-17T18:21:40.852Z"
-    },
-    {
-      "title": "Building a Physical Interface for Coding AI Agent - Hackster.io",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVlPdGg2c1g0LTl5YXVqemZTQ3RaUEx1blhsd1N4ZTljdm9XZEtfVTdoXzJUVTFVQ25YSVZCRGlDMGQ5YmZ3RVZleXdKWldsYnpuUFpXMThKLTktVHM0TEtydXcxN1NZd2xfU2MxTjk1SWtTSVJKU09fa0lSc2JFTnBpdmx2QXVVaUNSSE9nNkFIbU96cUctVnFsTnY4ZDZRTGFr?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:28:47 GMT",
-      "summary": "Building a Physical Interface for Coding AI Agent &nbsp;&nbsp; Hackster.io",
-      "outlet": "Hackster.io",
-      "outletUrl": "https://www.hackster.io",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Mistral Receives €229M French Guarantee for AI Infrastructure Loan - Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONFZyWmZSbzd5alpxTTcxbERjSkc0R3hoUGZRajc4clMzUTJXSUtKUks0MFNPV3pGOW41SlNWbmx6YVZQTHVuU0VINzBkV19JbFlub2pKS0RCcFd0RzJlUmtiN29tTnozMk85TmVUQmxwb2RudEdyb0s0X0FVRU5KbUM4RllkWTRmUGl4Y2JqMnBpb3V0OXp0eV9pN19DQQ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:26:42 GMT",
-      "summary": "Mistral Receives €229M French Guarantee for AI Infrastructure Loan &nbsp;&nbsp; Global Banking & Finance Review",
-      "outlet": "Global Banking & Finance Review",
-      "outletUrl": "https://www.globalbankingandfinance.com",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 16,
-      "firstSeenAt": "2026-12-16T04:45:10.350Z",
-      "lastSeenAt": "2026-12-17T10:55:15.224Z"
-    },
-    {
-      "title": "Anthropic's AI Agent Workforce Hits 43,000, Outnumbering Staff 8 to 1 - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nRmFaSVpUdVh2UWdnRDRRRWVhbVNuNk1UbWhPbm9BYzhGQXVDd1ZZLU4yLW9EQ2FhekVvbEphbExwU01GRTNZT1FnQnZGVnkwQ2hJcmtjOGJNZ19QU1Fta2llUUJCSTBmVGNnT2htNi1QRGE4SWc?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:25:00 GMT",
-      "summary": "Anthropic's AI Agent Workforce Hits 43,000, Outnumbering Staff 8 to 1 &nbsp;&nbsp; BigGo Finance",
-      "outlet": "BigGo Finance",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T01:35:09.068Z"
-    },
-    {
-      "title": "Nvidia Suspends Shipments of Four US-Compliant AI Chip Products to China: 17 outlets compared - NewsCord",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORkFMVWdTTl9ZMERwa1ZYUElhMG91blJlY2JVMXdCYVh5VkV3N3NpSWZZRGZjdk80Q3JKRXNRektlM3JmZFU1V0ppeG9McC1nblpxUGUwYWd2a2lnR183MlhqZlVHbFB3bHRiTjlxYzlaNWgzdkZpWUkxMk03cEJxMTZPUllJR3l4YUlaOWdhVW1KYUpaeTJ6ZXU1R3dsRHR1ekhzaG5GclZ6ekxGNUtBSHJqcjBEdnJwaTd0MHZSdGZnc2RNY1JFRUpOOFJ6QV9aNzNWSS1BNnY4MjQ4eEt3?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 17:24:43 GMT",
-      "summary": "Nvidia Suspends Shipments of Four US-Compliant AI Chip Products to China: 17 outlets compared &nbsp;&nbsp; NewsCord",
-      "outlet": "NewsCord",
-      "outletUrl": "https://newscord.org",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 23,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
     }
   ]
 }

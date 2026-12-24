@@ -1,7 +1,441 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-24T10:58:03.426Z",
+  "updatedAt": "2026-12-24T11:24:26.539Z",
   "articles": [
+    {
+      "title": "\"中기업, 한국 거쳐 첨단 AI 칩 밀반입\" - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWRXZEVlZ3pyOHNmclEzY2lkMG1FUno3bWFZR0NTNTBhUWhvRlhQRWdLX2w2NmFLZWtBVkZiRmdlbkhZc05LWkl0TjFaSEtJenZjX2t2blpMZlJ2UDJKWUVyVjVzMHZVbWF1TzFQUVh1VTBSZnNwcHlEMDlsVS1CR1NPMA?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:34:00 GMT",
+      "summary": "\"中기업, 한국 거쳐 첨단 AI 칩 밀반입\" &nbsp;&nbsp; 조선일보",
+      "outlet": "조선일보",
+      "outletUrl": "https://www.chosun.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-19T09:59:13.319Z"
+    },
+    {
+      "title": "\"내년 HBM 완판\"… 美 마이크론, 7분기 연속 최대 매출 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlNFU3A2eGx2cVdpcnE2dUZwalkydmRIUS1WckN5c21FN3NBM2xJN0FfN1NWTVRUM3Vmd0gzQXpDWG9kMDVXV3NkM2lGVDF0N01pUXM3ajRUa0xLWVk1S1FyUE9lalpVLUZBeEUwMm5MMDBnd1NMaE82QVlFVTY3VVl1RQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:34:00 GMT",
+      "summary": "\"내년 HBM 완판\"… 美 마이크론, 7분기 연속 최대 매출 &nbsp;&nbsp; 조선일보",
+      "outlet": "조선일보",
+      "outletUrl": "https://www.chosun.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Use Cases and Example Prompts - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSGJQcC1rM1ZjX0JibHJaTGFfWUc4RzB6NUNKRUc4NnZpc1E5NnBUTDg0amdCVGlQbUxES2syT1NJd2t4M2N4T0hzeFQyMlBDS3dPUmx0Ukh1OGkwNENsNTQ1Q3MyN1ZqSDE5ekcybUZIT2pMRGxaM3l1WllvVmdHWlJxbU9EUVotVFFMd2FwdEg3NGhzYlJTeEUxdkEzNi1wYnByMVdEQnFOcTBrZXNaVWNoTTc5NkNGWTU5X3JndUpZalZraG9sN2RQc1g0aW94TnJRcUlIdU9BN2xxR2QtMUNuOXMzVGFIOUlVNWlaa2VuUHlLd2RQdjhjLWpTWWhtMUVyRUtWY0ZWY2Nsajc2VjZfaThPNXJobEt2bDJ3bU1fOTVoOVFSQ1ZGVDE3MENibFo2dzAyS2xzb1JFSUE?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:33:42 GMT",
+      "summary": "Use Cases and Example Prompts &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 10,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Compare Flow Diagram Revisions - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTTQ0bDAwZjlrbEpibUxMQnZ6UHR5UU5kdXE2eFVTczVTRGFHWVZVb2NoVlByQ3Y3WGJaT1lNVW9uTXpKQUExZG9ORlY0bFBSUmw2d3RTaWtwVTlzQ2lzQ0hpU2g4dUEwWHlXbzgyMlBRQnJoUzVkX2lZSEIwYlkxZ2MxaGNic0hLNEx6VFlsc2xCSUZ1NWVZWDN4bU9saDhfWnFrWmlTMEM0cFdMR1laYjJVSGxTZWtkT1ZOcExhcm5VR19DSl9lVVh3bk53elVaM3JxbkJqM1FROUVDbXJhMWRhT1VmaFBZdmZKejJOMVhTdDBabzd1UF9tTDhDalhCTTJaRUZ3?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:33:01 GMT",
+      "summary": "Compare Flow Diagram Revisions &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 10,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "AI Capabilities in ARD: Desktop, MCP, and Web - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYmVpSXFRV24zSzJYV1VtTGp6ZkdfVE5XbGNnUjFHeU42REV4bU1DNE5IV3luaVdlSnRRZy00MDJQX2xDVmV1SGNESXZfLVpYRWE5OXpYMkwtSlAxR0JWSTFBSUlwVFo0UjREdmtZeGhNUjVSeVM4NEdZMHBrSC1UbmpmSGxyZDY4LTlCQTYxUWdfUENjc2RPdVY5NE44RC02RzQtUVF0RVRQRF9oS1FTSWxONHpJbmxXTThvb1U1NzVveDFRZ1c4bThVTGpNSlQwR3lXaldJTzlGeDZEWVY2a3hPT3ItdG5mVmhjREJsb0lmZUhGOUJ6QVd4V2hxemJ5ZWNuUFNCUndQUS14Zl9yUE1UWHZUcG5ablFsNzZndkJ0NFI1Ti00SUsyOElkcjV4OExjMmNPNFctbW1NVVFySGM2TFFjaGM4OVZTNzc3ZlRSOWM?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:32:28 GMT",
+      "summary": "AI Capabilities in ARD: Desktop, MCP, and Web &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Outputs AI Can Produce - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWlMxUTA3UjAxWkViVHFBZktEc3U2OFp5TkY3akNCOGJ0RXpneHFwYS1HM05hVWRPRENSX1JwQzN4R25oQllLQTVxbnA1NXlEcHU3V0NMN0pBQkJKbEdqTE9KeGJmVzF4a09sTmVGbDFWb2dvNm1TOGlUN2haeVRWUkc3U1hrcEFWVGlTUTVlT2p6VkgzUjhUV181V0YwTXhQUG1DUlc4b1d2MEYzQ0IwZUlPMjE2V041RmlLRUtKVXRfTm5PMEEybC0zUFAydE4zZUNIUWs5bmF0RVRsT2J1NzJsbm0tNFEzVkk2NWZEU18yWVJKVFRLbWUzRlVhd3kzeXExbnhUX0JrcUd0WW9wRThMLVN4cEJ4VnNZeGFFVUY2aFQxS2xMeEw3RUU3SlYxNzJFdg?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:32:20 GMT",
+      "summary": "Outputs AI Can Produce &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google",
+        "Broadcom"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "AI시장",
+      "score": 22,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "공공 AI 인프라의 조용한 혁명… 국산 NPU, CCTV 관제 현장을 바꾸다 - 한국안전뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jV3VOOS1ZN1pxaW0zemdJUkktRlNvclNmRlQtTndTYVFkeW5lYjRoZUJMN19qUlJDdjVCTWRYUDRyZEZZcUo0WTg5bVo0N01uU0g3TXktZFJ4Sjd4?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:31:12 GMT",
+      "summary": "공공 AI 인프라의 조용한 혁명… 국산 NPU, CCTV 관제 현장을 바꾸다 &nbsp;&nbsp; 한국안전뉴스",
+      "outlet": "한국안전뉴스",
+      "outletUrl": "https://safekoreanews.co.kr",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "npu-commercialization",
+        "local-government-npu",
+        "rebellions",
+        "mobilint",
+        "mobilint-broad",
+        "ai-chip-public-program",
+        "government-npu-policy",
+        "deepx"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "NPU",
+        "K-엔비디아"
+      ],
+      "issueCategory": "NPU",
+      "score": 19,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Connect to an AI Plugin (Desktop AI Chat) - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOOE5KTUNuT2N6UEVMRXV1ekN3TUdPbkNZc2c4ejlRQ2k1LTVzNENLa2RVcjBuSFBKQUdyX0hEN3FER2lZcGF1b2gta2Y4TEQ1NW90QWxtVEhVbnUxWlhmLWhTS1FPd04yZDh4VmtYUFpLN1gtamhfWjliYTc0RWZIUjJRX1ZpYnU5WXpBZFpMYUZwcUJXYnBKbjVrTmdVdUpHbGF6UkdJNEJhVlQ3T29kRjByX3o3dzJra1hiTkRNZmx1em1sMUlHQTVDRVhYazY4N19pODRJak8yUUF1dnBINUViaXJCczVUcUVZUzZSV3NJZW0yc3RpN3IySEg4aFJNNnAwT2d0cndHeDkzQ3NRbnBuTmNtRjhocFNPSEtkRS1laS1EOVN0V0NuVTlndjVJdzIxaHZjTl9QWHhIcTBTRjJRQjJMSUZ3RVJYWURR?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:31:12 GMT",
+      "summary": "Connect to an AI Plugin (Desktop AI Chat) &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Connect ARD Hub to the Web Flow Editor and Verify the Installation - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQzhLdFk0MTNSNkp1N3pxXzNiU0dlU3dSSkhEUlh6NktWcFYydnc4c2hqQ0p0dVNxLVJUS3hZQzhHa3JiUVdEX2d5QkkxbWdFbWJOdVdpMHNsUEhxTUswNnJ3NjJPX3p6dG1LWHlnQzkxdXdVS2YyZ3dMR1VNVHgxSHlwUTM0UThQVXFvcnJfdVpJOEZWaVY4RHJneVZ6ZC1tbC1aS2NWcnExczR1OVFFblFlOXpkaWNGOUZKVDQybnF3Mkp6c1J4WHdRTkxZYWplb050bG14OU5MTEkyVmt3eFdIcVFURjFlSHNBOUtXbG1ueExPb2h0ZEYzdmlYSWNnMnB6clJaR0V5ZGJpLVEyUHBRUQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:30:56 GMT",
+      "summary": "Connect ARD Hub to the Web Flow Editor and Verify the Installation &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 10,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "엔비디아, ‘거의 불가능’이라던 고객의 고객 검증을 신흥 클라우드 업체에 맡겼다 - 위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TM3dYM0xxVDE1ZmJ6VXZfczE5NG9BNDZfX0RUa1lmQUkyczJkQ0NvRjZWcnVuZTY4YmZpY3pqajdjZXE2TnJWM3NpMnZxVUo4UVZRblBB?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:30:00 GMT",
+      "summary": "엔비디아, ‘거의 불가능’이라던 고객의 고객 검증을 신흥 클라우드 업체에 맡겼다 &nbsp;&nbsp; 위키트리",
+      "outlet": "위키트리",
+      "outletUrl": "https://www.wikitree.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 18,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-19T09:59:13.319Z"
+    },
+    {
+      "title": "Radiology AI Market worth $2.82 billion by 2031 - Exclusive Report by MarketsandMarkets™ - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSm0xT3JidWlTa2ZiYm1QNk44N0RBMVJqaXRmSDE4RVZacWgwdzFfU3lIb3Mxc29EblNVcnhXUS1NbTVNS3VIUGpnRnlEY2hiemRycEYwNlE1RmxXSEVyUXdVbEVhbE1VRVNHWFVhUUJrS2tkRzVoNFJ3TXprWEU2NWtLTmRlbV92VnFjc3dibU5HMVltTk9RcHlEc3B3VUk5UDB3dXZVYmFTVl9OMGJjS0Z1QkNuWEJQTk1DV3N3MXBIc096UEc0NXhXYjZDakk2MVNDbFJkOHdmZw?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:30:00 GMT",
+      "summary": "Radiology AI Market worth $2.82 billion by 2031 - Exclusive Report by MarketsandMarkets™ &nbsp;&nbsp; PR Newswire",
+      "outlet": "PR Newswire",
+      "outletUrl": "https://www.prnewswire.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-18T23:05:36.473Z"
+    },
+    {
+      "title": "56% of U.S. Credit Unions Lost Members. Here's How to Make AI an Asset, Not an Exposure. - Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcFIyRzI1bTRVeG45SW90VlJrX2FfenlScVVQYi0xZWF2S0NFSDcwRjFEVDNJNnBaSzlLS1ZFbWxSOXhBSEowQzNpbVN2NWZId0FvMGs0d2dRcklpWVRVUWV3UlJBS3hITjk0WUdFem1JZjVLNENXaTlMNDVTUTBxdUtXZnZEb0dSZG9pSGxfdWtVNkdpQW1kcVR3OGp3aXJWMlg2bWRHcUdRNGs2RUp1UWhMWVlSQUltTDZMUFZYN2VnNk1raGpta2RR?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:30:00 GMT",
+      "summary": "56% of U.S. Credit Unions Lost Members. Here's How to Make AI an Asset, Not an Exposure. &nbsp;&nbsp; Entrepreneur",
+      "outlet": "Entrepreneur",
+      "outletUrl": "https://www.entrepreneur.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Install Web Flow Viewer on Linux with Apache Tomcat - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNGEzdzlTU0kxcHVEMG5wVmtINTF3Ynd2Z080ZEdJSUdnd1RBaUtEdVF6V1ZhdUVwTDNlNXRqeVY3TkI2SG9qVmZtZEZ3M0tfandKX2hSWEJOOUYwTV9jZGtQZGdza2dvcHFTUmQ5THV5NWQ3STQ4ekxCdk41bnlyVXppd251UjBNSEVrRnpvNWJoU1dZS0RGRWZsZktlcmhrODBnbjdUdGsxdkdqV0dHYXpsMGZWb05IcWdXM2tfS2k3U2otcTJyVWltanJrVW1iSnZtTW8xbG52M3p2aTIzZWViTXB0M0ZHZ0lMc2ZQU1E3THlCcTNLd0xyLVhGRnYyZnNVM3VvLUgzazdXQkZFYkxKQ1hvUnB2UXFhWnpoYjQ3ZzQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:29:56 GMT",
+      "summary": "Install Web Flow Viewer on Linux with Apache Tomcat &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 10,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "AI Industry Powers Through Nvidia Scandal Even as the Drama Heats Up - Newcomer | Substack",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nOHZsUWZ2RnlZR1RtSUt3WkhZbE8wMmlwUEtKZDFWQnA4R1JKRlEwQW1rWVA3S1QxVUxYRUdMRUJIVTNFVlNnak5OWlhRNDB2eXRLXzVUZ2ZvUzlvWWxZOVA3bllMQmFPa004?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:29:54 GMT",
+      "summary": "AI Industry Powers Through Nvidia Scandal Even as the Drama Heats Up &nbsp;&nbsp; Newcomer | Substack",
+      "outlet": "Newcomer | Substack",
+      "outletUrl": "https://www.newcomer.co",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-19T09:59:13.319Z"
+    },
+    {
+      "title": "Install Web Flow Viewer on Linux, ARD Hub with Docker - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPUEI0M1ZvT1ZfcndkTkxIOHVmSi1fanhfMmltbWdNQ1ZCNkpqUnNwNGQtd3pKeDMxQUlPQjI3NWpGYkJZMHhsNGhYWEh5YkRnQmJDU2E1aVBlbzVIdzR6VktyekVjVVJ4RWhhQjdYRG9yei11ZV9fOGRabElPbG9ueFIxTmk0MkJLODgtZ3czUV9TSlZyQS1naWE2RExHRFZaV1pWVmJpejVGX3NoRjZxRnRSVXY1Q2k3VjBySTBzTEZkRTdoU3lvSjA5OEpvaEo5LW14U3pFRFJqRWozZFNBc0hCYUctNTl0bFNDRVJsNlk1QkxUQXQyRG80aUJVanRRazk4SUJmR01NdHNyTVRVSmdFNi1ZSUsxNndVZUt5WW8?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:29:42 GMT",
+      "summary": "Install Web Flow Viewer on Linux, ARD Hub with Docker &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 10,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "The Flow Changes Window - Broadcom TechDocs",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTGVZamNXeGZfMzd0S0hRR0VMajJseUJGbC1iaVVZNUtlbzJxYXJPNEExdGtGd2NfYmhXbElIN2Y2dXVCM1Z0cTNGeEtQSVRnOWNFNTBOMEtiVk9hdXExY1JCbzhpV1NtNWtUQUNiTWN5SW9xeFZaZjRoek4zc1c0ZzQ1cG4zMFJqWXBObkx4MXgzQUhyYXRYejVDckN2cFZsb2FMN1NBLUZDanBEZWpUaWxsUW5fTGJTOTRjT1BSeGgyVV9xa0c1MUR6di1sREJfOXAyUHFaX0lIY09VRzYtRUE0UjkyZzVQVXgyLWdDclU0MUZXNVNRWkFsalFRd29B?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:27:44 GMT",
+      "summary": "The Flow Changes Window &nbsp;&nbsp; Broadcom TechDocs",
+      "outlet": "Broadcom TechDocs",
+      "outletUrl": "https://techdocs.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 10,
+      "firstSeenAt": "2026-12-21T05:53:51.613Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "What Citi Says About AI Infrastructure Spending Heading Into 2027 - kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWk5ITEg1ZU13SzV4WnNZczRYaXRTUlNReDJZMUxpaGVSOUg3TzVVZDNWb2hJZ1RDVUE3WHQwU2hMbXlNX0l2cW1LWmxVdkpucWxGODB4REdDcFFvLTRsRW1GYWZPVDM3N1phbm9wRXpmTmRxNUpGZGF6TmNVZTJpY1RtR0Y2ODdwRHFlaDZ4NFJod1BRcHdSaV9MOTZMLVpEZ3M0dEtPX1ZvWEhKNllTa3BnOTc?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:22:00 GMT",
+      "summary": "What Citi Says About AI Infrastructure Spending Heading Into 2027 &nbsp;&nbsp; kalkine.com",
+      "outlet": "kalkine.com",
+      "outletUrl": "https://kalkine.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 14,
+      "firstSeenAt": "2026-12-21T11:43:12.333Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Google AI May Be Quietly Fixing Red Light Gridlock Without Digging Up Any Roads - HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnhQdHRBOWFDSzZNQWIyTDNJbFFPYjJ2eERGamlNY1YxVlpYZnBrcUd1ZXJsYzFaRFdoeTZzNWhJa0k0bFJIR1VMbWpCa05ValJKdnN4THFIdUc5UnFLb1Bvcm81ZW5ud01CZDd6aXZrZTd5UWNCc0lPV3pUcjFCeXZzdDNxMG9Qc2Q0ak92X1FJNXV0bm9PYmNLUFFyY1pDNzh1bEFqRmQ1SmJi?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:19:00 GMT",
+      "summary": "Google AI May Be Quietly Fixing Red Light Gridlock Without Digging Up Any Roads &nbsp;&nbsp; HotHardware",
+      "outlet": "HotHardware",
+      "outletUrl": "https://hothardware.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-18T18:04:41.048Z"
+    },
+    {
+      "title": "Huawei asks customers to bring their own HBM as Nvidia halts China shipments - news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFNLNXhoVXNDOGZrdWVZbElWQjBpMGdhWUhnRy1wUEVFYTFpLVhBMFczSmlqNUlkYWpBbkZHTWt1ZzdqMnZyS19yWEZaS0VVajlyWm9PcnBOMVUzQ0tyanZ1TXZpa1BzR1Zka2FfUV9mR0NyZVBfcFQ4V2FnelBPTXZkMXh4UjB4YWJ1NDM5RnZDenh4Si0wRkdLOTB0ZDNYWUxaYkxWSUc?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 15:15:54 GMT",
+      "summary": "Huawei asks customers to bring their own HBM as Nvidia halts China shipments &nbsp;&nbsp; news.lavx.hu",
+      "outlet": "news.lavx.hu",
+      "outletUrl": "https://news.lavx.hu",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "AI시장",
+      "score": 18,
+      "firstSeenAt": "2026-12-18T18:04:41.048Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
     {
       "title": "GPU 대신 본업 CPU 강화…‘반맞춤 칩’으로 1등과 차별화 - 중앙일보",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JaWMwTDNfTlotSFA0a0dJYTdfTFVpWXNIMzFQQ3VIRElJYlVBX1ZVUjVndGZyRHlIcXNlaDRGQzZrSjlIZWU3MnVmUTkwY2FlZHdXN3lR?oc=5",
@@ -1313,7 +1747,7 @@
       "issueCategory": "NVIDIA",
       "score": 20,
       "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-24T10:58:03.426Z"
+      "lastSeenAt": "2026-12-24T11:24:26.539Z"
     },
     {
       "title": "Use AI or Face Consequences: Paradox Introduces a Mandatory Policy for Employees - Mezha",
@@ -1871,428 +2305,6 @@
       "score": 12,
       "firstSeenAt": "2026-12-18T14:24:37.694Z",
       "lastSeenAt": "2026-12-20T13:13:26.755Z"
-    },
-    {
-      "title": "Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkFILWhhMlZpdWMxN2ROTnVOX01xTnNscWlLdm5RdTFyM1lSMU5NNEd6Nld1cmNnVHc2X2hpUklBU3o1Tm8zdjZvVS1ZZ2Z4X1ZFZTJtaC1OdXlYMDNEcDdLeUQtVUkzWjY2b0xHZDV1SWhxUTN2YTJlU1FmMHRpNUt2WndZdDA1NHQw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:54:06 GMT",
-      "summary": "Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "반도체 주식들이 흔들리고 있습니다 - 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDBScGczZmtNTXYtN05GSV9CZUVpRnN6UnZIczc4Z3hWSDMtOV9tSUhrUWh5YmVyVmxHOWdQMkFURGVJeUJTdEVLVzVIX1FSMW1fSjZfUENmQUdiVnl6UDdOandsLXF2dVhfTDNwZ1JRbF8zdHMySUF6RVdnV3dJQ3QwVXdyTEk3alhr?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:53:00 GMT",
-      "summary": "반도체 주식들이 흔들리고 있습니다 &nbsp;&nbsp; 네이버 프리미엄콘텐츠",
-      "outlet": "네이버 프리미엄콘텐츠",
-      "outletUrl": "https://contents.premium.naver.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
-    },
-    {
-      "title": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFJOUldoS2QwN0ItMEFydFF3SXVXcW9PaFdVeXJleGhTUG9wQmxCZlZha2RHNEstVG5PYUdZMHVNVkI1Q0hUYWNUNGZhaFBydEZLVW1fZzN6UmxaTE9MaTB1VHVGdTB0QmtfT2ZyYjMwVmpTRzdmcFBJd1BCb05YdHlUOGdMTkpDZ3hNRS1aOEQteDdPRzg5NHp3U3Z1WTJ1ekhlSlRWNG5Yc0lCbWRiOXJaV1FmWHpFd2tZTXBIR2c?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:53:00 GMT",
-      "summary": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position? &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 6,
-      "firstSeenAt": "2026-12-21T01:12:02.793Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQaFZGMHRYSHhzOTVLeHNOcnJ4b0JVa1MtNlJDdm1tekg3WjNTaG10c1NkOVZxZmNYSWhJVHpycUZvYTdxdFhoeFdyX25xY3F6aWxFMTdlLXFTSkpNVXJhN19pdloyUlg1TGxNUTBPLWlHRWxTVjlmeFVtdW9SM0hqTFdlbVVtRFpSeHlFbVA1TU96LVA1UHFRd0otQ3RMQ25OcjJjSXBsR2ZUcXktM21lbzJ3OUtHT2hneXcwUzR1VVZGZ1B1MlBwRHdYRlc0XzlzMzlDTC1qOTVPSFN6NlJNTWpYeUdTOFhWcFVYNlUwWFU0VHludXNwYTFyUG1xc3RPRi0wc25LNjJpRzExUEdydmtNSVdqV2FTcHhfYTVMN0FSekRMNTZjb1cxUmdOVkU4SmIwbzlBcjlyUzVnZ1pWeHc5d0pISGFkU295UnVHbmJLNUlDeHRGZGRyaFZrSVJZVndYdGExZDFLQWloVUZGX3JDa3FIYnV4ZmQtMW0tZGtVRFZxU2MwYkpoMjhwazhYenMxdUpHX3p0RV9EcEYyeWtHYkhpUG8tY0ROLWNNaXpVTlZLM2xMY2dkUkJxTktoY2pF?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:52:28 GMT",
-      "summary": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership &nbsp;&nbsp; Tom's Hardware",
-      "outlet": "Tom's Hardware",
-      "outletUrl": "https://www.tomshardware.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 26,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-21T09:42:22.070Z"
-    },
-    {
-      "title": "Cerebras fair value estimate falls as AI valuation concerns meet capacity plans - JournalArta",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkNzWEhYOW0yY2p5X0UzQy00VkVHdzRCN0Fsa2M4TVkzb1NTeWFVNXBqQ184WV9jNWU4YUF2MUU4dlh0cHh2ZVlVdUg1RUhmeDFpSF8tYmNpdEw5c0VlU3Y0LUdGTGp1dldDQVh2YW9fTVlnM05fZDJjU0NMd0gySExBR25memtrVk1kU2cyVEctVjAwTGFCY2liR1lEWEdrXy1vb0NpMzk0NExXY1hhOWE0aHlXbi1rTFE?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:52:00 GMT",
-      "summary": "Cerebras fair value estimate falls as AI valuation concerns meet capacity plans &nbsp;&nbsp; JournalArta",
-      "outlet": "JournalArta",
-      "outletUrl": "https://journalarta.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 17,
-      "firstSeenAt": "2026-12-20T22:51:24.751Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "Accenture Reveals Surprising Shift in Corporate AI Spending - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjNKTmNacnpUVUVVaWdrNTNaaHdiLUlEbkxHMVdaY0dmVXU1VGg2eUg0UFE1c0RGcEFJbmIzcjNYbDdudDZDamg3cVNYR0RoeUJFWWgtU1p3SDF4c2F2NkJQMlZHc3lWWEVNZmFhdXVDVUhtSi1zNS1hOURZa3c4Q2djckMzS1VlTVFsLXJldnIyOXFSSHFYbW9Hd3pCeFhmQVEyVWxiVjU0aGRMUUZWR29nV0VlaHNkYkJR?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:48:58 GMT",
-      "summary": "Accenture Reveals Surprising Shift in Corporate AI Spending &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "Huawei reportedly asks some customers to supply their own HBM memory for AI chips - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SdU1sTW5vMnpQSHdPbUdrQUJmbEZoUWJBZ21LaU80V2JzX1hBNFM3dWNPYnl4bjgtU2FXMlRiTG56RjB1ZnVmRmxRcTRkR2x4Mm92YkxvT2hVTkF2dm9MdkpMcXFod1dqeHBkd0syZGZiaUt0YkRv?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:48:57 GMT",
-      "summary": "Huawei reportedly asks some customers to supply their own HBM memory for AI chips &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "Self evolving AI in practice: Six emerging enterprise patterns - Google for Developers Blog",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNUVxeDEwcGtUb2N1V2FibnV5dGhRZWpzQk04dWR1STRONWlBZDdlUWJxRDZMc1B2X3J2NElRQ0NNOW55RjhWT1RwWUs4UU1fNlctNEd1XzhwOVVtU0RXSzhLSjByZzNIZFNTR3ZFSng2NHAySndZd01uQVJEeGZ0MDBrNHdFR2hKWHlRNkREc3JYdmZpUENMZFFVWU8?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:48:04 GMT",
-      "summary": "Self evolving AI in practice: Six emerging enterprise patterns &nbsp;&nbsp; Google for Developers Blog",
-      "outlet": "Google for Developers Blog",
-      "outletUrl": "https://developers.googleblog.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "What Lengths Did Your AI Agent Go to in Doing Your Bidding? - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGttMWx3c2Z4MjNHTjJCY0gxRmc1TDFDaVY2VkV6WkJzOEtVWkwtVXA0Y3RaelpYeVpGQ3F2QUlod1FPU2lqQkszMnJyQ1lwd05oYklMd3hEbjVfNnhxY2ozUGdkTjdqVzhLYjFHRjN1VHRhWlpxdUtsbUphc09YS085UGtyVEE?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:47:59 GMT",
-      "summary": "What Lengths Did Your AI Agent Go to in Doing Your Bidding? &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "AI 빅테크, 자사주 대신 데이터센터 올인…월가 \"성과부터 보여라\" - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1ZLUGN3MGlhOURubzhhdWdQYllEN1RrTXlWdGNqV3QwLU5ZeUNNcWxpalVsbXVhcmVyZUJhSWtoQVBZQlVaVVA4eVVxdXp4Y0JpclFyOEhRNmtKclBMaWpuMldITGpHUF96d2RTLUJ2cGxPOG9DUlc0TlM2SUVMbw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:47:32 GMT",
-      "summary": "AI 빅테크, 자사주 대신 데이터센터 올인…월가 \"성과부터 보여라\" &nbsp;&nbsp; 이데일리",
-      "outlet": "이데일리",
-      "outletUrl": "https://www.edaily.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 16,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-19T09:59:13.319Z"
-    },
-    {
-      "title": "Google will let schools turn off AI following $1 billion settlement - ConsumerAffairs",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnNxRmFDV19ldDNMVWFQWTQ0NW93UVN3QW91cXVOS3VsQnpYVV9XLUZyREFNWVBOc3RKdXpDRkJfT1c4U3oxTm9UUDN0dEtnbVF2ZTY2OFdVc3Y4azJMV2tsNTR0R2ZBc2Jrd2VPMDQycFVvSktKRk9rSncxMnJPUTItSlVZTHlwY25lVmg1YmFldnhFWEJidnNsa1BqcU9RRjFmTXBwWTU1eGpaWl9nNjNOZUg3dw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:46:36 GMT",
-      "summary": "Google will let schools turn off AI following $1 billion settlement &nbsp;&nbsp; ConsumerAffairs",
-      "outlet": "ConsumerAffairs",
-      "outletUrl": "https://www.consumeraffairs.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-19T05:36:53.157Z"
-    },
-    {
-      "title": "Search Videos - Broadcom",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxWWtHYXV4Nm9UdEZNOXhoSFFSN1lYbnRXdDRnWjJFQkpOQ3AxVEZySV9jaDdyRXVrMnFrLUFzNkpvbXM0ODRtZ3c1Z1RrWlBNbWVwZ05weW5Jb1hsN3JaVjFteVhaS3VRZEM2cw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:45:25 GMT",
-      "summary": "Search Videos &nbsp;&nbsp; Broadcom",
-      "outlet": "Broadcom",
-      "outletUrl": "https://jp.broadcom.com",
-      "source": "반도체 기업 공식발표",
-      "sourceIds": [
-        "official-chip-news"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Broadcom"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 12,
-      "firstSeenAt": "2026-12-19T01:13:28.377Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "과기정통부, 데이터 거래의 중개 알선 등을 지원하는 데이터거래사 등록교육 신청 공고 - 서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hNmpIZmdQVDlJaDV4UnRqOFdZakZBUzFhcG93ZFNvNXFpMkExeUxQdmNseTRubGFHT0x6Y255ODFLT3BsdlA3eDBwOF9oeHk5elRMZmxRdV9PVURvM2VINFZSbld6X2ZwdFNsN2FqYkNVaGxhV2ZmOWtxYw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:43:07 GMT",
-      "summary": "과기정통부, 데이터 거래의 중개 알선 등을 지원하는 데이터거래사 등록교육 신청 공고 &nbsp;&nbsp; 서울Pn",
-      "outlet": "서울Pn",
-      "outletUrl": "https://go.seoul.co.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "정책",
-      "score": 20,
-      "firstSeenAt": "2026-12-19T14:39:20.724Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "Fed’s Williams: AI investment creates persistent demand shock, rates may rise - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2NzbkU2dzlJaTNwSDRwUFRiMFFJOGM3WmhuNWxRUHdrck9qV1ZlSTlhOHRwNXpRcjZYckhJRjZ2djVoa3NwOFNOWXl2UTZwU2NUM3c3NlVjaHdMdWNlUXJ3TWswNE1RS2ozVzctWGJmS1FBV1dodWxnMU4tSURJRkFPQzk0bVRZTkNBQ2tQNHo4SGZKamx4QTJQZ0U4ZDk2WXFNeg?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:42:23 GMT",
-      "summary": "Fed’s Williams: AI investment creates persistent demand shock, rates may rise &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-19T09:59:13.319Z"
-    },
-    {
-      "title": "병원 진단·은행 대출·채용에 AI 쓰면 반드시 알린다…AI기본법 개선안 공개 - https://www.newscenterkorea.com/",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MMi1PRERtZC1XemRXZmh1aHVaWlpCd3JFRzVIcEhNNWdZem91c193VEVFX082Rm84VnYxNVpINldnSEhqblhuSm5pNlRKUzNzeW45LVV4N2doTjRCSVJXLUFkMnphdUNMUDVla1ljRFBlUQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:41:39 GMT",
-      "summary": "병원 진단·은행 대출·채용에 AI 쓰면 반드시 알린다…AI기본법 개선안 공개 &nbsp;&nbsp; https://www.newscenterkorea.com/",
-      "outlet": "https://www.newscenterkorea.com/",
-      "outletUrl": "https://www.newscenterkorea.com",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "앱포스터, 동남아 시장 진출 기반 마련 공로로 과기정통부 장관상 수상 - 데일리메이커",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zTW5SWHNfTG0tWjg4X0lMZXRlNUlvTjVDQ0o2V1p3YzRCNDFvLXZ4VEhDWnBvbkVwTHdTRldqaHFnNDVmTHhUT09ZZ0k3S21jMFJSV2xhb2xBNEZHYkdqZHROWmVWQQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:40:48 GMT",
-      "summary": "앱포스터, 동남아 시장 진출 기반 마련 공로로 과기정통부 장관상 수상 &nbsp;&nbsp; 데일리메이커",
-      "outlet": "데일리메이커",
-      "outletUrl": "http://www.d-maker.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "AI시장",
-      "score": 21,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "과기정통부 ‘윈도 8.1’기술지원 종료 관련 최신 운영체제 사용 등 당부 - 서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tSFM4Ui0xalNkdkJ6YzJjdGhDcnBjTF9YRkZEcXFvbVdIczJGVGJieUt3Nm9ZMVdya2U1LW14U3VHRms2SlA2dF9NbGliLUFONWs3RElsMmVVN0ZlbFQ3Q0tUODBIaHJZaGtEeHFYRkUwRGpWQnhrMzlFWQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:39:54 GMT",
-      "summary": "과기정통부 ‘윈도 8.1’기술지원 종료 관련 최신 운영체제 사용 등 당부 &nbsp;&nbsp; 서울Pn",
-      "outlet": "서울Pn",
-      "outletUrl": "https://go.seoul.co.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "정책",
-      "score": 21,
-      "firstSeenAt": "2026-12-19T01:13:28.377Z",
-      "lastSeenAt": "2026-12-21T06:02:27.260Z"
-    },
-    {
-      "title": "과기정통부, 인공지능 핵심 인재 양성을 위한 투자 확대 추진 - 서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mNUlWb2d1dVpNbjhzQnZCMGRjaVNrMktlVlZ5aGNRVlZwV1ZpU1RnTlQ3LUYzVDFzc3lINDB2WkJnR290ODJTcFFFUjJvNjBjOUlHWFFuU1lwZ2tpN25yVnVfeDByS0ZweThsTGM4ajIxM011Tkl4NEdpVQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:38:13 GMT",
-      "summary": "과기정통부, 인공지능 핵심 인재 양성을 위한 투자 확대 추진 &nbsp;&nbsp; 서울Pn",
-      "outlet": "서울Pn",
-      "outletUrl": "https://go.seoul.co.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 29,
-      "firstSeenAt": "2026-12-18T23:05:36.473Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "Wolters Kluwer acquires Dutch legal AI startup Zeno for €30M - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmtpbWZMTjFXR294bUZZQm5TVnRXX2tRYy15RktuWkMzNXJsUTJCbmpfSDBpb3NrdmtYS3p2cXhFWDdDV1RWM1FOdFFXR0tZRmhjbXZuWlZzYmt6REEzRndUWWxrR0pNcld1SS1pNFo4U3JNMkc0MDVxQVE3eTNNV0xlc1M4cHpvVVpwTXVVUGE4OUhZbjdLWV9oZ0xXV29UYndRSzdwWkRwMkt5WXFlNEV1SUs1RVU?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:36:20 GMT",
-      "summary": "Wolters Kluwer acquires Dutch legal AI startup Zeno for €30M &nbsp;&nbsp; Investing.com",
-      "outlet": "Investing.com",
-      "outletUrl": "https://www.investing.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-18T14:24:37.694Z",
-      "lastSeenAt": "2026-12-21T06:02:27.260Z"
     }
   ]
 }
