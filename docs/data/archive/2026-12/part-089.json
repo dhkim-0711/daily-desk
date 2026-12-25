@@ -1,7 +1,305 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-25T06:24:03.331Z",
+  "updatedAt": "2026-12-25T06:45:06.078Z",
   "articles": [
+    {
+      "title": "South Korea launches free AI agent service with SKT, Kakao, KT - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc08wQU9sN0VLVEJqcXF1bW9TOG1qcWs3Vy13aWFNTnduYXdZNW90ekdlYmVNSGpMQVdJbi0tR1psNzhoOEpNb0NvU0tFdEd0NXNKWVJnTmJHVGpLeEVNWS1XaVZyX2p5RTh6Ulg0OUpQRk1EenpiQ3BXV3FtbFY1Xw?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:33:11 GMT",
+      "summary": "South Korea launches free AI agent service with SKT, Kakao, KT &nbsp;&nbsp; digitimes",
+      "outlet": "digitimes",
+      "outletUrl": "https://www.digitimes.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-18T18:04:41.048Z"
+    },
+    {
+      "title": "엔비디아, 해외 클라우드에 AI칩 수익 배분안 제시…시간당 5달러 우선 확보 - 아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15OVIwR1BsSC1JOGVuZk9BNzU3eDZXZ3pGSDdqMDY0bnNLT3Ryb2x2ZkVRdHp0Z0tHSzJ5d1FfczlFcW5qeDZZdjlpbktETEdjaTI4UW5qVnN1UdIBWEFVX3lxTE9hUk9vakpaUXJ0cXRoaW1obUNXZHkzdEphRjRfQklRSkJMdExKcXU4bUs0dmZpdEJ5YVk2Q3ROX01SWlFOLVk4WDlnVXR1MDEzVWZzVkZsdzc?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:32:02 GMT",
+      "summary": "엔비디아, 해외 클라우드에 AI칩 수익 배분안 제시…시간당 5달러 우선 확보 &nbsp;&nbsp; 아주경제",
+      "outlet": "아주경제",
+      "outletUrl": "https://www.ajunews.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 23,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-18T14:24:37.694Z"
+    },
+    {
+      "title": "삼성전자, 엔비디아와 맞손…클라우드 게임으로 HDR10+ 영토 확장 - https://www.moneystorm.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91RllRelZzdzlMbDg2algzclh6WUphX3RZY2podHJSXzZLOXB2eFd4S3VrSGhiNnEyQjJIdHpreDdOSFRLWnV5TnoyNjdhaDdTY0djZWUzRlg5TFpKeUE0VnpxMFZpb2dVTXc?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:30:57 GMT",
+      "summary": "삼성전자, 엔비디아와 맞손…클라우드 게임으로 HDR10+ 영토 확장 &nbsp;&nbsp; https://www.moneystorm.kr/",
+      "outlet": "https://www.moneystorm.kr/",
+      "outletUrl": "https://www.moneystorm.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-18T07:12:44.141Z"
+    },
+    {
+      "title": "뉴욕증시, 반도체주 폭등에 3대 지수 급등...나스닥 4%대 상승 - https://www.ppss.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCUGdVcE5MNnhXN0xubzdWSzRVQWpad2tmTUM2dG55T05zb21kOEg1djl4RHMwZ280YXY0bnpKRnd6VVlsQ2RvaUhqOGtMVmJWTmF6bGMxX0czbUxxRE5JY3BFcVI?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:30:00 GMT",
+      "summary": "뉴욕증시, 반도체주 폭등에 3대 지수 급등...나스닥 4%대 상승 &nbsp;&nbsp; https://www.ppss.kr/",
+      "outlet": "https://www.ppss.kr/",
+      "outletUrl": "https://www.ppss.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 6,
+      "firstSeenAt": "2026-12-20T13:13:26.755Z",
+      "lastSeenAt": "2026-12-20T22:51:24.751Z"
+    },
+    {
+      "title": "Astera Labs’ PCIe and CXL Connectivity Solutions Complete Interoperability Validation with 5th Gen Intel Xeon Scalable Processors - HPCwire",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYmU0STdMRWo1elFuWjNvSlZPX1ZpMUo0SVp6N2N1QWJWdTB1SzZ1cFBvMG9UZWtzYkU2ckItakNWSjhVZFlsZnZzZlpuNDdjZXdSMkpLb0dadDJscnd6Y1BDUFd4OU0wRlV4WkpOaFhMU2JnRnNOOGJwWXc2WTlYNFVhbjZTZVVZZTA4OWxJalZLc2c4dE53aXB3MnBkMGVncnpVYWVCWDdsZEZ4d3ltbzdGTmZ0Zjc3aGM1YTdTNWk4MHlEYVMwd1JJeGtvM0tRMHNENDhQYjNELUlZS2t5cms1MkdMVERwWXpxSzBOWlR6ZlVBYUo1cEhrdDhyZllzMTI5Nmw0TnJqdw?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:29:07 GMT",
+      "summary": "Astera Labs’ PCIe and CXL Connectivity Solutions Complete Interoperability Validation with 5th Gen Intel Xeon Scalable Processors &nbsp;&nbsp; HPCwire",
+      "outlet": "HPCwire",
+      "outletUrl": "https://www.hpcwire.com",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "파운드리·패키징"
+      ],
+      "issueCategory": "파운드리·패키징",
+      "score": 11,
+      "firstSeenAt": "2026-12-18T07:12:44.141Z",
+      "lastSeenAt": "2026-12-20T22:51:24.751Z"
+    },
+    {
+      "title": "Seoul shares trade nearly flat despite semiconductor boost from US AI stocks - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12b0hUTGxlM3JhY2lmU1RrY1lidG8ydFRYSExlQnlKaC1Ub0I0WkFNb20wSC1lX3ZJWVdtWE5wU2VmOFVpbmZQNEpIZ1dmY2RsdWlBYzVjWXRDMlcyenZTLV9EejRQN2JYRVNONg?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:28:04 GMT",
+      "summary": "Seoul shares trade nearly flat despite semiconductor boost from US AI stocks &nbsp;&nbsp; 머니투데이",
+      "outlet": "머니투데이",
+      "outletUrl": "https://www.mt.co.kr",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-20T22:51:24.751Z"
+    },
+    {
+      "title": "광주·인천 연계 AI 반도체 패키징·테스트 역량 확충 - 인사이트에너지뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GRnBKeXpGNU5nUm5OMjZXdlpKZVNsWTljMUtJZ01ueThkSENGOEc5V2tTdld3VXFTblltZW91a1hEeDVycFdiaEJ2MGh0TGJQaC01ZExYYjA0SUR0VWZrbjBua3oxZ03SAWtBVV95cUxNR1RrUDRoeXJMeGRYbEoyeHlwNkxGbFpjQlFLMTBybHFVMnZWLVhnYzFUTUp4RnA0WEZGOFJQS0dCSWpQdEVJMlVldjlxX1NwNV9rWTdVbDQ3WndiRDlhblNEdEo1eHVtb21aOA?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:26:37 GMT",
+      "summary": "광주·인천 연계 AI 반도체 패키징·테스트 역량 확충 &nbsp;&nbsp; 인사이트에너지뉴스",
+      "outlet": "인사이트에너지뉴스",
+      "outletUrl": "https://www.inenews.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy",
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "파운드리·패키징"
+      ],
+      "issueCategory": "파운드리·패키징",
+      "score": 16,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-18T05:47:00.502Z"
+    },
+    {
+      "title": "美 러트닉 \"엔비디아 GPU 수출통제 실패, 상무부 책임 아냐\" - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQNVZqTzlpUjhwbFVCbkxjLVFFbHd5RnI3NnNhZFFUNDBsWHFab0dYOVg5YkFxWEVicUZ1ekRVY1kwcTdZREdJb3FzeVFQWE9rWjNFR2F3?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:26:24 GMT",
+      "summary": "美 러트닉 \"엔비디아 GPU 수출통제 실패, 상무부 책임 아냐\" &nbsp;&nbsp; 지디넷코리아",
+      "outlet": "지디넷코리아",
+      "outletUrl": "https://zdnet.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 23,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-20T22:51:24.751Z"
+    },
+    {
+      "title": "日 증시, AI·반도체주 강세에 상승 출발…닛케이 6만 회복 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qay1LOGEtcVdwSW1TYkFaWTV4UEVaSVRwd3ZJNmxuaFFySk9LMWtzbFlCS3NubWlHaEl4MmRBTW5YdmJsS05XTk9VOHQyUXVWQ3B1MmdXQjNYTWl1X0I5ONIBeEFVX3lxTE8wOVhJVzhKTHBHNmk4NGdCYzRXODM3ZXlNZkNtT0M1bVB2MXd5Z0pWVGVsUllHc01MdXVkcjhkOHZEeHktVUVJbUFBaTBsa2RMcU5aUGNIbHRlMW1KZWZCUGRMVmlWNE51dnRubEdlN2g2Z3d6OXlVcQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:26:24 GMT",
+      "summary": "日 증시, AI·반도체주 강세에 상승 출발…닛케이 6만 회복 &nbsp;&nbsp; 뉴시스",
+      "outlet": "뉴시스",
+      "outletUrl": "https://www.newsis.com",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 11,
+      "firstSeenAt": "2026-12-20T22:51:24.751Z",
+      "lastSeenAt": "2026-12-20T22:51:24.751Z"
+    },
+    {
+      "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 적용…클라우드 게임 서비스 최초 - 라이센스뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SendNNkN0amstSk9LRE5pZVdEOHNyLU44dmlDUlpJckN4djE4Ry0wcVRSVldibFpkR0p3MXFxZTNYN3dNSTNyZVp4SGM3cnh5X2ZNRWJQZXlhdDRuMzZtbXlMYW5TSXpkQWc4?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:25:41 GMT",
+      "summary": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 적용…클라우드 게임 서비스 최초 &nbsp;&nbsp; 라이센스뉴스",
+      "outlet": "라이센스뉴스",
+      "outletUrl": "https://www.lcnews.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-18T01:01:15.721Z"
+    },
+    {
+      "title": "Morgan Stanley: AI Funding Peaks Next Year, Cash Flow to Increase from 2028 - Aju Press",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jc1pMVnZaSjk1WDlhN2pLTHB1VGZaSHQ3SEpCTDB4NU0yNTAwbWRseWV3S1ZHRlNkdVhYZ09HRzNnMGZ4c1FOYWxDX2JpdnFZbGhlMm9CbXBMY1k?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:24:00 GMT",
+      "summary": "Morgan Stanley: AI Funding Peaks Next Year, Cash Flow to Increase from 2028 &nbsp;&nbsp; Aju Press",
+      "outlet": "Aju Press",
+      "outletUrl": "https://www.ajupress.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-18T05:36:05.479Z",
+      "lastSeenAt": "2026-12-18T23:05:36.473Z"
+    },
+    {
+      "title": "AI 반도체 후공정 키운다…광주·송도 생산거점 연계 - 에너지신문",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nMzliMXJuM2dVZXNMU3hMdVlxZ1ZGQ3U3QUxJOXlqX3E1bk1ra3FTejA3bmJ0cjJ1NXh3MHhOSEoxQnRBMkxVWUxpYlhxOGtFTHd0U3QyQWJWSk1TWnpFQmZIMUFUdDRGRnYtUUpGVjI?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:23:12 GMT",
+      "summary": "AI 반도체 후공정 키운다…광주·송도 생산거점 연계 &nbsp;&nbsp; 에너지신문",
+      "outlet": "에너지신문",
+      "outletUrl": "http://www.energy-news.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy",
+        "korea-infrastructure",
+        "ai-chip-policy-finance",
+        "government-npu-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-20T22:51:24.751Z"
+    },
+    {
+      "title": "삼성·엔비디아, 클라우드 게임에 HDR10+ 첫 적용 - 아이티데일리",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iQ0pya3c4VFhGM2I3YzByTWthb2hfNHR0Z1FPb0I3T3o4ZnlGNjZULW14aFlLVkloUjBLSzlkU1A1UFIwbTY5dFRNaWZCUGFVRk5pZVBvYTN2dGgtakZlZm54UVEydHRw?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:21:55 GMT",
+      "summary": "삼성·엔비디아, 클라우드 게임에 HDR10+ 첫 적용 &nbsp;&nbsp; 아이티데일리",
+      "outlet": "아이티데일리",
+      "outletUrl": "https://www.itdaily.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-18T01:01:15.721Z",
+      "lastSeenAt": "2026-12-20T13:13:26.755Z"
+    },
     {
       "title": "엔투텍, 美 테일러 현지 사업 본격화…글로벌 반도체 기업과 협력 확대 - 머니투데이",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tdTFJZjg0N3cya1llYzdfQ1ZvWXlJWXdqM0l4SHdvMlV3Y0xGejltYks4VGY4RGpjZ290MFpjUGRHYkMzV2RTY2lGRmFheHFTczdqaGFabFFOZEdFeFhfeHlLRENCU1BX0gFuQVVfeXFMTV81MXZlRUlQX0hVTk95andicmg2YnhzUXJnU1pLMVl3YXd1bUtfN2hMZEF3SDRLSnA2NWlfWENfNkdWbjVIVDdERkhOX1dMVWJqa29TZmQzQm94dTkySlJqSUJZSG1pX18ySk9TWlE?oc=5",
@@ -1947,313 +2245,6 @@
       "score": 18,
       "firstSeenAt": "2026-12-18T01:01:15.721Z",
       "lastSeenAt": "2026-12-18T01:27:42.781Z"
-    },
-    {
-      "title": "딥엑스, 글로벌 기업들과 피지컬 AI 상용화 논의 - 디일렉",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLUkl2VE03VU1HcHFCN2ZzejlZaXNTcm5TZWVjLXZLd0hsRmF4TGh4U0sxQVE5d0NKR1lSSVNwV0tiV21YamtuZ01ESUdCNzY4SEF0a1JZRHJCOGpfOFoxeUNuUjQ0QQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:47:14 GMT",
-      "summary": "딥엑스, 글로벌 기업들과 피지컬 AI 상용화 논의 &nbsp;&nbsp; 디일렉",
-      "outlet": "디일렉",
-      "outletUrl": "https://www.thelec.kr",
-      "source": "국내 NPU 기업",
-      "sourceIds": [
-        "korea-npu",
-        "deepx",
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "딥엑스"
-      ],
-      "taxonomyHits": [
-        "딥엑스"
-      ],
-      "issueCategory": "NPU",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-20T22:51:24.751Z"
-    },
-    {
-      "title": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용 - 디일렉",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94YzhOVk14TUNSejNLa3dJTG5NTmNCd1ZwNV9YLXhibDJCOWFlZ0o1M2pGSGdYYjlNNDY3S3V0dDJ5WFdJSEVVVkpGSUZRcG9QZE5CakMtVlc2M25YZDFWOWkxZXVGQQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:47:14 GMT",
-      "summary": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용 &nbsp;&nbsp; 디일렉",
-      "outlet": "디일렉",
-      "outletUrl": "https://www.thelec.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-18T14:24:37.694Z"
-    },
-    {
-      "title": "하나증권 \"미국 엔비디아 주가 급등, 삼성전자 SK하이닉스 훈풍 기대\" - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44dE9JMmlsU2I0b1k1eXZOLXpaVkZPOWZnd2FqOHB0MERZWWFaM2dnS2dVWF9wTE4wX1dtckR4SmJSZTg1OEg2dTdFV0taQUVNSjBON1VET2ItSDk3T2U5YUJtR3FRdHBPQ2FsczdXbHdoT2M?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:46:45 GMT",
-      "summary": "하나증권 \"미국 엔비디아 주가 급등, 삼성전자 SK하이닉스 훈풍 기대\" &nbsp;&nbsp; 비즈니스포스트",
-      "outlet": "비즈니스포스트",
-      "outletUrl": "https://www.businesspost.co.kr",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-12-20T22:51:24.751Z",
-      "lastSeenAt": "2026-12-20T22:51:24.751Z"
-    },
-    {
-      "title": "구상만 무성한 IPARK현대산업개발 데이터센터…내년엔 뛸까 - 아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xMnRRM1RSdGc5TGRsQl83d2N0YlJXMG94azJlLXFvTE9CVjF2eHpjOTlER3JsYUlDMmdfek5NbGoxZ3FLTnJkRVNHeFFORm1EajVkWHBob2JqNEp0REI3VzZ5ck91MUVnNHNpYkp3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:46:21 GMT",
-      "summary": "구상만 무성한 IPARK현대산업개발 데이터센터…내년엔 뛸까 &nbsp;&nbsp; 아시아투데이",
-      "outlet": "아시아투데이",
-      "outletUrl": "https://www.asiatoday.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 11,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-20T01:27:37.708Z"
-    },
-    {
-      "title": "Howard Lutnick grilled by Senate over Nvidia AI chips - FOX 35 Orlando",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UQmFCUjlNenUxb29MU2tSM2YtbnlJUlp2UDMzcWQ5OTZ5ODFIZ0J3aGxHUERIMXBRa1ExSExjREFwSEdGQk40aWxmMVZER3dSR3RuRUNjSE1EN0tDa05qZG5wbzdld9IBa0FVX3lxTE5xZDFHUlJyMXA0TlJqX2NzdEZUamE1d0I3QmRTLU1XX3RPYXZfY29OQWktY2Qtblo3dFdVUjY1MzFVWEtJRjJLbGlSX0QtejNUTVFQdEswQUtTc2hQMTBUQVQ2MFFkUEpOX013?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:46:20 GMT",
-      "summary": "Howard Lutnick grilled by Senate over Nvidia AI chips &nbsp;&nbsp; FOX 35 Orlando",
-      "outlet": "FOX 35 Orlando",
-      "outletUrl": "https://www.fox35orlando.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
-    },
-    {
-      "title": "[보도참고] 식약처, 「임상시험용의약품 표시 등에 관한 규정」 제정 - 대한민국 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2lhQ01nY1R3VHUtUGFOeUhybFlCWGNid2dMV2FDNC1JVU9wRjU5V1VMTVRsVHNSSlVYOXNkRWZacllZajlyMHY5d29xclR5VXU3dGRWZXZuVjhlOGQwTV9HYnlzcUdFNVh6TllmblZvendPZEV3QnhOUUljcW52YnA1emVESG9ybTEtU1ZmMlVYbUJ4?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:46:01 GMT",
-      "summary": "[보도참고] 식약처, 「임상시험용의약품 표시 등에 관한 규정」 제정 &nbsp;&nbsp; 대한민국 정책브리핑",
-      "outlet": "대한민국 정책브리핑",
-      "outletUrl": "https://www.korea.kr",
-      "source": "정부·공공기관 공식자료",
-      "sourceIds": [
-        "official-korea-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "",
-      "score": 11,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-19T05:36:53.157Z"
-    },
-    {
-      "title": "KB Securities: 2028 Semiconductor Oversupply Concerns Premature - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNW5VdEJubHhaNEF2LXJTbE5ITXF3aDI4M1VFandXS1F6d3dNeURXU3V6MXYtbnJDZkJuYWI2SUd1WlJwOG8wOW1Pci04SkJkUjAwZHRtSkJhNW8tRXBYRmlXVFZ5amliM1VHWHdLTVJzSXZ2WGZJOWJWSk8tdHVhZklxS0szWGl6Y0Nsblh3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:45:51 GMT",
-      "summary": "KB Securities: 2028 Semiconductor Oversupply Concerns Premature &nbsp;&nbsp; 조선일보",
-      "outlet": "조선일보",
-      "outletUrl": "https://www.chosun.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 8,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-18T01:01:15.721Z"
-    },
-    {
-      "title": "삼성전자, 엔비디아 클라우드 게임에 HDR10+ 적용…화질 차별화 - 서울뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxeFNmR05mZW1KTElkNlJNWUpzQWNXQ01YTkkzcElRSkpZRFlYcGx1Y0o2Nzh2U2QtMzhSNC03NGR3V3RlcndwZGJrcHRIRDhWRjIzdFdmQ19XUHFacFd5NjRpOUprU1pOVi1n?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:44:39 GMT",
-      "summary": "삼성전자, 엔비디아 클라우드 게임에 HDR10+ 적용…화질 차별화 &nbsp;&nbsp; 서울뉴스통신",
-      "outlet": "서울뉴스통신",
-      "outletUrl": "http://www.snakorea.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 18,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
-    },
-    {
-      "title": "중기부, 기업 간 협업으로아이디어는 신제품으로, 특산품은 대표상품으로 - 대한민국 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnJhR2x0b2tJTUFoOGQxeGN4S2pFREZLcGxTc2VDT0YxaEx1cTRVQjhYQUV6SkU1eS1jaHZQYjh6aEpDSzY2VDhUaFQ5aVhqWFMzamZjV24xbDB5ajdkcnZHYWFuYmlyd2ZrajBxM01wTTNBVWFzWlV6am9ldVBFVXRrTGt1Wm56bk1V?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:44:06 GMT",
-      "summary": "중기부, 기업 간 협업으로아이디어는 신제품으로, 특산품은 대표상품으로 &nbsp;&nbsp; 대한민국 정책브리핑",
-      "outlet": "대한민국 정책브리핑",
-      "outletUrl": "https://m.korea.kr",
-      "source": "정부·공공기관 공식자료",
-      "sourceIds": [
-        "official-korea-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "",
-      "score": 11,
-      "firstSeenAt": "2026-12-18T05:36:05.479Z",
-      "lastSeenAt": "2026-12-20T22:51:24.751Z"
-    },
-    {
-      "title": "삼성전자, 엔비디아와 맞손…클라우드 게임에 'HDR10+' 첫 적용 - 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PV2lnZzk5QVFqYkRKQXJSZTlsS1hyT29seTBXSmlYQTRCcXhNZnZfNG04MnVZblRfeUdZUEtObklPZUNLS1R6RU1IYW8tazIxcXNQLTFxdU5udw?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:44:03 GMT",
-      "summary": "삼성전자, 엔비디아와 맞손…클라우드 게임에 'HDR10+' 첫 적용 &nbsp;&nbsp; 파이낸셜뉴스",
-      "outlet": "파이낸셜뉴스",
-      "outletUrl": "https://www.fnnews.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 18,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-18T05:47:00.502Z"
-    },
-    {
-      "title": "K-뷰티 우수 제품 중남미 진출 지원 프로젝트, 「K-뷰티 글로우 위크 인 페루」 개최 - 대한민국 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0VWeEVocF9TVFozbDVpTlVENklzU3pjRkRyQzgwNU0xQktiWWpybzhxMnB5b24td21VRTV0MnhiOXFXVEx0RFJkM1dBLU9LWHNvWUR5TUdLeEJheWJvWEVaZTVPZXAyRzB1OXotY2tOZDhlVGRQbjFWV1pWd3NYRU1LU25TT3lHSm9zaFZVU0hkUQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:43:00 GMT",
-      "summary": "K-뷰티 우수 제품 중남미 진출 지원 프로젝트, 「K-뷰티 글로우 위크 인 페루」 개최 &nbsp;&nbsp; 대한민국 정책브리핑",
-      "outlet": "대한민국 정책브리핑",
-      "outletUrl": "https://www.korea.kr",
-      "source": "정부·공공기관 공식자료",
-      "sourceIds": [
-        "official-korea-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "정책",
-      "score": 11,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-20T01:27:37.708Z"
-    },
-    {
-      "title": "딥엑스, CES 2027서 ‘피지컬 AI 풀스택’ 글로벌 리더 한자리에 모은다 - 매드클럽",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BQ3RhdjE1U1Jkc09MUGV0MW5KUkRQMDktV2NLQzVzV2MzVEd0TEYwX1lybDV0WDBwc25GRUVvRnJhZ0VmSnZmYUpYcnBZbUNqRW1pTVRVb3RyS3Y2WVF6SjVreXBGdnZpOWfSAW5BVV95cUxNRWFvZklHeVJjRG9JZEt3clpLdzNXcHNqOHZNbTlBRS1xRlF0UFBZU1VRc1ctekxHVzBULWtObVB5OHVrR0tSTC1LMU9QUGdmclBld2FUdGRKUE9aSnNXTFpHNEEycVpiX0MxNjFiZw?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:41:55 GMT",
-      "summary": "딥엑스, CES 2027서 ‘피지컬 AI 풀스택’ 글로벌 리더 한자리에 모은다 &nbsp;&nbsp; 매드클럽",
-      "outlet": "매드클럽",
-      "outletUrl": "http://www.madclub.co.kr",
-      "source": "국내 NPU 기업",
-      "sourceIds": [
-        "korea-npu",
-        "deepx",
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "딥엑스"
-      ],
-      "taxonomyHits": [
-        "딥엑스"
-      ],
-      "issueCategory": "NPU",
-      "score": 19,
-      "firstSeenAt": "2026-12-19T05:36:53.157Z",
-      "lastSeenAt": "2026-12-20T22:51:24.751Z"
-    },
-    {
-      "title": "US Commerce Secretary Howard Lutnick denies wrongdoing over Nvidia chip exports to China - DW.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMC1mcGdsNTVKX3kza0pDTDRIdGd1b0c5TklsWVdya0lIWEdRUlB5eXVhaFh4cVdzNjhCWUJjalJGdGwxWk1OWUVKNHhOVmtVdjVzdWZBWGJxNVRCM1Y1ZnNrM2FRb2xUdy1vZEJIMmRSQ0QxQldtSzc4ZHNwNnFqc0pjV09FYzJpSW1zai11Y1AwRXgxREpOa1E0SmhJN1ppR3gzVdIBpAFBVV95cUxNTERBVkhaNzdNY3QyVTNiUkt6RjBiVlFLLUpNbzl1MXZWTnZYWTRXeENCa1FMNWRqUktyaGd1ZU92cjRJVzRkOXQzWG40SE5qalAyakhJNlF0V212cWV0aVc3aWV5dVRVb1BCV1hwYmxsX2FaTTE4ei1Sd3lMbmdYT2tudWRCb2FXZXp6QmVOVjhSamY2Y2xjN19OZjF6OXhGZVhreg?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 23:41:32 GMT",
-      "summary": "US Commerce Secretary Howard Lutnick denies wrongdoing over Nvidia chip exports to China &nbsp;&nbsp; DW.com",
-      "outlet": "DW.com",
-      "outletUrl": "https://www.dw.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 18,
-      "firstSeenAt": "2026-12-18T01:01:15.721Z",
-      "lastSeenAt": "2026-12-19T01:13:28.377Z"
     }
   ]
 }
