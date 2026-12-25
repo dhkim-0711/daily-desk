@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-25",
+  "cutoff_at": "2026-12-25T09:30:00+09:00",
+  "window_start": "2026-12-24T09:30:00+09:00",
+  "created_at": "2026-12-25T00:50:56Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "과기정통부와 NIPA, GPU 약 6,000장 임차·운용을 담당할 2027년 운영기관 공모",
+        "공고액 3,870억원 가운데 공급사 3,845억원 내외, 운영기관 25억원 이내로 구분"
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "메디아나, 퓨리오사AI 레니게이드 서버와 의료 데이터를 연동하며 2027년 병원 적용 추진",
+        "병원 내 생체신호 분석을 통해 환자 상태 악화와 패혈증 위험 조기 알림 기능 개발"
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "반포대교에서 입수음 감지부터 드론 구명튜브 투하, 119 마네킹 인양까지 실제 흐름 시연",
+        "리벨리온 아톰 맥스 4개가 CCTV 분석을 지원하며, 서울시는 2027년 2월 정식 운영 계획"
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "인천시와 수출입은행, 반도체·바이오·로봇 등 지역 전략산업에 3년간 3조원 이상 공급하기로 협약",
+        "인천 내 생산시설을 운영하거나 신·증설하려는 기업에 설비·R&D 금융과 우대금리 연계"
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "국토교통부, 호남 반도체 산단 주변 토지거래허가구역을 94.3% 줄이는 공고 발표",
+        "29일부터 허가 대상은 기존 224개 동·리에서 광산구·서구·남구 13개 동으로 축소"
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "앰코 광주 D2·E동 증축 계약 4,446억원, 앞선 D동을 포함한 동부건설의 올해 광주 수주액 7,189억원",
+        "AI·고성능컴퓨팅용 패키징 생산시설을 연면적 10만2,604㎡ 규모로 증축하며 공사 기간은 2028년 6월까지"
+      ]
+    },
+    {
+      "article_numbers": [
+        7
+      ],
+      "bullets": [
+        "트럼프 미국 대통령, 중국의 첨단 미국산 AI칩 접근을 제한하는 의회 법안에 서명할 방침 공개",
+        "주미 중국대사관이 대응 가능성을 경고하면서 가속기 공급사는 시행 시점과 허가 범위에 주목"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "정부, GPU 약 6,000장 임차·운용 맡을 2027년 AI컴퓨팅자원 운영기관 공모",
+      "category": "정부·연산자원 지원",
+      "collected_at": "2026-12-24T17:57:14.028Z",
+      "original_published_at": "2026-12-24T13:15:43.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHNSTmdfWmJvZ2pXZkNEZmdfUTNIaGtrSEtxQlFVc1QzV0lRSEVSeUdBd1RVU2pfNmFVTG03Ym9RMlZibElzbUpLdHNYSndJR0hDcEhtUWFxVVR0OWhRbUh5NERFNnBXUGFzTVRiSVAydU1RdG9jS1V6V2swYTJIMTZPWGFSMkVfellXdGktSWdUcFpCYzVj?oc=5",
+      "event_id": "msit-nipa-2027-gpu-rental-operator-call-2026-12-24",
+      "event_first_published_at": "2026-12-24T22:15:43+09:00",
+      "event_evidence_url": "https://www.nipa.kr/home/2-2/17056",
+      "selection_tier": "primary",
+      "main_points": [
+        "과학기술정보통신부와 정보통신산업진흥원(NIPA)은 24일 2027년 AI컴퓨팅자원 운영기관 모집을 공고했다. 운영기관은 GPU 약 6,000장 규모의 임차·운용을 포함해 국내 기업·대학·연구기관의 AI 연구개발을 지원한다.",
+        "공고 금액은 부가가치세를 포함해 3,870억원이다. 공급사 몫은 3,845억원 내외, 운영기관 몫은 25억원 이내다. 비영리기관·협회·단체가 컨소시엄을 포함해 신청할 수 있으며, 접수는 2027년 1월 14일부터 25일 오후 3시까지다. 사업 기간은 협약 체결일부터 2027년 12월 31일까지로 제시됐다."
+      ],
+      "importance": [
+        "정부가 2027년 임차형 연산자원 지원의 물량과 운영 구조를 함께 공개했다. 장비 공급과 이용기관 지원을 구분해 공고한 만큼, 공급 규모와 별도로 수요 파악, 자원 배정, 이용 지원을 누가 맡는지 확인할 수 있다."
+      ],
+      "implications": [
+        "운영기관의 성과는 배정한 GPU 수와 함께 이용기관의 대기시간, 실제 사용률, 작업 중단 때의 복구 지원으로 평가할 수 있다. 이용기관이 학습·추론에 필요한 자원을 제때 확보하려면 신청부터 배정까지 걸리는 시간도 중요하다.",
+        "이 공고는 GPU 임차·운용 계획의 기준점이다. 향후 가속기별 지원사업을 비교할 때는 GPU와 국산 NPU가 맡을 작업, 모델 이식에 드는 시간, 사용자 지원 범위를 함께 보면 사업 간 역할을 더 구체적으로 판단할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "2027년도「AI컴퓨팅자원」 운영기관 모집 공고",
+          "publisher": "정보통신산업진흥원",
+          "published_at": "2026-12-24",
+          "url": "https://www.nipa.kr/home/2-2/17056",
+          "verification": "public_primary",
+          "verified_at": "2026-12-25T00:50:00Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "NIPA 원문의 과기정통부 공고 제2026-1195호는 12월 24일자다. 같은 제목의 과기정통부 공고가 수집 아카이브에서 12월 24일 22:15:43 KST 발행, 25일 02:57:14.028 KST 최초 수집으로 확인된다. https://www.nipa.kr/home/2-2/17056 공고 본문에서 약 6,000장, 사업비, 역할별 금액 및 접수 일정을 대조했다. NIPA 페이지는 별도의 수정 시각을 표시하지 않는다."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "메디아나, 퓨리오사AI 서버 기반 환자 모니터링 플랫폼 2027년 병원 적용 추진",
+      "category": "국내 NPU·의료",
+      "collected_at": "2026-12-24T02:29:04.918Z",
+      "original_published_at": "2026-12-24T01:22:18.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NeU95aHN1T20wcF9GTXFsTmJabExXcldRQ2Rhd0RUQVhvaEVJVEp3TGZaY2h4TjBObFpkRmlGQVRGWjY1SF9HTEtNRWV0YmpvYmRwUnlLZDFhVEVCZXp0eEtWRDNmdnlKV3VGbFR3YVI2ZG8?oc=5",
+      "event_id": "mediana-furiosa-hospital-deployment-timeline-2026-12-24",
+      "event_first_published_at": "2026-12-24T10:22:00+09:00",
+      "event_evidence_url": "https://www.datatooza.com/article/202612221145539639afd33d0cda_80",
+      "selection_tier": "primary",
+      "main_points": [
+        "메디아나는 퓨리오사AI와 공동 개발 중인 환자 모니터링 플랫폼을 2027년 중 병원에 적용하는 것을 목표로 하고 있다. 24일 데이터투자 취재에 따르면 메디아나는 개발 기간을 약 1년으로 잡고 자사 의료 데이터와 퓨리오사AI 서버를 연결하는 작업을 진행하고 있다.",
+        "퓨리오사AI의 레니게이드(RNGD) 기반 서버를 병원 내부에 설치해 심전도, 산소포화도, 혈압 등 생체신호를 분석하는 방식이다. 메디아나는 환자 상태 악화와 패혈증 위험을 조기에 알리는 기능을 개발하고 있다. 지난 6월 발표한 공동개발 체계에는 의료 AI 연계를 맡은 셀바스AI와 웨어러블 심전도·임상 검증을 지원하는 에이티센스·하트비트분석의원이 참여한다."
+      ],
+      "importance": [
+        "협력 발표 이후 병원 적용 목표 시점과 현재 진행 중인 데이터 연동 작업이 구체화됐다. 의료기기업체의 환자감시 장치와 국산 추론 서버를 함께 검증할 수 있어, 칩 탑재 이후 실제 사용 환경에서 생기는 통합 과제를 파악할 사례다."
+      ],
+      "implications": [
+        "병원 내부에서 데이터를 처리하면 환자정보 이동을 줄일 수 있다. 현장 적용에서는 장비별 측정 주기와 누락 데이터를 처리하고, 추론 결과를 의료진이 쓰는 관제 화면에 제때 전달하는 작업이 중요하다.",
+        "패혈증 위험 알림이 병원에 정착하려면 임상 검증에서 환자군별 재현율, 오경보 부담, 알림 이후 대응 흐름을 확인할 필요가 있다. 메디아나의 연동 경험은 다른 의료기기 제조사가 국산 가속기를 검토할 때 통합 비용과 운영 요건을 가늠하는 자료가 될 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "메디아나, 퓨리오사AI 서버 내년 병원 적용 추진··'패혈증 예측' AI 공동개발",
+          "publisher": "데이터투자",
+          "published_at": "2026-12-24T10:22:00+09:00",
+          "url": "https://www.datatooza.com/article/202612221145539639afd33d0cda_80",
+          "verification": "full_text",
+          "verified_at": "2026-12-25T00:50:00Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "반포대교서 국산 NPU 활용 수난 대응 시연, 서울시 2027년 2월 운영 계획",
+      "category": "국내 NPU·공공안전",
+      "collected_at": "2026-12-24T10:58:03.426Z",
+      "original_published_at": "2026-12-24T07:32:45.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uYlNNdXdQLXpCTW04a0w5bHJjRlhTZFdXUTVESDB4TnZlaklSNy1PcmNFWFptbXRnMWVaZGMwTmdxWGhPWUxHNWdUNHVVTXRLeXRXUC13NzdLcnpQMmJSTmNabVZPSkVUZXBmeldJQnYyQQ?oc=5",
+      "event_id": "msit-seoul-banpo-physical-ai-water-rescue-demo-plan-2026-12-23",
+      "event_first_published_at": "2026-12-24T16:00:00+09:00",
+      "event_evidence_url": "https://www.etnews.com/20261224000199",
+      "selection_tier": "primary",
+      "main_points": [
+        "서울시와 과기정통부는 24일 반포대교 일대에서 AI 기반 수난 대응 서비스 ‘풍덩’을 시연했다. 훈련용 마네킹이 물에 떨어지자 음향센서가 입수음을 감지했고, 출동한 드론이 위치를 확인해 구명튜브를 투하했다. 이어 119 수난구조대가 마네킹을 인양했다.",
+        "교각에 설치한 음향센서 24개와 CCTV가 관제시스템에 정보를 보낸다. 리벨리온 아톰 맥스 NPU 4개를 탑재한 서버가 CCTV 영상 분석과 상황 판단을 지원한다. 서울시는 이 현장 시연을 거쳐 2027년 2월부터 정식 운영에 들어갈 계획이다."
+      ],
+      "importance": [
+        "23일 발표된 시연 계획 이후 실제 현장에서 감지, 영상 확인, 드론 출동과 구조대 인양까지 이어지는 흐름을 확인했다. 국산 가속기가 공공안전 분야에서 어떤 업무를 맡는지, 기존 출동 절차와 어떻게 연결되는지 보여준다."
+      ],
+      "implications": [
+        "정식 운영 단계에서는 기상과 조도, 수면 소음이 달라져도 탐지 성능이 유지되고 관제 담당자에게 정확한 위치가 전달되는지가 중요하다. 구조차량이나 인력이 현장에 도착하는 시간까지 함께 봐야 시스템이 확보한 시간의 가치를 판단할 수 있다.",
+        "유사한 교량·수변 시설에 적용하려면 현장별 통신 품질, 드론 운용 여건, 기존 구조기관의 관제 절차가 달라지는 부분을 검토할 필요가 있다. 반포대교 운용 데이터가 쌓이면 다른 시설로 확장할 때 필요한 장비 구성과 운영 인력을 추산할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "[르포] AI가 '풍덩' 소리 감지하고 드론 출동…한강에 뜬 피지컬 AI 구조대",
+          "publisher": "전자신문",
+          "published_at": "2026-12-24T16:55:00+09:00",
+          "url": "https://www.etnews.com/20261224000199",
+          "verification": "full_text",
+          "verified_at": "2026-12-25T00:50:00Z"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "인천시·수출입은행, 반도체 등 전략산업에 3년간 3조원 이상 금융지원 협약",
+      "category": "지역 산업금융",
+      "collected_at": "2026-12-24T10:58:03.426Z",
+      "original_published_at": "2026-12-24T06:46:22.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwZzFQekVyc3dSVWVxalNNUzR0cnNyXy01VWp6dmJna05yMXZ6Z2otdVNWZFVoU2RETUtkZnBDakx3Uy1uN09DV1hCbExxTzYzSFBMZC0wWkl5clE?oc=5",
+      "event_id": "incheon-kexim-strategic-industry-finance-2026-12-24",
+      "event_first_published_at": "2026-12-24T15:30:00+09:00",
+      "event_evidence_url": "https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016278725",
+      "selection_tier": "primary",
+      "main_points": [
+        "인천시와 한국수출입은행이 24일 전략산업 금융협력 업무협약을 체결했다. 수출입은행은 앞으로 3년간 반도체·바이오·로봇·디지털데이터·미래차 등 인천 전략산업에 3조원 이상을 공급하기로 했다.",
+        "인천에서 생산시설을 운영하거나 신설·증설을 계획하는 기업이 지원 대상이다. 수출입은행은 기술개발, 생산설비 투자, 영업활동에 필요한 금융을 지원하고 중점 협력 분야에 금리 감면 등 우대를 제공할 예정이다. 두 기관은 중소·중견기업을 대상으로 수출 컨설팅도 연계할 계획이다."
+      ],
+      "importance": [
+        "수출금융을 지역 내 생산시설 투자와 연계한 협약이다. 반도체 설비기업과 후공정 공급망 기업은 투자 단계에서 수출금융을 활용할 수 있고, 실제 지원 내용은 기업의 투자·수출 계획과 은행 심사를 거쳐 구체화된다."
+      ],
+      "implications": [
+        "협약의 파급을 보려면 전체 지원 계획에서 반도체 관련 기업에 얼마가 배정되는지와 약정액이 실제 집행으로 이어지는 속도를 함께 볼 필요가 있다. 투자 목적별 지원 내역이 공개되면 금융 수요가 연구개발, 장비 확충, 운전자금 중 어디에 집중되는지도 파악할 수 있다.",
+        "지역 장비·후공정 기업은 증설 판단에 거래처 발주 일정, 장비 대금 지출, 초기 가동률을 함께 반영한다. 수출 컨설팅까지 실제 연결되면 신규 해외 고객의 평가와 납품 준비에 걸리는 기간도 금융지원과 함께 비교할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "인천 전략산업에 3년간 3조 원 이상…인천시, 한국수출입은행과 금융지원 협약",
+          "publisher": "인천광역시",
+          "published_at": "2026-12-24",
+          "url": "https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016278725",
+          "verification": "public_primary",
+          "verified_at": "2026-12-25T00:50:00Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "인천시 원문은 12월 24일 협약과 지원 범위를 공개하고 첨부 보도자료 제목에 15시 30분을 표시했다. 같은 협약의 경기일보 보도가 아카이브에서 24일 15:46:22 KST 발행, 19:58:03.426 KST 최초 수집으로 확인된다. https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016278725 본문에는 별도 수정 시각이 표시되지 않는다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "호남 반도체 국가산단 주변 토지거래허가구역 364.19㎢에서 20.64㎢로 축소",
+      "category": "반도체 산업기반",
+      "collected_at": "2026-12-24T06:21:52.415Z",
+      "original_published_at": "2026-12-24T02:24:38.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DZkF2Q2RMNWNOY293NlRmXzNiQ2tpcG1HckNWMlJBQUdxVEcwZnBPSGVadU8tcXFzd2VMY2NzUzlNajNUSWRQbC1YWGFwd05ObUNBTm4tRWF2UmluR1Yw?oc=5",
+      "event_id": "honam-semiconductor-cluster-designation-power-water-schedule-2026-12-22",
+      "event_first_published_at": "2026-12-24T11:00:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261224066900054",
+      "selection_tier": "primary",
+      "main_points": [
+        "국토교통부가 24일 호남 반도체 첨단국가산업단지 일대의 토지거래허가구역을 364.19㎢에서 20.64㎢로 94.3% 줄이는 조정 공고를 냈다. 조정은 29일부터 적용되며 허가구역은 8개 시·군·구 224개 동·리에서 광주 광산구·서구·남구의 13개 동으로 좁혀진다.",
+        "기존 허가구역에 속했던 광주 동구·북구와 전남 나주시·장성군·화순군은 이번 조정으로 대상에서 빠진다. 제한이 남는 곳은 산단 예정지 주변 3개 구의 공고 구역이다. 허가구역 조정은 토지거래에 적용되는 범위를 변경한다."
+      ],
+      "importance": [
+        "초기 입지 검토 때 넓게 설정한 거래 규제의 범위가 구체화됐다. 사업 예정지 인근에서는 거래 관리가 계속되고, 이번에 해제된 곳에서는 해당 허가 절차가 풀리므로 기업과 지자체가 산단 주변 입지 여건을 검토할 기준이 달라진다."
+      ],
+      "implications": [
+        "기업이 부지와 배후시설을 검토할 때는 개별 필지가 공고 도면의 어느 쪽에 있는지 우선 확인해야 한다. 거래허가구역과 실제 용지 공급 범위는 별도의 절차에서 정해지므로 입주 가능 시점은 산업단지 계획과 함께 볼 사안이다.",
+        "전력과 용수 공급, 부지 조성, 기반시설 인허가는 토지거래허가구역이 조정된 뒤에도 각각의 일정에 따라 진행된다. 후속 공고를 대조하면 주민과 기업이 토지 이용을 결정할 시기와 산업 자원이 실제 공급될 시기를 구분할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "호남 반도체 산단 토지거래허가구역 94% 해제 공고",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-24T11:00:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261224066900054",
+          "verification": "full_text",
+          "verified_at": "2026-12-25T00:50:00Z"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "앰코, 광주 첨단 패키징 시설 D2·E동 증축에 4,446억원 추가 계약",
+      "category": "첨단 패키징",
+      "collected_at": "2026-12-24T10:58:03.426Z",
+      "original_published_at": "2026-12-24T08:20:42.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uX3FWWjZoQ204VEUzV0puMklFWU9WUU45WUZtQ1Y0SXU1SnpXbWh3Q2dGNGdwbTJxbzVqa1VNclluMmh3MWdPOXgwNXNhajlOY1RGMi03Mkc5SmhhOU1KUHU1ckRTaE1vaHfSAW9BVV95cUxOQWQ3N0EzMm5xQlZrYmxrR2w2MXVFa3B4eUtjYnV1OHM4aFpkZ0JISjdGd3c1UUliOERMTGRXWGhTc21tazBTUXNGTE44eUN3bm5xVHpPenVjRGR0eHhTWDdCbWZRc2wxWUt6d3E5TDg?oc=5",
+      "event_id": "amkor-songdo-test-building-completion-gwangju-packaging-link-2026-12-18",
+      "event_first_published_at": "2026-12-24T16:16:00+09:00",
+      "event_evidence_url": "https://www.newspim.com/news/view/20261224000936",
+      "selection_tier": "primary",
+      "main_points": [
+        "앰코테크놀로지코리아가 광주사업장 D2·E동 증축공사를 동부건설에 맡겼다고 동부건설이 24일 밝혔다. 이번 계약액은 4,446억원이며, 지난 10월 D동 공사 2,743억원을 더하면 동부건설의 올해 앰코 광주사업장 공사 수주액은 7,189억원이다.",
+        "동부건설은 광주 북구 대촌동에 연면적 10만2,604㎡, 지상 4층 규모의 AI·고성능컴퓨팅용 첨단 패키징 생산시설을 증축한다. 공사 기간은 2028년 6월까지다. 같은 발주처의 인천 송도 신규 테스트동 공사는 18일 마무리됐다."
+      ],
+      "importance": [
+        "12월 18일 인천의 테스트 시설 준공에 이어 광주 패키징 시설의 추가 증축이 계약으로 구체화됐다. 국내에 집적된 패키징과 테스트 공급망을 확충하는 실제 집행 단계라는 점에서 개별 장비 발주나 투자 구상과 구분해 볼 수 있다."
+      ],
+      "implications": [
+        "증축 공사 이후 장비 반입, 공정 검증, 고객 인증이 진행되는 속도에 따라 공급능력 확대 시점이 결정될 수 있다. AI·HPC 고객사의 패키징 주문에 미칠 영향은 후속 설비 구성과 적용 공정이 공개될 때 더 구체적으로 판단할 수 있다.",
+        "전후 공정 간 일정이 맞으면 국내 기판·조립·검사 업체가 신규 생산시설에 맞춰 공급을 준비할 여지가 생긴다. 광주 증축 일정과 송도 테스트 시설의 가동 일정을 함께 보면 두 거점이 어떤 제품과 고객군을 맡을지 추적하는 데 도움이 된다."
+      ],
+      "sources": [
+        {
+          "title": "동부건설, 앰코 광주사업장 4446억원 추가 수주…누적 7189억",
+          "publisher": "뉴스핌",
+          "published_at": "2026-12-24T16:16:00+09:00",
+          "url": "https://www.newspim.com/news/view/20261224000936",
+          "verification": "full_text",
+          "verified_at": "2026-12-25T00:50:00Z"
+        },
+        {
+          "title": "동부건설, 4446억 규모 앰코테크놀로지 광주사업장 증축공사 수주",
+          "publisher": "조선비즈",
+          "published_at": "2026-12-24T18:05:00+09:00",
+          "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/24/H7P7JFUS3FB3HBKVGSC7KGWYY4/",
+          "verification": "full_text",
+          "verified_at": "2026-12-25T00:50:00Z"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "트럼프, 대중 AI칩 수출 제한 법안 서명 방침 밝혀…중국은 대응 경고",
+      "category": "글로벌 가속기·통상",
+      "collected_at": "2026-12-24T23:16:05.273Z",
+      "original_published_at": "2026-12-24T21:50:57.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "event_id": "us-senate-ai-chip-export-location-allied-controls-package-2026-12-20",
+      "event_first_published_at": "2026-12-25T02:56:42+09:00",
+      "event_evidence_url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "selection_tier": "primary",
+      "main_points": [
+        "도널드 트럼프 미국 대통령은 24일 현지시간 NBC 뉴스 인터뷰에서 중국의 첨단 미국산 AI칩 접근을 제한하는 법안에 서명할 방침을 밝혔다고 로이터가 보도했다. 대통령은 이후에도 서명 의사를 재확인했다.",
+        "주미 중국대사관은 미국이 반도체 수출통제를 강화할 경우 대응에 나설 수 있다고 경고했다. 상·하원 처리 단계에 이어 대통령이 공개적으로 입장을 밝히면서, 가속기 업체와 고객사는 서명 일정과 실제 적용 기준에 주목하게 됐다."
+      ],
+      "importance": [
+        "앞서 의회 통과를 다뤘던 때와 비교하면 행정부의 입장이 공개됐고 중국 측이 대응 가능성을 공식적으로 언급했다. 양국의 정책 경로가 맞물리면서 가속기 업체의 시장별 제품 공급 및 고객 대응 계획에 영향을 줄 수 있는 변수가 늘었다."
+      ],
+      "implications": [
+        "공급사와 클라우드 사업자는 서명과 발효 시점, 허가 대상 칩의 범위, 거래에 적용되는 행정 절차를 기준으로 주문 및 설치 일정을 재점검할 수 있다. 이미 계획된 프로젝트도 대상 제품이나 계약 이행 시점에 따라 영향이 다를 수 있다.",
+        "중국 고객이 국내 가속기나 다른 공급망을 검토하면 추론 모델 이식, 소프트웨어 지원, 장기 유지보수 수요도 함께 달라질 수 있다. 미국 법 시행과 중국 측 대응 발표를 각각 확인해야 장비 수요 이동과 부품 공급 영향을 구분할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "publisher": "Reuters",
+          "published_at": "2026-12-25T02:56:42+09:00",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "verification": "full_text",
+          "verified_at": "2026-12-25T00:50:00Z"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "당일 수집 기록은 02:57:11·04:30:41·08:15:53 KST에 저장됐다. 각 회차 44개 ok와 HyperAccel 글로벌 1개 empty였으며 failed는 없었다. 09:20·09:27 실행 결과의 저장 기록은 확인되지 않았다. 메디아나의 데이터 연동·병원 적용 목표와 반포대교 시연 결과를 별개 수요처로 확인했다. 딥엑스가 참여한 고양 협력은 대학 공식 보도가 23일 먼저 공개됐고, HyperAccel 별도 검색에서는 선정할 최근 실증 사실을 확보하지 못했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "당일 수집 기록은 02:57:11·04:30:41·08:15:53 KST에 저장됐다. 각 회차 44개 ok와 HyperAccel 글로벌 1개 empty였으며 failed는 없었다. 09:20·09:27 실행 결과의 저장 기록은 확인되지 않았다. NIPA 원문에서 공급사와 운영기관의 금액, GPU 사업 물량, 운영기관 접수 일정을 구분했다. 정부·지자체의 현장 적용, 산업금융 및 국토부 허가구역 조정을 별도 비교했다. K-Perf 검증의 새 도입 연계와 AIDC 관련 추가 집행 이슈는 이번 검증에서 확보한 선정 이슈에 포함되지 않았다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "당일 수집 기록은 02:57:11·04:30:41·08:15:53 KST에 저장됐다. 각 회차 44개 ok와 HyperAccel 글로벌 1개 empty였으며 failed는 없었다. 09:20·09:27 실행 결과의 저장 기록은 확인되지 않았다. 의회 통과 때와 달라진 미국 대통령의 공개 입장과 중국대사관 경고를 확인했다. 자체 칩과 소프트웨어 확보를 위한 인수·제휴, 국내 협력 보도도 비교했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "당일 수집 기록은 02:57:11·04:30:41·08:15:53 KST에 저장됐다. 각 회차 44개 ok와 HyperAccel 글로벌 1개 empty였으며 failed는 없었다. 09:20·09:27 실행 결과의 저장 기록은 확인되지 않았다. CES 시연 예고, GPU별 커널 지원 문서와 vLLM 배포 자료, AMD와 TPU의 기존 공식 가이드를 비교했다. 행사 예고의 최초 공개일과 릴리스 상태를 구분했으며 이날 확정된 운영 변화로 선정 기준을 충족하는 항목은 확보하지 못했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "당일 수집 기록은 02:57:11·04:30:41·08:15:53 KST에 저장됐다. 각 회차 44개 ok와 HyperAccel 글로벌 1개 empty였으며 failed는 없었다. 09:20·09:27 실행 결과의 저장 기록은 확인되지 않았다. 광주 D2·E동 증축의 추가 계약액과 공사 일정, 호남 산단 주변 규제 변경을 확인했다. HBM 공장 대기질 허가 초안은 선행 공개시각이 확정되지 않아 본문 포함을 보류했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "2027년 산학연 연산자원 지원의 공고 물량, 집행 구조와 운영 역할을 공식 본문에서 확인했다."
+      },
+      {
+        "article_number": 2,
+        "reason": "6월 협력 자체가 아니라 의료 데이터 연동 진행과 2027년 병원 적용 목표가 공개된 수요처 취재다."
+      },
+      {
+        "article_number": 3,
+        "reason": "전날 예고한 시연의 실제 결과와 공공기관 정식 운영 일정을 현장 취재로 확인했다."
+      },
+      {
+        "article_number": 4,
+        "reason": "지역 소재 기업의 증설·수출 금융 경로와 전체 지원 규모를 공식 협약 자료에서 확인했다."
+      },
+      {
+        "article_number": 5,
+        "reason": "기존 조성 추진 및 기반시설 보도와 구별되는 토지거래허가 조정 공고로, 시행일과 대상 범위가 확인됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "광주 AI·HPC 후공정의 투자 실행을 보여 주는 추가 시공 계약으로, 송도 준공 때 다룬 사업의 후속 진척이다."
+      },
+      {
+        "article_number": 7,
+        "reason": "의회 통과 이후 대통령의 공개 서명 방침과 중국 측 대응 경고가 새로 나와 글로벌 공급 조건에 영향을 준다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "래블업, CES 2027서 AI 에이전트 실행·보안 기술 공개한다 - 테크월드",
+        "url": "https://www.lablup.com/ko",
+        "reason": "공식 뉴스룸에서 CES 2027 시연 예고임을 확인했다. 가속기 운영 환경의 신규 배포나 고객 적용 결과보다 후순위다."
+      },
+      {
+        "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개 - 더구루",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
+        "reason": "IDEM 대기질 허가 초안 공개는 확인 대상으로 비교했다. 공고 원문의 최초 공개 시각을 주 분석 구간 안으로 확정하지 못했다."
+      },
+      {
+        "title": "고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손 - 매일경제",
+        "url": "https://kaunews.kau.ac.kr/pages/news.php?mode=read&seq=4194",
+        "reason": "한국항공대 공식 원문에 23일 협약이 먼저 공개됐다. 24일 재보도의 기사 시각을 신규 사건 시점으로 사용하지 않았다."
+      },
+      {
+        "title": "[연말기획 / 국산 AI칩 청구서①] K-NPU, 초기 사업 확장 단계 돌입···공공기관 힘 보탤까 - 서울파이낸스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LMW80bUJrNXNVWkc0bWNjTzloTVBpZEVUOEI5MFZaYk9TRzZjQ3NLVXZoYjJjUzRkQXNVd1lzRE9Fd3pCWi01WU5HWmtLOTZIbzRRMHVUdXhsRTdOWGZsNEFCbjlfS0tReEE?oc=5",
+        "reason": "연말 종합 보도가 기존 국산 NPU 사업화와 공공기관 동향을 묶었다. 최근 14일 기사와 비교했을 때 이번 호에서 독립 기사로 다룰 새 사실을 확보하지 못했다."
+      }
+    ],
+    "count_reason": "주 분석 구간에서 검증한 7건을 선정했다. GPU 임차 운영, 의료 적용, 공공안전 실증, 지역 수출금융, 토지 규제 실행, 첨단 패키징 증축, 첨단칩 수출 규제는 각각 별도의 결정 주체와 산업 변화를 다룬다. 일곱 번째 글로벌 가속기 이슈는 국내의 여섯 이슈에 없는 시장 접근 조건의 변화를 더한다.",
+    "company_overlap_review": "중심 주체가 동일한 기업집단의 이슈는 없다. 인천 수출금융 협약은 관내 전략산업 공통 지원에 관한 사안이며, 광주 앰코 공사는 별도 사업장의 시공 계약이다. 광주 산단 허가구역 조정과 앰코 기존 사업장 증축의 사업 주체·대상·단계도 각각 다르다.",
+    "candidate_counts": {
+      "discovered": 4261,
+      "time_eligible": 2210,
+      "independent_events": 7,
+      "verified": 7,
+      "selected": 7,
+      "basis": "12월 월별 아카이브 전체 320개 조각 31,951건 가운데 후보 도구의 마감 전 72시간 이후 최초 수집 행 4,261건을 발견 수로, 도구상 48시간 기사 시각 충족 2,210건을 시간 적격 추정 수로 기록했다. 직접 보완 검색은 별도로 5개 영역을 조사해 7개 선정 사건과 아래 4개 제외 후보를 아카이브 및 공개 자료로 집중 비교했다. 보완 검색 URL은 중복이 있어 아카이브 발견 수에 합산하지 않았다. 사건·검증 수는 공개 본문과 신규성 비교를 모두 마친 독립 이슈 기준이다."
+    },
+    "history_review": {
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-24",
+      "checked_dates": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "note": "14일의 실제 원고에서 제목과 본문, 사건 ID 및 출처를 비교했다. 한강 시연 예고, 호남 산단 조성, 송도 테스트동 준공, 미국 의회 처리와 이번 회차에서 확인한 후속 사실을 대조했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "2027년 산학연 연산자원 지원의 공고 물량, 집행 구조와 운영 역할을 공식 본문에서 확인했다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "6월 협력 자체가 아니라 의료 데이터 연동 진행과 2027년 병원 적용 목표가 공개된 수요처 취재다."
+      },
+      {
+        "article_number": 3,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-24"
+        ],
+        "note": "전날 예고한 시연의 실제 결과와 공공기관 정식 운영 일정을 현장 취재로 확인했다.",
+        "new_fact": "12월 24일 훈련용 마네킹의 입수 감지, 드론 구명튜브 투하 및 119 인양을 실제 시연했고 서울시는 2027년 2월 정식 운영을 예고했다.",
+        "evidence_url": "https://www.etnews.com/20261224000199"
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "지역 소재 기업의 증설·수출 금융 경로와 전체 지원 규모를 공식 협약 자료에서 확인했다."
+      },
+      {
+        "article_number": 5,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-16",
+          "2026-12-23"
+        ],
+        "note": "기존 조성 추진 및 기반시설 보도와 구별되는 토지거래허가 조정 공고로, 시행일과 대상 범위가 확인됐다.",
+        "new_fact": "12월 24일 토지거래허가구역 조정 공고에서 364.19㎢에서 20.64㎢로 축소하고 29일부터 적용한다고 공개했다.",
+        "evidence_url": "https://www.yna.co.kr/view/AKR20261224066900054"
+      },
+      {
+        "article_number": 6,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-19"
+        ],
+        "note": "광주 AI·HPC 후공정의 투자 실행을 보여 주는 추가 시공 계약으로, 송도 준공 때 다룬 사업의 후속 진척이다.",
+        "new_fact": "앰코 광주사업장 D2·E동 증축 계약액 4,446억원과 해당 공사 기한인 2028년 6월이 공개됐다.",
+        "evidence_url": "https://www.newspim.com/news/view/20261224000936"
+      },
+      {
+        "article_number": 7,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "note": "의회 통과 이후 대통령의 공개 서명 방침과 중국 측 대응 경고가 새로 나와 글로벌 공급 조건에 영향을 준다.",
+        "new_fact": "트럼프 대통령이 NBC 인터뷰와 후속 발언에서 서명 의사를 밝혔으며 주미 중국대사관이 대응 가능성을 경고했다.",
+        "evidence_url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "퓨리오사AI 메디아나 병원 2026년 12월 24일, 리벨리온 반포대교 12월 24일 시연, 딥엑스 고양 한국항공대 AI 허브, HyperAccel 하이퍼엑셀 2026년 12월 24일 25일 실증 NPU 국산 AI반도체",
+          "official_sources": "https://kaunews.kau.ac.kr/pages/news.php?mode=read&seq=4194 및 국내 NPU 기업 뉴스룸, 반포대교 시연의 서울시 제공 자료와 현장 취재",
+          "result": "메디아나의 데이터 연동·병원 적용 목표와 반포대교 시연 결과를 별개 수요처로 확인했다. 딥엑스가 참여한 고양 협력은 대학 공식 보도가 23일 먼저 공개됐고, HyperAccel 별도 검색에서는 선정할 최근 실증 사실을 확보하지 못했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "과기정통부 NIPA IITP 2027 AI컴퓨팅자원 운영기관 12월 24일, 국산 NPU 실증 도입 조달 K-Perf 지원사업 AIDC, 인천시 3년간 3조원 이상 2026.12.24 수출입은행 경기일보, 국토교통부 2026 12 24 호남 토지거래허가구역 20.64 공고",
+          "official_sources": "https://www.nipa.kr/home/2-2/17056, https://www.msit.go.kr/, https://www.iitp.kr/, https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016278725, https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092741",
+          "result": "NIPA 원문에서 공급사와 운영기관의 금액, GPU 사업 물량, 운영기관 접수 일정을 구분했다. 정부·지자체의 현장 적용, 산업금융 및 국토부 허가구역 조정을 별도 비교했다. K-Perf 검증의 새 도입 연계와 AIDC 관련 추가 집행 이슈는 이번 검증에서 확보한 선정 이슈에 포함되지 않았다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 24 2026 Trump signed AI chip SAFE export controls law White House NBC Reuters China December 24 25, AI accelerator December 24 2026 GPU TPU custom ASIC acquisition partnership, Korean semiconductor global government cooperation AI chips",
+          "official_sources": "https://www.whitehouse.gov/ 및 https://www.congress.gov/의 법안·발표 확인, NBC 발언을 취재한 로이터 원문과 공개 재배포본 https://www.fidelity.com/news/article/company-news/202612241257RTRSNEWSCOMBINED_KBN3XT1CQ-OUSBS_1 대조",
+          "result": "의회 통과 때와 달라진 미국 대통령의 공개 입장과 중국대사관 경고를 확인했다. 자체 칩과 소프트웨어 확보를 위한 인수·제휴, 국내 협력 보도도 비교했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "래블업 CES 2027 2026년 12월 24일, December 24 2026 ROCm vLLM SGLang TPU Mistral inference, vLLM Recipes Mistral NemoChonk",
+          "official_sources": "https://www.lablup.com/ko, https://recipes.vllm.ai/, https://github.com/mistral/Mistral5-NemoChonk-Preview/blob/main/README.md, https://www.amd.com/en/developer/resources/technical-articles/2026/deploying-modelscope-models-on-amd.html, https://developers.googleblog.com/en/announcing-new-vllm-and-sglang-inference-engines-on-tpu/",
+          "result": "CES 시연 예고, GPU별 커널 지원 문서와 vLLM 배포 자료, AMD와 TPU의 기존 공식 가이드를 비교했다. 행사 예고의 최초 공개일과 릴리스 상태를 구분했으며 이날 확정된 운영 변화로 선정 기준을 충족하는 항목은 확보하지 못했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 12월 24일 동부건설 4446억 앰코 광주 D2 E 증축, 2026 December 24 SK hynix West Lafayette IDEM HBM draft permit, 호남 반도체 산단 94% 토지거래허가, December 24 2026 HBM packaging interconnect data center financing",
+          "official_sources": "https://www.in.gov/idem/ 및 https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092741, 앰코 증축 관련 동부건설 발표를 인용한 뉴스핌·조선비즈 본문 대조",
+          "result": "광주 D2·E동 증축의 추가 계약액과 공사 일정, 호남 산단 주변 규제 변경을 확인했다. HBM 공장 대기질 허가 초안은 선행 공개시각이 확정되지 않아 본문 포함을 보류했다."
+        }
+      },
+      "alternative_sources": "연합뉴스 한강 르포와 연합인포맥스 원문 직접 열람에 제한이 있어 전자신문 현장 본문으로 시연 결과를 확인했다. 인천은 시청 공식 본문 및 아카이브 경기일보 공개 기록, 앰코는 뉴스핌과 조선비즈 본문, 미국 법안은 로이터 본문과 공개 재배포본으로 대조했다. HyperAccel 글로벌 빈 응답은 기업명과 실증·도입을 조합한 보완 검색으로 점검했다."
+    }
+  }
+}
