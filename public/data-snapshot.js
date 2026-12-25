@@ -1,5 +1,5 @@
 window.__DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-25T11:08:13.937Z",
+  "generatedAt": "2026-12-25T11:28:56.275Z",
   "news": {
     "articles": [
       {
@@ -489,11 +489,11 @@ window.__DASHBOARD_DATA__ = {
         "summary": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발 &nbsp;&nbsp; 한국시사경제",
         "outlet": "한국시사경제",
         "outletUrl": "https://www.hksisaeconomy.com",
-        "source": "NIPA·과기정통부 정책",
+        "source": "AI반도체 공공사업",
         "sourceIds": [
-          "nipa-msit-policy",
           "ai-chip-public-program",
-          "government-npu-policy"
+          "government-npu-policy",
+          "npu-commercialization"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -536,7 +536,7 @@ window.__DASHBOARD_DATA__ = {
         "source": "국내 NPU 기업",
         "sourceIds": [
           "korea-npu",
-          "npu-commercialization"
+          "nipa-msit-policy"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -1580,12 +1580,12 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
-        "title": "과학기술정보통신부, AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다 - 경남도민뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1YW9DTmhHS1JlMTFpdHVjdzlaRDJfMmRPdnZiN2xpWnN6T0ctYUVzcW54TzF4Q0NKcjRoRFd4Y2w5akVKTV91aV91bWVuVFhUM1pNdi1OanB2WFJkTXN6dW00MA?oc=5",
-        "publishedAt": "Wed, 23 Dec 2026 05:51:07 GMT",
-        "summary": "과학기술정보통신부, AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다 &nbsp;&nbsp; 경남도민뉴스",
-        "outlet": "경남도민뉴스",
-        "outletUrl": "https://www.gndnews1.com",
+        "title": "과학기술정보통신부, AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다 - 인사이드피플",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ORGpIU19VMXNuaERheUl0T0pJMXkzUjEtb2ZwZzNZcDRQVWxSMDY4V2VUX3lvZjNLY1dFRWlpcXBFTGktX2RoVzhwQnpWUE56LVJpcWdvMm9scXo5MFU3Q0FWUDJqaTc2d2c?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 05:51:30 GMT",
+        "summary": "과학기술정보통신부, AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다 &nbsp;&nbsp; 인사이드피플",
+        "outlet": "인사이드피플",
+        "outletUrl": "https://www.insidepeople.co.kr",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -2038,6 +2038,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
+        "title": "Supermicro Servers Smuggled Nvidia AI Chips to China - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0Z2STIzdU9sRDQzYmxCREJWSGxnMkRzcUlSVGJOejdtc2JCZ21aNURQVm5PVFpHLU5iOTRRQzZVQ1BFZVRwN1JJdHp5M2d6UDl1a0lidjJVZFJNN2ctbXg0TFNDNS1TVm4yeHJWTXdycWdIMTJGSmd3T2pPdUZ5Ul9jQnk5RTRM?oc=5",
+        "publishedAt": "Fri, 25 Dec 2026 10:29:04 GMT",
+        "summary": "Supermicro Servers Smuggled Nvidia AI Chips to China &nbsp;&nbsp; 조선일보",
+        "outlet": "조선일보",
+        "outletUrl": "https://www.chosun.com",
+        "source": "NVIDIA 이슈",
+        "sourceIds": [
+          "nvidia-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "NVIDIA",
+          "수출통제·공급망"
+        ],
+        "issueCategory": "수출통제·공급망",
+        "score": 23
+      },
+      {
         "title": "Google DeepMind researchers find AI agents can vote out cheaters without punishing honest ones - Crypto Briefing",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95aFBPaUtzVGcyNTVOX0ZUamQ5MW41aHVPV29kN2tYSk1JUVdlOHNyZERKZG1WX2VHU3ZLbWlLRTFaRnN2bnZON0tObXlyeXoxNXp5RDF5Q2VOcVlTaWhYSGdVSG1PTVNwWmN4QmhWZnBHQQ?oc=5",
         "publishedAt": "Fri, 25 Dec 2026 10:18:03 GMT",
@@ -2361,29 +2384,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
-        "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나 - 한국AI부동산신문",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uZzBtcnJ1dEZqVFRCdjd5S205N0dHQXp0cVh6UjFWbkNtU0tUTk9PdkdUNGFKR1kwcXFmUy1YeXFqZjUwVnoyZ0JUNXI?oc=5",
-        "publishedAt": "Fri, 25 Dec 2026 03:12:28 GMT",
-        "summary": "엔비디아 올해 93조원 투자…내년에는 줄어드나 &nbsp;&nbsp; 한국AI부동산신문",
-        "outlet": "한국AI부동산신문",
-        "outletUrl": "https://www.kairnews.com",
-        "source": "해외 빅테크 국내 보도",
-        "sourceIds": [
-          "korea-global-ai-companies"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "투자·M&A"
-        ],
-        "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
         "title": "칩 팔려 돈 푸는 ‘AI 중앙은행’..엔비디아, 올해 93조 투자 - 한국정경신문",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93UHRpRjJDeTNvSkppdmVTSGlKLWxmcmVWNnNzeWpubmIxaFozc1VYV3E3NWMwTzVDeVgyQVJuQkZhdTVUQUtpQ3JUeEtVR0ZaY2c?oc=5",
         "publishedAt": "Fri, 25 Dec 2026 02:58:53 GMT",
@@ -2427,29 +2427,6 @@ window.__DASHBOARD_DATA__ = {
           "투자·M&A"
         ],
         "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
-        "title": "구글 퍼포먼스 맥스 채널 한도, 실제 지출 아닌 일예산 기준 적용 - AI 매터스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1heS0yN1hMT1dsSHdwMUxhVzdBR2dDZ1YxMW50LWs1N0FYQnVWYmtCbzhzek05d3NDY3Z5dlhGTFZyenlwajRvWVItMDRsWDJMMjEwSA?oc=5",
-        "publishedAt": "Fri, 25 Dec 2026 01:07:37 GMT",
-        "summary": "구글 퍼포먼스 맥스 채널 한도, 실제 지출 아닌 일예산 기준 적용 &nbsp;&nbsp; AI 매터스",
-        "outlet": "AI 매터스",
-        "outletUrl": "https://aimatters.co.kr",
-        "source": "해외 빅테크 국내 보도",
-        "sourceIds": [
-          "korea-global-ai-companies"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "정책",
-          "Google"
-        ],
-        "issueCategory": "Google",
         "score": 23
       },
       {
@@ -2542,29 +2519,6 @@ window.__DASHBOARD_DATA__ = {
           "Google"
         ],
         "issueCategory": "데이터센터",
-        "score": 23
-      },
-      {
-        "title": "Google, Meta and Amazon Stocks in Focus as Citi Predicts 2027 AI Agent Boom - Stocks Down Under",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94eWlSTU5WNjkzdDdDV0hNcERqX2tLTzU3UVFKYkU4UlZuWUdJZmtBVm9hWkV5MEVkUU40OVBIS2VoWnlBaXkwMGRNS1NmZ29zWGk4ZUpNMkRmSG1oNG1YOGxJTTlDZlotbVpNM0wyVHR0a3Vxc0ROaUJ2clpNZw?oc=5",
-        "publishedAt": "Thu, 24 Dec 2026 20:03:16 GMT",
-        "summary": "Google, Meta and Amazon Stocks in Focus as Citi Predicts 2027 AI Agent Boom &nbsp;&nbsp; Stocks Down Under",
-        "outlet": "Stocks Down Under",
-        "outletUrl": "https://stocksdownunder.com",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "AI에이전트",
-          "Google"
-        ],
-        "issueCategory": "AI시장",
         "score": 23
       },
       {
@@ -2683,29 +2637,6 @@ window.__DASHBOARD_DATA__ = {
           "투자·M&A"
         ],
         "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
-        "title": "Google bars AI agents from DV360 while testing ads inside its AI answers - MarkHub24",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1JfOUlxM0xGUDREZlNBUmF1Tmh6b1Q1VkVIU2RwRjQ2WTF3QzU3eGthMkE2Tm0xejVLcHVONkhKbE1Ea1J6SmI0dF9MODR5NldvcVRnSUwyOGZqd0xoZWo1VmMydGJFdDdzNm9LandpOWhKVndKbl83V01UWnVtMWJ1WGxpQUFncHl3b3IyUG1ybXJYYjgwREtqM3QtNGppRnJBNU9R?oc=5",
-        "publishedAt": "Thu, 24 Dec 2026 15:00:03 GMT",
-        "summary": "Google bars AI agents from DV360 while testing ads inside its AI answers &nbsp;&nbsp; MarkHub24",
-        "outlet": "MarkHub24",
-        "outletUrl": "https://www.markhub24.com",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google"
-        ],
-        "taxonomyHits": [
-          "AI에이전트",
-          "Google"
-        ],
-        "issueCategory": "AI에이전트",
         "score": 23
       },
       {
@@ -3078,30 +3009,6 @@ window.__DASHBOARD_DATA__ = {
           "AI시장",
           "데이터센터",
           "투자·M&A"
-        ],
-        "issueCategory": "AI시장",
-        "score": 22
-      },
-      {
-        "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. - The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSXpibmhYWmhyS3hteHVCTmxMZnNqVm5BQUNXX2ZTQTRxZTVwY1NEWENhM096cDFjRHBycE5FdlEyckRMaEJaZ0hoU2VJQTVPZ1pIajZXeHNCNEI5V18wbTBsdUxkbHJ2WGQxRTAxWmFaY3VXT0NFdm0xQ29QekF1djYtMEt2dS0wMjZGTVItY0pnY3NYN3ExZVd5SHpEN1JsdFNhb29TZGllOVpTMnliMElZd0txWEJnQktXUmc1YU9DUFZ0akZuRU1PWUxuYWN5a0pHeHlLeUZfTGF3ZzRGTEl1UFM2dGZ1d0NVYTdhRHA2MExmVFpwaTEtelZPRUQtV2NZ?oc=5",
-        "publishedAt": "Thu, 24 Dec 2026 15:48:02 GMT",
-        "summary": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. &nbsp;&nbsp; The Globe and Mail",
-        "outlet": "The Globe and Mail",
-        "outletUrl": "https://www.theglobeandmail.com",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA",
-          "Google"
-        ],
-        "taxonomyHits": [
-          "NVIDIA",
-          "Google"
         ],
         "issueCategory": "AI시장",
         "score": 22
@@ -3684,6 +3591,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 22
       },
       {
+        "title": "Your AI Agent May Need Google’s OK In Search Ads 360 - Search Engine Journal",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWFnQ3g2Vm9ERDZKdWlaLXlZa3ZUa3FYY3BXaUJJdEhLOXFsWDhGNHNBY3FXbnFDbnhET3VwaldUS3h0LXplbFFkdm9CQkxpbkgxdDlIdWZROXdVV2xlZFhaaUdONGJOVlZQa3kyYW16VGtLbkhDSFFrZ3hZOURoY2N5UVdybTRERkw4bTZIb0V6RTgyLUNRRDFqallLWXFTc2prS0h5Q200dFU?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 13:04:55 GMT",
+        "summary": "Your AI Agent May Need Google’s OK In Search Ads 360 &nbsp;&nbsp; Search Engine Journal",
+        "outlet": "Search Engine Journal",
+        "outletUrl": "https://www.searchenginejournal.com",
+        "source": "AI 서비스·클라우드",
+        "sourceIds": [
+          "ai-agents-cloud"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI에이전트",
+          "Google"
+        ],
+        "issueCategory": "AI에이전트",
+        "score": 22
+      },
+      {
         "title": "'데이터 병목 잡았다' 리벨리온, NPU 원천기술 美 특허 등록 - 한국신용신문",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yQ2N2NHdfZTdjTC1ra09adUxMZVQ5UHc0c2RYY2hrbWVFMnI1WDFmSHUtOVlwRU9yRUhlemt6ZlQ2ZGlWQzdNUVJwcElsSWFVdnBrSG1ncnpxUUNxcEQzRHBxSE5BMy1lZ2tv?oc=5",
         "publishedAt": "Wed, 23 Dec 2026 12:21:00 GMT",
@@ -4061,6 +3991,75 @@ window.__DASHBOARD_DATA__ = {
           "실증·조달"
         ],
         "issueCategory": "NPU",
+        "score": 21
+      },
+      {
+        "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로 - AI타임스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5weWhVVFA0Ynpfakx0M0t3M2piSWxUalpVWkNDc2I0bEtBakVyaTNTeHlCUlVfY0hEOHBSSVY5SlIyNmNoWFpoV2IxRnVpUk5KVDNIOGRnaDNTY3hNZk1ndHN5OGZHOW45WHc?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 08:48:07 GMT",
+        "summary": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로 &nbsp;&nbsp; AI타임스",
+        "outlet": "AI타임스",
+        "outletUrl": "https://www.aitimes.com",
+        "source": "해외 빅테크 국내 보도",
+        "sourceIds": [
+          "korea-global-ai-companies"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI에이전트",
+          "Google"
+        ],
+        "issueCategory": "AI에이전트",
+        "score": 21
+      },
+      {
+        "title": "동일한 GPU로 GKE에서 강화 학습 시간을 2.7배 단축한 Snap의 비결 - Google Cloud",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaWxYbE9XUVd4bjNYYXlnZW9LV2tET3JJZGYtdkZVZTFvQWZBcFRlTWFlT1h0M3NkMlJnTEZNME9YcTRUSFNHaWpkVllHUVVNNEhBOEpGdzFNY3pGNzhUSGZRSUllZE94dUx3NWp6TGdSSWtSVHJhLUFVTDV5STMyaEpGNzM1RGFBVXRGZUF6NGNtb01uaG5taG8zSThfV2ZkTHBrdldZYzBXZE5VU1BoYWVfRW85TU01TTI2Tlk0eERQVFc0ZG5PRDln?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 07:17:02 GMT",
+        "summary": "동일한 GPU로 GKE에서 강화 학습 시간을 2.7배 단축한 Snap의 비결 &nbsp;&nbsp; Google Cloud",
+        "outlet": "Google Cloud",
+        "outletUrl": "https://cloud.google.com",
+        "source": "국내 가속기 운영 SW 보도",
+        "sourceIds": [
+          "accelerator-software-ko"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI인프라",
+          "Google"
+        ],
+        "issueCategory": "AI인프라",
+        "score": 21
+      },
+      {
+        "title": "A Google DeepMind Leader Explains His Beef With Personal AI Agents - Business Insider",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWMzUmpLbVhBbWpiZk1faVBNdWJKQzJ5OXVseEdPODR0dElFVHZBS3o5YmpnMlAwTU1qaWZRUkdrdDcxR2U4MkhZZFRZLTMxUjJSTDR6emswcGEtak5NQWw1QVVWblRRWDFSQnZEZ05qQUl0aXZwT2llS1hjOVJtUTRzR29Ld2dDX3dmSGRYRFc1di1VZndIVGMtc3pZNnBKRUh2VlU5RjJtZG80bHc?oc=5",
+        "publishedAt": "Wed, 23 Dec 2026 06:52:00 GMT",
+        "summary": "A Google DeepMind Leader Explains His Beef With Personal AI Agents &nbsp;&nbsp; Business Insider",
+        "outlet": "Business Insider",
+        "outletUrl": "https://www.businessinsider.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "AI에이전트",
+          "Google"
+        ],
+        "issueCategory": "AI에이전트",
         "score": 21
       }
     ],
@@ -6860,13 +6859,13 @@ window.__DASHBOARD_DATA__ = {
         ]
       }
     ],
-    "generatedAt": "2026-12-25T11:08:11.322Z"
+    "generatedAt": "2026-12-25T11:28:54.487Z"
   },
   "briefing": {
     "date": "2026년 12월 25일 금요일",
     "summary": [
       "오늘의 최상위 이슈: 과기정통부, 한강서 피지컬 AI 인명구조 실증…국산 NPU 활용 - 디지털투데이",
-      "강한 기술·시장 신호: NPU 12, AI인프라 15, 데이터센터 21, 온디바이스AI 2, 추론 4",
+      "강한 기술·시장 신호: NPU 12, AI인프라 16, 데이터센터 21, 온디바이스AI 2, 추론 4",
       "주요 기업 신호: 퓨리오사AI 2, 리벨리온 1, 딥엑스 1, 하이퍼엑셀 0, 모빌린트 0"
     ],
     "leadArticles": [
@@ -7121,7 +7120,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "AI인프라",
-          15
+          16
         ],
         [
           "데이터센터",
@@ -7137,7 +7136,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "AI에이전트",
-          16
+          17
         ],
         [
           "파운드리·패키징",
@@ -7167,7 +7166,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "NVIDIA",
-          61
+          60
         ],
         [
           "Google",
@@ -7282,7 +7281,7 @@ window.__DASHBOARD_DATA__ = {
       "metrics": [
         [
           "AI시장",
-          91
+          88
         ],
         [
           "NPU",

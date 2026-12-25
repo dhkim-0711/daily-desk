@@ -1,7 +1,337 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-25T11:08:13.937Z",
+  "updatedAt": "2026-12-25T11:28:56.275Z",
   "articles": [
+    {
+      "title": "Google DeepMind, 암 연구 AI 도구 개발 위한 펠로십 지원 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ21BOG1mTjRYMGhWVVNCT3E2NnF1SG5QdEFLRlc3ZTk5VF93UmpCejRxMFlFYWJrR1VRdlZlNWtCbTB3dkRlYThaZ0liTmJGdnFzaWp2ZUJodklDUXdHaS1tYk1SSm1pX1g4OWkyc0Z0QUZ6em1PNlMyVHBZQ1c4djN5OEFiTFY5aWhFOFRxQ1JCRXRUNHptZW80WQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:26:01 GMT",
+      "summary": "Google DeepMind, 암 연구 AI 도구 개발 위한 펠로십 지원 &nbsp;&nbsp; Unite.AI",
+      "outlet": "Unite.AI",
+      "outletUrl": "https://www.unite.ai",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-09T22:20:37.153Z"
+    },
+    {
+      "title": "Understanding your Bigtable traffic with Bigtable access patterns - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDN2aWxnek9JMnRHcXNqSGFhZkk4aDJMckxCNjFnQU15QWlwSkpHakNrUWZHV0RjWXAzTWtRYkJyZmZRa1dpNUstUF90ZUVQeVdlaDZUcmZJQlZiUVNBMURyWVRyWkJ5Y0RDc3hFUzQ4ZUg2aGRPYUJOcGpkLXJVNThEMUxtNm11WWFPaTQ3Q2h1Q0tGVnZ2M21peUNkUGFqNmJhY2VKQmxnSk4tM0lNYWlMVFY?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:25:44 GMT",
+      "summary": "Understanding your Bigtable traffic with Bigtable access patterns &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
+    {
+      "title": "Continuous change data synchronization for Delta Lake - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0xXQXFQbjctMkpHVWt5WURaS3lpNTRZcHBzdjExNHJuRkp0RjZtWUtDbXZ6U0kwQ3JRWklYektEZndWbmxBWjQtNmthal92Uk1Sdkp0WmFCRlV1VDNuRVczTzdYSTg5MnVia2x5T1gtUnZzVjJJNTVtY281d05hb2hwOTlyWTdmT1VBT2NtY0hkRy1NMFNRTHIwWVNqZktNbTB6LWRQLWFWWUk?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:24:21 GMT",
+      "summary": "Continuous change data synchronization for Delta Lake &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
+    {
+      "title": "Using OKF with Apache Ossie to model business metrics - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnpzTVkxWnRENzBBNk1YSHZXSE1uNkxhV2dGT3hWekFqNHgzUGlKdXJGS0Q3WmJ0OEloU3FBU3FLMktNS0hEWkRwclV0ei11MmVhcDY3ckNSQUFURV8wSlljaV92cTdGVWNqd1JGTndnUWNfWUQyNDU1QjE3MFF6b1VXN1pYRE9aYWxkZ3Z3TmtwaTZSdmg5M0Z5djBmcGprR2JzRDBkTWF4MzA?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:24:21 GMT",
+      "summary": "Using OKF with Apache Ossie to model business metrics &nbsp;&nbsp; Google Cloud",
+      "outlet": "Google Cloud",
+      "outletUrl": "https://cloud.google.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
+    {
+      "title": "Brooklyn AI startup Zo raises $20 million as New York challenges Silicon Valley - The American Bazaar",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmJhcXVIV1JSb1JmVmc4cU5qY0RDSEZrT0lTazdtbktUNmxvQ0RrSWdwd0ZsWU5ZYnU4a21RcVotWTNkVjladlBidGdwV2RrLTRUdm55WThsaGw3X2E4S2xnTkNJUUNxMjdDN0VHdHd6VGpvQkRhdk9oaWcxak1VZnJSUVRyUTJPUTBrZTNENWp1OEpjVW9ubzlTb29ybngzT1R3X2hVVnZET19mR0t6NG43Umg?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:23:15 GMT",
+      "summary": "Brooklyn AI startup Zo raises $20 million as New York challenges Silicon Valley &nbsp;&nbsp; The American Bazaar",
+      "outlet": "The American Bazaar",
+      "outletUrl": "https://americanbazaaronline.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-12T15:00:05.241Z"
+    },
+    {
+      "title": "Amiviz Partners With Supermicro to Expand Sovereign Cloud and AI Infrastructure in Middle East - TechAfrica News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR3ROd1dWZ1NTVEZEemFBNGhrejRBV2pITFZYUlNGOUI0UlR5YTVsX0tGaXVxMlZ6TV9fNm9Sc2Nsc2hQSEdrdk8wM2REY0V2X3pCQjlxMGsyVGxOQ1hVVG5za3N5Q245QkU0UjRVdjlWR05ZbUxnVzZQbzl2OUl0Q2RFcjNqanNqV1ZLTmtFU25VN3Ita19JVzJqRHdsTWtQakstZW5PUXNMT2VOSkRSWFhMVGRnbUpHenZEbkwtN3FPbWx5c2JBVG5XUmtTQQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:21:35 GMT",
+      "summary": "Amiviz Partners With Supermicro to Expand Sovereign Cloud and AI Infrastructure in Middle East &nbsp;&nbsp; TechAfrica News",
+      "outlet": "TechAfrica News",
+      "outletUrl": "https://techafricanews.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 19,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-12T15:00:05.241Z"
+    },
+    {
+      "title": "AMD reshuffles leadership, elevates ROCm lead Anush while McNamara gets data center nod - SDxCentral",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFJuLUozMXlSVDA0TzJ0QXlJdGdOcG1rZ3RDUy1xekVyRS1iOXNKU2doNDU3ZEVCSzJhZFdHUlJsem5YWEVZV2tldzY1U3VDSC1KREpsTHdnU3dlaTBYSVhWRjRyand5bVRHcXlCblhjdFloRnk2MTB3TGJQWjNtT3J4VUkydVIwMm5FVlNEbHV1TjRFRlJ4WU5qT2RMUjZuYVI3cTFMbHl6V0JaZ2EteWZxeVhreVdOaUFj?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:20:49 GMT",
+      "summary": "AMD reshuffles leadership, elevates ROCm lead Anush while McNamara gets data center nod &nbsp;&nbsp; SDxCentral",
+      "outlet": "SDxCentral",
+      "outletUrl": "https://www.sdxcentral.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-12T15:00:05.241Z"
+    },
+    {
+      "title": "(보도설명) 교육교부금은 개편을 통해 지속적이고 안정적으로 늘어나며, 영유아·고등·평생 등 타 교육부문도 균형있게 성장합니다. - 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0Y3RThMb1hlRmV1d1ViaGF5QVh4Rjg5TVEwTUFfTXd3Q1R4Y2N3eHVjSkNibUdmdTF3YVZKb3NfbGN0dUVlRHRNU2x6QlFFbmt2WkdKSGl0MnlWVXg2LTVVd21JRGVXbUR3elYzRTZreGhfSTd2ZzRVR0xINnFraFVxdkdHaklsb3h3?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:18:53 GMT",
+      "summary": "(보도설명) 교육교부금은 개편을 통해 지속적이고 안정적으로 늘어나며, 영유아·고등·평생 등 타 교육부문도 균형있게 성장합니다. &nbsp;&nbsp; 정책브리핑",
+      "outlet": "정책브리핑",
+      "outletUrl": "https://m.korea.kr",
+      "source": "정부·공공기관 공식자료",
+      "sourceIds": [
+        "official-korea-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "",
+      "score": 9,
+      "firstSeenAt": "2026-12-12T06:30:48.241Z",
+      "lastSeenAt": "2026-12-12T15:00:05.241Z"
+    },
+    {
+      "title": "Google's Quantum Computing Bet Just Took a Commercial Turn - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU0lINmVodnhCN0hTaTgzdTFzTGo2SVExdWN3cklhSUFha2RtamQyMW1iT1N2MUhXQkpqTXVjQ3NqWlZodHV0M2U1dk16WFFKZzN5UlBzTXBOQ2xGa2h6NFF5QXFuQzYwSzhBVlN2dE54bnZseUV2Z2RxNG9yYjhzSTNsU25kTDhQYzVCX245LXNGekRSUW5vOUpMb0x4RUFOUXhzbnBwczlIZ21RSksxbG5TbzE3RHVWTkE?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:17:18 GMT",
+      "summary": "Google's Quantum Computing Bet Just Took a Commercial Turn &nbsp;&nbsp; TradingView",
+      "outlet": "TradingView",
+      "outletUrl": "https://www.tradingview.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-09T21:43:09.767Z"
+    },
+    {
+      "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSi1qaTZYN3dhMlpMdkNuVnV1bktTV29CbVpDSjdKY3h2emNIVDcwbVVSNmtOS2NpMU1oNGtYNzVXaHJxZVBWaWxydE9XeDJoRDZXSUVKQ2RkYlEwTDVINlFEY0xLSGItcUoxODk5TzgyZ1c2dndkdG54N3JXSUNsX1dGM0JsYUpST01ZYk1oV3JHLUU?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:17:03 GMT",
+      "summary": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers &nbsp;&nbsp; The Decoder",
+      "outlet": "The Decoder",
+      "outletUrl": "https://the-decoder.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-09T22:20:37.153Z"
+    },
+    {
+      "title": "'Not every task needs an LLM': Microsoft CEO Satya Nadella says - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTk5WTXkwc3hfQ3gwbW5IMzNNQmlHeWhpVmlNR0NJRkV1TXVVLWJCallvTzY1SFpweGZmWHNaTzdBYk9IUjJmN3FTdExDTzhnM2NiUUlZZVZfLUxVZGF2VjJId3R6cXBfd2Y1aHpqQTVtd0NxeG95bWFmSHM3dkF5ejVZR3BkM2h6N2pCUjBzUWdSOGxENVVTQTRXSGJKRTRoYUZBZVVVZ2ZiQktYa25Oakx1VDdQTHRBZ2tOZm9GUU51NU9uMFhWS2hUMWlqQ2lvZUdzLUxKbVh1ZmM5TXRDTUNnMi1oNTBlXzh6SUFoQ1NEVFFsLVEtbnRTcVVMTHVwYnpFR0dR?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:15:00 GMT",
+      "summary": "'Not every task needs an LLM': Microsoft CEO Satya Nadella says &nbsp;&nbsp; TechRadar",
+      "outlet": "TechRadar",
+      "outletUrl": "https://www.techradar.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T09:59:27.031Z"
+    },
+    {
+      "title": "미래부, 맞춤형 컨설팅 지원으로 3D프린팅 전문기업 육성 - 정보통신산업진흥원",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXMzTmJmTmk0NkU4ZENLME1aSkpjOVlYTWxrX2VyOE4yQjU5c1dyblhZUVNQX2thWENBSE5HUjRRbmJPR192b012RWNTMUJTMy1SY3NoSmhSdkN0Z01Qc3RMVHpBTzcyRmtQUVNPMHkwTWllRS0tdDJ2WnFWVDBnaWxZbXhSV09DU1VaQWIydTZoajVzUmxHVzRjakdrYzZhLWlWZ1BVV2hCWk1xaTdtZVpRVkxtVHNpM3dsSGhTTV82a2s?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:12:23 GMT",
+      "summary": "미래부, 맞춤형 컨설팅 지원으로 3D프린팅 전문기업 육성 &nbsp;&nbsp; 정보통신산업진흥원",
+      "outlet": "정보통신산업진흥원",
+      "outletUrl": "https://www.nipa.kr",
+      "source": "정부·공공기관 공식자료",
+      "sourceIds": [
+        "official-korea-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "정책",
+      "score": 19,
+      "firstSeenAt": "2026-12-12T11:31:05.956Z",
+      "lastSeenAt": "2026-12-12T15:00:05.241Z"
+    },
+    {
+      "title": "What's Inside the Nvidia Stock Portfolio? $48 Billion Rides On 3 AI Bets Including SpaceX - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZmE5SFg3T0xhd0o3UG5XSllIUS00R0dFVUlXbW5fT2lVUmQ1NXlpcE1HTlZ3RDh6ZlhhZlVJYmpkOFlWWEVtdWQwLTA4cUJZd3VKVV9CWWc5R25ESU1FNzI5QTJmNGpnbndZRVk5TWczS2V4THI0T2xhTG1fcEVOVWlham91SDhJOUl5RHRfR2Zsd3BFeWlaLXFyVTZVT0JHc0xxOE9aWWFaNUVBOEpLWGVZTEhaNkZYRms5Qg?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:12:05 GMT",
+      "summary": "What's Inside the Nvidia Stock Portfolio? $48 Billion Rides On 3 AI Bets Including SpaceX &nbsp;&nbsp; Benzinga",
+      "outlet": "Benzinga",
+      "outletUrl": "https://www.benzinga.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-09T22:20:37.153Z"
+    },
+    {
+      "title": "Watch Daniel Newman discusses AI market bottom and NVIDIA's risk-reward outlook - Varney & Company - FOX One",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHRjODd3UXI3UHNONThrcWh0QnR4UlpVaF94bzRTSjNDbDh1ZnB1U0ZnbkpnR05CdFBWWGRfTTFLaWtIQ2x4NXVMekVxVlhhUHRRZVVXa1V4a3V3TF9hTFFJNHpFQ3N2dENGeVYxYXI4Y1lDc1VYRm9zTTMtR1EzaG9xVFk2WkwwR01ZRU5XZkprV1dfVW5nNXdxc0ptZ0lTLUx0MW9sYk91enRjYklVUjI2MHNmdmRpTEtsQ1hSLWUxb2M?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 17:05:02 GMT",
+      "summary": "Watch Daniel Newman discusses AI market bottom and NVIDIA's risk-reward outlook - Varney & Company &nbsp;&nbsp; FOX One",
+      "outlet": "FOX One",
+      "outletUrl": "https://www.fox.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI시장",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-12-09T21:43:09.767Z",
+      "lastSeenAt": "2026-12-10T09:59:27.031Z"
+    },
     {
       "title": "PNC: Growth centers on commercial deposits, branch expansion and proprietary AI investment - TradingView",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdFF5T2VJQk5VUGt3a2Rja1kxNzk4UXVrWTZ3RzhmemNrWUU4MlhoQWpVT3dwYlNIRVlNby16QW56WTJ6ZU9nZUgtc3hFSmpUMklRUjBLdWxBRVJGUUdjalJZV1NNQTYwNzBxZjF2UDl3MmwzdFlFMVdzTHR6SzU0Vl91OEZyeTkwVXVqNmxiU1hSQVBZZzFleG5jRzZIRnZmMFVqYm1qdVk2OHNwNnBxTFk2elh1dUlIaG9zZzFFbG03NVB0eXBpN3hreUM2LWxPZGpKei1PWFV4eURsWHlHeEszMWg0YmZVdm9PMU9vdDNZa0xaT2VSNktXQmpQUkZSMko1TExR?oc=5",
@@ -2000,325 +2330,6 @@
       "score": 11,
       "firstSeenAt": "2026-12-12T14:55:24.974Z",
       "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "Zenity Expands AI Agent Supply Chain Security with New Skills and Software Package Protections - TMCnet",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXFualBPT1NvcDJVNzdnZHR1UC16bnhFQ20tZlJIWTJsM3pDVE9lNXN1S1FiZVhNamsxSko3a0dHYU0yT0VxSC10SjNnZFlHckM4YnZNQUppYXEzLXhYbmlaV2NGNGxFWkFXM2tUWWxLOXJhRkxDek85amFzeEx6ZzJJb1hMeHJfU0JCNnFsTVdzUTFVSXFYMUNzR040M19TM3pLX183S0Y?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:26:04 GMT",
-      "summary": "Zenity Expands AI Agent Supply Chain Security with New Skills and Software Package Protections &nbsp;&nbsp; TMCnet",
-      "outlet": "TMCnet",
-      "outletUrl": "https://www.tmcnet.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-11T03:52:20.483Z"
-    },
-    {
-      "title": "Generative AI Extracts Twist Angles In Bilayer Graphene Samples - Quantum Zeitgeist",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDBjWjFfRndPX2h2ZU14bUUtRmdDSFJHRWNhZTVFeWVFclVHTkhLTUJBc0VaMW1tc1RocW9mZ1hHNzBtUVF5dmVaNG1la2JQQUR0cUdPV3hNQXdHN1lONkNneUEzbGY3SnliLUxDN3hfNWM5WVhUTThOM3pZbnlPN1JXYUFJdzAzOU9WTw?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:24:36 GMT",
-      "summary": "Generative AI Extracts Twist Angles In Bilayer Graphene Samples &nbsp;&nbsp; Quantum Zeitgeist",
-      "outlet": "Quantum Zeitgeist",
-      "outletUrl": "https://quantumzeitgeist.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-09T22:20:37.153Z"
-    },
-    {
-      "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps - Salesforce",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3TEpBR1F2WER5UE51ZE9zdmVILTBJWHlMV20yQUluYU5LdE1HOUJaRW9xQkpOU1VtSnpNb01LeElxNUJ1RTVwOWtnRFZDcUtOMTFNRFlGTktMZmdqOTlValBPUnlJdlVtU0ljMzVzaTdkYm8?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:24:24 GMT",
-      "summary": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps &nbsp;&nbsp; Salesforce",
-      "outlet": "Salesforce",
-      "outletUrl": "https://www.salesforce.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI시장",
-      "score": 18,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "137명 중 30명 뽑혔다…AI 시대 '올해의 과학교사상' - 국민기자뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95VUJVVGFsd3dkYUs0dVJrQ2NUZFl3enlSek53by1oR29ZRml1WjFBd21IdVRYQ0FmV3dtRmJhRVN3SHYwSmpVNFMyRVhHZHVaU00yWWRrTWU5WEJuajJRT0dGRFctdTDSAWdBVV95cUxPeVVCVVRhbHd3ZGFLNHVSa0NjVGRZd3p5UnpOd28taEdvWUZpdVoxQXdtSHVUWENBZld3bUZiYUVTd0h2MEpqVTRTMkVYR2R1WlNNMllka01lOVhCbmoyUU9HRkRXLXUw?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:22:18 GMT",
-      "summary": "137명 중 30명 뽑혔다…AI 시대 '올해의 과학교사상' &nbsp;&nbsp; 국민기자뉴스",
-      "outlet": "국민기자뉴스",
-      "outletUrl": "http://www.kmkj.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-12T14:55:24.974Z"
-    },
-    {
-      "title": "Samsung buys AI cooling tech company Modexus in record $14 billion deal - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVEdWNldXQWVPOVlQcXlQdFFQdWc3TWlncm5scUV5b09QV3RDTll6aU44NmFva2RRbkVTcFNPNWEyOENEUW9BNWtuc3J0QzlJZmJ3QlhqWkxfcWVkSF93MVg4aGljeFp6MUJvbkp2X2RGWWlJMW9WVlU1emt1RUszZ0pjdw?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:21:32 GMT",
-      "summary": "Samsung buys AI cooling tech company Modexus in record $14 billion deal &nbsp;&nbsp; Yahoo Finance UK",
-      "outlet": "Yahoo Finance UK",
-      "outletUrl": "https://uk.finance.yahoo.com",
-      "source": "해외 AI반도체",
-      "sourceIds": [
-        "global-ai-chip"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Samsung"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 17,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "Advanced Micro Devices Inc (AMD) 주식 움직였습니다 상승 3.15%에 12월9일: 투자자가 알아야 할 정보 - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDJIMzR0X0pMRjIwZGNFMkdoalpldmhnd0hMQkdha2Z1NjY3LUxqRGZUWHJESmktNXFLb05NT09nOTNlTWRIMHlfYzZuT3lmUXRrVXllWlFxaVFEV3JMS3Jqc3VQd3dsUVpCeDNqUF9WMXVfWXZjT2t5YXhvVXo1LUExakVDUXpvRnZlcTdR?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:17:37 GMT",
-      "summary": "Advanced Micro Devices Inc (AMD) 주식 움직였습니다 상승 3.15%에 12월9일: 투자자가 알아야 할 정보 &nbsp;&nbsp; TradingKey",
-      "outlet": "TradingKey",
-      "outletUrl": "https://www.tradingkey.com",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "온디바이스AI",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 18,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-10T09:59:27.031Z"
-    },
-    {
-      "title": "AI infrastructure debt tracker — December 2026 - 9fin",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NRmczWmdJTkxJOEhRTXFyMy0wNTR4UUkwdmtzcFV3azE2RjZMb2NYUDcxVEdOZTFlaE1EWXpBUHU2TXVra1QtSjJhdERLUFNWT3I2T1NYUlA2QkZTZUxMS1VPSzJWd3M?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:14:49 GMT",
-      "summary": "AI infrastructure debt tracker — December 2026 &nbsp;&nbsp; 9fin",
-      "outlet": "9fin",
-      "outletUrl": "https://9fin.com",
-      "source": "해외 정책·투자",
-      "sourceIds": [
-        "global-policy"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라",
-        "데이터센터"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 19,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "Red Hat AI 3.6 maps agent control across three layers - Forkast News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUtjLU8tNmQ1QURFaWFGWWFHbFdubmxmU3RsMjVpU2xST2hhV0ZVdW1fRE91RXl6ZEk0RmhqbVlXMXVrOXdIbTl4dGxMVEp6TUpmSldWemNPWEhDSEpqcGVJN2J4dzNScXZUX2JYTnZhUHFKQ3FveWZDOTNNYUgxLQ?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:14:36 GMT",
-      "summary": "Red Hat AI 3.6 maps agent control across three layers &nbsp;&nbsp; Forkast News",
-      "outlet": "Forkast News",
-      "outletUrl": "https://forkast.news",
-      "source": "가속기 운영 SW",
-      "sourceIds": [
-        "accelerator-software"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "Gilead is partnering with AI startup Chai Discovery on drug molecule design - Quartz",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uWHEwenZGMmhST1IxTHlXR1J1Q3V6dmplMGt3QzNKS3cyWEI4V25pNk5WOFJqaV9naEJaMjJhaGgtUmxhTnRUMlk0TW83SlE3MktuMzhJT3dPbDU4X2xXZFZrNEVWbmdFQl9sQXlJRXl2S0lnYzdnenpn?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:13:54 GMT",
-      "summary": "Gilead is partnering with AI startup Chai Discovery on drug molecule design &nbsp;&nbsp; Quartz",
-      "outlet": "Quartz",
-      "outletUrl": "https://qz.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-10T09:59:27.031Z"
-    },
-    {
-      "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners - YourStory.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjA4WE15bTBKX3k5YWlBRURpQkloeGsyTE9rYTFzbHRRcDVNbXFENC1obGZ0WmN0NmcxeGV2UHRUR25OTkNTVi1SMXp4cExLSW5HeWF1QW4yVWpjZjltOE54VTFLT2pOeUtmZnJ4NGZtUUozLUZoa0pGZlZRTGIxdmlJSF8zUUw3b2czYmtfYk5ub1BnZkpfb2k2N05tN21K?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:13:23 GMT",
-      "summary": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners &nbsp;&nbsp; YourStory.com",
-      "outlet": "YourStory.com",
-      "outletUrl": "https://yourstory.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-09T22:20:37.153Z"
-    },
-    {
-      "title": "Amazon AI Spending Joins a $1 Trillion Forecast - remio",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3SHR4MEZRUXhaTlVtRVIzLTQzVDZ6a1g3WEg3cHpyYzVPbTJfQzFhWHZOQzQ1Y3VNN3pMSzBBTHc2UjZWYlFaVTZ4V3BjR1R6bTRTaHo4OUkzU1Q2dE5SeGZhRm1MSnZiclRtSG9OYmVxNEdsZDZIWHRMZ3M?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:13:13 GMT",
-      "summary": "Amazon AI Spending Joins a $1 Trillion Forecast &nbsp;&nbsp; remio",
-      "outlet": "remio",
-      "outletUrl": "https://www.remio.ai",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-09T22:20:37.153Z"
-    },
-    {
-      "title": "ZoomInfo launches plugin for Google Cloud's Gemini agent - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVZhcmpYYUVTbG9tYTd6VHJ2dzE0M1FCTTN3VWZiMHFCcHVkM0NwczIySzBGYmJ1TGFkbEJlUEFLZjI2TzlCekdYZ1Raak96YnBfRWdvcFlNVUFxclhnbWNEV3UyaWFfNWF4NnFueDVudmJiZFNrcnc4RHJDaFROMmFZZmN6YVlHcUxpU1pyejRhNFF0UTgzXzJRMnQ3Wlg5ZDFGX1hHb0pRNVY5by1fTm82Zjc?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:12:22 GMT",
-      "summary": "ZoomInfo launches plugin for Google Cloud's Gemini agent &nbsp;&nbsp; StreetInsider",
-      "outlet": "StreetInsider",
-      "outletUrl": "https://www.streetinsider.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 26,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-09T22:20:37.153Z"
-    },
-    {
-      "title": "\"반도체·수소·푸드테크까지 다 잡았다\"…경북도, 투자유치 결실 - 국제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlYWdnNW5mZDZKdm0yd2trejVBQmlJUkpycFoza0ZCNnRyS21nY1NWQ0JrT1ljanVXenZOSGxsam8xeUxrNTdhM1ZIY0NUY2p0b09rLXlmc0c4eVFnQjJqSWlGWF9kLUpXMklldjNR?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:09:51 GMT",
-      "summary": "\"반도체·수소·푸드테크까지 다 잡았다\"…경북도, 투자유치 결실 &nbsp;&nbsp; 국제뉴스",
-      "outlet": "국제뉴스",
-      "outletUrl": "https://www.gukjenews.com",
-      "source": "지역 AI·반도체 산업금융",
-      "sourceIds": [
-        "regional-industry-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-12T15:00:05.241Z"
-    },
-    {
-      "title": "Zoominfo Launches Plugin for Google Cloud's G - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEM3c3NfQ3B6VUtIOEFfOGdobFg2Rm02ZENmeDR2LXhOUlVDOTZ4OXNGdDYzQllGRXpGVFRGek5MNVVYYl9kTW9reUppdzd6RVRZbmVXU3lKdGhqVDZ4Z0c1Z1RfMFRVUmRXYVQwY3VNQW5DN3Q3TElqZmpQTklWUk1obmNweHpHUnNNYzlHUl91SzZodVhtRW5nS2tFYzR3SXI4aXhZOElvTjU2Y0E?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 15:08:57 GMT",
-      "summary": "Zoominfo Launches Plugin for Google Cloud's G &nbsp;&nbsp; Moomoo",
-      "outlet": "Moomoo",
-      "outletUrl": "https://www.moomoo.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 18,
-      "firstSeenAt": "2026-12-09T21:43:09.767Z",
-      "lastSeenAt": "2026-12-09T22:20:37.153Z"
     }
   ]
 }
