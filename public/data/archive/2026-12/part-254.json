@@ -1,7 +1,311 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-26T06:11:22.464Z",
+  "updatedAt": "2026-12-26T06:28:13.287Z",
   "articles": [
+    {
+      "title": "Google Cloud C4NX BMC and BIOS Large - ServeTheHome",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalAzb0NJRk1uVEd4eWViR1V0bi1VWG1SUTdBRFAtOER0VjBzTVZIcktHQ1E5S1FhS29Yd1lTUjlHOEZTdDlRdzRHeWZMalBFSHZoODlGTDJBNHlJOURFX1ZTenZTMTZkRWdPZlJIbUFYUGE5bU1tVEk4RVB0YlVFVmZLb2o0M1VBb1dXVml3dG5rUWtvcG9UWVR0U0w3YTNtQmNNZVB6U0ZkU3IzSmdKZU5IX2pXUlFieWdaWlk5Ym5aemFfUkRGLWZn?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:24:45 GMT",
+      "summary": "Google Cloud C4NX BMC and BIOS Large &nbsp;&nbsp; ServeTheHome",
+      "outlet": "ServeTheHome",
+      "outletUrl": "https://www.servethehome.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 17,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-08T11:08:50.168Z"
+    },
+    {
+      "title": "Google Cloud Managed Lustre 10TBps Large - ServeTheHome",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN2JieFFoeVE2MzVSN01tUm5aT3BFT0Rfcld4cklYNVY4SjNyQk9XNEMzNVE5TWlwVzFKMWpHS1pFU0RNNGJfUW1EYzU0RGx3NlUxS2szQ1l2N01xaDBFV01OWnFLNTNHZnJoTXJMa05jeWVVb3NPYnpCeXZua1VmUG5QNlZ5WmlaYUtiUl93dEkwTmRUdTM2TW5iU05tU0Faem5aa3haV1YwaEhtWVBmTFJXQlUtT0dvMWhCZ25qb2lGMDJGLW16ZFFQbV9QRWM?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:24:45 GMT",
+      "summary": "Google Cloud Managed Lustre 10TBps Large &nbsp;&nbsp; ServeTheHome",
+      "outlet": "ServeTheHome",
+      "outletUrl": "https://www.servethehome.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 17,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-08T07:38:11.910Z"
+    },
+    {
+      "title": "Google Cloud C4NX IPU Large - ServeTheHome",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMVpHc2ZOYlJuWTROdnVsRl92Zk1qM0t0bGotVXk2MG1nR000bHRyVVFWX0FWbDlISndjUFFYQmdYUVpKVG15ZG9YVE5Iazc2dlhqX3dtdk80WVpGS1hOb0p4NWs5T0Z3TW94a1VfeXY0S1ZaVi1qcktQaXM1SXZ2UnFNQ25XWlRNc3A2WG9ISEdkdHZIbkZuTGxYZ3VHb1diUGZCeGd1NTUyQ1dlSW0teW5hdHB1X1FTN0YwYzBR?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:24:44 GMT",
+      "summary": "Google Cloud C4NX IPU Large &nbsp;&nbsp; ServeTheHome",
+      "outlet": "ServeTheHome",
+      "outletUrl": "https://www.servethehome.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-08T11:08:50.168Z"
+    },
+    {
+      "title": "Google Cloud C4NX Cables to NICs Large - ServeTheHome",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXR3Y2R1Y2FQb2Z0TVRrSUxoZmkyUHN2Sk4xQy03NlJIbmp3eFU0NUZVQzhQUGh6NDZmNU1SVGduSTh2ZnRDWXpiLVdpVGVhMGRZVHQyNUl2eVlEdVZZNmZoRHB0OTllZUhCZUJUV24yNDdIaGo2RnJfVUh2RTRfYk5DQkxHUlpjUVpMamMtQUM4Z0xyTGNqeEdYbll4NnVfM0VoTHZiZHZqS0pnSERrWDhNck9PQnJCMUVSWkRCTnJ3TXJ1aVhlcmQwdDg?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:24:44 GMT",
+      "summary": "Google Cloud C4NX Cables to NICs Large &nbsp;&nbsp; ServeTheHome",
+      "outlet": "ServeTheHome",
+      "outletUrl": "https://www.servethehome.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 17,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "Google Cloud C4NX Rear Fans Large - ServeTheHome",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFMtbTVXSl9VTDNFQU15UE9id2JVd09Ud1RqMzBVSFh5cE04TnY1ZFBReVZjS3NNa1V2b2NKUWVZQjZ2TTB6VWdiOGp4aS1JdEptbkg0My1SQlFDVktTN3lUWXpYNVNYV2duT3FQVXVFNkRSSTFZUmJ5MDRWQlozZ3FSUEcwU3dKUXRqY19YT3BVRTdtNDJ5aEtBQjZwNWhKc0VUck1tWENRUS1fY21BY21vMFZSWDAzdUpmNGs0bFU0bDhHb3c?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:24:43 GMT",
+      "summary": "Google Cloud C4NX Rear Fans Large &nbsp;&nbsp; ServeTheHome",
+      "outlet": "ServeTheHome",
+      "outletUrl": "https://www.servethehome.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 17,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "Google Cloud C4NX Intel Xeon Heatsink 2 Large - ServeTheHome",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRU9WRWEzNWJweUNpSnphT3B1Sks4V2h6RDltVGlxZHdOSUl3TUlFaWVDdjBnVjJnRkVxQi1CMHpWc2VWRmhmMFkwQXVrQ1FqMkJoLTdlSFZzX1lpVGM4eFluS1hyQTJUZkFxb3Z4dU1HV21nRHdNMWhOcHBZOWpzSmJLcjQtaTJjekdncEJYbzJTMVFyYTRaeWZwdEZDemgzdXRZVERvTDljaS1FQ2pMTEZDMHEwQ21qRXBpcE9xSmpzdEd1alU4UG05RUQyVGZGNlJDS3Rn?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:24:43 GMT",
+      "summary": "Google Cloud C4NX Intel Xeon Heatsink 2 Large &nbsp;&nbsp; ServeTheHome",
+      "outlet": "ServeTheHome",
+      "outletUrl": "https://www.servethehome.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 17,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "Anything shuts down AI app builder: key dates and options - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNendROVptWXN5UDFZLUttaGpoa2RNV3ZTNHJhRTJVY0t2M0xqSGItajZxMkZpeGNvQzBiZGQ5c0t0SnNfcVhTcFRXdnNSZ29xdFJwMHFaNmJCZHlzRWg4UVFrOGdudEp4U3VjU2Jwbml0c1NKY3lrNW5oaWEtcXpkM3BEcVNORnMyOThGelZ2dlVyRHNWVEljY1BCUmt4R2d6R21ZNWZ5dkU2TG1FckdBa1EyQktTZmxvSWp5UFdB?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:23:13 GMT",
+      "summary": "Anything shuts down AI app builder: key dates and options &nbsp;&nbsp; KarloBag.eu",
+      "outlet": "KarloBag.eu",
+      "outletUrl": "https://karlobag.eu",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-07T15:05:02.952Z"
+    },
+    {
+      "title": "Futures Due With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:22:00 GMT",
+      "summary": "Futures Due With Nvidia In Focus. All-Night Trading Begins. &nbsp;&nbsp; Investor's Business Daily",
+      "outlet": "Investor's Business Daily",
+      "outletUrl": "https://www.investors.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-07T00:39:44.766Z"
+    },
+    {
+      "title": "대학생이 직접 만든 AI 활용 지침…'남용 금물·비판적 사고 권장' - Dosya Haber",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01eVJ6X2tNdjBtTnllSFpjYkc4eUxGc0V0eE94QWtnR090MF83UE1oak1kaXZFUlBmajc5YXJwUlQ1N3Rwd3hlNlJ3d29sazl0d2F2cTIxekV2UnVuNXlZem9nVUI?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:22:00 GMT",
+      "summary": "대학생이 직접 만든 AI 활용 지침…'남용 금물·비판적 사고 권장' &nbsp;&nbsp; Dosya Haber",
+      "outlet": "Dosya Haber",
+      "outletUrl": "https://dosyahaber.com",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-07T15:05:02.952Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "美 AI·반도체 겹악재에 흔들리는 韓 증시…'선반영' vs '추가 충격' 기로 - 이슈밸리",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sa1dSSzFpM20zTzJtLXQ4OUE2djlobTgwUWJ2ampBMEptejJkSkRlWXBqNlJ4aWtyY0NpSFp5b2Q2bTg2RU9haU9HanZzeVNTM1llVThsZk9GUm1IX3ZrYlh1dzQ4LTdOamRMSEZ3?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:20:31 GMT",
+      "summary": "美 AI·반도체 겹악재에 흔들리는 韓 증시…'선반영' vs '추가 충격' 기로 &nbsp;&nbsp; 이슈밸리",
+      "outlet": "이슈밸리",
+      "outletUrl": "https://www.issuevalley.com",
+      "source": "AI반도체 정책금융·집행",
+      "sourceIds": [
+        "ai-chip-policy-finance"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-07T03:22:19.173Z"
+    },
+    {
+      "title": "Google Cloud shows off C4NX node and 10TB/s Managed Lustre at SC26 - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Od204clpvVmdtcXpubFpHUV9Md29jajdiSGV3aGFZaEQta3RGcVRmcEpIQlprY1RGREFBN1RuTzlrcktXVlJ0RHdLc2ZsaVJfN29mcUtIOUZHN1lkX2R0Mk1VZGVuMU92Z1BOYXI0TEZJR0E?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:20:06 GMT",
+      "summary": "Google Cloud shows off C4NX node and 10TB/s Managed Lustre at SC26 &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-07T15:05:02.952Z"
+    },
+    {
+      "title": "앤트로픽·아카마이 동반 상승… AI 투자 확산에 삼성SDS·LG CNS 주목을 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44U2pxNDhYT1doTUhhYUVfbGpwbXVHV0RETjQ4Qy01YUFHc3huWkhZdlN2ZkxUeXZxdk5PMEN0NGxjTnhRMUdRc3dENWZ5OTZHc21FNGYtRFZKUVFWaTFGZWZOVmhRb2JwNW9rdEN1a0UzV1XSAXdBVV95cUxNcUlvZ0hUNmpGNVhJc2ZXSnlSMUw4bTROb3ItaVp0NjRTT1hKSzRGMllfMWh6bkg3aWd6OU00TGkyYUhmdjFPSFVyUDhaQU9JQnRybXlWby1uSkxzT0NiZ2NSRV9reV9wd1hmdjA0MUpvTjNRUWNyaw?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:18:33 GMT",
+      "summary": "앤트로픽·아카마이 동반 상승… AI 투자 확산에 삼성SDS·LG CNS 주목을 &nbsp;&nbsp; 핀포인트뉴스",
+      "outlet": "핀포인트뉴스",
+      "outletUrl": "https://www.pinpointnews.co.kr",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "Anything shuts its AI app builder a year after a $100M valuation - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVgxdnRFNE56VVJ0MXdCemE4SGxEeWtraUZNV21xU2ltYWphdC1wYnZRS0gwSFEtUTUwNERKZGE2dnVGTml4ci1reUVZSGgyM1RYREtSZ18yX0E4Ylc1Wlg3bGhuaDUtaUFBUC03NjhKMFhLRzJ1dTFHUExHUkx6ZEhKRlJLLXVRN2JETg?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 22:17:07 GMT",
+      "summary": "Anything shuts its AI app builder a year after a $100M valuation &nbsp;&nbsp; MLQ.ai",
+      "outlet": "MLQ.ai",
+      "outletUrl": "https://mlq.ai",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-07T15:05:02.952Z"
+    },
     {
       "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October - TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUDlIbWxITnFZcS1GSC1vRm9EbjZBbXVFdEdyM0s2Qk5YZVN5M0hGNENnU29EWHd6WlJybmFTSzFJbUgxSE5sQjhaOFVoZTJxVEhOVFg5MWhLcFA5a1NqeDVNQmhfOTVzTlY0R3JmbERiaFB5VGV0UWVSTEJ3dlpJWlJCNkl6U3B6WWtHa1ZfQVRNcl80ZndITVlmblBZWHotV3gzeTNhc2lwVjJIM1M0dE4yY1k3MTVoeDRWUUEwQWk5UWZJblNMRlAzRHZtNTVWbm1wRWF5eXNLMzFW?oc=5",
@@ -93,7 +397,7 @@
       "issueCategory": "AI시장",
       "score": 19,
       "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-26T02:17:21.173Z"
+      "lastSeenAt": "2026-12-26T06:28:13.287Z"
     },
     {
       "title": "‘5000피’ 회복에도 오픈AI 악재에 출렁…코스피 시험대 [주간 증시 전망] - 서울경제",
@@ -1992,300 +2296,6 @@
       "score": 23,
       "firstSeenAt": "2026-12-07T00:39:44.766Z",
       "lastSeenAt": "2026-12-07T00:39:44.766Z"
-    },
-    {
-      "title": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWEdpTXV2UGM3dmRDNUZoQTVBUHU4TWRjU04xNW15ZkpOZ0pROWQtcmUtYV9hN2ZvWGVSdEluRzVDSmJNRVVSX0xFQnFSaUFhR2swWGNrd3dIcFRBM1NVMmtnc1pwVklUUENhQTl0amRFYnA3cXFmTDFRalJLVDJ3Y092SVFYYlQ3S2ZDR0JWeFR4bEs1TlJlS29pYzlpelZBS2NqeHpXWk5XNGN4V2JJRG5BNXEyaTJEMWNyR1oxM1FlM1lSZThvVDBRaXd1QQ?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 19:01:39 GMT",
-      "summary": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-07T08:32:12.599Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "엔비디아 美 법무부 조사…젠슨 황 범죄 증거 없어 - 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wYzVheTJmTjA1NEh1dGRGcnRGYmJQaWF6SHhsSEJSeFhjR2czRnR2bXFJeE9ONzM2NHlqR1hUcUJxNm50NWxfOS0zT2xQX0dYRGFNeU05OTB4QWhkcm9sSEdpWGw2dw?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 19:01:11 GMT",
-      "summary": "엔비디아 美 법무부 조사…젠슨 황 범죄 증거 없어 &nbsp;&nbsp; 제민일보",
-      "outlet": "제민일보",
-      "outletUrl": "http://www.jemin.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 19:00:00 GMT",
-      "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI &nbsp;&nbsp; The Information",
-      "outlet": "The Information",
-      "outletUrl": "https://www.theinformation.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVZ5aVlOejN0d3FSck1IU3JVTWdaSTNzTEQ3Y002U19Zc0Q2dFByS2hLWVBCUnlRbjZTVkZURXUzWlJqWFdjWk8zZGlBRlo5dzR3NDU3VTM5S2M3aVIyWGhhQ0J3UU94VWh3bHVtaXhIMFRxVDFaT3NDdEdiLURQQ3Y0Z05KWTVKODZPRzl1MGpqMHd1MGViNFpTNWNMVE0zZDJWMUFkWkpwNTBTaks2U1I3MmVfaHpMTkZzRlRVbmxHajgxUExFTUpEam0?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:55:24 GMT",
-      "summary": "2 Top Cloud Stocks to Buy for 2027 and Beyond &nbsp;&nbsp; The Globe and Mail",
-      "outlet": "The Globe and Mail",
-      "outletUrl": "https://www.theglobeandmail.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T15:05:02.952Z"
-    },
-    {
-      "title": "Senator who grilled Jensen Huang issues ominous warning to disgraced tech boss - Yahoo News New Zealand",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLWdjaEM4YmFjODZPdVRSVHkydzhaZzJUYWZnb3VsUXl0YlBGRmFtd3RXNGEtV21tbG9SclBNVmF5QzI0SlNOWU1aSDNJZlRGTS1lZVFILXpjRFpSUTIyRThrUWFESkFWeDFqNGJLdl93dFVBdndGSDR1QVJXU3dtbDhB?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:46:07 GMT",
-      "summary": "Senator who grilled Jensen Huang issues ominous warning to disgraced tech boss &nbsp;&nbsp; Yahoo News New Zealand",
-      "outlet": "Yahoo News New Zealand",
-      "outletUrl": "https://nz.news.yahoo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T00:39:44.766Z"
-    },
-    {
-      "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUFRfb3IxYndxaVRCNUdCXzN3VV9NYUlSOXc4VVRoWkxIS3QxN3NaeDM2ZzFfcjhKNHotUDR1ZWxMaWh2QkpDRzV4ZkxXREJQT3ZhY2ZfX3BlTk1OZGlGQW5kMlVaU0NMNGc1dENxQ2hiNnp5YlNRV2xBSU11WFROdExMTHJkeWw2Q3lZSEdaTEgtcnFWNk50N2JXZXBTT2x4eGU3cVZRV2s4TmFzU0xxLTNGUDVIdTFVYTBTV0tmTlhkNVpHV0c4WDlCTkhfSUF6R2lBcQ?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:30:27 GMT",
-      "summary": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost &nbsp;&nbsp; TIKR.com",
-      "outlet": "TIKR.com",
-      "outletUrl": "https://www.tikr.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "My morning routine now runs on one Gemini prompt instead of five apps - How-To Geek",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnJQQ09hMUI2cHJuX29aalVQak5RWHJSVXp1aUxqVjV3dzVoc2pVM1ZkeGJaWDY5N2lBM0dHQWNoa2JFWm9ISXVfd2VrRXRLMWZaREs1SnF5RC1icWVxZnI0dnpIV25EQmh2XzNYdkxlalpwTzNaVXI2QUR4Y3VIR2N2Y1N6Vncwdmx4U1VGZ2lBeVp2UjZZcw?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:30:15 GMT",
-      "summary": "My morning routine now runs on one Gemini prompt instead of five apps &nbsp;&nbsp; How-To Geek",
-      "outlet": "How-To Geek",
-      "outletUrl": "https://www.howtogeek.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 15,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "단독 NHN 클라우드 해킹 피해...\"전남광주 데이터센터 침입\" - YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ic3V1X1FTUjlsem0wLWJJYUc1eWtqT1M2b3J5UkFrSW1HSzdkeGhwVHdsYkV2VFBOMlRCZ3hQcFpodmQ3dkxBUFhXTkJKWHlnZU8yNU1xRHVXQUpOYkE?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:26:00 GMT",
-      "summary": "단독 NHN 클라우드 해킹 피해...\"전남광주 데이터센터 침입\" &nbsp;&nbsp; YTN",
-      "outlet": "YTN",
-      "outletUrl": "https://www.ytn.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies",
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라",
-        "데이터센터"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 14,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "How to check the result when an AI agent says the job is done — r3al1ty - ForkLog",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVE4Vko4SFo4Zng2c3E4WlVhMVA3MWdVLTZocmdoMWVnYllWeUVHbG5TUmFrLTR4VnBlTGtNMzN3cXhvT2RkOXk4OWdtWUJzd1BueWZsTXlqTVpkX0RLSTZPQU42MGJDckhobWw5aUhjQUk2cllvQ3ljUEhuNnl0R3I4ZExJOU10eVRhWFM4OWVyenJhaXdn?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:25:03 GMT",
-      "summary": "How to check the result when an AI agent says the job is done — r3al1ty &nbsp;&nbsp; ForkLog",
-      "outlet": "ForkLog",
-      "outletUrl": "https://forklog.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-07T08:46:46.281Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "퀄컴 미공개 AI 칩 CPN3050, HBM급 속도 노렸지만 86초 만에 발열 한계 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM05uMWtiRTUyQVg4Um9JQm1hb19YSk1OSnc0bVVqV19hZklydDFhbkxPZl9uTlMxdFFMM29zWGhFeXRnMGY4WWw1ZUZkMXZGeFNxdEhkUE93NWJ5dlE3eEVoWjlFSWNVV1F6ejJQN1R4M3JCNEp5Yi1JWExYSEExOWRB?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:25:00 GMT",
-      "summary": "퀄컴 미공개 AI 칩 CPN3050, HBM급 속도 노렸지만 86초 만에 발열 한계 &nbsp;&nbsp; 글로벌이코노믹",
-      "outlet": "글로벌이코노믹",
-      "outletUrl": "https://www.g-enews.com",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-09T11:52:06.749Z"
-    },
-    {
-      "title": "NUPRC Director Advocates AI Adoption to Unlock 5.38bn Barrels in Marginal Fields, PPL Assets - Fresh Angle",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkhLaFdldmkyRHEydEJDaC1KT0lFRGphVW45TW12cmdkZlFXNWNGVXB3TmpiYVJkMXoyZ255R2xvWmI4V2hIVEVHakZURW9VOTRYWnc1VHFLNG16bU02NTNyVjMxMUJjakFJV20yckQ3bXg5S2JmWjFWRXdCMXE1SEdYRVFtMjRuZDJmaWxySlp3NDBuVnYwTWRwTWExQ2ZFdnQ4amIxY3JKMEhXYjAzcjZyRTB1VU9JTUlLSy0wd2U?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:18:48 GMT",
-      "summary": "NUPRC Director Advocates AI Adoption to Unlock 5.38bn Barrels in Marginal Fields, PPL Assets &nbsp;&nbsp; Fresh Angle",
-      "outlet": "Fresh Angle",
-      "outletUrl": "https://freshangleng.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "The US attorney general says he doesn't believe Nvidia or Jensen Huang broke the law: 'We don't have evidence' - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXNqQ2N3Q3NGejlDSmdKaUZEbDVlODA5ZEpuem03cmhuZXhpT3Z2ZFU0WXQxSGZBTEowc0ZUektZeXlQUFBrZWk2VzBiRmppMEQtby1OSC1PTmlYdTN4ZGt0cGlQUTFlcWNUV2FqcjZVRHMyekIzZVdqakhMSkNEVktzZVJiU0FTZDN2eTk2aGFpSktUWUxpWXZkSGFYOW8?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:13:00 GMT",
-      "summary": "The US attorney general says he doesn't believe Nvidia or Jensen Huang broke the law: 'We don't have evidence' &nbsp;&nbsp; Business Insider",
-      "outlet": "Business Insider",
-      "outletUrl": "https://www.businessinsider.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "AG Todd Blanche says he doesn't believe Nvidia or Jensen Huang broke the law - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXNqQ2N3Q3NGejlDSmdKaUZEbDVlODA5ZEpuem03cmhuZXhpT3Z2ZFU0WXQxSGZBTEowc0ZUektZeXlQUFBrZWk2VzBiRmppMEQtby1OSC1PTmlYdTN4ZGt0cGlQUTFlcWNUV2FqcjZVRHMyekIzZVdqakhMSkNEVktzZVJiU0FTZDN2eTk2aGFpSktUWUxpWXZkSGFYOW8?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 18:13:00 GMT",
-      "summary": "AG Todd Blanche says he doesn't believe Nvidia or Jensen Huang broke the law &nbsp;&nbsp; Business Insider",
-      "outlet": "Business Insider",
-      "outletUrl": "https://www.businessinsider.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-07T08:32:12.599Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
     }
   ]
 }

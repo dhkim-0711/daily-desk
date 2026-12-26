@@ -1,7 +1,297 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-26T06:11:22.464Z",
+  "updatedAt": "2026-12-26T06:28:13.287Z",
   "articles": [
+    {
+      "title": "Williamsport students seek input on board AI policy - Williamsport Sun-Gazette",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQlU1ZC1PMl9jNWd0R19TRU1pQ0ZlU3BhcldzZHl0OWxNS2hEcWtzUEFJN2gyVDl2YjIzaC1oTnVlTGxxQ0FiNUg2Y25mNDlIVC1TOTlHOWJORG9Wb1hxc0RscXFWVkVDQUxnYkZ1QnhHOVM3UEg5ak5rV2FZUEJiX2U3OTJkNEtEVFZKUnJRVEpwaGFpUVZPZGMwcENORFE?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:23:46 GMT",
+      "summary": "Williamsport students seek input on board AI policy &nbsp;&nbsp; Williamsport Sun-Gazette",
+      "outlet": "Williamsport Sun-Gazette",
+      "outletUrl": "https://www.sungazette.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "NPU"
+      ],
+      "issueCategory": "NPU",
+      "score": 16,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-04T19:54:35.561Z"
+    },
+    {
+      "title": "Intel Foundry, 초대형 AI칩 패키징 기술로 HBM 3사 활용 확대 - Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNci1lMlFVcDd0YjZib3RCdVFCZzd0SnN0bTVPcG43SkE1WUdndHZFRU4yanBoWWtRc0Ftb3B4ODJqdEh4M0xFWXhWVmZGTGtUUHVmVDNkWVo2WTV3V0NqZi1SMWxGOW1WaFl6QW05dWxvbG0yMzVtazJRbG5jTmNDdGVzS0FXbHpvbVRlNVNZZ2lFaEktRHNZ?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:23:35 GMT",
+      "summary": "Intel Foundry, 초대형 AI칩 패키징 기술로 HBM 3사 활용 확대 &nbsp;&nbsp; Traders Union",
+      "outlet": "Traders Union",
+      "outletUrl": "https://tradersunion.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "파운드리·패키징"
+      ],
+      "issueCategory": "파운드리·패키징",
+      "score": 16,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "전남광주특별시, 호남권 반도체산단 조성 추진 상황 점검 정례화 - 글로벌경제신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JYzZVdUk4ZWdoUDZDNmVpbUIzVEZ5eTJ4VmY5N2kwa1hOWlcyOFFSdTZveUxKQ19odVBPTmFVVE84alUtZE03SE80Nk8wTS1JcVlhTWZVcWhGX1I3NkFIQ0ZUTEZkUWFsdmw5dNIBcEFVX3lxTE1oQTNjV1ZZLVZyVzAxN3hEWWVxVzk4eGh5X3MycGk1enVsbWdoZVRzMWUzcmJMYTBrX0dxd1VIZmJZT3NFUTlDaHpHQ3JYLWtxSUZVXzQ5bm9oTkItVV9rOTNzaS05WXVQRHVnQTJaTEg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:22:56 GMT",
+      "summary": "전남광주특별시, 호남권 반도체산단 조성 추진 상황 점검 정례화 &nbsp;&nbsp; 글로벌경제신문",
+      "outlet": "글로벌경제신문",
+      "outletUrl": "https://www.getnews.co.kr",
+      "source": "반도체 클러스터·정책 실행",
+      "sourceIds": [
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "Intel Foundry's Lee: All Three HBM Makers' Chips Validated for Giant AI Packaging - Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRmF5Ynl0TVFzYkVxa3BBaTZjYkdQTU51dW1yZGoyeWtPcElrZGZYZVlqaVRnb1kydTZ4RE56OGFrYWxnU0JFdndMRE52OVVLbmQ5RnQ1eWdpeGViTlFjODZwNTI2dVUtNjRLNkd2Y1pFUGFnX3ZacG5Ib2VCZ05VTkhDR1p4VlBJREtXQTdqQTZWenQ4WFpUdzRidlVkQmV2RUdObw?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:20:15 GMT",
+      "summary": "Intel Foundry's Lee: All Three HBM Makers' Chips Validated for Giant AI Packaging &nbsp;&nbsp; Seoul Economic Daily",
+      "outlet": "Seoul Economic Daily",
+      "outletUrl": "https://en.sedaily.com",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "파운드리·패키징"
+      ],
+      "issueCategory": "파운드리·패키징",
+      "score": 16,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "이석희 인텔 파운드리 부사장 “초대형 AI칩 패키징에 3사 HBM 모두 활용” - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oMEZpQTNyQzcxTE5HOFczcVU3STZKdnlES1Z5d0xXZUFwbUY0bU96MDQtWUZyWUtXU09IMWdnM2UxTzdKN3kyVjFEVVp6alB1SXfSAVNBVV95cUxNRlJWdHdIZWtWY2VaQXlrSWVLZVRuRWRrdGd4VGFCeThmWDVZTGZkSmFRSlZ0RVpaSGJvRWFoN1RkNG9LLTF0dFVKWktmSGxFLV82bw?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:20:00 GMT",
+      "summary": "이석희 인텔 파운드리 부사장 “초대형 AI칩 패키징에 3사 HBM 모두 활용” &nbsp;&nbsp; 서울경제",
+      "outlet": "서울경제",
+      "outletUrl": "https://www.sedaily.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "파운드리·패키징"
+      ],
+      "issueCategory": "파운드리·패키징",
+      "score": 16,
+      "firstSeenAt": "2026-12-04T11:01:19.839Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "Alibaba open-sources Qwen4-35B-A3B, a mid-size multimodal model - news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5FcTR1aW54TGpjanVLTXdZdjhQQW55M1UtLTVkQVN3TnZyUTdXc2J2czFvNmxHVEExYW1uSGN4ekZMVFA4MGV3ejBGZmxIUVpvVUFGLTRfemtEVloxaFZMUTNNdFJRSjdWejZQMkpuLXdsVFc5LTgwSzAyQ2g5a1dsV00wNXJXN1BtV2lSTlBjWFJBemc?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:19:47 GMT",
+      "summary": "Alibaba open-sources Qwen4-35B-A3B, a mid-size multimodal model &nbsp;&nbsp; news.lavx.hu",
+      "outlet": "news.lavx.hu",
+      "outletUrl": "https://news.lavx.hu",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 6,
+      "firstSeenAt": "2026-12-07T00:39:44.766Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "Goodway invests to meet AI demand - Fastener + Fixing Magazine",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uaGFGMGdGUzdfZkdTUUl5M0Z4eUFmdlpTSWhwRFNuLVRqTG1tek9NeHo4eUF2MzVaVmgyZzV0TmZYX3pXOS1UTjJpREUyMU9sazZzZmhqLTN5WFJOazhna0RGcVpoTlBMcGkzaWxRdmxuVWdYc2ZQWjFCMGk?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:18:46 GMT",
+      "summary": "Goodway invests to meet AI demand &nbsp;&nbsp; Fastener + Fixing Magazine",
+      "outlet": "Fastener + Fixing Magazine",
+      "outletUrl": "https://fastenerandfixing.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-04T11:01:19.839Z",
+      "lastSeenAt": "2026-12-06T13:18:54.818Z"
+    },
+    {
+      "title": "Qwen4-35B-A3B Runs on an RTX 5090 at 512 Tokens per Second. Here's How. - Vocal",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazFLNElNNFN1bEIxcUMwLWxaeUZmNjNQckNDekMyNUh1NHBIRWdJV0c2UlhRM1llZkpfYUwzLUpBdnFfNnBENTNhRTRVWkllSUlfN0VpcksyeGRwNFYtNlBHSS1JM1FCNzhRTXN1cFBEem84dlRzRktqY3A4S2JYVDRnckZnTU82OTJVU0lvbnNfN2pidmc?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:18:23 GMT",
+      "summary": "Qwen4-35B-A3B Runs on an RTX 5090 at 512 Tokens per Second. Here's How. &nbsp;&nbsp; Vocal",
+      "outlet": "Vocal",
+      "outletUrl": "https://vocal.media",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-04T11:01:19.839Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "The AI Infrastructure Gold Rush: Why Global Semiconductor Supply Chains Are Expanding - Outlook Business",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMzRZNUNjUzgxUmU0WkRPMkt1ZzdPOXVKcWlSZjZYNWRNQURRaGM2STJHRE5VWG04aEdYWnIyaVMxamczTXgwM0t1STlGQU9vRzRpODZRaHo1RjkzR0xzUHktSlYxVWUtc1pGSHlEZ0NvUTJQbGRKLUdpUTBBanp5SzVWX2tjX205NHZnZjdaQ1U5UGVQenlxbS1WWEJEV1JoaU9kRlBQN1pLTElVUHhMd1hqeFBPWG1WR0tRb3k2MVRZMzkxalFDYWVSaS02Zkk4VXfSAdIBQVVfeXFMTzM0WTVDY1M4MVJlNFpETzJLdWc3Tzl1SnFpUmY2WDVkTUFEUWhjNkkyR0ROVVhtOGhHWFpyMmlTMWpnM014MDNLdUk5RkFPb0c0aTg2UWh6NUY5M0dMc1B5LUpWMVVlLXNaRkh5RGdDb1EyUGxkSi1HaVEwQWp6eUs1Vl9rY19tOTR2Z2Y3WkNVOVBlUHp5cW0tVlhCRFdSaGlPZEZQUDdaS0xJVVB4THdYanhQT1htVkdLUW95NjFUWTM5MWpRQ2FlUmktNmZJOFV3?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:17:47 GMT",
+      "summary": "The AI Infrastructure Gold Rush: Why Global Semiconductor Supply Chains Are Expanding &nbsp;&nbsp; Outlook Business",
+      "outlet": "Outlook Business",
+      "outletUrl": "https://www.outlookbusiness.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-04T21:28:16.566Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "딥엑스, 국내 NPU 기업 최초로 ‘수출의 탑’ 수상 - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qeFR3ZTYtQU1CejBFRDFrVlhsR2NXSUZ3OVRZbTlacU9YME51MzZJWUxleTFXQXk0SnVYb2VKRjE5akRiaVFKdEVudmVLNE43aU12NHR3?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:16:36 GMT",
+      "summary": "딥엑스, 국내 NPU 기업 최초로 ‘수출의 탑’ 수상 &nbsp;&nbsp; 헤럴드경제",
+      "outlet": "헤럴드경제",
+      "outletUrl": "https://biz.heraldcorp.com",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "deepx",
+        "accelerator-software-ko",
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "딥엑스"
+      ],
+      "taxonomyHits": [
+        "NPU",
+        "K-엔비디아",
+        "딥엑스"
+      ],
+      "issueCategory": "NPU",
+      "score": 26,
+      "firstSeenAt": "2026-12-04T11:01:19.839Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "충북호남향우연합회, 3년간 3천800만원 고향 전남광주에 쾌척 - 남도일보",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55M0EwclBCM0U3YWtTbnZEY2RjRHVqUGhiNEJiaFdnM2tUcEVnSE9KSGNnRVZVNXZTdENhZmV6RzhHck9CbWgzVWVRdldRM0p2NnBfS3JFRGtRbm53Ql9ONGFCUWZyMDJNSE5fbw?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:15:00 GMT",
+      "summary": "충북호남향우연합회, 3년간 3천800만원 고향 전남광주에 쾌척 &nbsp;&nbsp; 남도일보",
+      "outlet": "남도일보",
+      "outletUrl": "https://www.namdonews.com",
+      "source": "지자체 NPU 정책·사업",
+      "sourceIds": [
+        "local-government-npu"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 7,
+      "firstSeenAt": "2026-12-06T07:46:59.387Z",
+      "lastSeenAt": "2026-12-07T00:39:44.766Z"
+    },
+    {
+      "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19IcmVyeXc3UHNqeEpoRnZYczJPYU1WY0k0cjVXNXkzWmVXbmFsSkljRlM0YWpPcm5HZWFDOE1mdnZqc0FnQkhDU3lqOWVxdDVMLVU3SGdhMWlRVUlPWGpKVjBGWXFzZGRxZTNHS2tsUkxfWnlEZUlIYVNObDR3NmhPY2FZNU5GQmJFUjFhMXMzX2ZuX1NERnlB?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:13:42 GMT",
+      "summary": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-12-04T21:28:16.566Z",
+      "lastSeenAt": "2026-12-06T07:59:47.058Z"
+    },
+    {
+      "title": "Enterprise AI platform: architecture, layers and build vs buy - Netguru",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Uc0RwSWNrUm12NFp2eThLeGpIUnFiVFNad3hHX3F5bnJXb1Eza1BkMUFGMXR1X1VyRW1HQXpObV9IZGM3MzktQXZDbFUzaG1tclFXWmRyV2l5dTQyQWlDeg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 09:12:55 GMT",
+      "summary": "Enterprise AI platform: architecture, layers and build vs buy &nbsp;&nbsp; Netguru",
+      "outlet": "Netguru",
+      "outletUrl": "https://www.netguru.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
     {
       "title": "구글이 제미니 4 라이브를 출시하면서 AI 비서 경쟁이 새로운 국면에 접어들었다. - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEtwd2lpRGpaQ1pPWC00WW9ZX0lEOFFueGItcGVscmNQanBOWnBoMjFzMDhTVktxUHFVYjFFbC15QWNRZjhhUWNiZ3AyWjNfNVMxV2R0NUZ1dDhaZmtDLXZiZkIzMG52ZWFxYXFXdzQ5cG0yV1Q2WWJwQy1qTkhibnBDaUNmZThpXzRMUG5CMDRJc0I2Z0VXWEt0UnY?oc=5",
@@ -495,7 +785,7 @@
       "issueCategory": "파운드리·패키징",
       "score": 16,
       "firstSeenAt": "2026-12-04T11:01:19.839Z",
-      "lastSeenAt": "2026-12-26T06:11:22.464Z"
+      "lastSeenAt": "2026-12-26T06:28:13.287Z"
     },
     {
       "title": "3 AI stocks under $10 that could be worth watching | 2026-12-04 | Investing News - Stockhouse",
@@ -1929,293 +2219,6 @@
       ],
       "issueCategory": "AI시장",
       "score": 15,
-      "firstSeenAt": "2026-12-04T11:01:19.839Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44eG5Sa1ZpU2E4U2FBTkFKZy13ZnQ5czZoMVo1U2hlSmxPclRlVTNzb3ZpNnJOMWE3c2E1RDMtWWFneWpsNnpjc3lUZ2VwQzhvZHpLNHNaSlBHT05HM3dFa2lSZW82blplNENV?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC &nbsp;&nbsp; 머니투데이",
-      "outlet": "머니투데이",
-      "outletUrl": "https://www.mt.co.kr",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "TSMC"
-      ],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "AI시장",
-      "score": 14,
-      "firstSeenAt": "2026-12-06T01:15:34.562Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "SAS Launches AI Navigator for Enterprise AI Governance - HPCwire",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1ZEVE1VQlFpMmIwUmxBU0hwTkZtdWpQc21ReEYzT1AwbkRrUkdibWZSUTc0VlNvTE5GZFBSaW5OOVVSQlJJcDVfamx3UHhMUFhlNUQ3Q19Nb1JlN3hsX1FRM3lmbVNjam1OVDN5TkxLaWVOYVo1SmN5Yy00N001TWtIR25ySC0tSzZwUks1TjNkOFEteEhZTFQzNFJkeWd5cUY4SDNPOA?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "SAS Launches AI Navigator for Enterprise AI Governance &nbsp;&nbsp; HPCwire",
-      "outlet": "HPCwire",
-      "outletUrl": "https://www.hpcwire.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 14,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "Telegram Shows ‘Dictator’ AI Agent for Mac - The Defiant",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY25aUVFUQ05kUmNQRHVGRnN0X3FBakQycElkZ2RCc2NKSU01ZGtoRFBHa1VRaHEyZnpoWUNkUEV1b3BfOUlYeFUxMjF6UTZ2LVJxRDJtc19EYXM1V0p5eTZKUFA2TXJ3V3pDbklhY2E1NThZdmJtOTc2VF91Z0k?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "Telegram Shows ‘Dictator’ AI Agent for Mac &nbsp;&nbsp; The Defiant",
-      "outlet": "The Defiant",
-      "outletUrl": "https://thedefiant.io",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 14,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-07T00:39:44.766Z"
-    },
-    {
-      "title": "Samsung, SK Hynix bolster advanced packaging businesses, boosting local back-end suppliers - KED Global",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5QTluQ1RDd0Rjeld6MUwyMFdQN0xIZENkVFl2alZiS2ZLTmd3RWFBWVFRRTRJdS1DSGUwSWRxMDRFQVVWeG1DY0MtU3NMeGUyZWdOSEEwYXZnczZabi1EcG1XTEhKcFJiUkljeFZhS1hPeGdHckY0?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "Samsung, SK Hynix bolster advanced packaging businesses, boosting local back-end suppliers &nbsp;&nbsp; KED Global",
-      "outlet": "KED Global",
-      "outletUrl": "https://www.kedglobal.com",
-      "source": "해외 AI반도체",
-      "sourceIds": [
-        "global-ai-chip",
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Samsung"
-      ],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 13,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-10T15:18:58.997Z"
-    },
-    {
-      "title": "Your AI Doesn’t Need More Freedom. It Needs Better Boundaries. - Concentrix",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcnQ1eGNWcDh1UGsxNkV2QUpQTm8tenZUTWkyeWlEay1lR2cySXhDU0tuZkZlajhlSUQwSkk5bEc4a1N4VER1UUdfZmRqUVBnd3JhQmRRUDh3Q2JndnI3MnRCcUlFSF9wOWloTEhLLWdSLWhZVUpvT1VaVks4aFJ3RTQ3dw?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "Your AI Doesn’t Need More Freedom. It Needs Better Boundaries. &nbsp;&nbsp; Concentrix",
-      "outlet": "Concentrix",
-      "outletUrl": "https://www.concentrix.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 12,
-      "firstSeenAt": "2026-12-06T01:15:34.562Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "GPU를 넘어 메모리로 확장되는 AI 반도체 경쟁…HBM5가 바꾸는 삼성전자와 SK하이닉스의 미래 - 시사프리즘",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzUi1EaWVNdnh4eW9EcGVMeXhEd2NKclFFd1BnSTMzMmZNZjNRT25tSXhHTU5fOHNSNXE5bHpqYW5PbXkzOEFHek5QRlpTYURRUndtV1ZnVnptRlRrN0l0UGx6cE01WUwt?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "GPU를 넘어 메모리로 확장되는 AI 반도체 경쟁…HBM5가 바꾸는 삼성전자와 SK하이닉스의 미래 &nbsp;&nbsp; 시사프리즘",
-      "outlet": "시사프리즘",
-      "outletUrl": "https://www.giprism.com",
-      "source": "글로벌 기업·한국 반도체 협력",
-      "sourceIds": [
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 12,
-      "firstSeenAt": "2026-12-06T01:15:34.562Z",
-      "lastSeenAt": "2026-12-06T03:11:18.714Z"
-    },
-    {
-      "title": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재” - 디지털데일리",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xRjRLRUdFLVY5ZWRsLWV6eXExd1d5dm93N2xGQVYtY1pjRjNDbHRQOWRBeXFSRVpmY3AzTjVnaGh2NVRVSjR5SHd3eUhDOU1obXNVMmFPVnJvUURBbXdXU3BLSU0?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재” &nbsp;&nbsp; 디지털데일리",
-      "outlet": "디지털데일리",
-      "outletUrl": "https://www.ddaily.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "파운드리·패키징"
-      ],
-      "issueCategory": "파운드리·패키징",
-      "score": 11,
-      "firstSeenAt": "2026-12-04T11:01:19.839Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCTDVCV1RhUENxVXhzNmdoQ2QtYjRvQnAyNmRLeVIwa1k2dzd0Yk5sd0xDTmJLQWk4bkRWR2ZkazZ4X21iSFBRT0E1RTZBclZPMnYxeXRzS0NCcWhsM0FUSjEwNjQ2aTJJZE5abVBiMGV4VDQzZ2pocWFR0gGOAUFVX3lxTE13R1RUeU5XcWlEeDQ3NElfUHJEdUZOOFJ4bWJ6WDRHc0dEaEF4TkZRSVVESkMxVGd6VTVWMWgxUjh4NjFFWFJ2LUhRT3J3eGs1V2ExTnlCS0hILUVhdUtYWVFCTWhZalF6cS05ZUk5czExZ1psUjhOa3puMHJrSTJZcWd5a1BIbGVwcndpOHc?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "Intel certifies 3 HBM suppliers and starts advanced package production &nbsp;&nbsp; Chosunbiz",
-      "outlet": "Chosunbiz",
-      "outletUrl": "https://biz.chosun.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-04T11:01:19.839Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "“전력 3법 국회통과...호남 반도체 클러스터 탄력” - 시사연합신문",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1WWdMcTVqUWtYeldiWEU2dDdsYWxWQUpMemhzRm5DRXJwaTEtSzBPRVdCWmREV3prR2xVOHFfZGNsV2hiVTVIejBfTGRaZDB5b1Z5WUVmV2MwQWdDUDh5bDBfb3VGdHh4X3BwVU5JVHjSAXRBVV95cUxPcHo2Zy0wd1A3aDZUUTcyV2duVU1xSktqYWRqeS1vUktERWxOT1BwVGJsNDM4T1FLUHlXLTFZSmdQTEZJeWtmRXlxdHdMSy1rRU9FT3EycGMzang3UnhhSkt0aUdMTFM3MDNnVVhrTUVKY0RRTA?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "summary": "“전력 3법 국회통과...호남 반도체 클러스터 탄력” &nbsp;&nbsp; 시사연합신문",
-      "outlet": "시사연합신문",
-      "outletUrl": "http://www.sisayonhapnews.com",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 6,
-      "firstSeenAt": "2026-12-07T00:39:44.766Z",
-      "lastSeenAt": "2026-12-15T05:40:32.498Z"
-    },
-    {
-      "title": "LTM Inaugurates Gemini Customer Experience Center in Bengaluru - AiThority",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQVhIYlBBai1mby0xY0M5cVlWbEFDYktKR2JuVmZYTU56bmpESlN2N1JWYzJPcVdKYVg0cnBLODVtWEtIaHNnRzlNd2Nld2M2NXl2bmtZbV92enVNbElQNS1OYTl1VDdISHRlSTZwWXBqS0liZTFEY09LMldDM0lheEkyR0xrR1VCT29qZzVKSlYwSFJEV3h1cEZVYVdFQkR4MTYzTEFRemU?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 07:58:58 GMT",
-      "summary": "LTM Inaugurates Gemini Customer Experience Center in Bengaluru &nbsp;&nbsp; AiThority",
-      "outlet": "AiThority",
-      "outletUrl": "https://aithority.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-12-04T11:01:19.839Z",
-      "lastSeenAt": "2026-12-04T21:28:16.566Z"
-    },
-    {
-      "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개 - AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOZ1RLWUNVdjBaZFhXa1NUenVma0FMMmxVQ3ZDcjI3b2tNVWt3ZTloM3g2dWo2WV9TSTVtT1RmZEVsR0REODNzVkt0Vzd6TjA1cHNsc2MtV3piajlWX2I0eEJnSTlZdWZnUnc?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 07:58:57 GMT",
-      "summary": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개 &nbsp;&nbsp; AI타임스",
-      "outlet": "AI타임스",
-      "outletUrl": "https://www.aitimes.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-04T11:01:19.839Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "Meta Is Considering a Phone-like Device Built Around Its Muse AI Agent - Beebom Gadgets",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lN2ZMUG5aNlp2YUdEeWhIczAxQW9vbW9hMTdNMzZXa2gwMXFaWXpKazlyUlAzZ3JETUU0emYyS1lsQUdwX0pSUU5VSTEybzhvdXlBek4tc0lXRloxeGhpRnoyenYwTUw0REdJTDBhcDBxR2o3bkM3Zw?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 07:58:38 GMT",
-      "summary": "Meta Is Considering a Phone-like Device Built Around Its Muse AI Agent &nbsp;&nbsp; Beebom Gadgets",
-      "outlet": "Beebom Gadgets",
-      "outletUrl": "https://gadgets.beebom.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "온디바이스AI"
-      ],
-      "issueCategory": "온디바이스AI",
-      "score": 19,
-      "firstSeenAt": "2026-12-04T11:01:19.839Z",
-      "lastSeenAt": "2026-12-04T11:01:19.839Z"
-    },
-    {
-      "title": "OpenAI's stalled revenue sends Kospi down 5% and rattles AI stocks worldwide - Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmJ3WklKUWRlbnNHSFF5Nm9XRjdxQndPTUtYcmtzSDR5TDNTcWJoS2VDd0xRZF9nN05sdXJTWGZ2d254VTJaWm5ySlZNdkFMRmRISDNUd05YVWJYamdCMlVzdGdzNGNPQUNXRVZoVHVlT2NaZmpsblphcHhkb2Nza1NTcXNrMjNrdkFsekdObUhhX3pCRmpRNHdwZ2ZZczFpb0tmMQ?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 07:58:37 GMT",
-      "summary": "OpenAI's stalled revenue sends Kospi down 5% and rattles AI stocks worldwide &nbsp;&nbsp; Startup Fortune",
-      "outlet": "Startup Fortune",
-      "outletUrl": "https://startupfortune.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
       "firstSeenAt": "2026-12-04T11:01:19.839Z",
       "lastSeenAt": "2026-12-07T03:22:19.173Z"
     }
