@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-26",
+  "cutoff_at": "2026-12-26T09:30:00+09:00",
+  "window_start": "2026-12-25T09:30:00+09:00",
+  "created_at": "2026-12-26T00:50:02Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "춘천 데이터센터 용지 평가에 코람코 컨소시엄 통과, 총 3조9,376억원과 240MW를 제안",
+        "춘천시는 입주협약 후속 절차와 함께 수열 냉각·국산 AI반도체 실증 과제 발굴 검토"
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "vLLM 0.36.0, Qwen4 MoE의 NVIDIA GPU·AMD ROCm·Intel XPU 지원을 정식 릴리스에 반영",
+        "칩별 어텐션·캐시 최적화와 Rust 프런트엔드 확장으로 이기종 추론 배포 선택지 확대"
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "블룸버그, 소프트뱅크가 8GW 오하이오 캠퍼스 개발사 SB에너지의 상장 계획을 보류했다고 보도",
+        "보도에 따르면 엔비디아 신용지원은 기반시설 조달·완공 조건과 연동되며, SB에너지는 2028년 1단계 가동 목표 유지"
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "JP모건 분석 인용 보도에서 공개된 대형 AI 연산 협력의 배치 계획은 43.86GW, NVIDIA GPU는 약 28%",
+        "브로드컴 맞춤형 칩·아마존 트레이니엄·구글 TPU 비중도 상당하며, 집계 분모는 공개 계획의 전력 용량"
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "르네사스와 로봇 개발사 아톰, 추론·제어·센서용 칩 공동개발과 공장 적용 검토에 합의",
+        "아톰은 초기 사용 요구와 평가를 제공하고 르네사스는 자사 제조시설을 시험 현장으로 검토"
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "일본 2027회계연도 정부안, 에너지대책 특별회계에 AI·반도체 기반 강화 지원 8,875억엔 편성",
+        "차세대 반도체 R&D 3,205억엔, 사업자 채무보증 관련 출자 320억엔, 피지컬 AI용 기반모델 개발 4,187억엔 반영"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "춘천 수열클러스터 240MW 데이터센터 용지 평가에 코람코 컨소시엄 통과",
+      "category": "국내 정책·AI 인프라",
+      "collected_at": "2026-12-24T02:29:04.918Z",
+      "original_published_at": "2026-12-24T02:01:04.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mdV91OEpZdURod29XQWdMdnVjNXJYaUF3d0FNRmFHenVsdkxuWk9lMzhNUHc4UUh2aVRtZ01rWXM1YktwNHlJb1VlUmJ6bGFXRFJRODlOM256QnM?oc=5",
+      "event_id": "chuncheon-koramco-hydrothermal-data-center-site-evaluation-2026-12-24",
+      "event_first_published_at": "2026-12-24T11:01:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261224066500062?section=industry%2Fenergy-resource",
+      "selection_tier": "supplement",
+      "main_points": [
+        "춘천시는 수열에너지 융복합 클러스터 데이터센터 용지 공모의 사업계획 평가에서 코람코자산운용 컨소시엄이 통과했다고 밝혔다. 23일 열린 평가위원회는 투자 이행 능력, 구축·운영 계획, 수열에너지 활용과 지역 상생 방안을 심사했다. 컨소시엄에는 LG전자, LS일렉트릭, GS건설, NH투자증권, 하나증권 등이 참여한다.",
+        "컨소시엄이 제시한 총투자 규모는 3조9,376억원, 전력용량은 240MW다. 2027년 1단계 착공, 2029년 운영 개시, 2032년 전체 준공을 목표로 한다. 춘천시는 국토교통부와 계획의 적합성을 협의하고 입주협약을 구체화할 예정이다. 시는 데이터센터를 활용한 고효율 냉각과 국산 AI 반도체 실증 과제도 발굴할 계획이다."
+      ],
+      "importance": [
+        "수열을 활용하는 입지의 실제 사업자 후보와 투자·운영 계획이 구체화됐다. 춘천시가 검토하는 고성능 컴퓨팅 공동 이용과 국산 반도체 실증은 대형 시설을 지역 기업·대학·연구기관의 연산 수요와 연결하려는 구상이다."
+      ],
+      "implications": [
+        "입주협약과 분양계약이 진행되면 단계별 전력 확보, 수열 설비 구축, 자금 조달의 책임 주체를 확인할 수 있다. 착공 목표와 실제 운영에 필요한 계통·냉각설비 일정을 함께 보면 공급 시점을 판단하기 쉬워진다.",
+        "국산 가속기 실증의 실행 여부를 파악하려면 입주협약에 포함되는 장비 운영 조건과 지역 기관이 사용할 연산 용량을 살펴볼 필요가 있다. 실증 장비를 센터 운영환경에 접속할 수 있는지와 이용기관의 모델 전환 지원도 실제 활용에 영향을 준다."
+      ],
+      "sources": [
+        {
+          "title": "춘천 수열클러스터에 3조9천억원 규모 데이터센터 조성 추진",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-24T11:01:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261224066500062?section=industry%2Fenergy-resource",
+          "verification": "full_text",
+          "verified_at": "2026-12-26T00:49:01Z"
+        },
+        {
+          "title": "춘천 수열클러스터 AIDC ‘코람코 컨소시엄’ 품으로",
+          "publisher": "강원도민일보",
+          "published_at": "2026-12-24T11:33:00+09:00",
+          "url": "https://www.kado.net/news/articleView.html?idxno=2093704",
+          "verification": "full_text",
+          "verified_at": "2026-12-26T00:49:01Z"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "vLLM 0.36.0 공개…NVIDIA·AMD·Intel에서 Qwen4 MoE 지원 확대",
+      "category": "가속기 운영 소프트웨어",
+      "collected_at": "2026-12-25T23:13:39.448Z",
+      "original_published_at": "2026-12-25T18:46:13.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpeG5udWZ6NlAxTlk3WXotMmpnLV9QUkoyeVk0Sk82MkpEekJzZXVSZXQ5YjBickhBNkdRU1E2a0dqXzBOWXhYU0VwOFZjSkZVdGJtMG5HaEhJWnlUdXFONDRndlQ1cU9vakVOQjJxYVY?oc=5",
+      "event_id": "vllm-036-qwen4-rocm-xpu-release-2026-12-25",
+      "event_first_published_at": "2026-12-25T10:21:27Z",
+      "event_evidence_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "selection_tier": "primary",
+      "main_points": [
+        "오픈소스 추론 엔진 vLLM이 25일 0.36.0을 공개했다. 릴리스 노트는 Qwen4의 전문가혼합(MoE) 모델을 NVIDIA GPU, AMD ROCm, Intel XPU에서 지원한다고 밝혔다. CUDA와 ROCm에 맞춘 컨테이너 이미지, Intel XPU용 설치 패키지도 안내했다.",
+        "이 버전은 NVIDIA Hopper에서 FP8 방식으로 저장한 키·값 캐시를 직접 처리하는 어텐션 기능과 Intel XPU 전용 어텐션 백엔드를 포함한다. AMD 쪽에는 ROCm 10.1 이미지와 Qwen4-35B-A3B의 생성 단계에 맞춘 커널을 반영했다. 요청을 받는 Rust 프런트엔드에는 Anthropic 메시지 API와 입력 처리·토큰 생성 단계를 분리하는 배포 방식에 대한 지원을 추가했다."
+      ],
+      "importance": [
+        "같은 모델을 여러 가속기에서 실행하는 경로와 하드웨어별 최적화가 정식 버전에 함께 들어갔다. 모델·서비스 코드를 공유하더라도 메모리 처리와 어텐션 구현은 칩별로 다르므로, 운영자는 공통 지원 범위와 실제 성능 특성을 각각 비교할 수 있다."
+      ],
+      "implications": [
+        "이기종 추론 클러스터에서 특정 모델을 운영할 때는 같은 입력 길이와 동시 요청 조건으로 첫 토큰 지연, 생성 처리량, 캐시 사용량을 비교하는 것이 중요하다. 공개 패키지가 설치 진입 비용을 낮추면 이러한 비교를 반복하기 쉬워진다.",
+        "가속기 공급사는 지원 모델 수와 함께 배포 이미지의 갱신, 장애 대응, 주요 최적화의 상위 프로젝트 반영까지 유지해야 한다. 운영기관은 하드웨어를 바꾸더라도 API와 관측·운영 도구를 재사용할 수 있는 범위를 따로 확인할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Release v0.36.0",
+          "publisher": "vLLM Project",
+          "published_at": "2026-12-25T10:21:27Z",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "verification": "public_primary",
+          "verified_at": "2026-12-26T00:49:01Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "소프트뱅크 SB에너지 상장 보류 보도…미 오하이오 AI 데이터센터 자금 조달 변수",
+      "category": "글로벌 AI 인프라 금융",
+      "collected_at": "2026-12-25T06:45:06.078Z",
+      "original_published_at": "2026-12-25T06:36:18.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3Y1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5",
+      "event_id": "softbank-sb-energy-ipo-pause-ohio-data-center-2026-12-25",
+      "event_first_published_at": "2026-12-25T02:03:00Z",
+      "event_evidence_url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+      "selection_tier": "primary",
+      "main_points": [
+        "블룸버그는 25일 복수의 관계자를 인용해 소프트뱅크가 미국 데이터센터 자회사 SB에너지의 기업공개 추진을 보류했다고 보도했다. SB에너지는 오하이오주 피케턴에서 오픈AI를 주요 임차인으로 하는 8GW 규모 데이터센터 캠퍼스 조성을 추진하고 있다.",
+        "블룸버그에 따르면 엔비디아의 최대 1,050억달러 신용지원은 SB에너지가 기반시설 자금을 조달하고 시설을 완공하는 조건과 연결돼 있다. SB에너지 측은 사업 자금 조달과 건설을 단계별로 진행하며 2028년 1단계 가동 목표를 유지하고 있다고 밝혔다."
+      ],
+      "importance": [
+        "대형 임차인의 장기 수요가 있는 프로젝트에서도 개발사가 선행 기반시설 비용을 조달해야 한다. 상장 보류 보도는 조달 수단의 순서와 조건이 발전설비·데이터센터의 투자 일정에 미치는 영향을 보여준다."
+      ],
+      "implications": [
+        "설비 공급사와 임차인은 프로젝트 전체 발표 규모와 함께 개별 단계의 자기자본 조달, 전력 확보, 차입 실행 조건을 확인해야 한다. 초기 자금 납입과 후속 신용지원의 전제조건이 충족되는 시기에 따라 서버 설치와 인도 일정이 달라질 수 있다.",
+        "가속기 업체가 신용지원에 참여하면 장기 주문 기반을 확보할 수 있지만, 지원 범위와 기반시설 완공 조건에 따라 부담도 달라진다. 프로젝트 금융과 장비 구매계약을 함께 보면 여러 사업자의 위험 부담을 비교할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "SoftBank’s $500 Billion Data Center Bet Tested by Unit IPO Pause",
+          "publisher": "Bloomberg News",
+          "published_at": "2026-12-25T02:03:00Z",
+          "url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "verification": "full_text",
+          "verified_at": "2026-12-26T00:49:01Z"
+        },
+        {
+          "title": "Masayoshi Son's US$500 bil data centre bet tested by unit IPO pause",
+          "publisher": "The Edge Malaysia · Bloomberg",
+          "published_at": "2026-12-25",
+          "url": "https://theedgemalaysia.com/node/831030",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-26T00:49:01Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "블룸버그 원 보도는 12월 25일 02:03 UTC를 표시한다. 같은 상장 보류와 오하이오 사업을 아카이브 속 이데일리가 25일 15:36:18 KST에 보도했다. https://theedgemalaysia.com/node/831030 은 같은 취재의 재배포 본문이다."
+        },
+        {
+          "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류",
+          "publisher": "이데일리",
+          "published_at": "2026-12-25T15:36:18+09:00",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01617046645682128",
+          "verification": "full_text",
+          "verified_at": "2026-12-26T00:49:01Z"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "JP모건 집계 보도…공개된 대형 AI 연산 협력의 계획 용량 43.86GW",
+      "category": "글로벌 가속기 시장",
+      "collected_at": "2026-12-25T23:13:39.448Z",
+      "original_published_at": "2026-12-25T14:25:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ydlZxZWF2OTZUamZLVzNXT0l0UUJXZDl4T0RQaHk2c05OR2NGcTlyYnJtbkQ1S3I2eVVVTWRLNWdMSnJnQUh0cXpXYnBvbGVYMnRkZVQ0OW1wWkVIcUsyZHJid3BNOEZRNURkMzZwaTBHX3E5NVE?oc=5",
+      "event_id": "jpmorgan-frontier-ai-announced-compute-deal-mix-2026-12-25",
+      "event_first_published_at": "2026-12-25T20:24:00+08:00",
+      "event_evidence_url": "https://finance.eastmoney.com/a/202612253964553858.html",
+      "selection_tier": "primary",
+      "main_points": [
+        "중국 과창판일보는 25일 JP모건의 분석을 인용해 주요 글로벌 선도 AI 연구·개발 기업들이 공개한 연산 협력의 계획 용량을 약 43.86GW로 집계했다고 보도했다. 집계 대상은 2026년 이후 배치를 계획한 공개 협력이며, 용량 단위는 칩 대수 대신 전력 기준이다.",
+        "보도에 따르면 NVIDIA GPU는 12.11GW로 약 28%, 브로드컴 맞춤형 AI칩은 10GW로 약 23%, AMD GPU는 8GW로 약 18%를 차지했다. 아마존 트레이니엄과 구글 TPU의 비중은 각각 약 16%, 14%였다. 같은 분석은 2026년 세계 AI 가속기 출하에서 NVIDIA 비중을 65~75%로 별도 추정했다."
+      ],
+      "importance": [
+        "현재 출하량에서의 영향력과 대형 고객이 향후 사용하기로 발표한 전력 용량의 구성이 다르게 나타났다. 공개 계약 사례에서는 GPU 외에 클라우드 자체 칩과 맞춤형 ASIC에도 상당한 용량이 배정돼 있다."
+      ],
+      "implications": [
+        "대형 계약의 예정 용량은 가동 실적보다 먼저 나타나는 수요 신호다. 공급사가 제시한 전력 기준, 단계별 가동계획, 최종 납품 규모를 확인하면 전력 비중과 실제 하드웨어 수요의 관계를 더 정확히 해석할 수 있다.",
+        "가속기 종류가 늘어나면 모델 이식과 추론 운영 역량에 대한 요구도 커진다. 개별 칩의 시장 규모를 추정할 때는 발표된 대형 협력 외에 중소 클라우드, 기업 내부 구축, 실제 출하도 함께 봐야 한다."
+      ],
+      "sources": [
+        {
+          "title": "小摩：AI算力订单格局分化 算力供应链走向多元竞争",
+          "publisher": "과창판일보 · 둥팡차이푸 재배포",
+          "published_at": "2026-12-25T20:24:00+08:00",
+          "url": "https://finance.eastmoney.com/a/202612253964553858.html",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-26T00:49:01Z"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "르네사스·아톰, 휴머노이드 반도체 공동개발과 반도체 공장 실증 협력",
+      "category": "글로벌 피지컬 AI·수요처",
+      "collected_at": "2026-12-25T11:28:56.275Z",
+      "original_published_at": "2026-12-25T11:07:02.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUcwcmNHUTZxVUc0NHZsWWc2UHRSRkJybjZpcU1aaFRJSGxCX2J3ZHpGcmZhbHg3OEw1X1o5LUhqLUFKX2ZncE1uZ2FmNDFEVzRvc2JFWlpmWm14Y2hFaFVNakR1aXRVbVNUeVFaWmw3ZVpKOGM5ZXN2cjFNWE9mTzJ6SUJjOTRvSWpab2ZrQk1KWEk4UzJsR1NOQWN3VTdDVDBidWpPNnU4V3RwUExGR1M3WFQ2WEJxMkpCZjM3TQ?oc=5",
+      "event_id": "renesas-atom-humanoid-chip-joint-development-mou-2026-12-24",
+      "event_first_published_at": "2026-12-24T11:00:00+09:00",
+      "event_evidence_url": "https://prtimes.com/main/html/rd/p/000000011.000172692.html",
+      "selection_tier": "supplement",
+      "main_points": [
+        "일본 반도체 기업 르네사스와 휴머노이드 개발사 아톰은 24일 로봇용 반도체 개발과 반도체 제조 현장의 로봇 활용에 관한 기본합의서(MOU)를 체결했다고 밝혔다. 양사는 AI 추론을 활용한 로봇 제어, 모터, 센서 신호처리, 통신, 전력관리에 필요한 신규 반도체 개발과 기존 제품 최적화를 검토한다.",
+        "아톰은 초기 사용자로서 실제 기기의 요구 사양과 평가 결과를 르네사스에 제공한다. 르네사스는 자사 제조시설에서 자재 운반과 설비 점검 등 작업에 로봇을 시험 적용할 방안을 검토한다. 제어 지연, 전력 소비, 발열, 장시간 가동과 작업자 안전이 실제 기기의 평가 대상이다."
+      ],
+      "importance": [
+        "칩 공급사가 로봇 개발사의 요구를 설계에 반영하면서, 자사 공장을 시험 수요처로도 활용하는 협력이다. 제품 개발과 산업 현장 검증이 병행되면 기기의 연산·제어 요구를 설계 초기에 반영할 수 있다."
+      ],
+      "implications": [
+        "제조 현장에서 로봇이 반복 작업을 수행하려면 추론 속도뿐 아니라 제어 응답시간, 작업시간당 소비전력, 연속 가동 신뢰성도 맞춰야 한다. 시험 도입이 진행되면 이러한 조건을 센서와 모터 구성을 포함한 시스템 단위로 비교할 여지가 생긴다.",
+        "국내 엣지 NPU 기업과 로봇 제조사도 하드웨어와 모델, 제어 소프트웨어, 현장 검증을 연결할 때 비슷한 과제를 만난다. 공급사가 어떤 시험 환경과 고객 피드백을 확보했는지는 제품 통합 단계와 양산 준비를 가늠하는 단서다."
+      ],
+      "sources": [
+        {
+          "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
+          "publisher": "아톰 · PR TIMES",
+          "published_at": "2026-12-24T11:00:00+09:00",
+          "url": "https://prtimes.com/main/html/rd/p/000000011.000172692.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-26T00:49:01Z"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "일본, 2027회계연도 정부안에 AI·반도체 기반 강화 8,875억엔 편성",
+      "category": "글로벌 반도체 정책·금융",
+      "collected_at": "2026-12-26T00:47:10Z",
+      "original_published_at": "2026-12-25",
+      "original_url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf",
+      "event_id": "japan-fy2027-ai-semiconductor-framework-budget-proposal-2026-12-25",
+      "event_first_published_at": "2026-12-25T00:19:47Z",
+      "event_evidence_url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf",
+      "selection_tier": "supplement",
+      "main_points": [
+        "일본 내각은 25일 2027회계연도 예산 정부안을 채택했다. 재무성이 공개한 경제산업성 관련 예산 자료에 따르면 AI·반도체 산업기반 강화 틀에 따라 에너지대책 특별회계에 8,875억엔을 편성했다.",
+        "주요 내역은 차세대 반도체 연구개발 등에 3,205억엔, 차세대 반도체 사업자의 채무보증에 활용할 정보처리추진기구 출자금 320억엔, AI 로봇과 피지컬 AI용 멀티모달 기반모델 개발에 4,187억엔이다. 일본 정부는 연구개발비와 사업자 금융지원 수단을 같은 정책 틀에 담았다."
+      ],
+      "importance": [
+        "5개년 민관 투자 구상과 별도로, 연간 정부안이 지원 분야와 재정 수단을 구체화했다. 반도체 연구개발과 채무보증, 로봇용 기반모델 개발을 함께 편성해 일본의 칩·소프트웨어·현장 수요 정책을 같은 재정 자료에서 비교할 수 있다."
+      ],
+      "implications": [
+        "지원책의 산업 효과는 예산 심의 이후 공모 요건, 보증 대상 기업, 민간 투자와 연계되는 방식에 따라 달라질 수 있다. 사업별 참여 대상과 집행 일정을 보면 일본 시장에서 어떤 공급망·개발 협력이 열리는지 구분할 수 있다.",
+        "피지컬 AI용 모델이 실제 로봇에 적용될 때는 임베디드 가속기의 전력과 지연, 센서 처리, 실시간 제어 기능이 설계 조건이 된다. 반도체 투자와 응용 개발에 재원이 동시에 편성된 만큼 후속 사업에서 이러한 조건을 어떻게 연결하는지 살펴볼 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "令和９年度 経済産業省関係予算のポイント（概要）",
+          "publisher": "일본 재무성 · 경제산업성",
+          "published_at": "2026-12-25",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf",
+          "verification": "public_primary",
+          "verified_at": "2026-12-26T00:49:01Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "12월 25일 00:19:47 UTC(09:19:47 JST/KST) 로이터 https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/ 에 정부안의 각의 채택이 공개됐다. 재무성의 같은 날짜 각의 결정 예산 목록과 연결된 경제산업성 PDF https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf 에서 8,875억엔 및 세부 내역을 확인했다. 지지통신의 25일 12:33 JST 보도도 당일 정부안 공개를 뒷받침한다. PDF에 별도 수정 표시는 없다."
+        },
+        {
+          "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+          "publisher": "Reuters",
+          "published_at": "2026-12-25T00:19:47Z",
+          "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
+          "verification": "full_text",
+          "verified_at": "2026-12-26T00:49:01Z"
+        },
+        {
+          "title": "Japan Eyes 13.1 T. Yen for Growth Investments in FY '27 Budget",
+          "publisher": "지지통신 · Nippon.com",
+          "published_at": "2026-12-25T12:33:00+09:00",
+          "url": "https://www.nippon.com/en/articles/-/59528",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-26T00:49:01Z"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "수집 저장은 02:57:11·04:17:44·08:13:36 KST였다. 첫·마지막 회차는 44개 ok와 HyperAccel 글로벌 1개 empty, 04:17 회차는 2개 ok와 43개 failed였다. 09:20·09:27 결과 저장은 확인되지 않아 공식·공개 자료로 재확인했다. 고양 협약의 최초 공개일은 23일, NPU 3사 조달 보도의 실제 신규 지정은 상반기였고 금융권 도입 동향은 24일자 원고와 중복됐다. 춘천은 입주 평가 통과 뒤 국산 AI반도체 실증 과제 발굴 계획을 공개했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "수집 저장은 02:57:11·04:17:44·08:13:36 KST였다. 첫·마지막 회차는 44개 ok와 HyperAccel 글로벌 1개 empty, 04:17 회차는 2개 ok와 43개 failed였다. 09:20·09:27 결과 저장은 확인되지 않아 공식·공개 자료로 재확인했다. NIPA 공고 및 금융 간담회 공식 자료를 이전 원고와 대조했다. 지자체의 춘천 용지 공모 평가와 제주 공공 AIDC·사전 실증 계획은 별도 비교했다. 춘천 국산 NPU는 과제 발굴 구상으로 구분했으며, 제주 계획은 후순위였다. 강릉 조사특위 현장 방문은 21일에 공개됐다. 조달·K-Perf·공공지원의 새 계약이나 검증 결과는 확인한 후보에서 확보하지 못했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "수집 저장은 02:57:11·04:17:44·08:13:36 KST였다. 첫·마지막 회차는 44개 ok와 HyperAccel 글로벌 1개 empty, 04:17 회차는 2개 ok와 43개 failed였다. 09:20·09:27 결과 저장은 확인되지 않아 공식·공개 자료로 재확인했다. 르네사스·아톰 기본합의의 제조 실증 범위, 일본 연간 예산안의 AI·반도체 항목, 공개 연산 협력에 관한 분석 보도를 대조했다. 대중 규제 서명 방침은 전날 원고와 중복됐고 메타 TPU 임차 논의는 3주 전 공개였다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "수집 저장은 02:57:11·04:17:44·08:13:36 KST였다. 첫·마지막 회차는 44개 ok와 HyperAccel 글로벌 1개 empty, 04:17 회차는 2개 ok와 43개 failed였다. 09:20·09:27 결과 저장은 확인되지 않아 공식·공개 자료로 재확인했다. 릴리스 공식 발행 시각과 GPU별 배포 패키지·최적화 내역을 확인했다. 기존 TPU 백엔드 발표와 개별 GLM 배포 가이드는 별도 신규 기사로 선정하지 않았다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "수집 저장은 02:57:11·04:17:44·08:13:36 KST였다. 첫·마지막 회차는 44개 ok와 HyperAccel 글로벌 1개 empty, 04:17 회차는 2개 ok와 43개 failed였다. 09:20·09:27 결과 저장은 확인되지 않아 공식·공개 자료로 재확인했다. 춘천 입주 평가와 미국 오하이오 개발사의 상장 보류를 지역 사업 실행 및 국제 인프라 금융의 독립 이슈로 검토했다. 일본 예산안은 별도 정책 사건이다. 여수 소재단지·삼성 브로드컴 패키징 주요 사실·Qnity 대만 부지 거래는 선행 공개를 확인했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "48시간 내 미게재 후보로, 사업계획 평가 결과와 국산 NPU 실증 수요의 연결이 공개됐다."
+      },
+      {
+        "article_number": 2,
+        "reason": "베타 시연이나 모델 소개와 구별되는 정식 배포다. 공개 GitHub 릴리스 본문과 API의 발행 시각을 확인했다."
+      },
+      {
+        "article_number": 3,
+        "reason": "단순 IPO 전망보다 규모가 큰 가속기 수요·장기 임차와 개발 금융의 연결이 확인된다. 취재 보도와 회사 설명을 구분했다."
+      },
+      {
+        "article_number": 4,
+        "reason": "공개 계약의 계획 전력과 출하 전망을 구분하는 신규 시장 집계다. 과창판일보 재배포 본문의 수치와 집계 대상을 대조했다."
+      },
+      {
+        "article_number": 5,
+        "reason": "48시간 내 미게재된 공동개발 합의다. 로봇 OEM의 설계 요구와 반도체 제조 수요처를 잇는 구체적 협력으로 선정했다."
+      },
+      {
+        "article_number": 6,
+        "reason": "48시간 내 공개된 연간 정부안에서 5개년 총투자 구상과 별개의 산업 예산 편성안을 확인했다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "고양시, 딥엑스·삼성중공업 손잡고 글로벌 AI 허브 유치 나선다 - 아시아경제",
+        "url": "https://view.asiae.co.kr/article/social-general/2026122518553304534",
+        "reason": "한국항공대 공식 발표에서 23일 먼저 공개된 유치 협약이었다. 25일 재보도에서 새 사업 실행 단계는 확인되지 않았다."
+      },
+      {
+        "title": "국산 AI반도체 3사 나란히 혁신제품 지정",
+        "url": "https://www.jodaleconomy.com/news/articleView.html?idxno=2959",
+        "reason": "공개 본문은 2026년 상반기 지정과 8월 수여를 다시 소개했다. 이번 기간의 새 지정이나 조달 계약으로 볼 근거가 없다."
+      },
+      {
+        "title": "학습은 GPU, 추론은 국산 NPU… 금융권 11곳이 AI 인프라 분담에 나섰다 - 이뉴스코리아",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrVXVHMHdtTlJ0amhFekVZNnhDUk5NaGI3NjVxb2VYeHhUN3ZfR0NKaTBFNjZHcDBBSlhOT0lhMGN5M0xuWkRpUk9IbHcxdlE?oc=5",
+        "reason": "23일 과기정통부 금융 간담회의 발표·도입 사례를 24일자 원고에서 다뤘고 이번 보도에서 신규 집행 사실을 확인하지 못했다."
+      },
+      {
+        "title": "제주 재생에너지 기반 ‘AI 데이터센터’ 조성·유치 본격화 - 제주매일",
+        "url": "https://www.yna.co.kr/view/AKR20261224047900056?section=local%2Fjeju%2Findex",
+        "reason": "24일 09:50 공개된 40MW급 계획과 사전 실증은 보완 구간에 해당한다. 같은 날 입주 평가를 통해 사업 주체와 제안 용량이 구체화된 춘천을 우선했다."
+      },
+      {
+        "title": "엔비디아 고객사, 메타도 구글 칩 빌린다..TPU 375㎿ 5년 임차 추진 - 데일리카",
+        "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+        "reason": "375MW와 5년 임차 협의는 약 3주 전에 공개됐다."
+      },
+      {
+        "title": "이재용 회장, 천안·요코하마 잇는 ‘사각 패널 동맹’ 맺어 AI칩 새 판 짠다 - 이코노미트리뷴",
+        "url": "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/",
+        "reason": "브로드컴의 삼성 패널 패키징 검증은 23일 이전·당일 공개된 보도가 확인된다. 이번 보도에서 새 계약이나 양산 전환을 확인하지 못했다."
+      }
+    ],
+    "count_reason": "24시간 신규 이슈 3건을 먼저 선정했다. 다섯 영역 추가 조사 후 48시간 내 미게재 이슈 가운데 춘천 입주 평가, 르네사스 공동개발, 일본 회계연도 예산 정부안을 보완해 6건을 구성했다. 제주 공공 AIDC 계획도 검토했으나 국내 인프라의 중복 비중과 착수 단계 차이를 고려해 제외했다.",
+    "company_overlap_review": "같은 기업집단이 중심인 기사는 없다. 일본 정부 예산안과 일본 민간기업의 로봇 반도체 협력은 의사결정 주체와 사건이 다르다. vLLM 지원 칩과 JP모건 표본의 공급사 일부는 겹치지만, 공개 릴리스와 계약 구성 분석은 독립 사건이다.",
+    "candidate_counts": {
+      "discovered": 3075,
+      "time_eligible": 1372,
+      "independent_events": 6,
+      "verified": 6,
+      "selected": 6,
+      "basis": "12월 월 아카이브 326개 조각 32,520건 전량을 읽었다. 후보 도구에서 마감 전 72시간 이후 최초 수집 행 3,075건, 마감 전 48시간 기사 시각 조건을 충족한 아카이브 기록 1,372건을 확인했으며 이 가운데 24시간 기사 시각 조건을 충족한 기록은 378건이다. 직접 검색에서 확인한 일본 재무성 세부 예산 자료 1건은 위 아카이브 발견 건수와 별개로 기록했다. 검증·선정 수는 공개 본문과 최초 공개일, 이력 대조까지 마친 6개 독립 이슈 기준이다."
+    },
+    "history_review": {
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-25",
+      "checked_dates": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "note": "최근 14일 실제 원고의 제목, 본문, 사건 ID와 출처를 대조했다. 금융권 NPU 간담회, 인천 수출금융, 미국 AI칩 법안, SK하이닉스 펀드의 후속 재보도는 제외했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "48시간 내 미게재 후보로, 사업계획 평가 결과와 국산 NPU 실증 수요의 연결이 공개됐다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "베타 시연이나 모델 소개와 구별되는 정식 배포다. 공개 GitHub 릴리스 본문과 API의 발행 시각을 확인했다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "단순 IPO 전망보다 규모가 큰 가속기 수요·장기 임차와 개발 금융의 연결이 확인된다. 취재 보도와 회사 설명을 구분했다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "공개 계약의 계획 전력과 출하 전망을 구분하는 신규 시장 집계다. 과창판일보 재배포 본문의 수치와 집계 대상을 대조했다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "48시간 내 미게재된 공동개발 합의다. 로봇 OEM의 설계 요구와 반도체 제조 수요처를 잇는 구체적 협력으로 선정했다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "48시간 내 공개된 연간 정부안에서 5개년 총투자 구상과 별개의 산업 예산 편성안을 확인했다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "국산 NPU AI반도체 리벨리온 퓨리오사 딥엑스 모빌린트 하이퍼엑셀 실증 도입 2026년 12월 25일 26일, 2026 12 25 AI반도체 NPU 실증 공동개발 실제 조달 지역 예산 로봇 제조 NIPA IITP",
+          "official_sources": "https://kaunews.kau.ac.kr/pages/news.php?mode=read&seq=4194, https://www.nipa.kr/home/bsnsAll/2/detail?bsnsDtlsIemNo=809",
+          "result": "고양 협약의 최초 공개일은 23일, NPU 3사 조달 보도의 실제 신규 지정은 상반기였고 금융권 도입 동향은 24일자 원고와 중복됐다. 춘천은 입주 평가 통과 뒤 국산 AI반도체 실증 과제 발굴 계획을 공개했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "과기정통부 NIPA IITP 12월 25일 2026 AI 반도체 NPU 국비 공고 데이터센터 AI컴퓨팅, site:msit.go.kr OR site:nipa.kr OR site:iitp.kr OR site:g2b.go.kr 2026-12-25 인공지능반도체 NPU 지원 실증 공고, 춘천 코람코 240MW 2026 12 24 10: 날씨 간담회 3조9376 일시, 제주도 40MW AI 데이터센터 2026-12-24 제주도청 과기 정통 2029 제주테크노파크",
+          "official_sources": "https://www.nipa.kr/home/2-2?curPage=1, https://www.nipa.kr/home/2-2/17056, https://eiec.kdi.re.kr/policy/materialView.do?num=291941, https://www.yna.co.kr/view/AKR20261224066500062?section=industry%2Fenergy-resource",
+          "result": "NIPA 공고 및 금융 간담회 공식 자료를 이전 원고와 대조했다. 지자체의 춘천 용지 공모 평가와 제주 공공 AIDC·사전 실증 계획은 별도 비교했다. 춘천 국산 NPU는 과제 발굴 구상으로 구분했으며, 제주 계획은 후순위였다. 강릉 조사특위 현장 방문은 21일에 공개됐다. 조달·K-Perf·공공지원의 새 계약이나 검증 결과는 확인한 후보에서 확보하지 못했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 25 2026 AI chip accelerator GPU Nvidia AMD TPU China chip agreement, Renesas Atom December 24 2026 official Renesas humanoid robotics, JPMorgan December tracker 43.86 GW 28% 2026 december primary, Meta 375MW TPU five year lease Google December 2026 earliest report, 2026 12 25 令和9年度 予算 AI 半導体 2027",
+          "official_sources": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration, https://prtimes.com/main/html/rd/p/000000011.000172692.html, https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf",
+          "result": "르네사스·아톰 기본합의의 제조 실증 범위, 일본 연간 예산안의 AI·반도체 항목, 공개 연산 협력에 관한 분석 보도를 대조했다. 대중 규제 서명 방침은 전날 원고와 중복됐고 메타 TPU 임차 논의는 3주 전 공개였다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 25 2026 vllm sglang rocm AI accelerator inference release GPU TPU, 2026-12-25 v0.36.0 vLLM release Pasquale Pillitteri Qwen Intel, AMD Silo AI December 25 2026 official blog GLM-5.4",
+          "official_sources": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0, https://api.github.com/repos/vllm-project/vllm/releases/tags/v0.36.0, https://developers.googleblog.com/announcing-new-vllm-and-sglang-inference-engines-on-tpu/",
+          "result": "릴리스 공식 발행 시각과 GPU별 배포 패키지·최적화 내역을 확인했다. 기존 TPU 백엔드 발표와 개별 GLM 배포 가이드는 별도 신규 기사로 선정하지 않았다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026 12 25 반도체 HBM 패키징 데이터센터 전력 인허가 산단 삼성 SK, SoftBank SB Energy IPO pause 2026 dec 25 Bloomberg Reuters SEC November 19 SB Energy S-1 Ohio OpenAI, Samsung Broadcom panel level packaging 천안 요코하마 브로드컴 사각 패널 2026 12 25, Qnity expands Taiwan footprint to meet AI chip demand December 2026",
+          "official_sources": "https://ir.qnityelectronics.com/press-releases/detail/89/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai, https://www.kantei.go.jp/jp/105/actions/202612/24kaigi.html, https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "result": "춘천 입주 평가와 미국 오하이오 개발사의 상장 보류를 지역 사업 실행 및 국제 인프라 금융의 독립 이슈로 검토했다. 일본 예산안은 별도 정책 사건이다. 여수 소재단지·삼성 브로드컴 패키징 주요 사실·Qnity 대만 부지 거래는 선행 공개를 확인했다."
+        }
+      },
+      "alternative_sources": "조달·정책은 NIPA, KDI 공개 공식자료와 지역 취재를 함께 확인했다. 소프트뱅크는 블룸버그와 공개 재배포 및 이데일리 본문, 일본 정부안은 재무성 예산 PDF와 로이터·지지통신, JPMorgan 보도는 중국 과창판일보 공개 재배포, 르네사스는 아톰·르네사스 공동 공식 발표를 사용했다. 04:17의 수집 오류와 HyperAccel 글로벌 빈 응답은 다섯 분야 보완 검색과 국내 기업 사례 대조로 보완했다."
+    }
+  }
+}
