@@ -4091,7 +4091,52 @@ window.__DASHBOARD_DATA__ = {
         "score": 20
       }
     ],
-    "errors": []
+    "errors": [
+      "이번 자동 수집에서 Google News RSS가 모두 실패해 이전 정상 뉴스 180건을 유지했습니다.",
+      "AI 시장 전체: 503 Service Unavailable",
+      "AI 시장·비즈니스: 503 Service Unavailable",
+      "AI 투자·자본시장: 503 Service Unavailable",
+      "AI 서비스·클라우드: 503 Service Unavailable",
+      "NVIDIA 이슈: 503 Service Unavailable",
+      "Google AI 이슈: 503 Service Unavailable",
+      "해외 빅테크 국내 보도: 503 Service Unavailable",
+      "해외 AI반도체: 503 Service Unavailable",
+      "해외 정책·투자: 503 Service Unavailable",
+      "국내 NPU 기업: 503 Service Unavailable",
+      "리벨리온: 503 Service Unavailable",
+      "퓨리오사AI: 503 Service Unavailable",
+      "하이퍼엑셀: 503 Service Unavailable",
+      "하이퍼엑셀 확장: 503 Service Unavailable",
+      "HyperAccel global: 503 Service Unavailable",
+      "딥엑스: 503 Service Unavailable",
+      "모빌린트: 503 Service Unavailable",
+      "모빌린트 확장: 503 Service Unavailable",
+      "Mobilint global: 503 Service Unavailable",
+      "국내 AI 시장: 503 Service Unavailable",
+      "국내 AI 정책: 503 Service Unavailable",
+      "NIPA·과기정통부 정책: 503 Service Unavailable",
+      "과기정통부 AI반도체: 503 Service Unavailable",
+      "NIPA AI반도체: 503 Service Unavailable",
+      "AI반도체 공공사업: 503 Service Unavailable",
+      "정부 NPU 정책·예산: 503 Service Unavailable",
+      "지자체 NPU 정책·사업: 503 Service Unavailable",
+      "지역 NPU 국비·실증: 503 Service Unavailable",
+      "공공·지역기관 NPU 수요: 503 Service Unavailable",
+      "가속기 운영 SW: 503 Service Unavailable",
+      "메모리·패키징·인터커넥트: 503 Service Unavailable",
+      "국내 메모리·AI 인프라: 503 Service Unavailable",
+      "정부·공공기관 공식자료: 503 Service Unavailable",
+      "반도체 기업 공식발표: 503 Service Unavailable",
+      "국산 NPU 실증·협력: 503 Service Unavailable",
+      "AI반도체 정책금융·집행: 503 Service Unavailable",
+      "지역 AI·반도체 산업금융: 503 Service Unavailable",
+      "AI반도체 시장·수급: 503 Service Unavailable",
+      "국내 가속기 운영 SW 보도: 503 Service Unavailable",
+      "글로벌 기업·한국 반도체 협력: 503 Service Unavailable",
+      "반도체 클러스터·정책 실행: 503 Service Unavailable",
+      "AI칩·SW 전략적 인수·제휴: 503 Service Unavailable",
+      "글로벌 가속기 전략적 거래: 503 Service Unavailable"
+    ]
   },
   "market": {
     "equities": [
@@ -6887,7 +6932,7 @@ window.__DASHBOARD_DATA__ = {
         ]
       }
     ],
-    "generatedAt": "2026-12-26T10:39:08.841Z"
+    "generatedAt": "2026-12-26T10:56:16.808Z"
   },
   "briefing": {
     "date": "2026년 12월 26일 토요일",
