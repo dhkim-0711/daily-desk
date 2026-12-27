@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-27",
+  "cutoff_at": "2026-12-27T09:30:00+09:00",
+  "window_start": "2026-12-26T09:30:00+09:00",
+  "created_at": "2026-12-27T00:49:07Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "동대구 AI 창업허브에서 H200 52장 규모 서버실 가동 확인, 대구시는 별관 인프라 구축비를 50억~60억원으로 설명",
+        "2027년 3월 기업지원사업 공모를 계획하며 지역 중소기업의 클라우드 공동 이용을 준비"
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "SK하이닉스가 차세대 HBM4E 개발 완료와 양산 개시 발표, 로이터가 양산 제품을 8단으로 확인",
+        "6월 공개한 12단 샘플 공급에 이어 HBM4E 생산 단계가 구체화되며 AI 가속기 공급 일정의 판단 기준 추가"
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "앤트그룹, H20-3E GPU 8개와 DSpark를 사용한 장문맥 코드 생성에서 이전 버전 대비 최대 요청 처리량 2.75배 발표",
+        "회사 시험의 지연 조건과 입력 길이 범위가 공개돼 실제 서빙 환경에서 재현할 기준 제공"
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "중국 공업정보화부가 2027년 전국 업무회의 결과에 초대형 AI 연산 클러스터 구축을 포함",
+        "제조 AI 확산, 산업용 데이터 공간과 핵심 부품·소프트웨어 개발을 같은 연간 업무계획에 제시"
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "싱윈커지, 배치별 60개월 연산 서비스 총 3억1,320만위안 계약 공시, 첫 배치는 12월 31일까지 인도 예정",
+        "첫 24개월분 선납 후 36개월분을 월납하는 계약으로 1차분 선납 예정액은 7,516만8,000위안"
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "일본 아키시마 주민 8명, 데이터센터 8개동과 물류시설 3개동을 계획한 개발사를 상대로 건설금지 청구",
+        "원고 측은 물류시설이 착공됐으나 데이터센터 건축허가는 남았다고 밝혀 시설별 추진 단계가 갈림"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "동대구 AI 창업허브, H200 공동 인프라 가동 확인…3월 기업지원 공모 계획",
+      "category": "국내 정책·연산자원 수요",
+      "collected_at": "2026-12-26T02:17:21.173Z",
+      "original_published_at": "2026-12-26T01:07:27.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQcmNDX2IzbXF2MFllb0w2d2xuaUJJWDVyWmxQS05tY2Jia3pwMHRZVmNOdDB0eGRkb0wtaG9IeGZXTFRJMk56YkRWU2FhT2U0cDdiT2hCak5KT296aGJRb1VjTF9jVFNqQlI0?oc=5",
+      "event_id": "daegu-ai-hub-field-operation-company-support-timeline-2026-12-26",
+      "event_first_published_at": "2026-12-26T10:07:00+09:00",
+      "event_evidence_url": "https://www.yeongnam.com/web/view.php?key=20261226021268986",
+      "selection_tier": "primary",
+      "main_points": [
+        "영남일보는 26일 현장 취재에서 동대구 AI 창업허브 별관의 엔비디아 H200 GPU 52장이 설치된 서버실의 가동을 확인했다. 대구시는 GPU와 서버, 무정전전원장치, 냉각설비, 네트워크 장비를 갖추는 데 약 50억~60억원을 투입했다고 설명했다. 이 금액은 AI 창업허브 전체 사업비와 별개인 별관 연산 인프라 구축비다.",
+        "센터는 지역 중소기업이 클라우드 방식으로 연산자원을 공동 이용할 수 있도록 운영을 준비하고 있다. 보도에 따르면 2027년 1~2월 체험·전시공간을 시범운영한 뒤 3월 기업지원사업을 공모하고 4월 교육 프로그램을 운영할 계획이다."
+      ],
+      "importance": [
+        "17일 개관 때 공개된 장비 규모에 실제 가동 현장과 구축비, 기업지원 일정이 더해졌다. 공공 연산자원이 실증과 개발에 쓰이려면 장비 구비 이후 기업이 접근할 수 있는 신청·배정 체계가 작동해야 한다는 점을 보여준다."
+      ],
+      "implications": [
+        "3월 공모에서 이용 대상과 기업별 사용량, 기술지원 범위가 구체화되면 지역 기업의 자체 구축 부담을 얼마나 덜 수 있는지 평가할 수 있다. 자원 신청 후 배정까지 걸리는 시간과 실증 프로젝트의 실제 GPU 사용량도 중요한 운영 지표다.",
+        "향후 여러 지역 거점의 사례를 비교할 때는 장비 수와 함께 지역 산업의 주요 작업, 데이터 반입 조건, 결과를 생산 현장으로 옮기는 데 필요한 연계 지원을 살펴볼 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "[Y르포] ‘고급차 50대 값’ GPU 풀가동…동대구에 펼쳐진 ‘AI 신세계’",
+          "publisher": "영남일보",
+          "published_at": "2026-12-26T10:07:00+09:00",
+          "url": "https://www.yeongnam.com/web/view.php?key=20261226021268986",
+          "verification": "full_text",
+          "verified_at": "2026-12-27T00:48:04Z"
+        },
+        {
+          "title": "대구·제주 지역 AI 인프라 본격 가동, 지역 중소기업 AI 전환 지원",
+          "publisher": "중소벤처기업부 · 대한민국 정책브리핑",
+          "published_at": "2026-12-18",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794391",
+          "verification": "public_primary",
+          "verified_at": "2026-12-27T00:48:04Z"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "SK하이닉스, 8단 HBM4E 양산 개시…차세대 AI 메모리 공급 전환",
+      "category": "메모리·패키징",
+      "collected_at": "2026-12-27T00:03:14.175Z",
+      "original_published_at": "2026-12-26T23:30:10.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKeGxjZVo1SlhNSEtjMkFIWUVscVRBS0JQd2VkYzlaV1E5RWN2RjZuOWdwcGM5TlV6cl9HTjhWcDFOUFBSREhVWkhKcTBsU1VtODJtMVE?oc=5",
+      "event_id": "sk-hynix-hbm4e-eight-layer-mass-production-2026-12-27",
+      "event_first_published_at": "2026-12-27T08:30:10+09:00",
+      "event_evidence_url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "selection_tier": "primary",
+      "main_points": [
+        "SK하이닉스는 27일 차세대 고대역폭메모리 HBM4E 개발을 완료하고 양산을 시작했다고 밝혔다. 로이터는 회사 설명을 인용해 이번에 양산에 들어간 제품이 8단 HBM4E라고 전했다.",
+        "HBM4E는 AI 가속기와 함께 쓰이는 적층형 메모리로 처리 성능과 전력 효율 개선을 겨냥한 제품이다. 앞서 SK하이닉스는 6월에 12단 HBM4E 샘플을 주요 고객에게 공급했다. 이번 발표에서 확인된 양산 단계는 8단 제품에 해당한다."
+      ],
+      "importance": [
+        "고객 평가용 샘플 공급에 이어 HBM4E의 양산 개시가 공개됐다. 메모리 사양과 가속기 설계, 패키징·검증 일정이 함께 맞물리는 분야여서 세대 전환의 실제 공급 시점을 판단할 기준이 된다."
+      ],
+      "implications": [
+        "가속기 업체와 인프라 운영사의 입장에서는 제품별 메모리 용량과 대역폭, 전력 예산을 함께 봐야 한다. 8단 제품의 양산 이후 어떤 시스템에 채택되는지와 고용량 적층 제품의 공급 일정이 별도로 구체화되는지 지켜볼 수 있다.",
+        "메모리 공급사는 초기 제품 수율과 패키징 생산능력을 함께 확보해야 고객 프로젝트의 양산 일정에 대응할 수 있다. 경쟁사의 제품 전환 일정과 고객별 검증 진행도 후속 공급 구조에 영향을 줄 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "publisher": "Reuters",
+          "published_at": "2026-12-27T00:12:25Z",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+          "verification": "full_text",
+          "verified_at": "2026-12-27T00:48:04Z"
+        },
+        {
+          "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 12단 샘플 공급",
+          "publisher": "SK하이닉스 뉴스룸",
+          "published_at": "2026-06-18",
+          "url": "https://news.skhynix.co.kr/12-layer-hbm4e-sample/",
+          "verification": "public_primary",
+          "verified_at": "2026-12-27T00:48:04Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "앤트그룹, 8개 H20-3E에서 장문맥 코드 생성 처리량 벤치마크 공개",
+      "category": "가속기 운영 소프트웨어",
+      "collected_at": "2026-12-26T10:39:11.128Z",
+      "original_published_at": "2026-12-26T07:49:32.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBRWVVaTTA3b0h3enB1dFp0ckpyVnYyTDE0MXVQenVwdnNOaDJ3dGJmeE5ScVNQYzc3dFp1eElKcGxDQQ?oc=5",
+      "event_id": "ant-ling33-flash-long-context-serving-benchmark-2026-12-26",
+      "event_first_published_at": "2026-12-26T07:00:00Z",
+      "event_evidence_url": "https://via.tt.se/pressmeddelande/4703008/ant-group-open-sources-ling-33-flash-with-major-agentic-gains-and-up-to-275x-throughput-at-the-same-model-scale?lang=en&publisherId=259167",
+      "selection_tier": "primary",
+      "main_points": [
+        "앤트그룹은 26일 자사 전문가혼합 모델 Ling-3.3-flash의 장문맥 추론 시험 조건과 처리량 비교를 보도자료에 공개했다. 5,600억 개 매개변수 중 토큰당 250억 개를 활성화하는 모델이며, 최대 100만 토큰 문맥을 지원한다는 설명이다. 모델 저장소는 24일 개설됐다.",
+        "회사 시험은 H20-3E GPU 8개에서 DSpark 추측 디코딩을 사용하고 같은 지연 조건을 적용했다. 입력 길이 12만8,000~25만6,000토큰의 코드 생성 시험에서 이전 버전 대비 최대 요청 처리량이 2.75배였다고 밝혔다."
+      ],
+      "importance": [
+        "대형 모델 서비스의 처리량이 칩 자체 성능뿐 아니라 입력 길이, 캐시 메모리와 디코딩 방법에 따라 달라짐을 보여주는 기업 측 시험이다. 동일한 지연 조건에서 요청을 얼마나 더 처리하는지가 연산비용을 비교하는 데 유용한 지표다."
+      ],
+      "implications": [
+        "운영기관은 자체 서비스의 입력 길이 분포, 동시 요청 수와 응답 목표에서 같은 개선 폭이 재현되는지 검증할 수 있다. 장문맥 가속이 전체 작업의 비용 절감으로 이어지는지는 짧은 입력과 혼합 요청도 함께 시험해야 알 수 있다.",
+        "가속기 공급사와 운영 소프트웨어 개발사는 하드웨어별 어텐션 최적화와 추측 디코딩 지원이 메모리 요구량에 어떤 차이를 만드는지 비교할 수 있다. 공개 배포 문서와 실제 가동 시험 결과를 함께 확보하면 이기종 환경 도입 검증에 활용할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale",
+          "publisher": "앤트그룹 · Business Wire",
+          "published_at": "2026-12-26T08:00:00+01:00",
+          "url": "https://via.tt.se/pressmeddelande/4703008/ant-group-open-sources-ling-33-flash-with-major-agentic-gains-and-up-to-275x-throughput-at-the-same-model-scale?lang=en&publisherId=259167",
+          "verification": "public_primary",
+          "verified_at": "2026-12-27T00:48:04Z"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "중국 공업정보화부, 2027년 초대형 AI 연산 클러스터 구축을 중점 과제로 제시",
+      "category": "글로벌 AI 컴퓨팅 정책",
+      "collected_at": "2026-12-27T00:46:21Z",
+      "original_published_at": "2026-12-26T11:07:00+08:00",
+      "original_url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+      "event_id": "china-miit-large-intelligent-compute-clusters-2027-priorities-2026-12-26",
+      "event_first_published_at": "2026-12-26T11:07:00+08:00",
+      "event_evidence_url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+      "selection_tier": "primary",
+      "main_points": [
+        "중국 공업정보화부는 25~26일 베이징에서 열린 전국 공업·정보화 업무회의의 결과를 26일 공개했다. 2027년 중점 과제에 초대형 AI 연산 클러스터 구축과 차세대 통신망 건설을 포함했다.",
+        "제조 분야에서는 AI를 생산에 적용하고 고품질 데이터세트와 산업용 신뢰 데이터 공간을 구축하는 과제를 제시했다. 핵심 부품, 소재, 공정, 소프트웨어 개발을 산업 공급망 강화 과제에 포함했다. 회의 결과는 2027년 업무 방향을 정하는 단계다."
+      ],
+      "importance": [
+        "국가 차원의 연간 산업 업무에 대규모 연산 공급과 제조 수요 과제가 함께 들어갔다. 중국의 AI 컴퓨팅 투자가 모델 개발 수요와 제조 현장의 활용으로 이어지는지를 정책 단위에서 살펴볼 근거가 생겼다."
+      ],
+      "implications": [
+        "세부 실행계획이 나오면 클러스터 운영주체, 전력·네트워크 조달, 가속기 선정 요건을 확인할 수 있다. 구매 공고와 사업자 발표가 공개되는 시점에 정책 방향이 실제 하드웨어 수요로 연결되는 정도를 판단할 수 있다.",
+        "제조기업의 활용 성과는 연산센터 규모뿐 아니라 현장 데이터 접근, 시스템 통합, 운영 인력과도 관련된다. 공급망 변화의 영향을 비교하려면 신규 클러스터 수요와 산업 응용의 집행 속도를 함께 볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "全国工业和信息化工作会议在京召开",
+          "publisher": "중국 공업정보화부",
+          "published_at": "2026-12-26T11:07:00+08:00",
+          "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-27T00:48:04Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "공업정보화부 원문 https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html 본문에 최초 공개 2026-12-26 11:07 중국 표준시가 표시된다. 25~26일 업무회의 결과와 초대형 연산 클러스터 구축 과제를 해당 공개 본문과 26일 재련사 https://www.cls.cn/detail/2573424 인용 보도로 대조했다. 공식 원문에 별도 수정 시각 표시는 없다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "중국 싱윈커지, 5년 연산 서비스에 3억1,320만위안 계약…24개월분 선납",
+      "category": "글로벌 인프라·연산 금융",
+      "collected_at": "2026-12-27T00:45:55Z",
+      "original_published_at": "2026-12-25",
+      "original_url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225747192.PDF",
+      "event_id": "xingyun-technology-vk-compute-contract-prepayment-2026-12-25",
+      "event_first_published_at": "2026-12-25T21:06:14+08:00",
+      "event_evidence_url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225747192.PDF",
+      "selection_tier": "supplement",
+      "main_points": [
+        "중국 상장사 싱윈커지는 25일 고객과 총 3억1,320만위안의 연산 서비스 계약을 체결했다고 공시했다. 부가세를 포함한 월 서비스료는 522만위안이며, 배치별 서비스 기간은 연산 환경 연결 완료일부터 60개월이다. 회사는 첫 배치의 연산 노드를 12월 31일까지 인도할 예정이라고 밝혔다.",
+        "고객은 배치별 연결 완료 후 첫 24개월분을 선납하고 나머지 36개월분을 월별로 납부하는 구조다. 1차분 선납 예정액은 7,516만8,000위안이다. 싱윈커지는 장비 유지관리와 데이터센터 자원 투입을 맡고, 서비스 제공에 따라 매출을 기간별로 인식할 계획이다."
+      ],
+      "importance": [
+        "거래소 공시로 연산 공급계약의 선납 조건, 기산일, 장비 유지 책임이 드러났다. 대규모 설비 지출이 수반되는 연산 서비스에서 선납은 공급자의 초반 현금흐름을 개선할 수 있고, 인도와 구축 지연 위험은 계약 조건에 따라 남는다."
+      ],
+      "implications": [
+        "공급자의 실제 현금흐름을 보려면 배치별 납품과 연산 환경 연결, 선납 입금 시점을 추적해야 한다. 총계약액과 매출 인식 시점이 달라 장비 투자비 및 유지비를 반영한 수익성도 별도로 봐야 한다.",
+        "비슷한 계약을 비교할 때는 예약 용량 외에 전력·장비를 누가 확보하고 장애를 누가 처리하는지를 함께 볼 수 있다. 여러 배치로 증설하는 사업의 경우 초기 배치 수행 결과가 후속 인도 협의에 영향을 줄 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "关于公司签订算力服务合同的公告",
+          "publisher": "싱윈커지 · CNINFO 공시",
+          "published_at": "2026-12-25",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225747192.PDF",
+          "verification": "public_primary",
+          "verified_at": "2026-12-27T00:48:04Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "회사 공시 2026-169 https://static.cninfo.com.cn/finalpage/2026-12-25/1225747192.PDF 의 12월 25일 공시 본문에 총계약액·배치별 60개월·24개월분 선납 조건이 기재됐다. 12월 25일 21:06:14 중국 표준시 증권지성 https://wap.stockstar.com/detail/IG2026122500034244 본문에서 같은 조건을 확인했다. 공시 파일에 별도 수정 표시가 없다."
+        },
+        {
+          "title": "行云科技与VK客户签订3.13亿元算力服务合同",
+          "publisher": "증권지성",
+          "published_at": "2026-12-25T21:06:14+08:00",
+          "url": "https://wap.stockstar.com/detail/IG2026122500034244",
+          "verification": "full_text",
+          "verified_at": "2026-12-27T00:48:04Z"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "일본 아키시마 데이터센터 8개동 계획, 주민이 개발사에 건설금지 소송",
+      "category": "글로벌 인프라·인허가",
+      "collected_at": "2026-12-26T10:39:11.128Z",
+      "original_published_at": "2026-12-26T04:00:06.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZXNxaTltc08tREhlX09lTkhhZHA2SUJIMG9nXzJGN3E4MW9iSXBEZld4UjFmOUZhalUxdG1lX0l0VHZhNnFTS1N3WTRrbGdEY0tQclpMdmhFMHpaV0twRURKdTBWY3B3akZndW9WRFNVa1hqZE1qQ0MzckZ1RXh2bA?oc=5",
+      "event_id": "japan-glp-akishima-data-center-injunction-filing-2026-12-25",
+      "event_first_published_at": "2026-12-25T09:58:34Z",
+      "event_evidence_url": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
+      "selection_tier": "supplement",
+      "main_points": [
+        "일본 도쿄도 아키시마 주민 8명은 25일 GLP재팬과 사업용 특수목적회사 4곳을 상대로 건설금지를 청구하는 소송을 냈다. 로이터에 따르면 대상은 약 58.8헥타르 부지에 데이터센터 8개동과 물류시설 3개동을 조성하는 사업이다.",
+        "주민들은 설비의 화재 위험과 열·소음, 교통량 증가 등을 문제로 제기했다. 원고 측 변호인에 따르면 물류시설 공사는 시작됐으며 데이터센터에는 아직 건축허가가 나오지 않았다. 로이터는 일본 정부가 2027년 중반까지 데이터센터와 지역사회의 공존 지침을 마련한다는 계획도 전했다."
+      ],
+      "importance": [
+        "규모가 큰 데이터센터 단지가 물류시설과 다른 허가 단계에 있는 상황에서 사업자 상대 소송이 제기됐다. 도심권 연산 인프라를 확장할 때 건축 인허가와 지역 기반시설 수용 능력이 사업 일정에 어떻게 반영되는지 살펴볼 사례다."
+      ],
+      "implications": [
+        "사업자는 단지 전체 투자일정과 시설별 허가·착공 시점을 분리해 관리할 수 있다. 전력망과 냉각설비의 수용 가능성, 안전시설 설계와 소음 측정 계획을 구체화하면 단계별 추진 조건을 확인하기 쉬워진다.",
+        "일본 정부 지침과 법원 절차가 진행되면 지역 협의와 건축허가에 필요한 자료가 어느 수준으로 구체화되는지 확인할 수 있다. 도시권 후보지의 일정과 비용을 비교할 때 설비 추가 요구와 공사 지연 가능성도 함께 살펴볼 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+          "publisher": "Reuters",
+          "published_at": "2026-12-25T09:58:34Z",
+          "url": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
+          "verification": "full_text",
+          "verified_at": "2026-12-27T00:48:04Z"
+        },
+        {
+          "title": "データセンター周辺住民が開発事業者を提訴　東京･昭島で、全国初か",
+          "publisher": "아사히신문",
+          "published_at": "2026-12-25T19:41:00+09:00",
+          "url": "https://smart.asahi.com/v/article/ASVDT3CQVVDTOXIE02CM.php",
+          "verification": "full_text",
+          "verified_at": "2026-12-27T00:48:04Z"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "당일 수집 저장은 01:40:36·03:01:37·09:03:11 KST에 확인됐다. 각 회차 43개 ok, 2개 empty(HyperAccel 글로벌, NIPA AI칩), 0개 failed였다. 09:20·09:27 완료 저장 기록은 확인되지 않았다. 현대차·기아와 딥엑스 협력 원 발표는 2023년이다. 국산 NPU 공공구매 기사와 CES 영상 AI는 각각 선행 정책 종합과 23일 전시 예고로 확인했다. 고객 공급·해외 협력의 기존 사실을 반복하지 않았다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "당일 수집 저장은 01:40:36·03:01:37·09:03:11 KST에 확인됐다. 각 회차 43개 ok, 2개 empty(HyperAccel 글로벌, NIPA AI칩), 0개 failed였다. 09:20·09:27 완료 저장 기록은 확인되지 않았다. 정책 공고·조달 검색에서 24일 공고와 상반기 혁신제품 지정의 재보도를 확인했다. K-Perf 연계 구매와 국산 NPU 신규 계약은 조사 범위에서 확인되지 않았다. 동대구는 기존 장비 규모를 중기부 발표와 대조해 가동 현장·별관 구축비와 기업 공모 일정 위주로 선정했다. 호남 산단 의회 간담회와 토론회는 14·16일 행사 재보도였다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "당일 수집 저장은 01:40:36·03:01:37·09:03:11 KST에 확인됐다. 각 회차 43개 ok, 2개 empty(HyperAccel 글로벌, NIPA AI칩), 0개 failed였다. 09:20·09:27 완료 저장 기록은 확인되지 않았다. 중국 공업정보화부 연간 의제와 싱윈커지 연산 계약을 별개 사건으로 확인했다. 대중 수출 법안의 재보도, 엔비디아 연간 투자 집계와 스페이스X 주문 전망은 최초 보도를 비교해 제외했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "당일 수집 저장은 01:40:36·03:01:37·09:03:11 KST에 확인됐다. 각 회차 43개 ok, 2개 empty(HyperAccel 글로벌, NIPA AI칩), 0개 failed였다. 09:20·09:27 완료 저장 기록은 확인되지 않았다. 모델 저장소 개설, 기존 모델 지원 공지, 26일 회사 장문맥 시험 공개를 분리했다. vLLM 0.36.0과 과거 TPU 백엔드는 기게재·선행 발표를 확인했다. GeForce 공유 드라이버의 커널 검토는 24일 이전 공개 보도로 확인했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "당일 수집 저장은 01:40:36·03:01:37·09:03:11 KST에 확인됐다. 각 회차 43개 ok, 2개 empty(HyperAccel 글로벌, NIPA AI칩), 0개 failed였다. 09:20·09:27 완료 저장 기록은 확인되지 않았다. HBM4E 8단 양산을 6월 12단 샘플과 구분했고 일본 대형 데이터센터의 허가 단계와 건설금지 청구를 확인했다. HBM 시장 전망은 이달 발간이라고만 알려진 원자료의 최초 공개일을 확인하지 못했다. 삼성 패널 패키징, 미국 미시시피 데이터센터 계획, AI 서버 전망 하향의 선행 원문도 확인했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "개관 사실과 장비 수는 기존 공개 내용이다. 26일 보도에서 확인된 서버실 가동 현장, 별관 구축비 및 기업지원 일정을 새 사실로 비교했다."
+      },
+      {
+        "article_number": 2,
+        "reason": "아카이브에 회사 발표가 27일 08:30:10 KST로 수록됐고 로이터 09:12:25 KST 본문에서 8단 사양과 양산 개시를 확인했다. 과거 맞춤 HBM 설계 플랫폼과 독립 사건이다."
+      },
+      {
+        "article_number": 3,
+        "reason": "모델 저장소 개설과 별개로 26일 공개 배포된 보도자료의 하드웨어 구성·장문맥 최대 요청 처리량 비교를 평가했다. 26일자 vLLM 일반 릴리스 기사와 독립이다."
+      },
+      {
+        "article_number": 4,
+        "reason": "중국 중앙부처가 공개한 새 연간 정책 의제다. 클러스터 구축과 제조 수요 연결이 계약이나 해외 수출규제 기사와 구별된다."
+      },
+      {
+        "article_number": 5,
+        "reason": "48시간 내 미게재된 거래소 공시로 연산 설비 임대와 고객 선납의 구체적인 금융 구조가 공개됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "48시간 내 미게재된 8개동 대형 개발의 허가·착공 분리 문제로, 갈등 자체보다 산업 시설의 일정과 지역 입지 기준을 중심으로 평가했다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "현대차·기아와 딥엑스 로봇 플랫폼 협력",
+        "url": "https://www.hyundaimotorgroup.com/ko/amp/CONT0000000000082801",
+        "reason": "공식 원 발표가 2023년으로 확인된다. 최근 보도에서 새로운 계약이나 실증 결과가 확인되지 않았다."
+      },
+      {
+        "title": "국산 AI반도체 3사 혁신제품 지정",
+        "url": "https://www.jodaleconomy.com/news/articleView.html?idxno=2959",
+        "reason": "상반기 지정 및 8월 지정서 수여를 다룬다. 당일 신규 지정·조달은 확인되지 않았다."
+      },
+      {
+        "title": "[연말기획 / 국산 AI칩 청구서 ③] '퍼스트 펭귄' 된 공공기관···韓 기업 레퍼런스 확보 '총력'(끝) - 서울파이낸스",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=646791",
+        "reason": "12월 10일 공공 공동구매 발표와 K-Perf 등 기존 정책을 재구성했다."
+      },
+      {
+        "title": "[CES 2027]국산 자율주행 영상 인식 AI, 반도체 30종 이상 호환...레벨 2+ 주행 기술 고도화 - 지티티코리아",
+        "url": "https://www.etnews.com/20261223000406",
+        "reason": "스트라드비젼·앱티브의 전시 계획은 23일 먼저 공개됐다."
+      },
+      {
+        "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수 - 연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261226042700003?section=industry%2Fall",
+        "reason": "옴디아 보고서가 이달 발간됐으나 공개 원자료의 최초 시점을 48시간 이내로 검증하지 못했다."
+      },
+      {
+        "title": "전남광주통합특별시의회‧시정부, 호남권 반도체 클러스터 성공 조성에 힘 모은다 > 뉴스 - 더코리아",
+        "url": "https://www.newsround.kr/news/articleView.html?idxno=3031300",
+        "reason": "16일 열린 시정부·의회 간담회 재보도로 새 사업 일정을 확인하지 못했다."
+      }
+    ],
+    "count_reason": "24시간 이내의 독립 이슈 4건을 먼저 선정하고, 5년 연산 계약의 선납 구조와 대형 데이터센터 인허가 문제 2건을 48시간 미게재 범위에서 보완했다. 최초 보도가 오래된 국내 NPU 협력 재보도와 공개일이 불명확한 전망을 추가하지 않았다.",
+    "company_overlap_review": "같은 기업집단이 주체인 선정 기사는 없다. 중국 중앙정부 업무회의, 앤트그룹 추론 시험, 싱윈커지 계약은 각각 정책·기술·기업 공시로 의사결정 주체와 장기 파급이 달라 별개로 평가했다.",
+    "candidate_counts": {
+      "discovered": 2376,
+      "time_eligible": 889,
+      "independent_events": 6,
+      "verified": 6,
+      "selected": 6,
+      "basis": "12월 아카이브 333개 조각 33,265개 기사 기록을 전량 읽었다. 아카이브 후보 2,376건 중 48시간 기사 시각 기준 889건, 24시간 기준 399건을 확인했다. 직접 보완 검색에서 선정한 중국 공업정보화부 원문과 싱윈커지 공시 2건의 실수집시각은 별도로 기록했다. 사건 수는 신규 사실과 공개 본문 검증을 마친 선정 대상의 실제 집계다."
+    },
+    "history_review": {
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-26",
+      "checked_dates": [
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "note": "최근 14일 실제 원고를 제목·본문·사건 ID·출처로 비교했다. vLLM 0.36.0 릴리스, 대중 수출 규제, SK하이닉스 펀드, 인천 수출금융과 춘천 사업자 평가의 재보도를 제외했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "개관 사실과 장비 수는 기존 공개 내용이다. 26일 보도에서 확인된 서버실 가동 현장, 별관 구축비 및 기업지원 일정을 새 사실로 비교했다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "아카이브에 회사 발표가 27일 08:30:10 KST로 수록됐고 로이터 09:12:25 KST 본문에서 8단 사양과 양산 개시를 확인했다. 과거 맞춤 HBM 설계 플랫폼과 독립 사건이다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "모델 저장소 개설과 별개로 26일 공개 배포된 보도자료의 하드웨어 구성·장문맥 최대 요청 처리량 비교를 평가했다. 26일자 vLLM 일반 릴리스 기사와 독립이다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "중국 중앙부처가 공개한 새 연간 정책 의제다. 클러스터 구축과 제조 수요 연결이 계약이나 해외 수출규제 기사와 구별된다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "48시간 내 미게재된 거래소 공시로 연산 설비 임대와 고객 선납의 구체적인 금융 구조가 공개됐다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "48시간 내 미게재된 8개동 대형 개발의 허가·착공 분리 문제로, 갈등 자체보다 산업 시설의 일정과 지역 입지 기준을 중심으로 평가했다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "2026년 12월 26일 27일 리벨리온 퓨리오사 딥엑스 모빌린트 하이퍼엑셀 국산 AI반도체 NPU 공급 실증 도입, 현대차기아 로보틱스 딥엑스 협력, 반도체 30종 이상 호환 CES 2027 국산 자율주행 영상 인식 AI",
+          "official_sources": "https://www.hyundaimotorgroup.com/ko/amp/CONT0000000000082801, https://eiec.kdi.re.kr/policy/materialView.do?code=B0300&depth1=B0000&depth2=&device=mob&num=291941&pg=&pp=&search_txt=&topic=&type=J",
+          "result": "현대차·기아와 딥엑스 협력 원 발표는 2023년이다. 국산 NPU 공공구매 기사와 CES 영상 AI는 각각 선행 정책 종합과 23일 전시 예고로 확인했다. 고객 공급·해외 협력의 기존 사실을 반복하지 않았다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "2026년 12월 26일 27일 과기정통부 NIPA IITP AI반도체 NPU 조달 국비 사업 공고 지역 데이터센터, site:msit.go.kr OR site:nipa.kr OR site:iitp.kr OR site:g2b.go.kr 2026-12-26 NPU 인공지능반도체 실증 공고 도입, 2026년 12월 26일 지역 NPU 예산 반도체 실증센터 강원 광주 전남 경북 대전 전북 충북, 동대구 AI 창업허브 52 H200 12월 17일 배정 참여 기업 대구시 경북대",
+          "official_sources": "https://www.nipa.kr/home/2-2?curPage=1, https://www.nipa.kr/home/2-2/17056, https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794391, https://assem.jngj.go.kr/jngjassem/board/7/1/read/3733",
+          "result": "정책 공고·조달 검색에서 24일 공고와 상반기 혁신제품 지정의 재보도를 확인했다. K-Perf 연계 구매와 국산 NPU 신규 계약은 조사 범위에서 확인되지 않았다. 동대구는 기존 장비 규모를 중기부 발표와 대조해 가동 현장·별관 구축비와 기업 공모 일정 위주로 선정했다. 호남 산단 의회 간담회와 토론회는 14·16일 행사 재보도였다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 26 2026 AI chip GPU TPU accelerator agreement China NVIDIA AMD December 26, China puts 6G and AI computing clusters among its 2027 priorities December 26 2026 MIIT official 全国工业和信息化工作会议 算力 集群, 行云科技 3.132亿元 2026年12月25日 算力 合同 24个月, Ant Group Ling-3.3-flash December 26 2026 vLLM SGLang",
+          "official_sources": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html, https://static.cninfo.com.cn/finalpage/2026-12-25/1225747192.PDF, https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+          "result": "중국 공업정보화부 연간 의제와 싱윈커지 연산 계약을 별개 사건으로 확인했다. 대중 수출 법안의 재보도, 엔비디아 연간 투자 집계와 스페이스X 주문 전망은 최초 보도를 비교해 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 26 2026 ROCm vLLM SGLang GPU TPU inference software release December 26, Ling-3.3-flash Ant Group GitHub Huggingface December 26 2026 vLLM SGLang, 2.75 Ling-3.3-flash December 24 25 2026 throughput H20, Nvidia engineer rejects free GeForce GPU-sharing driver",
+          "official_sources": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main, https://recipes.vllm.ai/inclusionAI/Ling-3.3-flash, https://github.com/vllm-project/vllm/releases, https://rocm.github.io/sglang-ci/sglang-info/",
+          "result": "모델 저장소 개설, 기존 모델 지원 공지, 26일 회사 장문맥 시험 공개를 분리했다. vLLM 0.36.0과 과거 TPU 백엔드는 기게재·선행 발표를 확인했다. GeForce 공유 드라이버의 커널 검토는 24일 이전 공개 보도로 확인했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2026년 12월 26일 27일 데이터센터 반도체 클러스터 HBM 패키징 인터커넥트 투자 전력 반도체, SK하이닉스 HBM4E 양산 개시 2026년 12월 27일 8단, 내년 HBM 43% 옴디아 12월 2026, 2026 12 26 25 日本 GLP データセンター 訴訟 電力, TrendForce December 25 26 2026 AI Server shipment growth cut",
+          "official_sources": "https://news.skhynix.co.kr/12-layer-hbm4e-sample/, https://www.trendforce.com/presscenter/news/20261223-13370.html, https://governorreeves.ms.gov/coreweave-plans-more-than-6-1-billion-multiyear-investment-in-ellisville/",
+          "result": "HBM4E 8단 양산을 6월 12단 샘플과 구분했고 일본 대형 데이터센터의 허가 단계와 건설금지 청구를 확인했다. HBM 시장 전망은 이달 발간이라고만 알려진 원자료의 최초 공개일을 확인하지 못했다. 삼성 패널 패키징, 미국 미시시피 데이터센터 계획, AI 서버 전망 하향의 선행 원문도 확인했다."
+        }
+      },
+      "alternative_sources": "빈 응답의 NIPA 사업은 공식 공고 목록과 부처 발표로, 국내 NPU는 기업 원 발표와 기존 정책 원문으로 재확인했다. SK하이닉스 양산은 아카이브 회사 발표 기록을 로이터 공개 본문과, 중국 정책은 공업정보화부 원문을 재련사 보도와, 싱윈커지는 거래소 공개 공시를 증권지성 보도와 대조했다. 앤트그룹 발표는 Business Wire 공개 재배포와 모델 저장소 이력을, 일본 개발 건은 로이터와 아사히 본문을 확인했다."
+    }
+  }
+}
