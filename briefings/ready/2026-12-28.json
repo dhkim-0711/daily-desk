@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-28",
+  "cutoff_at": "2026-12-28T09:30:00+09:00",
+  "window_start": "2026-12-27T09:30:00+09:00",
+  "created_at": "2026-12-28T00:50:10Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "경북도, 2027년 과학산업 사업 162건에 국비 3,763억원 확보",
+        "구미·포항 AX 실증산단 100억원과 장비 부품 검증 기반 34억원 등 사업별 지원 구체화"
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "SK텔레콤, 12월 마지막 주 에이닷올 전화 연결 서버 증설 계획 공개",
+        "분당 전화 처리 용량 4배 목표로 동시 이용 시간대 대응"
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "대구시, 24일 대학·출연연 등 관계자 20여명이 참여한 로봇 협의체 출범 회의 개최",
+        "휴머노이드·피지컬 AI 국가 R&D를 공동 발굴하고 수요조사·사전 타당성 검토 추진"
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "트럼프 대통령, 24일 서명 방침에서 27일 서명 없이 법률 성립을 허용하겠다는 입장으로 변경",
+        "첨단칩 수출 감독·칩 추적·동맹국 장비 수출 제한의 실제 적용 시점에 관심 집중"
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "장성군, 반도체 클러스터 지정 신청에 진원·남면 일반산단 포함과 행정·재정 지원 요청",
+        "광주 앰코 증설과 연계해 부품 공급·장비 유지보수 기업 집적 구상"
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "과기정통부, 국립해양조사원을 재난·재해 분야 초고성능컴퓨팅 전문센터로 지정",
+        "예비 지정 이후 마련한 기반을 활용해 AI 해양 예측과 연안 고해상도 정보 생산 확대"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "경북, 구미·포항 제조 AI 실증산단에 국비 100억원 확보",
+      "category": "지역 AI·반도체 산업금융",
+      "collected_at": "2026-12-27T11:05:47.630Z",
+      "original_published_at": "2026-12-27T07:30:51.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HdmVKUFFOaWQtM0djSTFzZDF6TDQtNDExNDZjMEFpUlRXYlY3TEVrVTY4RlE4cUdyR2tSNFJ1YWpYTzFfRjFtNEwyVzNrQQ?oc=5",
+      "event_id": "gyeongbuk-science-industry-2027-budget-ax-testbeds-2026-12-27",
+      "event_first_published_at": "2026-12-27T09:45:45+09:00",
+      "event_evidence_url": "https://www.newsis.com/view/NISX20261227_0003924617",
+      "selection_tier": "primary",
+      "main_points": [
+        "경상북도는 2027년도 과학산업 분야 국가투자사업 162건에 국비 3,763억원을 확보했다고 27일 밝혔다. 이 가운데 구미·포항 국가산단 AX 실증산단 구축에 100억원, 포항 철강산업 AI 융합실증 허브에 24억원이 배정됐다. 도는 산업 데이터와 연산 인프라를 갖춰 제조 현장에서 AI 모델을 개발하고 검증할 계획이다.",
+        "도는 산업통상부 AI팩토리 선도프로젝트 6개 과제를 확보했으며, 광학모듈 경화공정의 자율제조 기술 개발에 국비 27억원을 확보했다. 반도체 장비 챔버용 소재·부품의 제조·검증 테스트베드에는 국비 34억원을 반영했다."
+      ],
+      "importance": [
+        "산단의 데이터·연산 기반을 만드는 사업과 생산라인에서 기술을 시험하는 과제가 함께 예산에 반영됐다. 장비 소재·부품은 별도 테스트베드에서 시제품 제작과 성능 검증을 지원하도록 설계됐다. 지역 기업이 필요한 시설과 검증 절차가 사업별로 구체화됐다는 점이 눈에 띈다."
+      ],
+      "implications": [
+        "구미·포항의 실증 환경이 구축되면 설비 이상 탐지와 공정 최적화처럼 요구 조건이 다른 제조 업무를 비교할 수 있다. 공정별 지연시간, 카메라나 센서의 입력량, 데이터 반출 조건을 파악하면 현장 추론 장비에 필요한 사양을 좁힐 수 있다.",
+        "후속 공고의 참여 기준, 실증 시설의 공동 이용 범위, 시제품 검증 결과가 기업의 실제 도입 경로를 보여줄 것이다. 반도체 장비 부품에서는 양산 공정과 유사한 조건의 검증이 고객사 평가로 이어지는지가 중요하다."
+      ],
+      "sources": [
+        {
+          "title": "경북도, 과학분야 국비 3763억 확보…5대 전략 집중투자",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-27T09:45:45+09:00",
+          "url": "https://www.newsis.com/view/NISX20261227_0003924617",
+          "verification": "full_text",
+          "verified_at": "2026-12-28T00:48:20Z"
+        },
+        {
+          "title": "경북도, 주력산업에 AI 입히고 첨단산업 키운다 국가투자사업 162건 3,763억 원 확보",
+          "publisher": "경상북도",
+          "published_at": "2026-12-27",
+          "url": "https://www.gb.go.kr/page/10107/10004.do?boardNo=1369938",
+          "verification": "public_primary",
+          "verified_at": "2026-12-28T00:48:20Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "경북도 보도자료 목록에 12월 27일자 인공지능정책과 자료로 표시되며, 같은 핵심 사업별 금액을 12월 27일 09:45:45 KST 뉴시스 공개 본문 및 16:30 전자신문과 대조했다."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "SK텔레콤, 에이닷올 전화 연결 서버 증설…분당 처리 용량 4배 목표",
+      "category": "NIPA·과기정통부 정책",
+      "collected_at": "2026-12-27T11:05:47.630Z",
+      "original_published_at": "2026-12-27T07:03:31.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qUS1LWFZoWjR2ME9fMDFhOWN1VHZOczhxTmZ4WEREVmhSdGIwYklMMkowSmREMDNvbjdvdHhUNm95Tkx0VGtVZ2p1dXloeHZYMVNkemVwTGpOUGdEX1FHdtIBeEFVX3lxTFBGNGl1Y09vclFXYmM0QllNTkRRSzJaaFBtS0VnMnViZW5STF9VeDQzam1YdTVoUEVoMkNWRlBTNV9FS250SFc4S25tRkRPT2JLS1VPRWNhSFNucmN4REk2OGxzdVpTMGZQWFctYmJKMVNTa3FYNDRRTg?oc=5",
+      "event_id": "skt-adotall-voice-link-server-capacity-2026-12-27",
+      "event_first_published_at": "2026-12-27T16:03:31+09:00",
+      "event_evidence_url": "https://www.newsis.com/view/NISX20261227_0003924873",
+      "selection_tier": "primary",
+      "main_points": [
+        "과학기술정보통신부가 27일 대국민 AI 서비스 ‘모두의 AI’ 개선 내용을 공개했다. SK텔레콤은 통화 요청이 몰리는 시간대에 대비해 이용자 전화를 에이닷올에 연결하는 서버를 12월 마지막 주에 증설하고, 분당 전화 처리 용량을 기존의 4배로 늘릴 계획이다.",
+        "SK텔레콤은 21일부터 전화 요청을 처리할 때 휴대전화의 저장 연락처를 먼저 확인하는 기능을 적용했다. 운영에 참여한 세 컨소시엄은 이용자 피드백을 바탕으로 답변 오류를 줄이는 작업도 진행하고 있다. 이번에 공개된 4배는 전화 연결 서버의 분당 처리 용량에 관한 목표다."
+      ],
+      "importance": [
+        "출시 뒤 드러난 병목이 어느 계층에 있는지 드러난 사례다. 전화형 AI 서비스에서는 이용자 연결을 유지하고 실시간 요청을 넘기는 서버의 처리 여유가 모델 성능과 함께 운영 품질을 좌우한다."
+      ],
+      "implications": [
+        "동시통화 수요를 예측할 때는 연결·음성 인식·모델 추론·음성 합성에 필요한 자원을 각각 산정할 필요가 있다. 특정 연결 구간을 증설한 뒤에는 응답 지연이 다른 구간에 집중되는지도 확인할 수 있다.",
+        "유사한 서비스의 인프라 비용을 비교하려면 분당 처리 한도에 더해 혼잡 시간대 연결 실패율, 응답 지연, 통화 중단률을 함께 보는 편이 적절하다. 이런 운영 자료가 쌓이면 전화형 AI의 추론 장비와 서비스 서버를 어느 비율로 배치할지 판단하기 쉬워진다."
+      ],
+      "sources": [
+        {
+          "title": "모두의 AI, 엉뚱한 답변 바로잡는다…SKT '에이닷올'은 처리 용량 4배↑",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-27T16:03:31+09:00",
+          "url": "https://www.newsis.com/view/NISX20261227_0003924873",
+          "verification": "full_text",
+          "verified_at": "2026-12-28T00:48:20Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "대구시, 피지컬 AI 로봇 협의체 출범…지역 대학·연구기관과 국가 R&D 공동기획",
+      "category": "국산 NPU 실증·협력",
+      "collected_at": "2026-12-27T13:59:43.300Z",
+      "original_published_at": "2026-12-27T07:26:36.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WaS04ZjBhZl9qOTlUNHZ3ZUlSTEVSVmw0cGctSm5XRzRWZ2FsaFM5OG9ITXFpM245aTQtR1lVR2g5SWNQLUdOWlZEbl9xUQ?oc=5",
+      "event_id": "daegu-physical-ai-robotics-rd-council-2026-12-27",
+      "event_first_published_at": "2026-12-27T14:47:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261227037800053?section=industry%2Ftechnology-science",
+      "selection_tier": "primary",
+      "main_points": [
+        "대구시는 대구기계부품연구원에서 24일 피지컬 AI 로봇산업 협의체 출범 회의를 열었다고 27일 밝혔다. 대구경북과학기술원, 한국전자통신연구원, 한국기계연구원, 한국생산기술연구원, 경북대, 계명대 등에서 관계자 20여명이 참석했다.",
+        "참석 기관들은 휴머노이드와 피지컬 AI 연구 역량을 공유하고 대형 국가 연구개발사업을 공동으로 기획하는 방안을 논의했다. 대구시는 협의체를 정례적으로 운영하고 전문가 기획지원단을 활용해 기술 수요조사와 사전 타당성 검토를 지원할 방침이다."
+      ],
+      "importance": [
+        "지역 대학과 출연연의 연구를 국가 과제 제안으로 연결하는 상시 협의 창구가 생겼다. 기관별 로봇·제어·전자 기술을 한 개발 과제에서 연계할 여지가 커졌으며, 동대구의 창업기업용 GPU 공동 인프라와는 역할과 참여 주체가 다르다."
+      ],
+      "implications": [
+        "공동기획이 구체화되면 로봇이 현장에서 처리해야 할 연산과 외부 서버의 학습·검증에 맡길 연산의 경계를 정할 수 있다. 모바일 로봇은 전력과 응답 지연 제약이 강해 실제 작업 데이터와 함께 평가해야 한다.",
+        "수요조사에 참여할 제조기업과 공유 가능한 시험시설이 정해지면 개발 결과를 적용할 제조 공정, 실증 조건, 부품 연동 범위도 구체화될 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "대구시, 피지컬 AI 로봇산업 협의체 출범…국가 R&D 공동 기획",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-27T14:47:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261227037800053?section=industry%2Ftechnology-science",
+          "verification": "full_text",
+          "verified_at": "2026-12-28T00:48:20Z"
+        },
+        {
+          "title": "대구시, 'Physical AI 로봇산업 협의체' 출범…국가 R&D 공동기획 시동",
+          "publisher": "전자신문",
+          "published_at": "2026-12-27T16:26:00+09:00",
+          "url": "https://www.etnews.com/20261227000131",
+          "verification": "full_text",
+          "verified_at": "2026-12-28T00:48:20Z"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "트럼프, 대중 AI칩 통제법 서명 방침 변경…서명 없이 법률 성립 허용 의사",
+      "category": "NVIDIA 이슈",
+      "collected_at": "2026-12-27T23:16:18.468Z",
+      "original_published_at": "2026-12-27T22:11:32.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+      "event_id": "us-senate-ai-chip-export-location-allied-controls-package-2026-12-20",
+      "event_first_published_at": "2026-12-27T21:39:55Z",
+      "event_evidence_url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "selection_tier": "primary",
+      "main_points": [
+        "로이터에 따르면 도널드 트럼프 미국 대통령은 27일 현지시간 중국의 첨단 AI칩 접근을 제한하는 법안에 서명하지 않고 법률로 성립하도록 두겠다고 밝혔다. 24일 서명하겠다고 했던 방침을 바꾼 것으로, 그는 법안이 중국과의 관계를 해칠 수 있다고 주장했다.",
+        "미 의회를 통과한 법안은 첨단칩 수출에 대한 의회 감독을 강화하고 칩 추적과 동맹국의 대중 반도체 장비 수출 제한을 다룬다. 미국 헌법상 의회가 법안 반환을 받을 수 있는 상태에서 대통령이 이송된 법안에 서명하거나 거부권을 행사하지 않으면 일요일을 제외한 10일이 지난 뒤 법률이 될 수 있다."
+      ],
+      "importance": [
+        "같은 법안에 대한 대통령의 공개 입장이 바뀌어 성립 경로와 시점을 다시 확인해야 한다. 가속기 제조사뿐 아니라 해당 가속기를 서버에 통합하거나 중국 고객에 장비를 공급하는 기업에도 적용 기준이 중요하다."
+      ],
+      "implications": [
+        "기업의 계약 일정에는 법률 성립 시점, 상무부의 적용 기준 공개, 개별 허가 심사라는 서로 다른 시차가 반영될 수 있다. 이미 체결된 주문과 새 주문의 규제 적용 범위가 구체화되면 인도 계획에 미칠 영향도 분명해진다.",
+        "동맹국 장비 공급과 최종 사용자 추적의 세부 기준은 장비업체와 데이터센터 운영사의 문서 관리 범위에도 영향을 줄 수 있다. 시장 규모나 매출 영향을 판단할 때는 해당 제품과 목적지가 어디까지 포함되는지 구분할 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "Trump won't sign China AI chip bill but will let it become law",
+          "publisher": "Reuters",
+          "published_at": "2026-12-27T21:39:55Z",
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "verification": "full_text",
+          "verified_at": "2026-12-28T00:48:20Z"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "장성군, 진원·남면 소부장 산단을 반도체 클러스터 지정 신청에 포함 건의",
+      "category": "반도체 클러스터·정책 실행",
+      "collected_at": "2026-12-27T11:05:47.630Z",
+      "original_published_at": "2026-12-27T06:19:09.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vWHg3UXVaQXdFdXo0anQ4dGZfOE1mQnpLU3pFd3pmNHpIWHRwVDNJMk16WHdYaVFUWHVaX3IzaWhkX3NPUGFBVDlMM0Jzc09kdzhSQTVkd2Y2S3VuMi1VSkw5eDQxOHN0WDJGSWFnOGJFdw?oc=5",
+      "event_id": "jangseong-supplier-cluster-application-request-2026-12-27",
+      "event_first_published_at": "2026-12-27T15:19:00+09:00",
+      "event_evidence_url": "https://www.joongangenews.com/news/articleView.html?idxno=573647",
+      "selection_tier": "primary",
+      "main_points": [
+        "장성군은 김한종 군수가 23일 민형배 전남광주통합특별시장에게 진원·남면 일대 첨단 반도체 일반산단을 산업통상부 반도체 클러스터 지정 신청구역에 포함해 달라고 건의했다고 27일 밝혔다. 군은 소재·부품·장비 기업이 생산과 장비 유지보수를 할 수 있도록 행정·재정 지원도 요청했다.",
+        "군은 기존 산업용지에 407만㎡를 추가 개발해 전체 860만㎡ 규모의 반도체 집적지를 조성하는 구상을 제시했다. 신규 부지 개발비는 약 1조8,000억원으로 추산했다. 광주 앰코 생산시설 증설과 연계해 부품 공급과 장비 유지보수 업체를 유치하려는 구상이다."
+      ],
+      "importance": [
+        "광역권 반도체 기반 논의에서 후공정 공장과 협력기업을 어떻게 연결할지가 별도 지역 의제로 구체화됐다. 새로 공개된 사항은 장성 일반산단을 지정 신청구역에 넣어 달라는 군의 제안과 앰코 증설에 연계한 기업 유치 구상이다."
+      ],
+      "implications": [
+        "후공정 시설과 장비 유지보수 업체가 가까워지면 장애 대응과 교체 부품 조달 시간을 줄일 가능성이 있다. 실제 집적 효과는 참여하려는 업체의 수요, 교통망, 용지 공급 조건과 공장 증설 일정에 따라 달라진다.",
+        "광역 지자체가 제출할 지정계획에 장성 부지를 포함하는지와 재원 분담·기반시설 계획이 구체화되는지가 후속 판단 지점이다."
+      ],
+      "sources": [
+        {
+          "title": "장성군, 1조8000억 규모 반도체 산단 추진…특별시 지원 요청",
+          "publisher": "중앙이코노미뉴스",
+          "published_at": "2026-12-27T15:19:00+09:00",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=573647",
+          "verification": "full_text",
+          "verified_at": "2026-12-28T00:48:20Z"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "국립해양조사원, 재난·재해 초고성능컴퓨팅 전문센터 지정…AI 해양 예측 확대",
+      "category": "NIPA·과기정통부 정책",
+      "collected_at": "2026-12-27T05:58:50.562Z",
+      "original_published_at": "2026-12-27T02:00:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYSEVHeHJXRDF1U1dIeURWWW9Fd1BvRldnaWpySW85MG82RXBuVHU3ZUc4ZmJnRnV2cnhzVURDd2h3UE0zUUNiVTlLTFU1ZDJiYXFxcA?oc=5",
+      "event_id": "khoa-disaster-hpc-specialized-center-2026-12-27",
+      "event_first_published_at": "2026-12-27T11:00:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261227015400051",
+      "selection_tier": "primary",
+      "main_points": [
+        "해양수산부 국립해양조사원은 과학기술정보통신부로부터 재난·재해 분야 초고성능컴퓨팅 전문센터로 지정됐다고 27일 밝혔다. 전략 분야별 전문센터는 특화된 컴퓨팅 자원과 인력, 기술을 활용해 연구개발과 전문 연산 서비스를 지원한다.",
+        "해양조사원은 2022년 8월 예비 지정 이후 운영 기반을 마련해 왔다. 기관은 이번 지정을 계기로 AI 기반 해양 예측 기술과 연안 고해상도 정보 생산을 확대하고, 이안류·해안 침수·폭풍 해일과 수온 이상 현상의 예측 정밀도를 높일 계획이다."
+      ],
+      "importance": [
+        "예비 지정 단계에서 운영 기반을 마련한 기관이 재난·재해 분야의 특화 연산 서비스를 맡는 전문센터로 지정됐다. 연안재해 예측은 관측 데이터의 갱신과 정해진 시간 안에 예측 결과를 내는 능력이 중요한 공공 연산 수요다."
+      ],
+      "implications": [
+        "해양 예측에서는 물리모형의 대규모 계산과 관측 자료를 반영하는 AI 분석이 서로 다른 연산자원을 요구할 수 있다. 예측 대상별 처리 시간, 입출력과 데이터 전달량을 파악하면 어떤 업무에 가속기를 적용할지 판단하는 데 도움이 된다.",
+        "센터의 학계·연구기관 지원 범위와 실제 예측 서비스의 운영 지표가 공개되면 전문 연산 수요와 타 재난 분야에 재사용할 수 있는 운영 경험을 확인할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "국립해양조사원, 재난·재해 '초고성능 컴퓨팅 전문센터' 지정",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-27T11:00:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261227015400051",
+          "verification": "full_text",
+          "verified_at": "2026-12-28T00:48:20Z"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "no_eligible_candidate",
+        "note": "국내 NPU 5개사 및 글로벌 협력·공공 도입·제품통합을 확인했다. 고양·딥엑스 협약의 원 공개는 12월 24일이다. 서울파이낸스 연말기획의 수치·수요처 사례는 기존 공개·전망과 섞여 있어 이번 새 계약이나 확정 실적으로 검증된 사례를 추가하지 않았다. 당일 수집 기록은 03:27:44와 08:16:09 KST 두 실행, 모두 ok 43·empty 2·failed 0이다. 아카이브 최신 저장 메타데이터는 08:16:18 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 마감 후 공개 본문과 공식자료로 수집 공백을 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "경북도 국비와 산단 실증, 대구 로봇 협의체, 과기정통부 전문센터 지정 및 공공 AI 운영을 비교했다. 대구 협의체는 12월 27일 공개 및 공동기획 단계로 12월 27일자 창업허브 운영과 별개다. 장성 지정 신청 건의는 산업부 공모 절차와 대조했다. 과기정통부·NIPA·IITP, 지역 발표, K-Perf 후속 도입과 국산칩 공공·산업 조달을 검색했다. NIPA GPU 운영기관 공고와 K-Perf 출범은 이미 게재했으며 IITP 원 공고 페이지는 검색 도구에서 열리지 않아 공개 대체 검색 결과와 타 기관 원문을 확인했다. 당일 수집 기록은 03:27:44와 08:16:09 KST 두 실행, 모두 ok 43·empty 2·failed 0이다. 아카이브 최신 저장 메타데이터는 08:16:18 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 마감 후 공개 본문과 공식자료로 수집 공백을 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "미국 대통령의 서명 방침 변경을 로이터 공개 본문으로 확인하고 12월 21·22·25일 회차의 의회·서명 방침과 대조했다. 전략적 인수·제휴와 자체칩 후보도 검토했다. 무어스레드 사양은 앞선 전망의 재보도이며, MiniMax의 55나노 설계·FPGA 시험은 12월 22일에 공개됐다. 세레브라스 소송 보도는 새 기술 성능 검증과 회사 반론을 함께 확인할 수 없어 제외했다. 당일 수집 기록은 03:27:44와 08:16:09 KST 두 실행, 모두 ok 43·empty 2·failed 0이다. 아카이브 최신 저장 메타데이터는 08:16:18 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 마감 후 공개 본문과 공식자료로 수집 공백을 보완했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "이기종 추론과 신규 서빙 엔진을 확인했다. Cloudflare Infire는 12월 11일 원 공개, Intel D270 시험과 vLLM 0.36은 12월 24일·26일에 각각 게재했다. 분리 서빙·KV캐시 보도에 새 운영 성능 근거가 확인되지 않았다. 이용자 동시 요청을 처리하는 SKT 전화 연결 서버의 증설 계획은 공공 추론 서비스 운영 이슈로 비교·선정했다. 당일 수집 기록은 03:27:44와 08:16:09 KST 두 실행, 모두 ok 43·empty 2·failed 0이다. 아카이브 최신 저장 메타데이터는 08:16:18 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 마감 후 공개 본문과 공식자료로 수집 공백을 보완했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "산단 지정 절차와 장성군이 밝힌 부지 포함 요청, 경북 장비 부품 테스트베드, 인프라 금융·공급망을 비교했다. 춘천 수열 AIDC, 광주 앰코 증축 및 HBM4E 양산은 기게재다. 옴디아 HBM 수요 전망은 인용 보도를 읽었으나 원 보고서 최초 공개일을 확보하지 못했다. 장성군 금액은 부지 개발 추산으로 확인했고 경북은 도 발표의 국비 총액 3,763억원·사업별 100억/24억/27억/34억원을 원 단위 환산 없이 그대로 대조했다. 당일 수집 기록은 03:27:44와 08:16:09 KST 두 실행, 모두 ok 43·empty 2·failed 0이다. 아카이브 최신 저장 메타데이터는 08:16:18 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 마감 후 공개 본문과 공식자료로 수집 공백을 보완했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "제조 현장 연산·데이터 실증 예산과 반도체 부품 검증 예산이 사업별로 확인된다."
+      },
+      {
+        "article_number": 2,
+        "reason": "대국민 AI 운영 과정에서 분당 통화 처리 용량을 확장하는 구체적인 서버 증설 계획이 공개됐다."
+      },
+      {
+        "article_number": 3,
+        "reason": "로봇 수요와 산학연 기술을 연결하는 협의체가 출범해 공동기획의 참여 주체와 단계가 확인됐다."
+      },
+      {
+        "article_number": 4,
+        "reason": "이전 서명 방침을 바꾼 대통령 발언은 가속기 공급에 적용될 법률의 성립 경로를 바꾸는 실질적 후속 사실이다."
+      },
+      {
+        "article_number": 5,
+        "reason": "기존 국가산단 보도와 구별되는 장성 일반산단의 지정 신청 포함 요청 및 후공정 협력기업 입지 구상이 구체적으로 공개됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "재난 예측에 특화된 공공 연산 수요기관이 예비 단계에서 전문센터 지정으로 전환됐다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "고양시, 한국항공대·딥엑스·삼성중공업과 글로벌 AI 허브 유치 협력 - 신아일보",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82MDlmZ0loVkxiVTlXSHZUTVhJSTVTYkVTOWh5N2RISmlwZEF3S3JpUjhoajdJbk1oRVdXR1Awa1dvZVdPSFQ5TmJNbkxsT2dhYjUybG5kdm1xcU5ZWVg3a3o5NVVvcjVCejl5cDVEUGI?oc=5",
+        "reason": "한국항공대가 12월 24일 공개한 23일 협약 내용을 재보도했다. 48시간 이내의 새 계약·실증 단계가 없다."
+      },
+      {
+        "title": "Intel GPU D270 clears 2,000 tokens/sec on Qwen4 with vLLM, SGLang - MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtyaV8xQUlQYnNMNUFTUWhFWV9odEE1YUdOZjc0MXFhRU40NGx5TVI0TDlkOHdwSEJBalliUjkyT0dhbFhjbFlVME1uY3VTRzRCM3h1OWFHckZvQlJic2MxeDJhelVwRGhaQ1MtLUpJUjdyWWpyVHhiOEhsVUtXMDYwR1Zoa0sxUXZR?oc=5",
+        "reason": "인텔 D270의 동일한 vLLM·SGLang 시험은 12월 24일 원고에 게재했다."
+      },
+      {
+        "title": "Cloudflare open-sources Infire after reporting 44% faster prefill than SGLang - news.lavx.hu",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUW9HWmlmc0lrSlpMNms5dUNncjhnOHBWZGtmaXNjWmV2Y3ZRbkpVOU03alF3WHZqSXdFb19UX29pUmtQUkk2SGFoMjNIblBwVFNRU1JuR3NSYkNsRjBBM0xsc1FzcmY0ZWk2UHFuVWZuUFRCOHpjc0dROUR3WnhXOFZtam1vSUVPZlVKRXRYY3Z2M3FENkF0d2tQdW5oZ3JQZEc1Z1N3VjE?oc=5",
+        "reason": "Cloudflare 공식 블로그에서 12월 11일 Infire 공개를 확인했다. 신규 발표가 아니다."
+      },
+      {
+        "title": "KT인베스트먼트, 역대 최대 800억원 펀드 결성…반도체·AI 투자 확대 - 나눔경제뉴스",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhaXd5bml4TVRyOW9YYjhTVTBpZWdjZlp0Y0tIZzNrelVDZ1ZUV3lLX2RtbHpxYVJsWHR1U0owSWZSbFFCaEQ2a3k0Z1B6NHhGUFRva281YzRmOHl5czVpaWY2Z2Qta3dJVGsxSw?oc=5",
+        "reason": "KT인베스트먼트 펀드 800억원 결성은 12월 23일 공개된 사실이다."
+      },
+      {
+        "title": "“엔비디아 HBM 점유율, 내년 50% 밑돌아…AMD·ASIC 비중 높아져” - 중앙일보",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNGNsRkFiaG82NFFCSGs4Y0RFcmQySlY3Z0dydkJ6VFNkMnU5UnJyNlN4bjd1dTdRc05XMk1YMEFSclI0bF9IWUQ2R0ZtWWR4ZWthNmJ3?oc=5",
+        "reason": "HBM 수요처 다변화의 중요성은 확인했으나 옴디아 원 전망의 최초 공개시각을 확인하지 못했다. 12월 27일 기게재 HBM4E 양산과 구별했다."
+      },
+      {
+        "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란 - 지디넷코리아",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nZlRiT3lhT2NaUmdiWEg4Q0prSWgta2xtRDBQQjI2MkNJME0tbGRMdE9xXzlPLWIwUHQ1U1huNk10SUZGUjFYSnpMZnI1UC0ydWc4UGdn?oc=5",
+        "reason": "전력·신뢰성 관련 소송 주장과 회사 반론 및 독립적인 기술 검증을 함께 확보하지 못했다."
+      },
+      {
+        "title": "[연말기획 / 국산 AI칩 청구서①] K-NPU, 초기 사업 확장 단계 돌입···공공기관 힘 보탤까",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=646477",
+        "reason": "기업별 매출은 전망이고 부산 실증은 기존 사업과 대조할 때 가동 일정 변경을 확인할 별도 근거가 부족했다. 공급·실증 사례를 새 확정 실적과 구분했다."
+      }
+    ],
+    "count_reason": "최근 24시간에 공개 본문으로 대조된 독립 이슈 6건을 선정했다. 제조 실증 예산, 대국민 AI 운영용량, 로봇 공동기획, 글로벌 가속기 수출규제, 반도체 입지, 특화 연구 연산 수요가 서로 구별된다. 국산 NPU 신규 계약과 서빙 엔진 재보도로 추가 건수를 채우지 않았다.",
+    "company_overlap_review": "기사별 중심 주체는 경북도, SK텔레콤, 대구시와 지역 대학·연구기관, 미국 행정부, 장성군, 국립해양조사원으로 구별된다. 과기정통부는 앱 운영사업과 전문센터 지정에 각각 다른 역할로 등장하며 사업·수요처·공개 사실이 다르다.",
+    "candidate_counts": {
+      "discovered": 2280,
+      "time_eligible": 1159,
+      "independent_events": 8,
+      "verified": 6,
+      "selected": 6,
+      "basis": "12월 월 아카이브 343개 조각 총 34,284건을 읽었다. 마감 전 72시간부터 검색 착수 시점까지 실제 firstSeenAt 기준 2333개 레코드, 저장 URL 고유 2278개다. 이 중 원 보도 발행 기준 48시간 범위의 고유 URL은 1159개다. 직접 검색에서는 아카이브와 별도로 비교한 서울파이낸스 연말기획 및 InfoQ Infire 재보도 2건을 발견 집계에 추가했다. 전자는 기사 자체 최초 공개시각과 신규 사건이 확인되지 않았고 후자는 12월 11일 원 공개를 확인해 추가 시의성 건수에 넣지 않았다. 나머지 공개 원문은 아카이브 후보의 대체·교차 검증에 사용했다. 가까운 독립 이슈 8건은 선정 6건과 HBM 수요 전망·세레브라스 소송이며 후자 두 건은 최초 공개 또는 핵심 검증을 마치지 못했다."
+    },
+    "history_review": {
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-27",
+      "checked_dates": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "note": "12월 14~27일 실제 ready 14개 원고의 제목·주요 사실·사건 식별자·출처를 대조했다. 대중 수출통제법은 새 대통령 발언으로 후속 처리했고, 호남 국가산단과 장성 일반산단 건의 및 동대구 창업허브와 대구 협의체는 구체적 대상·진행 단계로 구분했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "제조 현장 연산·데이터 실증 예산과 반도체 부품 검증 예산이 사업별로 확인된다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "대국민 AI 운영 과정에서 분당 통화 처리 용량을 확장하는 구체적인 서버 증설 계획이 공개됐다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "로봇 수요와 산학연 기술을 연결하는 협의체가 출범해 공동기획의 참여 주체와 단계가 확인됐다."
+      },
+      {
+        "article_number": 4,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-25"
+        ],
+        "note": "의회 절차와 12월 24일 서명 방침은 앞서 게재됐다. 로이터는 12월 27일 현지 새 입장을 전했다.",
+        "new_fact": "트럼프 대통령이 서명 의사를 바꿔 서명 없이 법률로 성립하도록 두겠다고 밝혔다.",
+        "evidence_url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 16·23·25일 호남 국가산단 면적·기반시설·토지거래 관련 기사와 대조했다. 별도 장성 일반산단의 산업부 지정 신청 포함을 요구한 건의가 핵심이다. 27일 동시 지역 보도에 앞선 기사 표시는 있으나 접근 가능한 공개 본문에서 확인된 입력시각을 사용했다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "재난 예측에 특화된 공공 연산 수요기관이 예비 단계에서 전문센터 지정으로 전환됐다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "no_eligible_candidate",
+          "queries": "after:2026-12-26 before:2026-12-29 NPU 리벨리온 퓨리오사 딥엑스 모빌린트 하이퍼엑셀 국산 AI반도체 고객 도입 실증 공동개발 12월 28일 | 2026 12월 27일 고양시 딥엑스 삼성중공업 한국항공대 글로벌 AI 허브 협약 보도자료 goyang 딥엑스 | 2026 12월 27 28 Rebellions Furiosa Mobilint DEEPX HyperAccel newsroom NPU AI Korea announcement deployment latest | \"경기도청\" \"몽골 관세청\" 리벨리온 리벨서버 HS코드 2026 공개 | 산단공 명지녹산 퓨리오사 2027년 2월 가동 2026 12월 제조특화 AI 데이터센터",
+          "official_sources": "https://kaunews.kau.ac.kr/pages/press.php?mode=read&seq=4197 (고양 협약 및 딥엑스의 공동 실증 역할, 12월 24일 공개), https://www.nipa.kr/home/bsnsAll/00/detail?bsnsDtlsIemNo=809 (기존 해외실증 사업 범위 확인), https://www.investkorea.org/bsn-kr/bbs/i-1128/detail.do?ntt_sn=491776 (명지녹산 사업의 7월 공식 재게시로 기존 구축 계획 확인)",
+          "result": "국내 NPU 5개사 및 글로벌 협력·공공 도입·제품통합을 확인했다. 고양·딥엑스 협약의 원 공개는 12월 24일이다. 서울파이낸스 연말기획의 수치·수요처 사례는 기존 공개·전망과 섞여 있어 이번 새 계약이나 확정 실적으로 검증된 사례를 추가하지 않았다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "after:2026-12-26 before:2026-12-29 과기정통부 NIPA IITP NPU 국비 예산 반도체 클러스터 실증 지원 공고 지자체 12월 28일 | 2026 12월 27일 대구 Physical AI 로봇산업 협의체 출범 경북 국비 3763 전자신문 대구시 경상북도 | 2026 12월 27일 모두의 AI 에이닷올 처리 용량 4배 과기정통부 NIPA IITP 국립해양조사원 초고성능컴퓨팅 전문센터 | 경북도 과학산업 국비 3763억원 162건 경북도청 2026 12월 27 AI 반도체 | 대구 Physical AI 로봇산업 협의체 대구시 대구기계부품연구원 2026년 12월 24 25 26 | NIPA IITP 2026년 12월 사업공고 AI 가속기 실증 신규 27 28 NPU 인공지능반도체 | 국립해양조사원 2026-12-27 재난 재해 초고성능컴퓨팅 전문센터 site:khoa.go.kr OR site:mof.go.kr",
+          "official_sources": "https://www.gb.go.kr/page/10107/10004.do?boardNo=1369938 (경북도 세부 국비), https://www.nipa.kr/home/2-2/17056 (기존 AI컴퓨팅자원 운영기관 공고), https://www.korea.kr/news/policyNewsView.do?newsId=148977912&pWise=main&pWiseMain=L2 (과기정통부 대국민 AI 출시 자료), https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=61390&listUpdtDt=2025-02-24++10:00&menuSeq=971 (해안재해 대응 기존 협력 확인)",
+          "result": "경북도 국비와 산단 실증, 대구 로봇 협의체, 과기정통부 전문센터 지정 및 공공 AI 운영을 비교했다. 대구 협의체는 12월 27일 공개 및 공동기획 단계로 12월 27일자 창업허브 운영과 별개다. 장성 지정 신청 건의는 산업부 공모 절차와 대조했다. 과기정통부·NIPA·IITP, 지역 발표, K-Perf 후속 도입과 국산칩 공공·산업 조달을 검색했다. NIPA GPU 운영기관 공고와 K-Perf 출범은 이미 게재했으며 IITP 원 공고 페이지는 검색 도구에서 열리지 않아 공개 대체 검색 결과와 타 기관 원문을 확인했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "after:2026-12-26 before:2026-12-29 AI GPU ASIC TPU AI accelerator December 27 28 2026 strategic NVIDIA AMD Huawei inference | Cerebras dummy operations misleading lifespan lawsuit December 26 2026 Cerebras response Silicon Valley Moore Threads Lushan December 26 2026 | Trump says he won’t sign AI chips export control bill but it can become law without him PBS December 27 2026 | Tom's Hardware Chinese MiniMax 55nm 7.86 FPGA December 27 2026 paper | Congress AI chip 331 0 2026 December 21 Export Control Modernization Act AI chips Tom Cotton Brian Mast congress.gov advanced chips",
+          "official_sources": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026 (하원 절차와 통제 범위), https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/enactment-of-legislation (미 헌법상 무서명 성립 요건)",
+          "result": "미국 대통령의 서명 방침 변경을 로이터 공개 본문으로 확인하고 12월 21·22·25일 회차의 의회·서명 방침과 대조했다. 전략적 인수·제휴와 자체칩 후보도 검토했다. 무어스레드 사양은 앞선 전망의 재보도이며, MiniMax의 55나노 설계·FPGA 시험은 12월 22일에 공개됐다. 세레브라스 소송 보도는 새 기술 성능 검증과 회사 반론을 함께 확인할 수 없어 제외했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "after:2026-12-26 before:2026-12-29 inference serving vLLM SGLang ROCm runtime compiler AI accelerator December 27 28 2026 | Cloudflare Infire open source 44% prefill December 26 2026 SGLang Cloudflare blog GitHub Infire | Cloudflare open-sourcing Infire December 2026 original date blog Rust | AI GPU NPU inference December 27 2026 AMD CPU GPU 1:1 agent server original AMD CTO",
+          "official_sources": "https://blog.cloudflare.com/open-sourcing-infire/ (최초 공개일), https://github.com/vllm-project/vllm/releases/tag/v0.36.0 (원 릴리스와 과거 게재 대조), https://www.amd.com/en/blogs/2026/agentic-ai-changes-the-cpu-gpu-equation.html (CPU·GPU 구성비 전망은 5월 원 논의 확인)",
+          "result": "이기종 추론과 신규 서빙 엔진을 확인했다. Cloudflare Infire는 12월 11일 원 공개, Intel D270 시험과 vLLM 0.36은 12월 24일·26일에 각각 게재했다. 분리 서빙·KV캐시 보도에 새 운영 성능 근거가 확인되지 않았다. 이용자 동시 요청을 처리하는 SKT 전화 연결 서버의 증설 계획은 공공 추론 서비스 운영 이슈로 비교·선정했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "after:2026-12-26 before:2026-12-29 HBM 패키징 데이터센터 전력 금융 반도체 2026년 12월 27일 28일 AI infrastructure | 2026 12월 27일 장성군 860만 반도체 클러스터 지정 재정 지원 전남광주 장성군 보도자료 반도체 산단 | December 27 28 2026 data center power capacity investment financing project contract official AI December 27 | site:omdia.tech.informa.com Nvidia \"43%\" HBM December 2026 Omdia | \"KT인베스트먼트\" \"역대 최대 800억원 펀드 결성\" | 김한종 군수 장성군 통합특별시 성장축 23일 2026년 12월 24일 25일 26일 반도체 건의",
+          "official_sources": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172537/view?mno=&pageIndex=4 (산업통상부 지정 신청 절차), https://www.gb.go.kr/page/10107/10004.do?boardNo=1369938 (지역 예산과 반도체 장비 부품 테스트베드), https://omdia.tech.informa.com/advance-your-business/product-directory (공개 원 보고서 확인을 시도했으나 수치 원문 특정 불가)",
+          "result": "산단 지정 절차와 장성군이 밝힌 부지 포함 요청, 경북 장비 부품 테스트베드, 인프라 금융·공급망을 비교했다. 춘천 수열 AIDC, 광주 앰코 증축 및 HBM4E 양산은 기게재다. 옴디아 HBM 수요 전망은 인용 보도를 읽었으나 원 보고서 최초 공개일을 확보하지 못했다. 장성군 금액은 부지 개발 추산으로 확인했고 경북은 도 발표의 국비 총액 3,763억원·사업별 100억/24억/27억/34억원을 원 단위 환산 없이 그대로 대조했다."
+        }
+      },
+      "alternative_sources": "대중 통제 방침은 아카이브 PBS 보도와 같은 새 사실을 담은 로이터 공개 본문 및 미 하원 공개자료를 확인했다. 장성군 일보 등 일부 매체의 본문 제한은 중앙이코노미뉴스 공개 본문과 산업통상부 공고로 대조했다. 경북 뉴시스 속보 페이지는 정식 기사 페이지와 경북도 보도자료로 확인했다. 옴디아 원 보고서와 세레브라스 반론·검증 자료는 확보하지 못해 선정하지 않았다."
+    }
+  }
+}
