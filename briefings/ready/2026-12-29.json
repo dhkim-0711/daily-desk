@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-29",
+  "cutoff_at": "2026-12-29T09:30:00+09:00",
+  "window_start": "2026-12-28T09:30:00+09:00",
+  "created_at": "2026-12-29T00:42:40Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "하이퍼엑셀·피아스페이스, 태국 물류센터의 기존 CCTV 50개 채널을 베르타 500 서버의 영상 분석에 연결",
+        "삼성 4나노 기반 추론 가속기, CES 2027에서 시연하고 2027년 3분기 본격 양산 목표"
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "국민성장펀드, 해외에 본사를 둔 국내 창업기업 첫 사례로 망고부스트에 200억원 간접투자 승인",
+        "천안 AI 데이터센터 1단계에 1,900억원 후순위대출 승인, LG CNS가 1단계 용량 70% 임차 확약"
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "SGLang Diffusion·Miles-Diffusion, 4,820억 매개변수 영상·음성 모델 MAGI-2를 엔비디아와 AMD GPU에서 동시 지원",
+        "GPU별 연산 커널과 양자화 설정을 제시해 생성 지연·메모리 사용량·음성 품질 간 절충점을 공개"
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "산업부, 기술개발 수요 349건을 검토해 중견기업용 연구개발 후보기술 10개 확정",
+        "AI 분야 후보에 대면적 패널 패키징·초고다층 적층·광통신 패키징·데이터센터 전력공급 포함"
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "한국성장금융, 장성 데이터센터 2단계 증설을 지역활성화 투자 펀드 제13호로 선정",
+        "2단계 총사업비 5,191억원, 두 단계 완료 시 수전용량 56MW·IT 장비 전력용량 39.2MW 목표"
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "호남 국가산단의 기업 입주협약식, 연내 계획에서 2027년 1월 7일 추진으로 조정됐다는 취재 보도",
+        "전남광주통합특별시, 2027년 하반기 부지 공사와 2029년 첫 팹 준공 목표 제시"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "하이퍼엑셀, 태국 물류센터 CCTV 50채널에 베르타 500 연동…2027년 3분기 본격 양산 목표",
+      "category": "하이퍼엑셀 확장",
+      "collected_at": "2026-12-28T23:00:17.761Z",
+      "original_published_at": "2026-12-28T14:00:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TTUdTS0xYTHcyY2hOeHV4VDNuQWFGNTR0ZGxGdlo0UTVwZm1heTRFLTVUQUt5N1hkX1FHal9JMkhDRzVZd0cycF9ZOERpc0lfVkxzZEp4NlAtSGxORGpqbkk5bFJjNEM2?oc=5",
+      "event_id": "hyperaccel-bertha500-piaspace-thai-field-poc-2026-12-28",
+      "event_first_published_at": "2026-12-28T09:00:00-05:00",
+      "event_evidence_url": "https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html",
+      "selection_tier": "primary",
+      "main_points": [
+        "하이퍼엑셀은 현지시간 28일 태국 물류센터에서 피아스페이스와 첫 해외 개념검증을 진행하고 있다고 밝혔다. 베르타 500을 탑재한 현장 서버에 피아스페이스의 비전언어모델 솔루션 MACS를 연동하고, 기존 CCTV 50개 채널의 영상 데이터를 현장에서 처리한다. 회사는 운영 중 외부 화재를 감지해 시설 관리자에게 경보를 보낸 사례를 공개했다.",
+        "베르타 500은 삼성 파운드리 4나노 공정을 사용한 데이터센터·기업용 추론 가속기다. 하이퍼엑셀은 2026년 9월 세미파이브와 초기 생산에 들어갔으며, 2027년 1월 CES에서 시연하고 같은 해 3분기 본격 양산을 목표로 한다."
+      ],
+      "importance": [
+        "국산 가속기를 해외 수요처의 기존 카메라망과 국내 영상 분석 소프트웨어에 연결해 실제 운영 사례를 확보했다. 칩 설계사가 칩 성능과 함께 설치·연동·경보까지 이어지는 시스템 동작을 보여줬다는 점이 중요하다."
+      ],
+      "implications": [
+        "다른 물류센터로 확대할 때는 피크 시간의 채널당 프레임 처리량, 경보 지연, 오탐률, 영상 보관 방식이 운영 성능을 가른다. 기존 관제 시스템과의 연동 범위는 초기 구축 비용과 배포 속도에도 영향을 준다.",
+        "본격 양산을 앞두고는 영상 관제 외에 여러 언어모델과 요청 패턴을 지원하는 범위, 서버 단위 전력 및 유지보수 비용이 후속 고객 확보의 판단 근거가 될 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "HyperAccel to Showcase Samsung 4nm LPU 'Bertha 500' at CES 2027, Advancing Toward Full-Scale Production in 2027",
+          "publisher": "하이퍼엑셀",
+          "published_at": "2026-12-28T09:00:00-05:00",
+          "url": "https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html",
+          "verification": "public_primary",
+          "verified_at": "2026-12-29T00:41:00Z"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "국민성장펀드, 망고부스트 간접투자 200억원·천안 AI센터 후순위대출 1,900억원 승인",
+      "category": "국내 AI 정책",
+      "collected_at": "2026-12-28T23:00:17.761Z",
+      "original_published_at": "2026-12-28T21:00:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RZ1NpcWNxYk1XLS16OXJ6WklmRnNiWk9hOEhubjAySUVKVkZXUkl4clJ6THd0d1MzeXdhZFRBYWlFQWRRVVVxbXVoRElUUW5YZTJzdi1OU0k5ODRtSzZMclFCOEVCcXZZQWltOEZZN3VmQVk?oc=5",
+      "event_id": "national-growth-fund-mangoboost-cheonan-ai-infrastructure-2026-12-29",
+      "event_first_published_at": "2026-12-29T06:00:00+09:00",
+      "event_evidence_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725741",
+      "selection_tier": "primary",
+      "main_points": [
+        "금융위원회는 28일 기금운용심의회에서 데이터처리장치(DPU) 기업 망고부스트에 대한 간접투자를 승인했다고 29일 밝혔다. 첨단전략산업기금이 민간 운용사의 펀드에 200억원을 출자하는 방식이다. 서울대 연구실에서 출발해 미국에 본사를 둔 망고부스트는 조달 자금을 DPU 고도화와 국내 연구개발·AI 추론 데이터센터 구축에 활용할 계획이다.",
+        "같은 심의회에서 총사업비 9,850억원인 천안 AI 데이터센터 1단계에 첨단전략산업기금이 1,900억원을 후순위로 대출하는 지원을 승인했다. 1단계는 수전용량 40MW, IT 장비 전력용량 28MW로 추진한다. 위탁운영을 맡는 LG CNS는 1단계 용량의 70%를 임차하기로 확약했고 사업자는 2028년 3분기 가동을 목표로 한다."
+      ],
+      "importance": [
+        "국내 산업 생태계에 기여하는 해외 창업기업을 지원할 수 있도록 마련한 기준이 처음 적용됐다. 같은 심의에서 데이터 이동 병목을 줄이는 반도체·소프트웨어 기업에는 펀드 출자를, 주요 임차인이 있는 시설에는 후순위 대출을 승인했다."
+      ],
+      "implications": [
+        "DPU는 서버·가속기·저장장치 사이의 데이터 전송에 관여한다. 여러 종류의 가속기를 묶는 시스템에서는 개별 칩 성능과 함께 실제 서비스에서 네트워크 전송 대기시간과 연산장치의 유휴시간이 얼마나 줄어드는지가 중요하다.",
+        "천안 사업에서는 임차 확약이 초기 수요를 뒷받침한다. 이후 설비 발주, 전력 인입, 단계별 가동을 확인하면 금융지원이 국내 추론 인프라의 실제 공급으로 이어지는 속도를 판단할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "국민성장펀드, AI 인프라 투자 확대…망고부스트·천안 데이터센터 지원",
+          "publisher": "디지털투데이",
+          "published_at": "2026-12-29T06:00:00+09:00",
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725741",
+          "verification": "full_text",
+          "verified_at": "2026-12-29T00:41:00Z"
+        },
+        {
+          "title": "국민성장펀드 첫 해 34.7조원 지원…연간 목표 초과 달성",
+          "publisher": "뉴스핌",
+          "published_at": "2026-12-29T07:53:00+09:00",
+          "url": "https://np.newspim.com/news/view/20261229000036",
+          "verification": "full_text",
+          "verified_at": "2026-12-29T00:41:00Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "SGLang, MAGI-2 영상 추론에 엔비디아·AMD GPU 동시 지원",
+      "category": "가속기 운영 SW",
+      "collected_at": "2026-12-28T23:00:17.761Z",
+      "original_published_at": "2026-12-28T16:45:32.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYaXpYelI2UjNIOWZvNlFUcXphN0U0NkEyQ1NHQjM1bm1WTlAtb3lSc2JxWFU3MG9zQnRyQUNIcld5a3Y3R1lfc0JuN0xxY1hZX1lZSldWMmEyY2YzTExTWTFwS1BqWGlG?oc=5",
+      "event_id": "sglang-miles-magi2-nvidia-amd-day-zero-2026-12-29",
+      "event_first_published_at": "2026-12-29",
+      "event_evidence_url": "https://www.lmsys.org/blog/2026-12-29-magi-2-day0-support",
+      "selection_tier": "primary",
+      "main_points": [
+        "SGLang Diffusion 팀은 29일 4,820억 매개변수 영상·음성 생성 모델 MAGI-2를 공개 시점부터 지원한다고 밝혔다. SGLang Diffusion과 Miles-Diffusion은 엔비디아 B300·B200·H200과 AMD MI355X·MI350X에서 사용할 수 있도록 가속기별 연산 커널과 설정을 제공한다.",
+        "팀은 공개 모델로 음성을 포함한 10초 분량의 720p 영상을 생성하는 자체 시험을 진행했다. AMD MI355X 8장 환경에서 균형형 FP8 설정은 68.5초, 속도 우선 MXFP4 설정은 56.6초를 기록했다. 개발팀은 음성 대화가 많은 영상에는 균형형 설정을 권장했다."
+      ],
+      "importance": [
+        "대형 영상 생성 모델의 공개 시점에 두 GPU 계열의 실행 경로가 함께 마련됐다. 하드웨어별 최적화가 필요하더라도 같은 서빙 도구에서 설정과 시험 조건을 비교할 수 있어 배포 선택지가 넓어진다."
+      ],
+      "implications": [
+        "실서비스에서는 영상 해상도와 길이, 음성 품질, 요청 수를 맞춘 지연·전력·메모리 사용량 비교가 필요하다. 개발팀 시험은 서로 다른 GPU 수와 정밀도 설정을 포함하므로 서비스 비용을 추산할 때는 품질과 장비 조건이 같은 구성을 따로 비교해야 한다.",
+        "새 모델을 빠르게 옮기는 역량은 커널, 정밀도 설정, 메모리 관리가 함께 뒷받침해야 한다. 영상·음성에서 품질 저하를 최소화할 수 있는 정밀도 구성은 멀티모달 추론 가속기와 운영 소프트웨어의 차별화 요소가 될 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "SGLang Diffusion and Miles Add Day-0 Support for MAGI-2",
+          "publisher": "LMSYS Org",
+          "published_at": "2026-12-29",
+          "url": "https://www.lmsys.org/blog/2026-12-29-magi-2-day0-support",
+          "verification": "public_primary",
+          "verified_at": "2026-12-29T00:41:00Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "LMSYS 공식 본문은 12월 29일자로 시각을 표시하지 않는다. 같은 제목의 동일 LMSYS 게시물이 아카이브에서 12월 29일 01:45:32 KST에 발행으로 기록됐고, 해당 URL을 가리키는 보도가 08:00:17 KST에 실제 수집됐다. 공식 본문에서 양사 GPU 최초 동시 지원과 시험 조건을 읽었으며 별도 수정 시각은 표시되지 않았다."
+        }
+      ],
+      "recency_evidence": "LMSYS 공식 페이지 날짜는 12월 29일이며, 아카이브가 동일 게시물을 이날 08:00:17 KST에 실제 수집했다. 아카이브 발행 기록은 01:45:32 KST로 이번 24시간 구간에 해당한다. 본문에는 시각을 추정해 넣지 않았다."
+    },
+    {
+      "number": 4,
+      "title": "산업부, 중견기업 R&D 후보 10개 확정…AI 패키징·전력 기술 포함",
+      "category": "정부 NPU 정책·예산",
+      "collected_at": "2026-12-28T23:20:24.565Z",
+      "original_published_at": "2026-12-28T23:13:27.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wT1ZJZS10ck1ZTl9ibjRLQk56U2NCT1hEZGQ5VFdXSVdINFFQN3kyUTdZTU1ZS0NpNmpOZ3dBUkxWZDFiMnhINUdVQjJMRjQzczA3VkdB?oc=5",
+      "event_id": "motir-midmarket-10-technologies-shortlist-2026-12-29",
+      "event_first_published_at": "2026-12-29T06:00:00+09:00",
+      "event_evidence_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1691f105bad228db6b560f4c6a1377ef",
+      "selection_tier": "primary",
+      "main_points": [
+        "산업통상부는 29일 월드클래스 10대 날개 프로젝트의 초격차 후보기술 10개를 공개했다. 산학연 기술개발 수요 349건에서 사전검토로 28개 후보를 추렸고, 전문가 검토를 거쳐 AI 초격차 4개, 차세대 융합 제품·서비스 3개, 공급망 자립·선점 3개를 확정했다.",
+        "AI 분야에는 대면적 패널 통합 패키징, 가속기용 초고다층 적층 반도체 제조, 광통신 기반 고성능 패키징, 지상·우주 AI 데이터센터용 전력공급 기술이 포함됐다. 산업부는 기술개발이 시급한 1개 과제를 2028년 선도프로젝트로 우선 추진하고, 나머지 9개는 2027년 선행연구를 거쳐 2029년 착수를 목표로 한다."
+      ],
+      "importance": [
+        "대형 연구개발사업을 기획하는 과정에서 가속기 성능과 공급을 뒷받침하는 패키징·광 연결·전력 기술이 함께 후보에 올랐다. 중견기업을 중심으로 수요기업과 협력기업, 대학·연구소가 참여하는 기술개발 구상이다."
+      ],
+      "implications": [
+        "후속 선행연구에서 실증하려는 가속기 규격과 참여 수요처가 구체화되면, 패널 크기·적층 수율·광 연결의 전력효율 같은 기술별 평가 기준도 명확해질 수 있다.",
+        "선도과제 선정과 나머지 과제의 착수 시점을 구분해 봐야 한다. 같은 후보 목록에서도 기존 공정과 연결해 조기에 검증할 수 있는 기술과 신규 설비·표준이 필요한 기술의 사업화 일정은 달라질 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "중견기업의 글로벌 도약 이끌 10대 초격차 기술 확정",
+          "publisher": "산업통상부",
+          "published_at": "2026-12-29T06:00:00+09:00",
+          "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1691f105bad228db6b560f4c6a1377ef",
+          "verification": "public_primary",
+          "verified_at": "2026-12-29T00:41:00Z"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "장성 AI 데이터센터 2단계, 5,191억원 규모 지역활성화 투자 펀드 사업 선정",
+      "category": "국내 AI 정책",
+      "collected_at": "2026-12-28T02:04:44.588Z",
+      "original_published_at": "2026-12-28T01:00:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UM1RaeUVhRWE1ZGg4cVNFRFRNQ1Y0dl9zMGRmbWhKN2hBb1hJSXdNcTFZWkowTk1GWWdfZndMMThLb1JNb1dkeDF5OFVrMnduT2ptZg?oc=5",
+      "event_id": "jangseong-aidc-phase2-regional-fund-project13-2026-12-28",
+      "event_first_published_at": "2026-12-28T10:00:00+09:00",
+      "event_evidence_url": "https://www.ajunews.com/view/20261228094842005",
+      "selection_tier": "primary",
+      "main_points": [
+        "기획예산처는 28일 지역활성화 투자 펀드의 모펀드 운용사인 한국성장금융투자운용이 장성 첨단 데이터센터 2단계를 제13호 프로젝트로 선정했다고 밝혔다. 기존 첨단3지구에 데이터센터를 증설하는 사업으로, 2단계 사업비는 5,191억원이며 수전용량 30MW와 IT 장비 전력용량 22.5MW를 추가한다.",
+        "1·2단계 총사업비는 9,150억원이며 두 단계 완료 시 수전용량은 56MW, IT 장비 전력용량은 39.2MW다. 사업자는 1단계에서 확보한 부지와 전력용량을 활용하고 2단계에 액체냉각을 적용해 2027년 2월 착공, 2028년 10월 가동을 목표로 한다."
+      ],
+      "importance": [
+        "지역활성화 투자 펀드의 선행 사업이 후속 증설로 이어진 첫 사례다. 신규 입지를 따로 마련하는 사업과 달리 기존 부지와 계통 확보를 활용해 단계별로 연산 시설을 늘리는 구조다."
+      ],
+      "implications": [
+        "수전용량은 시설 전체의 전력 규모를, IT 장비 전력용량은 서버 등 연산 설비에 배정할 수 있는 전력 규모를 보여준다. 실제 가속기 수용 능력은 랙당 전력밀도와 냉각 설계, 임차인의 장비 구성에 따라 달라진다.",
+        "1단계 입주율과 가동 실적, 2단계 건설금융·공사 일정이 공개되면 초기 투자 이후 증설 구조의 재현 가능성을 판단할 근거가 된다."
+      ],
+      "sources": [
+        {
+          "title": "전남 장성에 5191억 규모 AI 데이터센터 증설…지역활성화 투자 펀드 13호 선정",
+          "publisher": "아주경제",
+          "published_at": "2026-12-28T10:00:00+09:00",
+          "url": "https://www.ajunews.com/view/20261228094842005",
+          "verification": "full_text",
+          "verified_at": "2026-12-29T00:41:00Z"
+        },
+        {
+          "title": "「지역활성화 투자 펀드」 제13호 프로젝트 선정",
+          "publisher": "기획예산처",
+          "published_at": "2026-12-28",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795526&pWise=main&pWiseMain=T3_1&pWiseMinistry=ministryNews&repCode=A00040",
+          "verification": "public_primary",
+          "verified_at": "2026-12-29T00:41:00Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "정책브리핑의 원 발표는 12월 28일자로, 같은 프로젝트 선정 결과를 아주경제가 이날 10:00 KST에 공개 본문으로 보도했다. 같은 핵심 사실이 두 자료에서 확인됐다."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "삼성·SK하이닉스 호남 국가산단 입주협약, 2027년 1월 7일 추진 보도",
+      "category": "반도체 클러스터·정책 실행",
+      "collected_at": "2026-12-28T06:56:03.488Z",
+      "original_published_at": "2026-12-28T04:55:11.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fUXcwdE9BQmpkTXpfbTBZVzNwelR1NVZBX2pCeFVKNFZUcHdwNWxkUTc4b0VJS3FsYjA3a3o3VzJBZW1EMWMzeXRhbUxOWlpncUVkWmp2WFBhbnPSAWBBVV95cUxNRVNTVGI1di1CQUFzX0lHaFFDa1lFcll5b3JqMHBzOHRMcExqY0UzZFgxUU9QOEFlblg5c3N0cExUS0J1ZG4yY3FvN0VRd1hoeGZpRjdQRlIzN2luUGRiUVY?oc=5",
+      "event_id": "honam-semiconductor-cluster-designation-power-water-schedule-2026-12-22",
+      "event_first_published_at": "2026-12-28T13:55:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261228092100054?section=industry/electronics",
+      "selection_tier": "primary",
+      "main_points": [
+        "연합뉴스는 28일 삼성전자·SK하이닉스의 호남권 반도체 국가산단 입주협약식이 2027년 1월 7일로 추진된다고 보도했다. 당초 연내 협약을 목표로 했으나 기업별 투자계획과 지원 방안을 협의하면서 일정이 넘어갔다. 개최일은 기업 일정에 따라 달라질 여지가 있다.",
+        "민형배 전남광주통합특별시장은 28일 기자회견에서 2027년 상반기 설계·인허가를 마치고 하반기에 부지 공사에 착수하겠다고 밝혔다. 통합시는 군 공항 일원 63만평을 우선 조성할 계획이며, 2029년 첫 팹 준공과 2030년 6월 첫 양산을 목표로 한다."
+      ],
+      "importance": [
+        "이전에는 산단 지정과 전력·용수 공정이 주로 공개됐다. 이번에는 실제 입주 주체와 입주협약 추진 일정이 보도돼 기업별 부지 배정과 단계별 공장 건설 조건이 논의되는 단계가 드러났다."
+      ],
+      "implications": [
+        "입주협약과 후속 문서에서 기업별 부지, 전력·용수 공급 책임, 공장 건설의 전제조건이 어떻게 정해지는지가 중요하다. 협약 일정과 인허가·설계 일정은 별개로 진행될 수 있다.",
+        "첫 팹의 실제 투자·발주 시점은 선행 부지와 기반시설이 준비되는 속도와 연결된다. 반도체 장비·소재·후공정 기업에는 주력 팹 준공 목표와 함께 협력업체 입주 조건 및 공급망 형성 일정도 중요하다."
+      ],
+      "sources": [
+        {
+          "title": "호남권 반도체 입주 협약식 내년 1월 7일 열릴 듯",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-28T13:55:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261228092100054?section=industry/electronics",
+          "verification": "full_text",
+          "verified_at": "2026-12-29T00:41:00Z"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "하이퍼엑셀의 태국 물류센터 영상 연동과 양산 일정 공개를 선정했다. 나우로보틱스는 22일 AX 성과공유회 시연의 후속 소개로 분류하고, 리벨리온 및 기타 국산 NPU 후보의 제품·구매·협력 기사에서 이번 기간의 새 사실을 구별했다. 산업용 로봇·물류 수요처 기사도 확인했다. 12월 29일 collection은 08:00:13 KST 및 08:20:22 KST 실행으로 각각 ok 43·empty 2·failed 0이다. 아카이브 갱신 시각은 08:20:24 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 다섯 영역 모두 마감 이후 원문과 공개 자료를 추가로 대조했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "중앙부처·집행기관의 연구개발·기존 실증 및 GPU 운영 공고, 지방의회·지자체·테크노파크의 예산·도입·구매·실증 발표를 대조했다. 중견기술 후보 및 신규 금융지원, 호남 입주 추진의 새 사실을 선정했다. K-Perf 후속 도입과 지역 NPU 신규 조달의 별도 확정 건은 이번 검토에서 확보하지 못했다. IITP 검색은 기존 로드맵 자료 위주로 노출돼 당일 새 공고를 확인하지 못했고, NIPA와 부처 자료로 보완했다. 케이뱅크 구축은 공개 본문을 확인했지만 28일 09:30 이전 보도가 확인돼 24시간 후보 우선 원칙을 적용했다. 12월 29일 collection은 08:00:13 KST 및 08:20:22 KST 실행으로 각각 ok 43·empty 2·failed 0이다. 아카이브 갱신 시각은 08:20:24 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 다섯 영역 모두 마감 이후 원문과 공개 자료를 추가로 대조했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "AI칩 공급·전략 인수와 이기종 배포를 비교했다. 엔플레임 보충협약의 주요 내용은 25~26일 공시 자료에서 이미 공개됐고 PICadvanced 인수 완료도 이전 발표였다. 이기종 GPU의 새 실행·운영 조건을 제공하는 SGLang 발표를 운영 SW 주제로 선정했다. 12월 29일 collection은 08:00:13 KST 및 08:20:22 KST 실행으로 각각 ok 43·empty 2·failed 0이다. 아카이브 갱신 시각은 08:20:24 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 다섯 영역 모두 마감 이후 원문과 공개 자료를 추가로 대조했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "신규 모델 이식·서빙과 양자화 시험조건을 확인했다. SGLang의 영상·음성 추론은 12월 26일자 vLLM Qwen4 지원과 별개 모델·시험이다. Reflection 보도에서 강조한 B300 수와 압축 수치가 앞선 기술보고서에 있어 기게재 여부와 별개로 기간 외 사실로 제외했다. 12월 29일 collection은 08:00:13 KST 및 08:20:22 KST 실행으로 각각 ok 43·empty 2·failed 0이다. 아카이브 갱신 시각은 08:20:24 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 다섯 영역 모두 마감 이후 원문과 공개 자료를 추가로 대조했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "장성 데이터센터 2단계의 펀드 선정과 수전·IT 전력 용량, 호남 국가산단 입주협약 일정 취재, 천안 1단계 금융 승인과 임차 확약을 대조했다. 1단계와 2단계의 금액·용량을 구별했다. HBM4E 양산과 소재 단신은 기존 기사 대비 새 핵심 사실이 약했다. 장성 2단계 5,191억원 및 1·2단계 9,150억원은 사업비, 천안 1단계 9,850억원은 총사업비이고 1,900억원은 후순위대출이다. 망고부스트의 200억원은 간접출자다. 금액을 기사별 원 보도 단위 그대로 대조했다. 12월 29일 collection은 08:00:13 KST 및 08:20:22 KST 실행으로 각각 ok 43·empty 2·failed 0이다. 아카이브 갱신 시각은 08:20:24 KST이며 09:20·09:27 결과 저장은 조회 시점에 확인되지 않았다. 다섯 영역 모두 마감 이후 원문과 공개 자료를 추가로 대조했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "해외 물류 현장에 국산 추론 가속기와 영상 분석 소프트웨어를 연결해 실제 경보 사례와 본격 양산 목표를 함께 공개했다."
+      },
+      {
+        "article_number": 2,
+        "reason": "DPU 기업에 대한 첫 해외창업기업 정책금융 적용과 수요처 임차 확약을 바탕으로 한 천안 AI 인프라 후순위 금융이 심의에서 승인됐다."
+      },
+      {
+        "article_number": 3,
+        "reason": "고용량 영상·음성 모델의 다중 가속기 지원 및 하드웨어 설정별 운영 지표가 공개돼 이기종 인프라 판단에 직접 연결된다."
+      },
+      {
+        "article_number": 4,
+        "reason": "중견기업 주도의 중장기 개발에서 AI 패키징·적층·광 연결·전력 기술을 10대 후보기술에 포함하고 추진 단계를 제시했다."
+      },
+      {
+        "article_number": 5,
+        "reason": "지역 펀드의 선행 사업이 후속 증설 투자를 유도한 첫 사례로 금액과 전력용량, 착공·가동 목표가 확인됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "기존 호남 국가산단 조성 일정에 입주 기업과 1월 7일 협약 추진이라는 추가 사실이 생겼다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "나우로보틱스, 국산 AI 반도체 기반 휴머노이드 개발…2027년 상용화 추진 - 아시아경제",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93SGVKS2xzRllnRUlvT3dQSnlCX0dPSjB4QXFyTlk1Ty1sVXFVdjV4T056MFhHMkxScThyN01zZ1JjQi1YMlR5VTZrbUtVVXRPbklGS055aTFHTDV3eHctYw?oc=5",
+        "reason": "22일 AX 성과공유회의 로봇 사례로 23일 게재한 39개 실증 성과의 범위와 겹친다. 이후 신규 납품·외부 실증 시작보다 2027년 상용화 계획이 중심이다."
+      },
+      {
+        "title": "텐센트, 자국산 AI 반도체 조달 확대…엔플레임과 2028년까지 공급 추진 - 전자신문",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zaFRpY0k4V3g4cHUwaUU3YjJUajgwRmVfUTRtaDdLbnUwbFBFLUU1UGc1SFlscGhaZUdaV2FQN01BYW16WVNLTVNwQkFOQQ?oc=5",
+        "reason": "2028년까지의 공급 보충협약과 2026년 1~11월 거래액이 25~26일 공시 관련 자료에 이미 실렸다. 28일자 재보도를 신규 공개로 보지 않았다."
+      },
+      {
+        "title": "Reflection says its Beam model now runs on half the Nvidia GPUs - The Next Web",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2YXM3bFhLdXAzeC1XUTExd3ZSbGVpWFdmR3N3NWY5Y0RQTlZ2eVpQdDM0Tk1qRHRSSEtwcjEwN2ctZkRuXzkwUG15bHlrcGEtTTc3WmhfN1hiVnZsQXpXUWJrSC1MMEpmd3FwSUNiZ1l2bTBKUFhHeVZzYw?oc=5",
+        "reason": "B300 장수와 양자화 수치가 이미 Reflection의 기술보고서에 실렸다. 28일 재보도에 새 시험 결과가 확인되지 않았다."
+      },
+      {
+        "title": "STMicroelectronics Completes Acquisition of Portuguese Optical Chip Designer PICadvanced, Expanding AI Data Center Optical Engine Supply Chain - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uMDhKX3lwX3pjY1UtMlJwOWFELV82NGVza0xPR2gxMnJscFRzLWxJcHpsT2ZValFmRzhxcmViTEoxcnljTFRWY0tqYlk2VExxc3ZPcEw5MDloUGsyRTU1WWFlODlpMEJkem5QZHY4Z3RLN0V5OXc?oc=5",
+        "reason": "인수 완료는 STMicroelectronics가 12월 21일 공식 발표했다."
+      },
+      {
+        "title": "케이뱅크, AI 전용 데이터센터 구축…금융 AI 고도화 - 전자신문",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zNndDYkkzUFBzem5NdlBRcGhadUJ0dUVEbDVTTE0zYTdGb2tJTjFabnhPOVc0RGRQeGdjWWg5OE5nVFRPaDVIQkVwdFQ3Zw?oc=5",
+        "reason": "케이뱅크의 분리 운영과 GPU 통합관리는 확인했으나 데이터뉴스 28일 08:59:56 KST 공개 등 주 분석기간 이전이며 이번 24시간 검증 이슈를 우선했다."
+      },
+      {
+        "title": "KB국민은행, 네이버 AI 인프라에 4조원 공급…GPU 금융 선점 - PRESS9",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44MkRoZzRRSm5kcmUtNXpjX3pVSWEyMXhfNXprWDlra3NsYlpHV2lWTmpJYjU4M2FvdW1iRTNtUUVzd3VJQmdYYTc2aENKN2RZRXBtUXIwSkpIcWpLaVB6c1FleElydw?oc=5",
+        "reason": "네이버 관련 금융주선과 예정 공급액은 이전 공개자료에서 확인된다. 새 집행 증빙이 확인되지 않았다."
+      },
+      {
+        "title": "코람코 컨소시엄, 4조 춘천 AI데이터센터 우선협상자 선정 - SBS Biz",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kUUJzSFlDWU03YmdkY0FKLTFMa0V6ZGJVVERnem1JNGJvSEdMbWRKQWpOb3p1ZFBlcE9hOHBXYnNiZEY0b2pSYkloY3VSejVEZGVv0gFYQVVfeXFMTU9hSjUtbjZ0Y25kQ3c2T2xaWmRGQ1EwSmNWRV9yS1pGbnJ0UXdwTVdzS2otNzVFMEMyX29PS09XdlNQd3d3QmVuR3MtUG41LTg3eEFzN0VDbw?oc=5",
+        "reason": "춘천 사업계획 평가 통과는 12월 26일 기게재다. 운용사 보도의 우선협상 표현과 새 보도 날짜를 착공·조달 확정으로 해석하지 않았다."
+      }
+    ],
+    "count_reason": "24시간 이내의 독립 이슈 6건을 선정했다. 국산 가속기 해외 현장, AI 인프라 정책금융, 이기종 서빙, 부처 R&D 의제, 지역 펀드 증설, 기업 입주 추진이 서로 다른 변화를 설명한다. 검증은 했으나 24시간 범위 밖인 케이뱅크 구축을 건수 추가에 사용하지 않았다.",
+    "company_overlap_review": "중심 주체는 하이퍼엑셀, 국민성장펀드와 망고부스트, SGLang 개발팀, 산업통상부, 지역활성화 투자 펀드, 호남 국가산단 입주 추진 기업이다. 장성 데이터센터 증설과 호남 반도체 국가산단 입주는 투자 주체·부지·사업 내용이 별개이며 삼성 파운드리의 칩 생산 협업과 삼성전자의 산단 입주 협의도 별개의 사건이다.",
+    "candidate_counts": {
+      "discovered": 3154,
+      "time_eligible": 2045,
+      "independent_events": 7,
+      "verified": 7,
+      "selected": 6,
+      "basis": "12월 월 아카이브 358개 조각 총 35,731건을 읽었다. 마감 전 72시간부터 조회 시점까지의 수집 기록 3,211개에서 고유 URL 3,154개를 확인했고, 그중 2,045개가 원 보도 표시시각 기준 48시간 내였다. 직접 검색은 후보별 원문·공시·공식자료와 대조했고 동일 이슈의 출처는 새 후보로 중복 집계하지 않았다. 시의성과 본문을 모두 확인한 별도 사건 7건은 선정 6건과 보완 시간대의 케이뱅크 1건이다. 기간 밖 최초 공개 또는 기게재 재보도는 해당 집계에서 제외했다."
+    },
+    "history_review": {
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-28",
+      "checked_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "note": "직전 14일 실제 ready 원고 전체의 제목·주요 사실·출처와 사건 ID를 비교했다. 호남 국가산단은 새 입주협약 추진 보도를 실질 후속으로 처리했다. 28일 장성 소부장 일반산단 제안과 데이터센터 증설 펀드 선정은 구별했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "해외 물류 현장에 국산 추론 가속기와 영상 분석 소프트웨어를 연결해 실제 경보 사례와 본격 양산 목표를 함께 공개했다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "DPU 기업에 대한 첫 해외창업기업 정책금융 적용과 수요처 임차 확약을 바탕으로 한 천안 AI 인프라 후순위 금융이 심의에서 승인됐다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "고용량 영상·음성 모델의 다중 가속기 지원 및 하드웨어 설정별 운영 지표가 공개돼 이기종 인프라 판단에 직접 연결된다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "중견기업 주도의 중장기 개발에서 AI 패키징·적층·광 연결·전력 기술을 10대 후보기술에 포함하고 추진 단계를 제시했다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 28일의 장성 일반산단 신청 건의와 대조했다. 이번 대상은 별도의 장성 첨단 데이터센터 2단계와 지역활성화 투자 펀드 제13호 선정이다."
+      },
+      {
+        "article_number": 6,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-16",
+          "2026-12-23",
+          "2026-12-25"
+        ],
+        "note": "앞선 산단 확대·전력과 용수 공정·토지거래 조정과 대조했다. 1월 7일 입주협약 추진 구체 보도와 기존 2029~2030 생산 계획을 구별했다.",
+        "new_fact": "삼성전자·SK하이닉스 입주협약이 연내 목표에서 연기된 뒤 2027년 1월 7일로 추진된다는 취재 보도가 공개됐다.",
+        "evidence_url": "https://www.yna.co.kr/view/AKR20261228092100054?section=industry/electronics"
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "after:2026-12-27 before:2026-12-30 AI반도체 NPU 리벨리온 퓨리오사 딥엑스 하이퍼엑셀 모빌린트 망고부스트 공동개발 공급 고객 실증 12월 28 29일 2026 | 나우로보틱스 국산 AI 반도체 산업용 휴머노이드 2026 12월 28일 NPU 나우로보틱스 실증 | 하이퍼엑셀 Bertha 500 삼성 4나노 2026 12월 28 29일 하이퍼엑셀 보도자료 | HyperAccel Bertha 500 CES 2027 HyperAccel December 28 2026 press release Thailand 50 MACS PoC | 하이퍼엑셀 피아스페이스 태국 물류센터 50 CCTV 2026년 12월 이전 발표",
+          "official_sources": "https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html (하이퍼엑셀 공식 공개시각·양산 목표·태국 영상 연동), https://www.nipa.kr/home/bsnsAll/00/detail?bsnsDtlsIemNo=809 (AI반도체 해외실증 기존 사업 범위)",
+          "result": "하이퍼엑셀의 태국 물류센터 영상 연동과 양산 일정 공개를 선정했다. 나우로보틱스는 22일 AX 성과공유회 시연의 후속 소개로 분류하고, 리벨리온 및 기타 국산 NPU 후보의 제품·구매·협력 기사에서 이번 기간의 새 사실을 구별했다. 산업용 로봇·물류 수요처 기사도 확인했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "after:2026-12-27 before:2026-12-30 2026년 12월 29일 과기정통부 NIPA IITP 국산 NPU 정부 지역 국비 실증 공고 AI 반도체 클러스터 | 국민성장펀드 망고부스트 천안 데이터센터 12월 28일 2026 금융위원회 승인 금액 | 호남 반도체 입주협약 삼성 SK 1월 7일 2026 12월 28 민형배 공식 | 케이뱅크 AI 전용 데이터센터 GPU 플랫폼 구축 2026 12월 28 보도자료 | \"케이뱅크\" \"GPU 플랫폼\" \"2026.12.28\" 08:56 공식 | 국산 NPU K Perf 2026년 12월 28 29 TTA NIA 조달 IITP 사업 공고 AI반도체 NIPA 서울 부산 대구 경북 | site:iitp.kr 2026 12 28 29 사업공고 AI반도체 NPU 신규 실증 R&D 공고 | site:nipa.kr/home/2-2 2026 12월 28일 29일 GPU NPU 도입 실증 AI반도체 공고 | 지방의회 테크노파크 2026년 12월 28일 29일 NPU 국비 도입 구매 조달 실증 데이터센터 인천 광주 대구 부산 강원",
+          "official_sources": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1691f105bad228db6b560f4c6a1377ef (산업부 중견기업 R&D 후보와 06:00 보도시점), https://www.nipa.kr/home/bsnsAll/0/detail?bsnsDtlsIemNo=857 (기존 AX 실증의 과제 지원 범위), https://www.nipa.kr/home/2-2/17056 (기존 2027년 연산자원 운영기관 공고)",
+          "result": "중앙부처·집행기관의 연구개발·기존 실증 및 GPU 운영 공고, 지방의회·지자체·테크노파크의 예산·도입·구매·실증 발표를 대조했다. 중견기술 후보 및 신규 금융지원, 호남 입주 추진의 새 사실을 선정했다. K-Perf 후속 도입과 지역 NPU 신규 조달의 별도 확정 건은 이번 검토에서 확보하지 못했다. IITP 검색은 기존 로드맵 자료 위주로 노출돼 당일 새 공고를 확인하지 못했고, NIPA와 부처 자료로 보완했다. 케이뱅크 구축은 공개 본문을 확인했지만 28일 09:30 이전 보도가 확인돼 24시간 후보 우선 원칙을 적용했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "after:2026-12-27 before:2026-12-30 AI accelerator Nvidia AMD Huawei custom AI ASIC cloud December 28 29 2026 partnership deployment acquisition | 텐센트 엔플레임 2028 2026년 12월 28 자국산 AI 반도체 조달 | Enflame Tencent agreement 2028 December 28 2026 21.65 Shanghai stock exchange 2026 12 27 燧原 腾讯 补充协议 | 2026-12-29 December 28 AI chip strategic acquisition partnership accelerator release semiconductor data center packaging optical PICadvanced Ai2 TPU",
+          "official_sources": "https://www.cfi.net.cn/p20261225002710.html (엔플레임 공시 관련 원문 전재와 시의성), https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced-2026-c3432.html (PICadvanced 인수 완료 발표 12월 21일), https://www.lmsys.org/blog/2026-12-29-magi-2-day0-support (엔비디아·AMD 지원 대상과 설정)",
+          "result": "AI칩 공급·전략 인수와 이기종 배포를 비교했다. 엔플레임 보충협약의 주요 내용은 25~26일 공시 자료에서 이미 공개됐고 PICadvanced 인수 완료도 이전 발표였다. 이기종 GPU의 새 실행·운영 조건을 제공하는 SGLang 발표를 운영 SW 주제로 선정했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "after:2026-12-27 before:2026-12-30 vLLM SGLang ROCm inference serving GPU NPU compiler runtime December 28 29 2026 upstream release announcement | Reflection Beam half GPUs 1M context December 28 2026 official inference serving benchmarks Reflection | SGLang Diffusion and Miles Add Day-0 Support for MAGI-2 December 28 2026 lmsys | \"SGLang Diffusion and Miles Add Day-0 Support for MAGI-2\" lmsys.org/blog 2026 NVIDIA AMD 482B | \"Reflection says its Beam model now runs on half the Nvidia GPUs\" | site:reflection.ai/blog Beam FP8 NVFP4 Dec 28 2026 1M 4 GPUs",
+          "official_sources": "https://www.lmsys.org/blog/2026-12-29-magi-2-day0-support (신규 모델·GPU별 서빙 검증), https://reflection.ai/documents/beam-model-tech-report.pdf (동일 B300 수 및 양자화 정확도 수치가 포함된 기존 기술보고서)",
+          "result": "신규 모델 이식·서빙과 양자화 시험조건을 확인했다. SGLang의 영상·음성 추론은 12월 26일자 vLLM Qwen4 지원과 별개 모델·시험이다. Reflection 보도에서 강조한 B300 수와 압축 수치가 앞선 기술보고서에 있어 기게재 여부와 별개로 기간 외 사실로 제외했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "after:2026-12-27 before:2026-12-30 2026 12월 28 29일 반도체 AI 데이터센터 전력 투자 금융 HBM 첨단패키징 반도체 인프라 계약 | 호남 반도체 입주협약 삼성 SK 1월 7일 2026 12월 28 민형배 공식 | 지역활성화 투자 펀드 장성 AI 데이터센터 5191억원 12월 28 2026 기획예산처 | 장성 AI 데이터센터 2단계 5191억원 2026 12월 28 site:moef.go.kr OR site:korea.kr OR site:mpb.go.kr | 산업통상부 중견기업 미래유망 10대 후보기술 AI 반도체 패키징 2026.12.29 보도자료 | 12월 28일 29일 2026 네이버 KB국민은행 4조 AI 인프라 GPU 금융 실제 약정 PRESS9 | 2026-12-29 December 28 AI chip strategic acquisition partnership accelerator release semiconductor data center packaging optical PICadvanced Ai2 TPU",
+          "official_sources": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795526&pWise=main&pWiseMain=T3_1&pWiseMinistry=ministryNews&repCode=A00040 (기획예산처 선정 발표), https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1691f105bad228db6b560f4c6a1377ef (패널·광 패키징 및 전력 기술), https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced-2026-c3432.html (광 연결 인수 발표의 시의성 대조)",
+          "result": "장성 데이터센터 2단계의 펀드 선정과 수전·IT 전력 용량, 호남 국가산단 입주협약 일정 취재, 천안 1단계 금융 승인과 임차 확약을 대조했다. 1단계와 2단계의 금액·용량을 구별했다. HBM4E 양산과 소재 단신은 기존 기사 대비 새 핵심 사실이 약했다. 장성 2단계 5,191억원 및 1·2단계 9,150억원은 사업비, 천안 1단계 9,850억원은 총사업비이고 1,900억원은 후순위대출이다. 망고부스트의 200억원은 간접출자다. 금액을 기사별 원 보도 단위 그대로 대조했다."
+        }
+      },
+      "alternative_sources": "금융위 정책브리핑 원문 페이지는 접근이 제한돼 디지털투데이·뉴스핌 공개 본문으로 금액과 심의 단계를 교차 확인했다. 장성은 기획예산처 공개 발표와 아주경제 공개 본문을 대조했다. 텐센트 공급 추진은 SCMP 검색 결과에 의존하지 않고 중국 공시 전재와 전자신문을 읽어 최초 공개일을 비교했다. 산업부 후보 기술은 공개 보도자료 원문과 아주경제의 입력시각·본문을 대조했다."
+    }
+  }
+}
