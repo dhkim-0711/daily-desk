@@ -1,7 +1,234 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-29T07:23:06.422Z",
+  "updatedAt": "2026-12-29T07:34:15.192Z",
   "articles": [
+    {
+      "title": "이노그리드·이에이트, AI 데이터센터·산업 AI 사업 맞손 - 데이터넷",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJZ1VYSGVIeWZCdHcxR1oxbmJ2WTZ6ZzI4X3lPMVhwaDFDZUE5MlMyWHhZUFFmQTJiT2l2ZTFEWVpiZWF3eURadDRnNmdlOWxhTkI2Umo3WWNOYk00dGMtelFKY01Pc2tGZlNHSA?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:43:18 GMT",
+      "summary": "이노그리드·이에이트, AI 데이터센터·산업 AI 사업 맞손 &nbsp;&nbsp; 데이터넷",
+      "outlet": "데이터넷",
+      "outletUrl": "https://www.datanet.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-01T05:05:22.292Z"
+    },
+    {
+      "title": "\"탐지·예측 다음은 추론\"…엔비디아, 오픈소스 기반 자율주행 모델로 무인화 앞당긴다 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQRHdQdDVoR0VKZENMU0tGc192RHo4UVNLOGlvMVBsdUx2eFdoVUVhT0R3d0JCRi00bDFRY05lM0VLX0J3d3VjcWNkRS1NLWFyUGtvNVpaOHNmTkEzTWhwbEhFaVM?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:41:09 GMT",
+      "summary": "\"탐지·예측 다음은 추론\"…엔비디아, 오픈소스 기반 자율주행 모델로 무인화 앞당긴다 &nbsp;&nbsp; 디지털데일리",
+      "outlet": "디지털데일리",
+      "outletUrl": "https://www.ddaily.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "추론",
+        "NVIDIA"
+      ],
+      "issueCategory": "추론",
+      "score": 18,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-01T10:46:43.265Z"
+    },
+    {
+      "title": "[AI서머리] 위로보틱스, 보행보조 로봇 WIM EX 공개‧네이버 밴드, 해외 MAU 1,000만 돌파 - 스타트업레시피",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OSklTd3JFanV4RW9wR2szS0NuRU1qNl9qaFgtNHkybTRld2Q0Xy1MdkVvRndIRUlSZ3c0RVc5eWpLdTU0Nk84WUE4UXFEOTRzYU90WXpmbw?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:39:44 GMT",
+      "summary": "[AI서머리] 위로보틱스, 보행보조 로봇 WIM EX 공개‧네이버 밴드, 해외 MAU 1,000만 돌파 &nbsp;&nbsp; 스타트업레시피",
+      "outlet": "스타트업레시피",
+      "outletUrl": "https://startuprecipe.co.kr",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
+    },
+    {
+      "title": "다키클라우드, 기업 AI 환경 점검을 위한 네 가지 통제권 기준 제시 - 위런치",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBycm1zSjEzcjNmT0lOWTJlZVpXX3A1MU1oZDVTWlNpMU1ES0U3d3FiSUNSVjBpTXdIZ3RKZ3RCT1p4MTNxdkt2ak5vOGxEQ3ZfaGV4cFBkS0xscDlWOEZ1UWgxcjk?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:37:43 GMT",
+      "summary": "다키클라우드, 기업 AI 환경 점검을 위한 네 가지 통제권 기준 제시 &nbsp;&nbsp; 위런치",
+      "outlet": "위런치",
+      "outletUrl": "https://welaunch.kr",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 16,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-02T21:53:48.841Z"
+    },
+    {
+      "title": "[특징주] GS, 앤트로픽의 동해 AI 데이터센터 입주 추진에 7%대 강세 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZTBxX2RkREExak1MN3BqQUdiOWFaVWVpRGZVbFBueHlMZWZoZElPT0hkSmIwZ3U3c1FwaXluWmhLenRUYmZtM2hPUkMzSkd4MTdEdUlqNmVrdw?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:36:00 GMT",
+      "summary": "[특징주] GS, 앤트로픽의 동해 AI 데이터센터 입주 추진에 7%대 강세 &nbsp;&nbsp; 브릿지경제",
+      "outlet": "브릿지경제",
+      "outletUrl": "https://www.viva100.com",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-01T05:05:22.292Z"
+    },
+    {
+      "title": "[더벨]제이케이시냅스, AI반도체·HBM 패키지 소재 시장 진출 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYQUFZTmU3RGF2VlZrTE1jY040b3U2aTAyVzgtV3NCM2VWdjdkSUt3dnFTcXdqM3JSZVhuMm9jRDVWZkdlTXhnSXczVFk5aFJWdzJocTdzbWpZZWppUTlpX2NvMGZVdHBaTkNBV0Jn0gFuQVVfeXFMUFhBQVlOZTdEYXZWVmtMTWNjTjRvdTZpMDJXOC1Xc0IzZVZ2N2RJS3d2cVNxd2ozclJlWG4yb2NENVZmR2VNeGdJdzNUWTloUlZ3MmhxN3NtalllamlROWlfY28wZlV0cFpOQ0FXQmc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:35:43 GMT",
+      "summary": "[더벨]제이케이시냅스, AI반도체·HBM 패키지 소재 시장 진출 &nbsp;&nbsp; 머니투데이",
+      "outlet": "머니투데이",
+      "outletUrl": "https://www.mt.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "NPU"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-03T15:49:24.955Z"
+    },
+    {
+      "title": "경기도, AI 데이터센터 구축 속도 낸다…모듈형 인프라 대안 주목 - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EYnRuc3pFcjNCZHMxTWpXbGZBVDNNT1VROVE5c1huNVlmTEpDYmFOeHg3ZURuUDg0RVFuXzVDbldiM2c2SEV0a1cwck9pYUEzeGd0ZmxmRzlFRVk?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:34:56 GMT",
+      "summary": "경기도, AI 데이터센터 구축 속도 낸다…모듈형 인프라 대안 주목 &nbsp;&nbsp; 에너지경제신문",
+      "outlet": "에너지경제신문",
+      "outletUrl": "https://m.ekn.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-01T05:05:22.292Z"
+    },
+    {
+      "title": "[엔비디아發 투자 파장] 젠슨 황 돌아왔지만…엔비디아 변수 커진 韓 전자·IT - 딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCdXJjUjdmS0ZBaGdGTDRtQi15YWp4WlJMbXNwMXhTa1lrT1poSGVwS3MzeGNNVl9VSVB4cWhubUxjY0I0U2U5djFVNkpyTGM?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:34:25 GMT",
+      "summary": "[엔비디아發 투자 파장] 젠슨 황 돌아왔지만…엔비디아 변수 커진 韓 전자·IT &nbsp;&nbsp; 딜사이트",
+      "outlet": "딜사이트",
+      "outletUrl": "https://dealsite.co.kr",
+      "source": "글로벌 기업·한국 반도체 협력",
+      "sourceIds": [
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 18,
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-05T13:13:58.282Z"
+    },
+    {
+      "title": "가온전선, 美 AI 데이터센터 추가 수주···540억원 규모 케이블 공급 - 팍스경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wRUVtNU45U2N6QU9VelhOa0VmRWkxeDE0MXQtNUR5TDUxWkxIel9rU241ZFpGVFk2YnJEeFFvLUQyRjE2R0lLeWpjbWZ5bjdNODdjRGpmWHV1amlhTU1DNWhtNGNzT0NQ?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:32:50 GMT",
+      "summary": "가온전선, 美 AI 데이터센터 추가 수주···540억원 규모 케이블 공급 &nbsp;&nbsp; 팍스경제TV",
+      "outlet": "팍스경제TV",
+      "outletUrl": "https://www.paxetv.com",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-01T05:05:22.292Z"
+    },
+    {
+      "title": "Nvidia Blackwell Rack used as loan collateral in Shanghai amid export scrutiny - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXJTRU1QYXZqdThraGNYUnVwRUVub3E2WjVheDFrekJsVmpiZjlvSFVwOHBBQXhEYTByeXBzaVFDNjBFcFg5SDBoQzc5dXF5bHJhcVdxbEt3MjM3OWpoekJmSGszdGJkMVBQemZVbVVDemFPcm9oMVBncGY4QTVaX0JaSGxNemdhRF9kVlVQRHkxblpqWWlmSlUzZlZFQUx1NUNQZEkxc1dNQQ?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 00:31:22 GMT",
+      "summary": "Nvidia Blackwell Rack used as loan collateral in Shanghai amid export scrutiny &nbsp;&nbsp; Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "outletUrl": "https://cryptobriefing.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 18,
+      "firstSeenAt": "2026-12-01T05:05:22.292Z",
+      "lastSeenAt": "2026-12-01T05:05:22.292Z"
+    },
     {
       "title": "엔비디아, 수출통제 감시망 넓힌다…GPU 위치 확인 강화 - 진일보 | 전남일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIeVktTnZJSlBUUXNqcUhGbDB2dXplRTlTa1dLa1hQcER4ZllqUDZxWWJPWTdhcC1TTlJKcDZrS0tKaUkyQ2IzbDN4S3hqQlljcWdzYWZDSVlFMWZ0RUwtLTBHb29zTGFiakFvR1JJMA?oc=5",

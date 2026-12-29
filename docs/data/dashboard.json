@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:23:06.422Z",
+  "generatedAt": "2026-12-29T07:34:15.192Z",
   "news": {
     "articles": [
       {
@@ -493,23 +493,28 @@
         "score": 27
       },
       {
-        "title": "과기정통부, 성공적인 인공지능 전환을 위한 '인공지능 데이터 구축·활용 안내서' 발간 - 누리일보",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13NVJXVGxhU05iSDVDZVp3TW9PeTJkTzc1Y2M3M3BtX2pSbWlaVF9JQmdqbUlDYTlaOFZtejRub2J5RFFYdUJjZDdIc3BLQWRPUmpETkt3V01sQWNVVmhz?oc=5",
-        "publishedAt": "Tue, 29 Dec 2026 05:51:52 GMT",
-        "summary": "과기정통부, 성공적인 인공지능 전환을 위한 '인공지능 데이터 구축·활용 안내서' 발간 &nbsp;&nbsp; 누리일보",
-        "outlet": "누리일보",
-        "outletUrl": "https://nuriilbo.com",
-        "source": "NIPA·과기정통부 정책",
+        "title": "인텔리빅스, 모빌린트와 맞손…국산 NPU로 '안전 AI' 고도화 - 서플 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MVkE5U01mbGgyeTk0WFVUVi13MVpneTkwc0pLejE2eUR6OEhuenV0LW96TkNNRExkWTBLaEY4QnhGYXpMWkJOa0MxYmpFVGNLSVJsX29XMkM5ZG1u?oc=5",
+        "publishedAt": "Tue, 29 Dec 2026 06:30:02 GMT",
+        "summary": "인텔리빅스, 모빌린트와 맞손…국산 NPU로 '안전 AI' 고도화 &nbsp;&nbsp; 서플 뉴스",
+        "outlet": "서플 뉴스",
+        "outletUrl": "https://supple.kr",
+        "source": "모빌린트",
         "sourceIds": [
-          "nipa-msit-policy"
+          "mobilint",
+          "mobilint-broad"
         ],
         "sourceLang": "ko",
         "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
+        "companyHits": [
+          "모빌린트"
         ],
-        "issueCategory": "",
+        "taxonomyHits": [
+          "NPU",
+          "K-엔비디아",
+          "모빌린트"
+        ],
+        "issueCategory": "NPU",
         "score": 26
       },
       {
@@ -634,6 +639,26 @@
         "score": 26
       },
       {
+        "title": "과기정통부, 성공적인 인공지능 전환을 위한 '인공지능 데이터 구축·활용 안내서' 발간 - OTN뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TWndDZ0JvbGdIYzA4TTFZTjJRa3A5R0wyeVlialpXS3dUTnBfaXhwdDNOZFo5eUY0WTZOcTFSN0JSYjMtR0NSU2ZCN3Z6bjJXN2Y5a244dGxmQndMMFd0QzlRRnRsdlN5?oc=5",
+        "publishedAt": "Tue, 29 Dec 2026 03:58:41 GMT",
+        "summary": "과기정통부, 성공적인 인공지능 전환을 위한 '인공지능 데이터 구축·활용 안내서' 발간 &nbsp;&nbsp; OTN뉴스",
+        "outlet": "OTN뉴스",
+        "outletUrl": "https://www.kotn.co.kr",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "",
+        "score": 26
+      },
+      {
         "title": "교육부·과기정통부, 학교 ‘안전한 AI’ 안내서 배포...“활용 사실 솔직하게 밝혀야” - CWN",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aOXJmRUdyQ3VlZFV5SUZib2Q1dXJyY1JrYklGTmIxZ2gtMENhZFE3dXNpejR6Zm84VGtLa3BvOVA1MWFKTXVvcDNIdFR4ZnVkZF9rXzR1ZnJIWjVWUUpqOHlB?oc=5",
         "publishedAt": "Tue, 29 Dec 2026 03:26:45 GMT",
@@ -660,26 +685,6 @@
         "summary": "과기정통부, ‘AI 데이터 구축·활용 가이드’ 발간 &nbsp;&nbsp; NK경제",
         "outlet": "NK경제",
         "outletUrl": "http://www.nkeconomy.com",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
-        "score": 26
-      },
-      {
-        "title": "과학기술정보통신부, 모두의 AI 엉뚱했던 답변, 이렇게 바로잡고 있어요 - 코리아 이슈저널",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6dm1jWmluVkc3alRuclR6YWZXSUM1cmswOXFRTU9zMDZMRGFnLUpNMzhSY2RoNWRlc0xlbU9ydXlHeU9qaElwWTBqYk5SN3hucmJoZGh0RW1xTEFTcGpUc01IdmVxNmZNbkNRLVJlTUxoRU5MNzNFYUx4VXnSAXZBVV95cUxQZG5LRG9HLXFzRTltMzZJQzVlY1QxaDBMaEhSYUhRbDh1Y0JuTkhhbl9SczdrSGltX0VDbU1Vem9QLTFwY0c1VllELVd0S0FIcUxMQUVJZjN6YnZXMWp0bWV1NEp4Y2lBUzktQmMzNWEzQ25YY1pB?oc=5",
-        "publishedAt": "Tue, 29 Dec 2026 03:05:19 GMT",
-        "summary": "과학기술정보통신부, 모두의 AI 엉뚱했던 답변, 이렇게 바로잡고 있어요 &nbsp;&nbsp; 코리아 이슈저널",
-        "outlet": "코리아 이슈저널",
-        "outletUrl": "https://koreaissuejournal.co.kr",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -724,6 +729,26 @@
         "sourceIds": [
           "nipa-msit-policy",
           "accelerator-software-ko"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "",
+        "score": 26
+      },
+      {
+        "title": "과학기술정보통신부, 모두의 AI 엉뚱했던 답변, 이렇게 바로잡고 있어요 - 시사일보",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95YktkenhuRUw5ZGVZazRRUHM1aGhFM2JkZVpUMTNGRER6cmhmTkd1XzF5NDZLMDlKTWlPZklIbDNvaUZ0WXNaU3hSQko?oc=5",
+        "publishedAt": "Tue, 29 Dec 2026 02:31:00 GMT",
+        "summary": "과학기술정보통신부, 모두의 AI 엉뚱했던 답변, 이렇게 바로잡고 있어요 &nbsp;&nbsp; 시사일보",
+        "outlet": "시사일보",
+        "outletUrl": "http://www.koreasisailbo.com",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
         ],
         "sourceLang": "ko",
         "region": "domestic",
@@ -1208,12 +1233,12 @@
         "score": 25
       },
       {
-        "title": "과기정통부, 내년 바이오 R&D 8,736억…AI 신약·BCI 집중 - 와우테일",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YZzk5dWtEeGZ2bjR0ei1hS0lrTm15RGJxdzdRQ2g1a25lV0JVVjFZVEw4dmFYald0RVFaenBOLXpQYnhNMmZLdmJ2X1lqRzQ?oc=5",
-        "publishedAt": "Sun, 27 Dec 2026 07:27:26 GMT",
-        "summary": "과기정통부, 내년 바이오 R&D 8,736억…AI 신약·BCI 집중 &nbsp;&nbsp; 와우테일",
-        "outlet": "와우테일",
-        "outletUrl": "https://wowtale.net",
+        "title": "[AI신약브리핑] 2026년 12월 4째 주 AI 신약개발 동향 : 포메이션 바이오-메디비르 3억9,750만 달러 라이선스, 과기정통부 2027년 바이오·의료 R&D 8,736억 원, 리비어 AI 신약 RTX-117 1상 투여 완료 - 한국데이터경제신문",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IZnA2SzA1QTctS3lscDVWYzlQTmN4MUVTcDRTa0JFcC1tc3kyeVliZWFha1REUHQzMlMyamVyNV90OHItZGRpNzhGRUs0dnhXZGZGMnFpRW81MjhwTkQ4dmJTSHZUTl93aTFrN25kaUXSAXRBVV95cUxQWXZya3dzMVVBMzB2WlRUaFhoZ29QQzlPYTc0dDl1Y2M0YnlmUkk5M1JkUnNYNTRRck45Mmw0aExNbnRYOWxfd1Y0ZnBwUlk1dzhINmFDYS1NY21kOGQyd3paRGVaVnJ2QWZna016MkQ4SmJGUQ?oc=5",
+        "publishedAt": "Sun, 27 Dec 2026 21:00:00 GMT",
+        "summary": "[AI신약브리핑] 2026년 12월 4째 주 AI 신약개발 동향 : 포메이션 바이오-메디비르 3억9,750만 달러 라이선스, 과기정통부 2027년 바이오·의료 R&D 8,736억 원, 리비어 AI 신약 RTX-117 1상 투여 완료 &nbsp;&nbsp; 한국데이터경제신문",
+        "outlet": "한국데이터경제신문",
+        "outletUrl": "https://www.dataeconomy.co.kr",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -1246,29 +1271,6 @@
           "AI인프라"
         ],
         "issueCategory": "AI인프라",
-        "score": 24
-      },
-      {
-        "title": "Pharma brands lag in Google AI Overviews - eMarketer",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmh6WjBzNG43Nmw3NFA1ZjJkcEtXUUdJRWdYQUNWazhIbzRsb2NFUnB5cXRQdmFqMnNodjFlcU53dU9CbVZNa1M0NmtZb3pPWHNrWTU0WjBBOWZ0SDNaUnJPMzNzakZ5c3B1VnNTUnBodmR3Rk82V2pIRzNSandJbEpQYzIzODRUaDI0Y2liTUNjMUFoMERNdQ?oc=5",
-        "publishedAt": "Tue, 29 Dec 2026 05:30:13 GMT",
-        "summary": "Pharma brands lag in Google AI Overviews &nbsp;&nbsp; eMarketer",
-        "outlet": "eMarketer",
-        "outletUrl": "https://www.emarketer.com",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google",
-          "Arm"
-        ],
-        "taxonomyHits": [
-          "Google"
-        ],
-        "issueCategory": "AI시장",
         "score": 24
       },
       {
@@ -1429,6 +1431,26 @@
           "NVIDIA"
         ],
         "issueCategory": "AI시장",
+        "score": 24
+      },
+      {
+        "title": "과기정통부, 내년 바이오 R&D 8,736억…AI 신약·BCI 집중 - 와우테일",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YZzk5dWtEeGZ2bjR0ei1hS0lrTm15RGJxdzdRQ2g1a25lV0JVVjFZVEw4dmFYald0RVFaenBOLXpQYnhNMmZLdmJ2X1lqRzQ?oc=5",
+        "publishedAt": "Sun, 27 Dec 2026 07:27:26 GMT",
+        "summary": "과기정통부, 내년 바이오 R&D 8,736억…AI 신약·BCI 집중 &nbsp;&nbsp; 와우테일",
+        "outlet": "와우테일",
+        "outletUrl": "https://wowtale.net",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "",
         "score": 24
       },
       {
@@ -2167,29 +2189,6 @@
         "score": 23
       },
       {
-        "title": "L&T spins out NVIDIA-backed LTN Compute in $156M AI infrastructure play - Dealroom",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWxrbl9LbGRlLVlKWHNhd2FlX184b2daZDNtcWR1OW9YWW42NFpmYi1wTDRZc09iaWhEV2s4aGVMSEU0TFdqNXN1WDJNT3FKSTd0Q2RIWURRSV9kWEgwNW1ydFBzc0xGMzBSWlVvRUpOTW5LU2xtNG54SWtnaUhGZm5Oc09mR1NyNGNlUzF3RVVWZ3FUeUZLbTVyazh3N00tV3hydW11Zw?oc=5",
-        "publishedAt": "Mon, 28 Dec 2026 11:07:55 GMT",
-        "summary": "L&T spins out NVIDIA-backed LTN Compute in $156M AI infrastructure play &nbsp;&nbsp; Dealroom",
-        "outlet": "Dealroom",
-        "outletUrl": "https://app.dealroom.co",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "AI인프라",
-          "NVIDIA"
-        ],
-        "issueCategory": "AI인프라",
-        "score": 23
-      },
-      {
         "title": "엔비디아 신용등급 '강등'…韓 AI 인프라 기업 자금조달 시험대 - 블로터",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDN1FnZ3ViZVpKZU5VaVlZQWQ5NnlhNkVTTVU5cDdvNUV0dUEzcXI3NFpLYWNNMHk3cEFPcHRZV1lVd3dDb29pRHFucXRqM29kS1BMTld5WG9xNXIzWnY3dXV6S1JmT0Vl0gFsQVVfeXFMT05JM1pYWm1qc19Jek1GLVhoc2ctUlRGeWdzTnFlTm1yb3BsVndKNGZPSmhyNm5fVEpQa3NZMkhndjI3MWdSRV9WWW9NcDRDOGlabVR5N2ZmM2xYbGhMdTNQNjJLbnJUYmcxZjQ2?oc=5",
         "publishedAt": "Mon, 28 Dec 2026 08:44:04 GMT",
@@ -2595,7 +2594,6 @@
           "korea-npu",
           "rebellions",
           "furiosa",
-          "hyperaccel",
           "deepx",
           "mobilint",
           "mobilint-broad",
@@ -3358,7 +3356,7 @@
       },
       {
         "title": "Michael Burry Says Nvidia Trouble Threatens AI Buildout - NVIDIA (NASDAQ:NVDA) - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0Jnc1AxZEo1Y214T0xUZHh1dlpUbXlMY3pISEZaUFlCZjZ4THFFbFhHNTZxZGtXMk5OYUgwVEh2RGVrM0ZBZ294UG90ZzV1ZUQ2SjZuVktneUZXak9nLTdTOG82c1I0cDZkOGlOM2NYTzZQMG8zTHpFb24tNnRrNWwtTWFCTlVCSHNIaUdRaFVMeGdPZ09BWDNLZm1FeFBkNU9YT3h4N1JTNnVWaFdjeDBhb3FwSFFlQW94VWdRRjZHaUxwa1E?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQelEzbDlfU0l5d2k4Y2RJc19fcnloTkMzNzJIWU5LYVFSNGV4SnRySnJ4b19mcWkzWmpzWm8yZ3JucDVqeDNBaG5DcnF1WU1va2pxZ01BYWFEY1RCS19pU1hFMnl5c1N5UzVXTlVTaUs5TlNkMmctZUllVHBZb25rbGppcXVWRzFCOXl2RkVWNlc0TWZvQVdUMTE1NXVTemppUWpiNHRiSW81VUoxX0pELXRxSzMwU2N6cjhzekd6X00xcVlOZi04NGhhOVJjY0hZaktYb1VEejFxaWhyejZucXFSaVdpREU?oc=5",
         "publishedAt": "Tue, 29 Dec 2026 05:45:10 GMT",
         "summary": "Michael Burry Says Nvidia Trouble Threatens AI Buildout - NVIDIA (NASDAQ:NVDA) &nbsp;&nbsp; Benzinga",
         "outlet": "Benzinga",
@@ -6705,14 +6703,14 @@
         ]
       }
     ],
-    "generatedAt": "2026-12-29T07:23:04.256Z"
+    "generatedAt": "2026-12-29T07:34:13.106Z"
   },
   "briefing": {
     "date": "2026년 12월 29일 화요일",
     "summary": [
       "오늘의 최상위 이슈: 구글, AI 반도체 매출 1,300억달러 전망…엔비디아·AMD 독주 견제 - 제민일보",
-      "강한 기술·시장 신호: NPU 4, AI인프라 18, 데이터센터 15, 온디바이스AI 3, 추론 6",
-      "주요 기업 신호: 하이퍼엑셀 6, 리벨리온 2, 퓨리오사AI 1, 딥엑스 1, 모빌린트 0"
+      "강한 기술·시장 신호: NPU 5, AI인프라 17, 데이터센터 15, 온디바이스AI 3, 추론 6",
+      "주요 기업 신호: 하이퍼엑셀 6, 리벨리온 2, 모빌린트 1, 퓨리오사AI 1, 딥엑스 1"
     ],
     "leadArticles": [
       {
@@ -6948,11 +6946,11 @@
       "technologies": [
         [
           "NPU",
-          4
+          5
         ],
         [
           "AI인프라",
-          18
+          17
         ],
         [
           "데이터센터",
@@ -6985,6 +6983,10 @@
           2
         ],
         [
+          "모빌린트",
+          1
+        ],
+        [
           "퓨리오사AI",
           1
         ],
@@ -6993,16 +6995,12 @@
           1
         ],
         [
-          "모빌린트",
-          0
-        ],
-        [
           "NVIDIA",
-          77
+          76
         ],
         [
           "Google",
-          36
+          35
         ],
         [
           "AMD",
@@ -7013,11 +7011,11 @@
           7
         ],
         [
-          "Arm",
-          4
+          "Samsung",
+          3
         ],
         [
-          "Samsung",
+          "Arm",
           3
         ],
         [
@@ -7113,11 +7111,11 @@
       "metrics": [
         [
           "AI시장",
-          61
+          60
         ],
         [
           "NPU",
-          11
+          12
         ],
         [
           "정책",
@@ -7125,11 +7123,11 @@
         ],
         [
           "국내 기사",
-          105
+          107
         ],
         [
           "해외 기사",
-          75
+          73
         ]
       ],
       "sections": [
