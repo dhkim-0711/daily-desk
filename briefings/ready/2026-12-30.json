@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-30",
+  "cutoff_at": "2026-12-30T09:30:00+09:00",
+  "window_start": "2026-12-29T09:30:00+09:00",
+  "created_at": "2026-12-30T00:51:26Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "디딤, 실제 클라우드에서 리벨리온 NPU를 검증한 뒤 한림대 관련 공급 사업 수주를 공개",
+        "초기 설정·튜닝에서 겪은 어려움을 공개하고 공공·금융용 통합 장비와 GPU·NPU 혼합 운영으로 사업 확대 추진"
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "하이퍼비주얼에이아이·실리콘아츠·네오와인, GPU·NPU 통합 설계를 FPGA에서 시연",
+        "칩 내부 SRAM 공유로 연산 결과의 외부 메모리 왕복을 줄이는 방식 검증"
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "국토부, 용인 이동·남사 국가산단 계획 2차 변경 승인·고시로 이전기업 부지 49만㎡ 확정",
+        "하루 3만2,000㎥ 규모의 생활용수 배수지 신설도 계획에 반영"
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "로이터, 메타가 구글·블랙스톤 지원 합작사 크럭스 AI의 2027년 TPU 용량 대부분을 임차하기로 했다고 관계자를 인용해 보도",
+        "AMD·구글 칩을 조달 대안으로 검토하는 움직임과 소프트웨어 전환 여건의 변화를 함께 확인"
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "무어스레드, MUSA 개발자대회에서 S6000·T1000과 256개 GPU 연결 시스템 C256 공개",
+        "10만 개 GPU급은 클러스터 설계 구상으로 제시됐으며 신제품은 고객 기술 연동·주문 수요 협의 단계"
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "카운터포인트리서치, 2028년 AI 서버용 ASIC의 HBM 비트 수요를 2024년의 약 35배로 전망",
+        "장문맥 추론이 늘면서 메모리 대역폭과 함께 적층당 용량이 가속기 설계 변수로 부상"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "디딤, 리벨리온 NPU 검증 후 한림대 관련 공급 사업 수주",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-29T07:23:06.422Z",
+      "original_published_at": "2026-12-29T05:35:04.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42dGJwWTN6TnhtQ1pkRGw5QzB3cEd2ZnlwR0dBRFFUdUMwaTdad0Nzdi1GNkR2WkRXYkp3VEJ6SDZPWFJOMFQybnE3RzhMdw?oc=5",
+      "event_id": "didim-rebellions-hallym-npu-supply-2026-12-29",
+      "event_first_published_at": "2026-12-29T14:35:04+09:00",
+      "event_evidence_url": "https://www.datatooza.com/article/2026122915083184415e62bcb924_80",
+      "selection_tier": "primary",
+      "main_points": [
+        "클라우드 운영기업 디딤은 리벨리온의 NPU를 실제 클라우드 환경에 적용해 기술검증을 진행하고, 이후 한림대학교 관련 공급 사업을 수주했다고 밝혔다. 장민호 대표는 초기에는 설정과 최적화에 어려움이 있었으나 환경을 조정한 뒤 기대 이상의 성능을 확인했다고 설명했다.",
+        "디딤은 공공·금융기관이 도입할 수 있도록 하드웨어와 소프트웨어를 결합한 어플라이언스를 준비하고 있다. 기존 GPU 운영 경험을 NPU로 넓히고, 자체 데이터센터 관제 플랫폼에는 장애 이력 분석과 원인 제시 기능을 개발하고 있다."
+      ],
+      "importance": [
+        "국내 클라우드 운영사가 칩 제조사와의 검증 결과를 대학 공급 사업으로 연결한 사례다. 설정과 튜닝에 드는 노력이 공개돼 사용 기업이 칩 성능과 함께 제품 통합·운영 지원을 평가할 근거가 생겼다."
+      ],
+      "sources": [
+        {
+          "title": "디딤, 리벨리온과 국산 NPU 공략…AIDC 관리시장 넓힌다",
+          "publisher": "데이터투자뉴스",
+          "published_at": "2026-12-29T15:08:53+09:00",
+          "url": "https://www.datatooza.com/article/2026122915083184415e62bcb924_80",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z"
+        },
+        {
+          "title": "\"국산 NPU 성능 기대 이상 … AI 데이터센터 적용 늘릴 것\"",
+          "publisher": "매일경제",
+          "published_at": "2026-12-29T17:19:40+09:00",
+          "url": "https://www.mk.co.kr/news/it/12245241",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z"
+        }
+      ],
+      "implications": [
+        "비슷한 공급이 다른 수요처로 확산되려면 설치 환경이 달라져도 모델별 설정과 성능을 재현할 수 있어야 한다. 제조사가 직접 수행한 튜닝을 운영사가 반복할 수 있도록 문서화하고, 장애 진단과 업데이트를 지원하는 능력이 서비스 확장의 변수다.",
+        "GPU와 NPU를 함께 배치하는 기관은 장비별 처리량 외에 모델 배포 시간과 운영 비용을 함께 비교할 수 있다. 한림대 공급 이후 실제 대상 업무와 운영 결과가 공개되면 적용 범위를 판단하는 근거가 더 구체화될 전망이다."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "국내 팹리스 3사, GPU·NPU가 내부 메모리를 공유하는 설계 시연",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-29T13:59:21.544Z",
+      "original_published_at": "2026-12-29T12:10:49.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNTBsbzA2RzBJZXJhUVotRWtJWjBzbG5qZVF5aU5zTklybmUtSlR1T2lsaldqRG10d2FVc1VVS1FQeHJZR1I0NFNTOFNjeXRkeUppVVF3?oc=5",
+      "event_id": "hypervisualai-siliconarts-neowine-gpnpu-fpga-demo-2026-12-29",
+      "event_first_published_at": "2026-12-29T21:10:49+09:00",
+      "event_evidence_url": "https://zdnet.co.kr/view/?no=20261229211049",
+      "selection_tier": "primary",
+      "main_points": [
+        "하이퍼비주얼에이아이, 실리콘아츠, 네오와인은 GPU와 NPU를 통합한 설계를 FPGA 시험용 보드에서 시연했다고 29일 밝혔다. 실리콘아츠가 GPU 기술을, 네오와인이 NPU 기술을 개발했고 하이퍼비주얼에이아이가 두 기술을 통합했다. 시험 보드에는 연산 클러스터 1개를 올려 영상 속 객체 탐지와 텍스트로 지정한 대상의 식별 등을 시연했다.",
+        "회사가 다이렉트 퓨전 캐시라고 이름 붙인 설계는 두 연산 장치가 칩 내부 SRAM을 공유하도록 한다. NPU 계산 결과를 GPU가 후속 처리할 때 외부 DRAM에 다시 써 넣고 불러오는 대신 내부 버퍼를 재사용하는 방식이다. 3사는 앞으로 성능 검증과 고객사 시험 적용을 공동 추진할 계획이다."
+      ],
+      "importance": [
+        "엣지 기기는 전력과 메모리 여유가 제한되고 설치 후에도 모델을 갱신해야 한다. 같은 설계 안에서 NPU로 정형화된 연산을 처리하고 GPU로 다른 연산을 이어받는 방식은 데이터 이동 비용과 모델 호환성을 함께 살펴볼 수 있는 사례다."
+      ],
+      "sources": [
+        {
+          "title": "\"AI 반도체 병목 없애\"...'DFC' 담은 GPU·NPU 통합 칩 'GPNPU' 첫 시연",
+          "publisher": "지디넷코리아",
+          "published_at": "2026-12-29T21:10:49+09:00",
+          "url": "https://zdnet.co.kr/view/?no=20261229211049",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z"
+        }
+      ],
+      "implications": [
+        "실제 칩 구현 단계에서는 여러 연산 클러스터가 동시에 작동할 때의 메모리 경합, 모델 크기별 외부 메모리 접근량, 지연과 전력소비를 비교해야 시연에서 확인한 구조의 효과를 판단할 수 있다.",
+        "드론·CCTV·산업용 장비 고객의 시험 적용에서는 현장 장비를 교체하지 않고 모델을 갱신할 수 있는 범위와 초기 모델 이식 시간이 중요한 비교 지표가 될 전망이다."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "용인 반도체 국가산단, 기업이전단지 49만㎡와 배수지 계획 반영",
+      "category": "반도체 클러스터·정책 실행",
+      "collected_at": "2026-12-29T13:59:21.544Z",
+      "original_published_at": "2026-12-29T08:57:40.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TcGZDS2hjZEd5UDVvc2ZEcldDRFM0U3pZcGFqUmd6OTlEc1FpelpMV2dkLWpYOS14Y1FtMzNIZnBkYnB0aFptajJubE1PLWhCVXo4N0JsSk8yMUtlTGEzYk5CYzdmR3A0WGfSAW9BVV95cUxQN2FCZzNmVUF1TUhIbmY5SlZhYV9MZTNJTHFxUGdieGRnVVktMTFKSFBFM1lsb25rQ0pGc0xRai0wQTlxUTZ6aW1uRE1vYVZvUVM1OV9uRWtYZF9rcDhDZjBvbEQ0VEdoVGw2c1liUTg?oc=5",
+      "event_id": "yongin-national-semiconductor-cluster-plan-revision-relocation-reservoir-2026-12-29",
+      "event_first_published_at": "2026-12-29T17:57:40+09:00",
+      "event_evidence_url": "https://www.mt.co.kr/policy/2026/12/29/2026122917474657868",
+      "selection_tier": "primary",
+      "main_points": [
+        "용인시 발표에 따르면 국토교통부가 승인한 이동·남사 첨단시스템반도체 국가산단 계획 2차 변경안이 29일 고시됐다. 전체 약 777만㎡의 산단 안에 약 49만㎡의 이전기업 전용부지를 반영했다. 산단 조성으로 기존 사업장을 옮겨야 하는 기업이 새 사업장을 마련할 공간이다.",
+        "변경안에는 생활용수 공급을 위한 하루 3만2,000㎥ 규모의 배수지 신설 계획도 포함됐다. 삼성전자가 생산라인 6기를 계획하는 이 국가산단은 2024년 말 최초 계획 승인을 받았고, 올해 10월 1공구 부지 조성 공사를 시작했다."
+      ],
+      "importance": [
+        "이번 변경은 대규모 생산시설 계획을 이행하는 과정에서 기존 사업장 이전과 생활용수 공급을 구체화한 인허가 조치다. 두 사안이 계획에 반영되면서 부지 조성, 이전기업 입주, 기반시설 공사의 일정을 맞출 수 있는 근거가 생겼다."
+      ],
+      "sources": [
+        {
+          "title": "용인시 반도체 국가산단 내 기업이전단지 49만㎡ 확정…국토부 승인",
+          "publisher": "머니투데이",
+          "published_at": "2026-12-29T17:57:40+09:00",
+          "url": "https://www.mt.co.kr/policy/2026/12/29/2026122917474657868",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z"
+        }
+      ],
+      "implications": [
+        "이전기업이 새 입지에서 사업을 지속하려면 토지 공급뿐 아니라 개별 사업장의 조업 공백과 시설 설치 일정도 중요하다. 이전대상 기업과 부지 공급 일정이 구체화되면 산단 공사와 기존 영업을 얼마나 원활히 병행할 수 있는지 판단할 수 있다.",
+        "배수지의 공급 능력은 생활용수 기준이다. 생산시설 가동 일정은 별도로 필요한 공업용수와 전력의 공급 시점, 공구별 부지 조성 진척과 함께 확인할 필요가 있다."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "로이터, 메타의 구글 TPU 임차 합의 보도…엔비디아 고객 조달선 다변화",
+      "category": "AI 시장 전체",
+      "collected_at": "2026-12-29T17:55:44.498Z",
+      "original_published_at": "2026-12-29T17:14:07.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+      "event_id": "meta-crux-ai-2027-tpu-capacity-reuters-2026-12-29",
+      "event_first_published_at": "2026-12-29T17:03:52Z",
+      "event_evidence_url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+      "selection_tier": "primary",
+      "main_points": [
+        "로이터는 관련 계획을 아는 인사를 인용해 메타가 크럭스 AI가 보유한 2027년 구글 TPU 연산용량의 대부분을 임차하는 데 최근 합의했다고 보도했다. 크럭스 AI는 구글과 블랙스톤이 지원하는 합작사다. 구글과 합작사는 로이터에 논평을 거절했고 메타는 논평 요청에 응답하지 않았다.",
+        "로이터가 취재한 컴퓨팅 업계 관계자들은 엔비디아의 기존 고객이 AMD와 구글 제품을 대안으로 검토하는 분위기라고 설명했다. 업계 전문가들은 대체 가속기를 활용하기 쉽게 하는 소프트웨어도 늘고 있다고 봤다. 엔비디아는 자사 제품 수요가 공급을 웃돈다는 입장이다."
+      ],
+      "importance": [
+        "빅테크가 자체 칩을 외부에 제공하는 경로에 합작사를 통한 장기 연산용량 공급이 더해지고 있다. 대형 수요처가 동일한 칩을 직접 사들일 필요 없이 여러 플랫폼의 용량을 확보할 수 있다면, 칩 공급사뿐 아니라 클라우드와 인프라 금융사의 협상력도 달라질 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+          "publisher": "Reuters",
+          "published_at": "2026-12-29T17:03:52Z",
+          "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z"
+        }
+      ],
+      "implications": [
+        "임차 모델이 확산되면 대형 고객은 워크로드를 여러 계열의 칩으로 옮겨 단가와 용량을 비교할 여지가 커진다. 실제 전환 속도는 모델과 커널의 이식 난이도, 운영 중 장애 대응과 공급자의 용량 인도 속도에 좌우될 전망이다.",
+        "구글 TPU 외부 공급의 시장 파급은 확보된 용량이 실제 고객 워크로드에 배정되고 추가 고객까지 넓어지는 시점에 더 분명해질 것이다. 구글의 생산 계획에 관한 취재원 설명과 실제 출하량은 구분해서 볼 필요가 있다."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "무어스레드, 학습·추론 GPU와 256개 GPU 시스템 공개",
+      "category": "NVIDIA 이슈",
+      "collected_at": "2026-12-29T08:13:50.660Z",
+      "original_published_at": "2026-12-29T07:39:40.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmV0MGdLU0hXMWZrcWFHR3FMTnhRNmNnaHJkWnE1TjJ5YWJhTlRldm03V1B0MGFLQVBpN19xYnpkMHJoMHc1WlN4ZW5fbElNUXhnLUVVOG9lT1dscG1kdU84YUtSVXBfeWk2TW1ObmJXUGViQU5qUWNJYkctQ3N5MU81WDlXMDhONzMwSDNyOWZQcTNzYU1xSHdid1V2QkVLeF9lMVc3b9IBrAFBVV95cUxPY0F0aXNOOEYxLVAxUUU5bHR3aVNXM2lJMmllVTh5OFJydjRnOGhicHFNbzRCMjk0cVo2ZXZ6Wk9nVVc3TldldGU3OGN1QTB1VFdvR0N5TXB2R2JCUlJaNWtKeUhUNDBfSUd3Mkk3R1FITnVmR1BRc25HeWhlaXQ5b3F0R2IteHRVSDlDZUpUOUlDU29UZFpZVFl0aTFQQXc2dS1TNlROcXRpSV9l?oc=5",
+      "event_id": "moore-threads-musa-s6000-t1000-c256-conference-unveiling-2026-12-29",
+      "event_first_published_at": "2026-12-29T07:39:40Z",
+      "event_evidence_url": "https://wccftech.com/moore-threads-mtt-c256-super-node-mtt-s6000-gpu-faster-vs-nvidia-blackwell-kimi-k3/",
+      "selection_tier": "primary",
+      "main_points": [
+        "중국 무어스레드는 29일 MUSA 개발자대회에서 대규모 모델 학습·추론용 GPU MTT S6000과 데이터센터 추론용 MTT T1000을 공개했다. S6000을 탑재한 서버와 GPU 256개를 연결하는 C256도 공개했다. T1000은 대규모 언어모델과 영상 생성 등 추론 작업을 겨냥한다.",
+        "회사는 S6000 기반 장치를 더 큰 단위로 연결하는 10만 개 GPU급 클러스터 설계를 제시했다. 회사 공시에 따르면 신제품은 고객과 기술 통합 및 주문 수요를 협의하는 단계이며, 클러스터 구상은 장비와 고속 네트워크를 확장하는 설계다."
+      ],
+      "importance": [
+        "단일 GPU 판매에서 서버와 네트워크까지 결합한 시스템으로 경쟁 범위를 넓힌 사례다. 학습과 추론용 제품을 나누면서도 개발 환경과 운영 도구를 공유할 수 있다면 고객의 도입·운영 비용에 영향을 줄 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72 in Kimi K3.1 Pro",
+          "publisher": "Wccftech",
+          "published_at": "2026-12-29T07:39:40Z",
+          "url": "https://wccftech.com/moore-threads-mtt-c256-super-node-mtt-s6000-gpu-faster-vs-nvidia-blackwell-kimi-k3/",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z"
+        },
+        {
+          "title": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster",
+          "publisher": "TechNode",
+          "published_at": "2026-12-29",
+          "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "12월 29일 MUSA 행사 당일 공개된 기사다. C256과 S6000의 실제 공개는 같은 날 16:39 KST Wccftech 보도에서도 확인되며, T1000과 클러스터 구상은 29일자 회사 공시에 실렸다."
+        },
+        {
+          "title": "摩尔线程智能科技（北京）股份有限公司关于发布新产品的自愿性披露公告",
+          "publisher": "무어스레드",
+          "published_at": "2026-12-29",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF",
+          "verification": "public_primary",
+          "verified_at": "2026-12-30T00:51:19Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "12월 29일자 회사 자율공시 제2026-048호다. S6000·T1000과 10만 개 GPU급 계획, 고객과의 기술 연동 및 주문 수요 협의 단계가 같은 날 공개된 TechNode와 22:58 KST 발행으로 기록된 Unite.AI 보도 내용과 일치한다."
+        }
+      ],
+      "implications": [
+        "같은 모델을 다른 GPU 시스템에서 실행할 경우 칩 수 또는 순간 처리량만으로 전체 성능을 비교하기 어렵다. 모델 규모와 정밀도, 연결 토폴로지, 경쟁 시스템의 장치 수와 소비전력을 맞춰야 설치 비용과 운영 효율을 비교할 수 있다.",
+        "서버 규모의 고객 통합이 실제 주문과 장기 운영으로 이어지는지, 클러스터가 커질 때 통신 장애와 작업 재개를 어떻게 처리하는지가 상용 확장의 판단 지점이다."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "카운터포인트, AI 서버용 ASIC의 HBM 비트 수요 2028년 35배 전망",
+      "category": "국내 메모리·AI 인프라",
+      "collected_at": "2026-12-29T04:58:59.649Z",
+      "original_published_at": "2026-12-29T00:44:26.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNUxOaE9EN2F0UUcyWC1kR2pFdlJPekN2NjM4MlJqOHAxUzZ1bktQZ25CamU3NkctMjQwQnpjczhUU3BEYVhkal80RXN2ODVJMWJyQUNWN19GNENSV1dOMlRTTkhfM3F1dXBoZEpNR19NYUpoWjNUdlNRN0VSZw?oc=5",
+      "event_id": "counterpoint-ai-server-asic-hbm-bit-demand-2028-2026-12-29",
+      "event_first_published_at": "2026-12-29T09:44:26+09:00",
+      "event_evidence_url": "https://counterpointresearch.com/ko/insights/samsung-sk-hbm-capacity-asic",
+      "selection_tier": "primary",
+      "main_points": [
+        "카운터포인트리서치는 AI 서버의 주문형 가속기에 탑재되는 HBM 수요가 비트 기준으로 2028년에 2024년의 약 35배에 이를 것으로 전망했다. 이 전망은 AI 서버용 ASIC에 투입되는 메모리 용량을 합산한 것으로, 2028년 세대별 구성에서는 HBM3E가 56.3%, HBM4가 22.1%, HBM4E가 15.6%를 차지할 것으로 봤다.",
+        "조사기관은 대화나 문서의 길이가 길어질수록 추론 과정에서 모델이 이전 정보를 재사용하기 위한 키·값 캐시가 커진다고 설명했다. 에이전트가 한 요청에 여러 차례 추론을 반복하는 서비스에서는 메모리 전송과 저장 용량 요구가 함께 커질 수 있다고 분석했다."
+      ],
+      "importance": [
+        "대형 클라우드의 자체 ASIC 확대가 HBM 공급망에 별도의 수요를 만든다는 전망이다. 동시에 HBM3E가 여전히 과반을 차지할 것으로 보는 등, 차세대 제품 전환 속도는 고객이 필요로 하는 용량과 검증된 시스템 구성에 따라 달라질 수 있음을 보여준다."
+      ],
+      "sources": [
+        {
+          "title": "삼성·SK HBM, 다음 승부처는 '용량'…ASIC 수요 35배",
+          "publisher": "카운터포인트리서치",
+          "published_at": "2026-12-29",
+          "url": "https://counterpointresearch.com/ko/insights/samsung-sk-hbm-capacity-asic",
+          "verification": "public_primary",
+          "verified_at": "2026-12-30T00:51:19Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "원문에 서울 2026년 12월 29일로 표시된다. Daily Desk의 카운터포인트 원문 기사 메타데이터는 29일 09:44:26 KST 공개를 기록했고, 연합뉴스 29일 10:32 KST 공개 본문에서 같은 기준연도와 35배 전망을 대조했다."
+        },
+        {
+          "title": "주문형 칩 HBM 수요, 2028년까지 35배↑…다음 승부처는 '용량'",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-29T10:32:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261229065300003",
+          "verification": "full_text",
+          "verified_at": "2026-12-30T00:51:19Z"
+        }
+      ],
+      "implications": [
+        "동일한 대역폭에서도 가속기가 한 번에 담을 수 있는 모델 가중치와 캐시의 양이 달라지면 처리 가능한 요청 수와 칩 간 데이터 이동 비용이 달라진다. 가속기 고객에게 적층당 용량, 전력, 패키지당 비용을 함께 비교할 이유가 커진다.",
+        "장문맥 추론을 효율화하는 캐시 압축, 메모리 계층화, 요청 스케줄링이 확산되면 필요한 HBM 용량의 크기도 달라질 수 있다. 해당 시장 전망의 실현 여부는 실제 ASIC 배치량과 칩당 메모리 탑재량을 함께 봐야 판단할 수 있다."
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "당일 최신 실제 저장 02:55 KST, 09:20·09:27 결과 미확인. 수집 출처 43 ok, 2 empty(mobilint-global, nipa-ai-chip), failed 기록 0. 디딤의 한림대 공급 수주와 GPNPU 시연을 비교했다. 하이퍼엑셀 태국 실증·양산은 전일 게재와 겹치고, 양사 신규 회동·출하 계약이 더 확인되지 않았다. 인텔리빅스·모빌린트는 기존 협력과 재난안전 실증의 재보도 여부를 점검했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "당일 최신 실제 저장 02:55 KST, 09:20·09:27 결과 미확인. 수집 출처 43 ok, 2 empty(mobilint-global, nipa-ai-chip), failed 기록 0. NIPA의 GPU 임차 운영기관 공모는 12월 24일 게시 및 25일 기게재다. IITP 공고 목록 직접 접근이 제한돼 대학 산학협력단의 IITP 기획후보과제 공시를 대조했다. 한양대 개소는 9월 17일 원발표이며 광주 NPU 전용센터 국비 보도는 12월 3일이었다. 나우로보틱스 성과 공개는 12월 22일 행사였다. 지역 테스트베드·포항TP·한동대 성과 사례를 비교했으며, 선정할 새 NPU 조달이나 K-Perf 연계 도입 사실은 확인하지 못했다. 용인 2차 변경 고시 보도는 이번 조성계획의 구체적인 진전으로 선정했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "당일 최신 실제 저장 02:55 KST, 09:20·09:27 결과 미확인. 수집 출처 43 ok, 2 empty(mobilint-global, nipa-ai-chip), failed 기록 0. 메타·크럭스 TPU 용량 보도와 무어스레드 실제 공개를 각각 선정했다. 샤오펑 3자 협약은 영문 발표 전 28일 10:40 KST에 이미 공개돼 48시간 보완 후보로 비교했다. 국내 기업 협력은 하이퍼엑셀의 해외 실증 및 생산 파트너십을 회사 발표와 대조했고 전일과 같은 사건이었다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "당일 최신 실제 저장 02:55 KST, 09:20·09:27 결과 미확인. 수집 출처 43 ok, 2 empty(mobilint-global, nipa-ai-chip), failed 기록 0. vime은 후속 블로그의 주요 기능·수치가 29일 00:12 KST GitHub 릴리스에 이미 실렸고, 영상 추론 MAGI-2 지원은 전일 선정 이슈와 비교했다. 노타 ICLR 보도는 최초 보도가 28일 저녁으로 확인됐다. 디딤과 GPNPU에서 새 배포·이기종 구성이 확인됐다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "당일 최신 실제 저장 02:55 KST, 09:20·09:27 결과 미확인. 수집 출처 43 ok, 2 empty(mobilint-global, nipa-ai-chip), failed 기록 0. AI ASIC 메모리 수요 구조와 용인 산단 기업 이전 및 생활용수의 실행 단계를 선정했다. KIEP 전력·용수 보도는 12월 9일 발간 자료 재인용이다. 춘천 수열클러스터는 26일 평가통과 후 입주협약 대상자 발표를 비교했으나 확인한 용량·참여사·사업규모는 기게재 수치와 같았다. 주하이 후공정 프로젝트는 계획 단계로 비교했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "클라우드 운영사의 실제 리벨리온 NPU 기술검증과 대학 공급 사업 수주, 배포 과정의 설정·튜닝 문제를 함께 확인했다."
+      },
+      {
+        "article_number": 2,
+        "reason": "국내 GPU·NPU 설계 협업이 FPGA로 구현된 기술적 이정표이며, 엣지의 데이터 이동과 모델 변경 비용을 함께 비교할 수 있다."
+      },
+      {
+        "article_number": 3,
+        "reason": "사업장 이전부지와 생활용수 계획이 인허가에 반영된 실행 단계다. 조성공사와 기업 이전을 함께 살필 수 있다."
+      },
+      {
+        "article_number": 4,
+        "reason": "메타와 구글 계열 TPU 용량 조달에 관한 취재 및 중간 공급 주체를 처음 확인해 대체 가속기 시장과 금융 구조를 평가할 수 있다."
+      },
+      {
+        "article_number": 5,
+        "reason": "개발자대회 실제 공개에서 GPU·서버·C256이 결합된 구성을 확인했고, 공시에서 고객 협의와 10만 개 GPU 설계 구상의 단계를 대조했다."
+      },
+      {
+        "article_number": 6,
+        "reason": "개별 제품 출시를 넘어 주문형 가속기와 추론의 메모리 구성 변화에 대한 정량 전망이다. 기준연도와 적용 범위를 원문과 연합뉴스에 대조했다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "HyperAccel to Showcase Samsung 4nm LPU 'Bertha 500' at CES 2027, Advancing Toward Full-Scale Production in 2027",
+        "url": "https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html",
+        "reason": "태국 실증과 2027년 3분기 생산 계획은 12월 29일 회차에 게재했다."
+      },
+      {
+        "title": "나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용 휴머노이드 상용화 추진",
+        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50315",
+        "reason": "기사 본문에서 12월 22일 과기정통부 성과공유회에서 제품을 전시하고 기술 내용을 발표한 사실을 확인했다."
+      },
+      {
+        "title": "과기정통부, 한양대에 ‘AI반도체 혁신연구소’ 개소...‘K-AI 반도체 풀패키지’ 인재 양성 박차",
+        "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3187785&sCode=user",
+        "reason": "아카이브 수집일 표기와 달리 과기정통부 최초 발표·개소 시점은 9월 17일이다."
+      },
+      {
+        "title": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+        "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+        "reason": "Ascend 지원과 분산 롤아웃 처리량 등 핵심 사실은 29일 00:12 KST 릴리스에 포함돼 48시간 보완 후보다."
+      },
+      {
+        "title": "Xpeng announces new external supply partnership for chip unit following spin-off report",
+        "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/",
+        "reason": "영문 기업 발표에 앞선 중국 현지 첫 보도는 12월 28일 09:40 중국시간이다. 세 회사의 기본협약을 확인했으나 24시간 우선 후보를 선정했다."
+      },
+      {
+        "title": "KIEP ＂AI 데이터센터 경쟁, 전력·용수 인프라로 이동＂… 韓 기반시설 해법은?",
+        "url": "https://www.ilyoweekly.co.kr/news/newsview.php?ncode=1065599819763740",
+        "reason": "공개 보고서 첫 발행일은 12월 9일이고 인용한 전력·용수 분석도 해당 보고서에 있다."
+      },
+      {
+        "title": "SK hynix starts HBM4E mass production months ahead of Samsung's reported March target",
+        "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+        "reason": "8단 HBM4E 양산 사실을 12월 27일 게재했다. 재보도에서 확인된 같은 생산 전환을 반복하지 않았다."
+      }
+    ],
+    "count_reason": "24시간 우선 구간에서 공급 수주와 팹리스 공동 시연, 국내 산업단지 계획 변경, 글로벌 대체 칩 구매와 시스템 확장, ASIC의 메모리 수요 구조를 보여주는 독립 이슈 6건을 선정했다. 48시간 보완 후보와 기게재 후속 보도는 이 회차의 건수를 늘리는 데 사용하지 않았다.",
+    "company_overlap_review": "선정 기사에 같은 중심 기업집단의 중복은 없다. 삼성전자는 3번 산단의 입주 예정 기업이자 6번 업계 배경이다. 각각 국토부의 계획 변경과 카운터포인트의 시장 전망으로 사건과 주체가 다르다. 4번 엔비디아는 고객 조달 보도의 중심이며 5번에서는 시스템 성능 비교의 맥락이다.",
+    "candidate_counts": {
+      "discovered": 3543,
+      "time_eligible": 2291,
+      "independent_events": 8,
+      "verified": 8,
+      "selected": 6,
+      "basis": "12월 아카이브 369개 조각의 36,862건 전체에서 해당 72시간 수집 구간 기록 3,597건과 고유 기사 링크 3,542건을 확인했다. 원 보도 표시시각 기준 48시간 적합 고유 링크 2,290건 중 24시간 구간은 939건이다. 직접 검색에서 아카이브에 없는 vime 공식 릴리스 1건을 별도 후보로 검증했다. 다른 공개 근거는 기존 아카이브 후보의 교차확인에 사용했다. 시의성과 공개 근거를 확인한 독립 사건은 선정 6건과 vime·샤오펑 보완 후보 2건이다. 단위는 용인 산단 면적 ㎡ 및 용수 하루 ㎥, C256의 장치 개수, HBM의 2024년 대비 2028년 비트 기준으로 원문과 대조했다."
+    },
+    "history_review": {
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-29",
+      "checked_dates": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "note": "12월 16~29일 실제 확정 원고 14개, 기사 84건의 제목·주요 사실·출처·사건 ID를 대조했다. 하이퍼엑셀 실증, 호남 산단 입주협약과 장성 데이터센터, 영상 추론 MAGI-2, GPU 임차 운영기관 공모 재보도에 새로 선정할 사실이 있는지 확인했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 16일 리벨리온의 공공 공급 성과, 24일 금융권 도입과 비교했다. 디딤과 한림대 관련 공급 사업 및 클라우드 설정 검증은 수요처와 공급 형태가 다른 사건이다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 22일 딥엑스 공정·메모리 IP 협력 및 29일 하이퍼엑셀의 별도 추론칩 실증과 비교해 설계 주체, 공유 SRAM 구조, FPGA 시연이 독립적이다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 23일과 29일 호남권 산단 지정·입주협약 이슈와 비교했다. 지역, 승인 주체, 대상 사업과 구체적 변경 내용이 다른 사건이다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 23일 Ironwood TPU의 SGLang 서빙 실험과 26일 공개 연산협력의 계획 용량 집계는 각각 기술 실험과 집계다. 이번 취재가 다룬 크럭스 AI·메타 용량 조달과는 사건이 다르다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 17일 하이곤 DCU와 27일 중국 정부의 클러스터 정책에 이어 확인했으나, 무어스레드 신제품과 C256의 실제 행사 공개는 별도 사건이다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 27일 SK하이닉스 8단 HBM4E 양산 건과 구별된다. 이번 건은 모든 AI 서버용 ASIC의 2024년 대비 2028년 비트 수요와 제품 세대 구성에 관한 새 전망이다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "디딤 한림대 리벨리온 공급 12월 29일, 인텔리빅스 모빌린트 안전 AI, DFC GPNPU 첫 시연, 국내 NPU 퓨리오사 리벨리온 매출·실증",
+          "official_sources": "https://hyperaccel.ai/company/newsroom/ 및 https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html",
+          "result": "디딤의 한림대 공급 수주와 GPNPU 시연을 비교했다. 하이퍼엑셀 태국 실증·양산은 전일 게재와 겹치고, 양사 신규 회동·출하 계약이 더 확인되지 않았다. 인텔리빅스·모빌린트는 기존 협력과 재난안전 실증의 재보도 여부를 점검했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "과기정통부 NIPA IITP 2026-12-29 AI반도체·GPU 공고, 광주 대구 전남 경남 지방의회 테크노파크 NPU 국비·실증·도입·조달, K-Perf NPU 도입, 포항TP AX랩 12월 29일",
+          "official_sources": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3187785&sCode=user / https://www.nipa.kr/home/2-2?tab=1 / https://www.kookje.ac.kr/sanhak/index.php?idx=786&mode=view&pCode=projectguide&pg=1 / https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172520/view",
+          "result": "NIPA의 GPU 임차 운영기관 공모는 12월 24일 게시 및 25일 기게재다. IITP 공고 목록 직접 접근이 제한돼 대학 산학협력단의 IITP 기획후보과제 공시를 대조했다. 한양대 개소는 9월 17일 원발표이며 광주 NPU 전용센터 국비 보도는 12월 3일이었다. 나우로보틱스 성과 공개는 12월 22일 행사였다. 지역 테스트베드·포항TP·한동대 성과 사례를 비교했으며, 선정할 새 NPU 조달이나 K-Perf 연계 도입 사실은 확인하지 못했다. 용인 2차 변경 고시 보도는 이번 조성계획의 구체적인 진전으로 선정했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "Reuters Nvidia AMD Google TPU 2026-12-29, Moore Threads S6000 T1000 C256 MUSA 자율공시, XPENG XENITH SENIOR AUTO JOYNEXT, 글로벌 가속기 한국 협력 회동 반도체",
+          "official_sources": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF / https://www.mthreads.com/news/366 / https://www.xpeng.com/news/xenith-senior-auto-joynext-partnership",
+          "result": "메타·크럭스 TPU 용량 보도와 무어스레드 실제 공개를 각각 선정했다. 샤오펑 3자 협약은 영문 발표 전 28일 10:40 KST에 이미 공개돼 48시간 보완 후보로 비교했다. 국내 기업 협력은 하이퍼엑셀의 해외 실증 및 생산 파트너십을 회사 발표와 대조했고 전일과 같은 사건이었다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "2026년 12월 29일 vLLM SGLang ROCm CUDA runtime inference accelerator, vime v0.4.0 GitHub release, 노타 ICLR GPU 메모리, GPU NPU 통합 DFC",
+          "official_sources": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0 / https://github.com/vllm-project/vime/releases/tag/v0.4.0 / https://vllm.ai/blog/2026-12-29-magi2-day0",
+          "result": "vime은 후속 블로그의 주요 기능·수치가 29일 00:12 KST GitHub 릴리스에 이미 실렸고, 영상 추론 MAGI-2 지원은 전일 선정 이슈와 비교했다. 노타 ICLR 보도는 최초 보도가 28일 저녁으로 확인됐다. 디딤과 GPNPU에서 새 배포·이기종 구성이 확인됐다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "용인 49만㎡ 기업이전단지 산업단지계획 2차 변경, 12월 29일 AIDC 전력 금융·인허가, HBM 적층 용량 35배, Zhuhai Advanced Packaging RMB 15 billion",
+          "official_sources": "https://counterpointresearch.com/ko/insights/samsung-sk-hbm-capacity-asic / https://www.kiep.kr/galleryDownload.es?bid=0005&list_no=12734&seq=1 / https://www.yongin.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1020&q_bbscttSn=20241227134613171",
+          "result": "AI ASIC 메모리 수요 구조와 용인 산단 기업 이전 및 생활용수의 실행 단계를 선정했다. KIEP 전력·용수 보도는 12월 9일 발간 자료 재인용이다. 춘천 수열클러스터는 26일 평가통과 후 입주협약 대상자 발표를 비교했으나 확인한 용량·참여사·사업규모는 기게재 수치와 같았다. 주하이 후공정 프로젝트는 계획 단계로 비교했다."
+        }
+      },
+      "alternative_sources": "매일경제의 첫 디딤 기사에서 접근이 제한된 본문은 당일 동일 인터뷰의 공개 후속 기사와 데이터투자 공개 본문에서 수주·기술검증 사실을 대조했다. 용인시 최신 고시 원문은 직접 열람하지 못해 고시 승인과 두 시설을 전한 머니투데이와 복수 지역 보도를 대조했다. 무어스레드는 기업 공시 PDF, Wccftech 및 TechNode로 발표와 사업 단계를 교차검증했다. 당일 NIPA AI칩 검색의 빈 응답은 NIPA 사업공고, 과기정통부, 대학의 IITP 공시 재게시로 보완했다."
+    }
+  }
+}
