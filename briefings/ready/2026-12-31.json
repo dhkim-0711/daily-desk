@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2026-12-31",
+  "cutoff_at": "2026-12-31T09:30:00+09:00",
+  "window_start": "2026-12-30T09:30:00+09:00",
+  "created_at": "2026-12-31T00:47:42Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "BNK금융, 퓨리오사AI 레니게이드 탑재 서버를 도입하고 외부 인터넷과 분리된 내부 AI 환경 구축",
+        "문서 요약·자료 분석·보고서 작성에 적용하고 기존 연산 환경과 업무별로 나눠 운영할 계획"
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "과학기술관계장관회의, 2027년 첨단 GPU 3만3,000장 규모 배분계획 의결",
+        "산·학·연과 정부 AI 사업에 각각 1만 장 배분 계획, 저활용 과제 회수·재배분 절차 정례화"
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "엘리스그룹, 부산 명지녹산 산단 엣지센터에 H200 GPU 32장·국산 NPU 144장 배치",
+        "산단 중소·중견 제조기업이 공동 이용할 추론·학습 서비스를 2027년 2월 시작할 계획"
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "전남광주통합특별시, 438만 평 호남 산단 토지이용계획안과 환경평가 범위 공개",
+        "군공항 일원에 생산시설 224만5,000평을 배치하고 주변에 협력기업·연구·주거 용지를 두는 안 제시"
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "산업은행, 반도체·AI 데이터센터·피지컬 AI 전후방 기업 대상 4조원 규모 특별대출 출시 계획",
+        "2027년 1월 4일 출시 예정으로 중소·중견기업 최대 1.40%p 우대, 지역 성장엔진 전용 대출은 별도 2조원 규모"
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "NRG, 텍사스 AI 데이터센터에 약 1GW를 공급하는 15년 전력구매계약 체결",
+        "총 32억 달러 규모로 예상하는 1.2GW 가스발전소와 데이터센터 병설 추진, 200MW는 계통 공급 가능"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "BNK금융, 퓨리오사AI NPU 서버 도입…내부 문서 업무에 적용",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-30T06:48:15.540Z",
+      "original_published_at": "2026-12-30T04:08:32.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZU5iVlJiMDhmQTlXX0dTQTZ2aDFPOUNfSGExZlg1MFhkLVJ1eHE2bE1ncHVKVlptR0w0ZF9jZ3VXbjRJVk9obGZwNU9EamNMVkt4NWVn?oc=5",
+      "event_id": "msit-finance-domestic-npu-adoption-roundtable-2026-12-23",
+      "event_first_published_at": "2026-12-30T13:08:32+09:00",
+      "event_evidence_url": "https://zdnet.co.kr/view/?no=20261230130831",
+      "selection_tier": "primary",
+      "main_points": [
+        "BNK금융그룹은 퓨리오사AI의 레니게이드(RNGD)를 탑재한 서버를 도입했다고 30일 밝혔다. 지난 23일 과학기술정보통신부 금융권 간담회에서 공개된 구매 추진에 이어, 회사는 실제 서버 도입과 내부 환경의 구성 및 적용 업무를 설명했다.",
+        "임직원이 외부 인터넷과 분리된 내부 시스템에서 문서를 요약하고 자료를 분석하거나 보고서를 작성할 수 있도록 했다. 답변을 뒷받침하는 자료를 확인하는 기능도 마련했으며, 프로그램 개발과 테스트에 AI를 활용하는 방안도 추진한다."
+      ],
+      "importance": [
+        "금융사 내부 문서를 다루는 여러 업무에 데이터센터용 국산 NPU를 연결한 사례다. 칩을 고르는 단계에서 나아가 외부망 분리, 내부 지식 연결, 기존 연산 환경과의 역할 분담을 실제 도입 과정에서 살펴볼 수 있게 됐다."
+      ],
+      "implications": [
+        "업무별 전환 범위를 판단하려면 문서 처리량과 응답시간, 답변이 인용한 근거의 정확도, 장애 대응과 모델 갱신에 드는 운영 비용을 함께 볼 필요가 있다. 문서 분석에 사용한 조건을 여신이나 고객 서비스에 그대로 적용할 수 있는지는 각 업무의 데이터와 통제 요건에 따라 달라진다.",
+        "국산 가속기 공급사에는 폐쇄망에서 모델 이식과 유지보수를 지원할 수 있는지가 금융 고객을 넓히는 관건이다. 수요기관은 내부 문서 업무와 기존 GPU 업무를 나눠 운영한 뒤 실제 성능과 관리 부담을 비교할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "BNK금융, 국산 AI 반도체 서버 도입… 퓨리오사AI ‘레니게이드’ 적용",
+          "publisher": "지디넷코리아",
+          "published_at": "2026-12-30T13:08:32+09:00",
+          "url": "https://zdnet.co.kr/view/?no=20261230130831",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        },
+        {
+          "title": "금융권 AI, 외산 반도체 벗어나 국산으로… BNK금융 첫 도입",
+          "publisher": "아시아경제",
+          "published_at": "2026-12-30T13:23:00+09:00",
+          "url": "https://view.asiae.co.kr/article/2026123013235658189",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "정부, 2027년 GPU 3만3,000장 규모 배분계획 의결",
+      "category": "정부·공공기관 공식자료",
+      "collected_at": "2026-12-30T11:48:13.089Z",
+      "original_published_at": "2026-12-30T09:27:31.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzk3WjBnRTVJcjJiME45bEtUS29LNV9ZcHF3b2h4NGtSamZpOExaMXdudkY5OGZNd0xGZkRWN1hYRTVmemg4am8wZ3FUVDJVc0NJTHZxYW83dDhSbmI0RjljVDJGcFRkQmRuZUd2Rl9Cb1JVcTNLcHM5Tkl3d3hJUFlXWFZGWGNkaVE?oc=5",
+      "event_id": "msit-government-gpu-allocation-plan-2027-2026-12-30",
+      "event_first_published_at": "2026-12-30T16:00:00+09:00",
+      "event_evidence_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979053",
+      "selection_tier": "primary",
+      "main_points": [
+        "과학기술정보통신부는 30일 제17회 과학기술관계장관회의에서 2027년 정부 GPU 배분계획을 의결했다고 밝혔다. 계획은 B200 연산 성능 환산 기준 3만3,000장 규모다. 프론티어 AI·독자 AI 모델 개발에 1만3,000장, 정부 AI 사업과 산업계·학계·연구계에 각각 1만 장을 배분할 계획이다.",
+        "정부는 지원 과제의 데이터와 개발 환경 준비도를 살피고, 월평균 활용률이 20% 미만인 경우 소명과 전문가 심의를 거쳐 자원을 회수·재배분하는 절차를 정례화한다. 정부 AI 사업의 추론·서비스 수요는 국산 AI 반도체 활용 가능성도 점검하고 적용 가능한 사업은 실증 지원과 연계할 계획이다."
+      ],
+      "importance": [
+        "지난 운영기관 공모에서는 임차·운영을 맡을 기관을 모집했다. 이번 의결로 전체 확보분의 수요별 배분 방식과 낮은 가동률에 대응하는 절차가 구체화됐다."
+      ],
+      "implications": [
+        "실제 공급 효과를 판단할 때는 공고상 배분량과 장비 가동 시작일, 선정 기관의 사용 가능 기간과 배정 후 가동률을 함께 살펴야 한다. 데이터 승인이나 이식 지연이 있는 과제는 장비가 할당돼도 당장 사용하지 못할 수 있다.",
+        "정부 서비스 중 국산 가속기에 적합한 추론을 가려내려면 모델 호환성, 응답시간, 동시 요청, 장애 대응을 서비스 단위에서 확인할 필요가 있다. 학습 지원량과 실제 추론 이전 실적을 따로 보면 공용 인프라 확대가 국산 칩 수요로 이어지는 경로를 파악할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "정부, 내년 GPU 3만 3000장 배분…산·학·연·정부 AI 사업 지원",
+          "publisher": "대한민국 정책브리핑·과학기술정보통신부",
+          "published_at": "2026-12-30",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979053",
+          "verification": "public_primary",
+          "verified_at": "2026-12-31T00:47:37Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "제17회 과학기술관계장관회의 의결 결과를 전한 12월 30일자 과기정통부 정책뉴스다. 같은 3만3,000장 배분안과 활용률 기준을 30일 16:00 KST 머니투데이 공개 보도에서 확인했다."
+        },
+        {
+          "title": "정부 확보 GPU 3.3만장, 어디에 쓰이나…사용률 20% 미만은 회수",
+          "publisher": "머니투데이",
+          "published_at": "2026-12-30T16:00:00+09:00",
+          "url": "https://www.mt.co.kr/tech/2026/12/30/2026123009571730845",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "부산 명지녹산 산단 엣지센터, 국산 NPU 144장 배치…2월 서비스 계획",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-30T06:48:15.540Z",
+      "original_published_at": "2026-12-30T02:34:29.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQjJNc3l3U2w1NFFLaWVQWkJFUmkxdTlreWpJUWotYUZMSzN2UFpwb252WWhiUmRYc045eWV6NzRRRThaem0zd3B1S0VUVmNCOUtGSU5IeWdqSUxGX0F2NFNybU1jZ9IBakFVX3lxTFBGc3U3alVMeHdCTmZ5cGhxNjR3VFBuM2IxV0NEQ09VdERBdFBFVHBtWWVXQV9OZl9WY3Vqa1hHMGtIb3NqUV8zVmFOZUxjcEswSGhZcTZhX2RlU2lSVC1wbTI0emxyLVlicVE?oc=5",
+      "event_id": "elice-noksan-edge-aidc-hardware-service-details-2026-12-30",
+      "event_first_published_at": "2026-12-30T09:00:00+09:00",
+      "event_evidence_url": "https://www.vtimes.kr/news/articleView.html?idxno=56874",
+      "selection_tier": "supplement",
+      "main_points": [
+        "엘리스그룹의 부산 명지녹산 국가산업단지 엣지 AI 데이터센터에 엔비디아 H200 GPU 32장과 국산 NPU 144장이 설치됐다. 산업통상부와 한국산업단지공단의 시범사업으로 조성한 센터는 28일 개소식을 열었고, 30일 공개된 보도에서 장비 구성과 정식 서비스 일정이 구체화됐다.",
+        "센터는 대규모 학습과 모델 검증에 GPU를 쓰고, 제조현장의 실시간 추론이나 상시 서비스에는 국산 NPU를 활용하도록 설계했다. 정식 서비스는 2027년 2월 시작할 계획으로, 조선·해양·금속 분야 등의 산단 입주기업은 자체 장비를 구축하지 않고 공용 자원을 이용할 수 있게 된다."
+      ],
+      "importance": [
+        "산업단지 공동 인프라에 국산 NPU가 일정 규모로 배치되고, GPU와 할 일이 구분됐다. 개별 제조기업이 장비를 사들이기 어려운 상황에서 현장 데이터를 다루는 여러 기업의 추론 수요를 한 센터가 묶어 제공하는 모델이다."
+      ],
+      "implications": [
+        "공동 활용이 정착하려면 기업의 영상 검사와 설비 이상 감지처럼 응답시간과 데이터 반출 요건이 다른 작업을 각 가속기에 적절히 배정할 수 있어야 한다. 장비 배치 수량과 별개로 실제 이용 기업 수, 예약 대기시간, NPU에서 안정적으로 구동한 모델이 운영 성과를 설명한다.",
+        "후속 산단이 같은 방식의 센터를 추진할 경우 제조 서비스의 월별 이용 패턴과 업체별 운영비가 적정 용량과 과금 방식의 근거가 될 수 있다. 현장 가까이 추론을 배치했을 때 지연과 데이터 이동이 얼마나 줄어드는지도 비교할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "엘리스그룹, 전국 1호 산업단지 엣지 AIDC 구축 완료",
+          "publisher": "벤처타임즈",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "url": "https://www.vtimes.kr/news/articleView.html?idxno=56874",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        },
+        {
+          "title": "엣지 AIDC 개소식 개최",
+          "publisher": "산업통상부",
+          "published_at": "2026-12-28",
+          "url": "https://www.motir.go.kr/kor/article/ATCLb41cda0c5/29500/view",
+          "verification": "public_primary",
+          "verified_at": "2026-12-31T00:47:37Z"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "호남 반도체산단 토지이용안 공개…그린벨트 해제 절차 착수",
+      "category": "반도체 클러스터·정책 실행",
+      "collected_at": "2026-12-30T02:16:42.116Z",
+      "original_published_at": "2026-12-30T01:06:01.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41SHU3cmJtQlR2czREVklTaWlXeG1kRTNneEFMakxzZEh0WmdidGRhMktXT0dVYUdBSWtCM3Q0YkdaMzNtMTdOZWdSVkJsT1JaUDRMYXFfMnZEV21nNGRUdtIBYEFVX3lxTE41SHU3cmJtQlR2czREVklTaWlXeG1kRTNneEFMakxzZEh0WmdidGRhMktXT0dVYUdBSWtCM3Q0YkdaMzNtMTdOZWdSVkJsT1JaUDRMYXFfMnZEV21nNGRUdg?oc=5",
+      "event_id": "honam-semiconductor-cluster-designation-power-water-schedule-2026-12-22",
+      "event_first_published_at": "2026-12-30T10:06:01+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261230051400054",
+      "selection_tier": "primary",
+      "main_points": [
+        "전남광주통합특별시는 30일 호남권 반도체 첨단국가산단 토지이용계획안을 공개했다. 약 438만 평 중 224만5,000평의 생산시설 용지를 군공항 일원에 배치하고, 주변 확장부에는 협력업체와 연구시설, 배후 주거 용지를 두는 안이다.",
+        "통합시는 개발제한구역 해제를 위한 도시관리계획 변경 절차에 착수했다. 전략환경영향평가와 기후변화영향평가에서 다룰 항목과 범위를 공개했으며, 후속으로 평가서 초안 공람과 주민 의견 수렴을 진행할 계획이다."
+      ],
+      "importance": [
+        "산단의 지정 일정과 입주협약 추진에 이어 생산과 공급망, 주거 기능의 배치가 구체화됐다. 대형 팹의 건설 일정과 협력업체 부지 공급을 연결하는 데 필요한 환경·토지 절차도 드러났다."
+      ],
+      "implications": [
+        "생산시설 주변에 협력업체와 연구시설을 배치할 경우 공급과 기술지원의 이동시간을 줄일 여지가 있다. 실제 집적 효과는 협력업체 입주 기준과 분양 일정, 연구시설 이용 주체가 어떻게 정해지는지에 달려 있다.",
+        "사업 일정은 환경평가에서 필요한 수질·습지 조사가 어떤 조치로 이어지는지, 개발제한구역 해제와 산업용수·전력 공급 시기가 맞물리는지에 영향을 받는다. 계획에 담긴 면적과 기업이 실제 확보한 부지는 단계별로 구분해 볼 필요가 있다."
+      ],
+      "sources": [
+        {
+          "title": "호남 반도체산단 토지이용계획안 공개…생산시설 224만평",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-30T10:06:01+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261230051400054",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        },
+        {
+          "title": "정부·통합시·기업이 함께 그린 호남 반도체산단 청사진",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-30T10:40:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261230065600054",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "산업은행, 반도체·AI데이터센터·피지컬 AI에 4조원 특별대출",
+      "category": "정부 NPU 정책·예산",
+      "collected_at": "2026-12-30T09:54:26.575Z",
+      "original_published_at": "2026-12-30T09:14:05.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10TWNwV04xN2NTM1dYWVU1OXJXS0UzQVFTc0RMLTNaX01Wa3FvVnpSc3VUcjdGNVZHb0hZWmtWdjB3RWVxTE1aMkpXbkhQUQ?oc=5",
+      "event_id": "kdb-4-trillion-mega-project-preferential-loans-2026-12-30",
+      "event_first_published_at": "2026-12-30T11:14:32+09:00",
+      "event_evidence_url": "https://stock.mk.co.kr/news/view/1225614",
+      "selection_tier": "primary",
+      "main_points": [
+        "한국산업은행은 반도체, AI 데이터센터, 피지컬 AI 관련 기업에 공급할 메가프로젝트 특별자금을 4조원 규모로 마련하고 2027년 1월 4일 신규 대출상품으로 출시할 계획이다. 직접 사업을 수행하는 기업과 전후방 가치사슬 기업도 지원 대상에 포함했다.",
+        "산업은행은 중소·중견기업에 최대 1.40%포인트의 우대금리를 적용할 예정이다. 별도의 5극 3특 성장엔진 특별자금은 지역별 전략산업 등을 지원하는 2조원 규모로 마련했다."
+      ],
+      "importance": [
+        "산업은행이 대형 프로젝트의 직접 시행자와 장비·부품·운영 관련 협력기업을 금융지원 대상으로 함께 설정했다. 대규모 시설투자가 시작되는 시점에 공급망 기업의 생산능력 확충이나 납품 준비에도 시설자금이 필요할 수 있어서다."
+      ],
+      "implications": [
+        "가속기와 시스템 공급기업에는 수요처 계약부터 부품 선구매와 장비 인도까지 자금 공백이 생길 수 있다. 어떤 시설투자가 실제 심사와 실행으로 연결되는지 보면 특별대출이 설비 공급망에 도달하는 범위를 확인할 수 있다.",
+        "대출 한도와 우대폭 외에 대출 만기, 담보 조건, 계약 이행에 따른 자금 집행 시기가 실제 조달 여건을 좌우한다. 기업 규모와 프로젝트 단계에 따른 승인·집행 내역이 공개되면 금융구조의 효과를 더 구체적으로 평가할 수 있다."
+      ],
+      "sources": [
+        {
+          "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+          "publisher": "매일경제",
+          "published_at": "2026-12-30T11:14:32+09:00",
+          "url": "https://stock.mk.co.kr/news/view/1225614",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        },
+        {
+          "title": "산은, '3대 메가프로젝트'에 4조원 지원…지역 특화산업에도 2조원",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-30T17:04:57+09:00",
+          "url": "https://www.newsis.com/view/NISX20261230_0003929982",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "미 NRG, AI 데이터센터에 15년 전력공급 계약…1.2GW 발전소 추진",
+      "category": "국내 AI 정책",
+      "collected_at": "2026-12-30T18:02:26.775Z",
+      "original_published_at": "2026-12-30T14:11:52.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTVUY0xkZ3VpZGRPbXhwTWdySktUcE0tYTVEWFhmTUZsbElsa2VzV1lQYzlEbHVOZXZqcUlCWlBPNmNyZXpVV0wxOW1kU2swQy1ydkJDeTBtd09GWTNubHk4SkNWT3B2WURCRDFpNlVDajUwaERQMjI5Q3Z2UWphag?oc=5",
+      "event_id": "nrg-texas-ai-campus-1gw-ppa-2026-12-30",
+      "event_first_published_at": "2026-12-30T12:30:00Z",
+      "event_evidence_url": "https://www.stocktitan.net/news/NRG/nrg-announces-power-purchase-agreement-and-development-of-1-2-gw-of-il1hxgcempmw.html",
+      "selection_tier": "primary",
+      "main_points": [
+        "미국 발전기업 NRG에너지는 텍사스의 대형 클라우드·AI 고객과 데이터센터 신규 부하 약 1GW를 담당하는 15년 전력구매계약을 체결했다고 30일 밝혔다. 고객 이름은 공개하지 않았으며, 지리적으로 가까운 도니 지역에 가스복합발전설비 두 기를 설치할 계획이다.",
+        "NRG는 발전용량을 합계 1.2GW로 설계하고 남는 200MW를 텍사스 전력망에 공급할 수 있도록 할 계획이다. 총 발전설비 투자 예상액은 32억 달러이며, 회사는 2029년 말 첫 발전기 가동과 2030년 초 전체 계약 용량 공급을 목표로 제시했다."
+      ],
+      "importance": [
+        "장기 구매계약을 근거로 발전소를 데이터센터와 함께 조성하는 구조다. 데이터센터 수요가 발전설비 신설의 계약 근거를 제공하면서 일부 용량을 지역 전력망에도 공급할 수 있게 설계했다."
+      ],
+      "implications": [
+        "AI 캠퍼스의 가동 일정은 장비 조달과 함께 발전설비 건설, 연료 확보, 계통 연계 일정에도 좌우된다. 전력 계약 기간이 길어질수록 발전원 투자와 고객의 연산 수요가 서로 어떤 위험을 부담하는지가 중요해진다.",
+        "직접 발전과 계통 전력을 결합하는 구조는 지역별 계통 여유, 발전 인허가, 대체 전원 비용에 따라 경제성이 달라진다. 운영 단계에서는 발전 용량과 데이터센터의 실제 소비전력, 배정된 여유분의 계통 활용이 별개 지표다."
+      ],
+      "sources": [
+        {
+          "title": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
+          "publisher": "NRG Energy·Business Wire",
+          "published_at": "2026-12-30T07:30:00-05:00",
+          "url": "https://www.stocktitan.net/news/NRG/nrg-announces-power-purchase-agreement-and-development-of-1-2-gw-of-il1hxgcempmw.html",
+          "verification": "public_reprint",
+          "verified_at": "2026-12-31T00:47:37Z"
+        },
+        {
+          "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+          "publisher": "Reuters",
+          "published_at": "2026-12-30T12:49:52Z",
+          "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+          "verification": "full_text",
+          "verified_at": "2026-12-31T00:47:37Z"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "당일 수집 실행 03:02, 05:12, 09:02 KST를 확인했다. 최신 아카이브 반영은 09:02:31 KST이며 09:20·09:27 결과 기록은 확인되지 않았다. 최신 실행은 44개 ok, 1개 empty(mobilint-global), failed 0이다. BNK금융은 23일 간담회 이후 서버 도입과 외부망 분리라는 구체적 변화가 확인됐다. 부산 산단은 줄곧 발표된 개소 사실에 더해 30일 공개된 장비 구성·서비스 개시 예정일을 비교했다. 딥엑스는 공식 뉴스룸에서 DX-Newton CES 소개가 앞서 발표된 것을 확인하고 제외했다. 모빌린트 해외 검색의 빈 응답은 기업명과 해외·조달·실증 키워드의 직접 검색으로 확인했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "당일 수집 실행 03:02, 05:12, 09:02 KST를 확인했다. 최신 아카이브 반영은 09:02:31 KST이며 09:20·09:27 결과 기록은 확인되지 않았다. 최신 실행은 44개 ok, 1개 empty(mobilint-global), failed 0이다. 과기정통부·NIPA의 의결 자료와 공고, IITP 신규 기획후보과제 공개 재게시, NIA 조달 사전규격을 분리 확인했다. GPU 배분계획 의결을 선정했고 NIA 범정부 NPU 사전규격은 28일 등록으로 확인했다. 부산 산업부·산단공 시범센터의 장비와 이용 일정, 광주 토지이용안과 환경평가 단계, 경북 포항TP 운영 실증, 지방의회·지역 국비·테스트베드 및 K-Perf 후속 구매를 검색했다. 새로 검증 가능한 K-Perf 연계 구매나 지방의회 NPU 개별 예산 확정은 찾지 못했다. IITP 당일 공고 본문은 직접 조회에서 확인되지 않아 확인 가능한 산학협력단 공시와 연계기관 자료까지 비교했다. 30일 AX원스톱바우처 공고는 GPU·IaaS 등 클라우드 인프라 국내 공급사 모집으로, 업체별 배정 결과는 아직 공고 내용에 없다. 같은 날 AI바우처는 자체 AI 솔루션 공급사 등록을 모집한다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "당일 수집 실행 03:02, 05:12, 09:02 KST를 확인했다. 최신 아카이브 반영은 09:02:31 KST이며 09:20·09:27 결과 기록은 확인되지 않았다. 최신 실행은 44개 ok, 1개 empty(mobilint-global), failed 0이다. 오라클 대출의 공급자 관련 The Information 보도를 로이터와 기존 공시 설명에 대조했다. 공개된 거래 식별 근거는 간접 확인 수준이며 48시간 보완 범위로 비교했다. 구글 생산 전망과 메타 TPU 임차 재보도는 전일 선정과 동일했다. 구글 TPU에서 이미지·영상 서빙을 하는 공개 기술 글과 이전 공개 버전을 대조했다. NRG의 전력 계약은 보도와 기업 발표문을 비교해 신규 계약으로 확인했다. 국내 기업의 신규 해외 협력은 딥엑스 CES·하이퍼엑셀 해외 실증의 공식 공개와 대조했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "당일 수집 실행 03:02, 05:12, 09:02 KST를 확인했다. 최신 아카이브 반영은 09:02:31 KST이며 09:20·09:27 결과 기록은 확인되지 않았다. 최신 실행은 44개 ok, 1개 empty(mobilint-global), failed 0이다. vLLM-Omni의 TPU 백엔드에 대해 공개 기술 글과 리포지토리의 시점을 대조했다. 아이에이클라우드는 통합운영과 전주 상용 구축이 10일 원보도 및 15일 성과 발표에 포함돼 있다. 17일 수행한 분산 추론의 결과는 따로 비교했다. SGLang MAGI-2와 기존 ROCm 설치 문서는 앞선 원고·공개일과 대조했다. TPU 플러그인은 12월 9일 공개 릴리스와 대조했다. 새 공식 글의 설정 예제를 확인했으나 핵심 백엔드 공개 자체는 이미 알려져 기사에서는 제외했다. 엘리스그룹의 GPU 학습·국산 NPU 추론 운영 설계를 선정했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "당일 수집 실행 03:02, 05:12, 09:02 KST를 확인했다. 최신 아카이브 반영은 09:02:31 KST이며 09:20·09:27 결과 기록은 확인되지 않았다. 최신 실행은 44개 ok, 1개 empty(mobilint-global), failed 0이다. 호남은 토지이용안·환경 절차 착수를, 산은은 전후방 포함 신규 특별대출을 비교했다. NRG는 발표문과 로이터 본문에서 전력구매계약 체결, 발전설비 투자 계획, 상업 가동 목표를 구분했다. 하이닉스 장비 취득은 공시 재게시로 규모와 DUV 구성을 대조했고, 기존 HBM 수요 전망의 반복 기사와 구별했다. 가이드북은 전력·인허가 정보 제공과 법·계약 변경을 구분했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "구매 추진에서 자체 서버 도입·망분리 환경 구축으로 단계가 변했고, 조직 내부의 구체적 사용 업무가 공개됐다."
+      },
+      {
+        "article_number": 2,
+        "reason": "기존 약 6,000장 임차기관 공모를 넘어 2027년 정부 GPU 전체 배분과 회수 기준, 국산 칩 활용 점검 방침이 정해졌다."
+      },
+      {
+        "article_number": 3,
+        "reason": "12월 28일 개소 사실과 구분되는 국산 NPU 설치 대수, GPU 역할 및 입주기업 서비스 일정이 공개됐다. 검증된 가까운 보완 시간대에서 실제 국내 수요를 보여준다."
+      },
+      {
+        "article_number": 4,
+        "reason": "기존 일정·입주협약에 더해 실제 환경평가 절차 착수 및 생산·협력기업·주거 용지배치가 공개됐다."
+      },
+      {
+        "article_number": 5,
+        "reason": "개별 프로젝트 기게재와 달리 반도체·AI 인프라 전후방 기업으로 적용되는 금융상품의 규모와 출시일, 우대 범위가 구체화됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "별도 장기계약이 발전설비 투자의 근거가 되는 사례로, 국내 정책금융·산단 인허가와 구별되는 신규 전력조달 사건이다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "NPU 기반 범정부 AI 공통기반 구현",
+        "url": "https://presignal.co.kr/p/s/R26BD00320264",
+        "reason": "NIA 사전규격의 실제 등록일은 12월 28일이다. 30일 보도에서 확인된 금액과 범위는 사전공개에 포함됐고 접수 완료·계약 공고로 단계가 바뀐 사실은 확인하지 못했다."
+      },
+      {
+        "title": "딥엑스, CES 2027서 '작은 칩이 움직이는 세상'…피지컬 AI 한눈에",
+        "url": "https://newsroom.deepx.ai/ko/news/deepx-ces-2027-physical-ai-preview",
+        "reason": "DX-Newton과 전시 주제는 기존 공식 발표 내용이다. 30일 기사는 예정된 시연 재소개이며 현장 시연이나 새로운 구매의 결과가 아니다."
+      },
+      {
+        "title": "아이에이클라우드, GPU에 국산 NPU 더해 데이터센터 전력효율 높인다",
+        "url": "https://www.mk.co.kr/news/it/12245855",
+        "reason": "포항TP GPU·NPU 통합 검증과 전주 구축은 10일 공개, 15일 성과공유회에서 소개했다. 17일 실시한 별도 분산 추론 시험 설명은 비교했으나 30일 처음 공개된 항목과 행사 공개분의 구분 근거를 충분히 확보하지 못했다."
+      },
+      {
+        "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+        "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+        "reason": "대출 한도는 기존 공시와 맞지만, 브로드컴과 오픈AI 칩의 연결은 취재원 보도에 의존한다. 앞선 48시간 범위의 거래 취재로 검토했고 당사자 발표와 계약 체결을 확인한 다른 인프라 후보를 우선했다."
+      },
+      {
+        "title": "SK하이닉스, ASML서 9.3조 규모 DUV 노광장비 도입…올해만 21조 베팅",
+        "url": "https://www.etnews.com/20261230000441",
+        "reason": "생산 대응을 위한 DUV 장비 취득 공시를 확인했다. 국내 NPU 도입 및 GPU 배분, 직접적인 전력조달 및 산업단지 집행 변화의 우선순위가 높았다."
+      },
+      {
+        "title": "정부, 외국투자가를 위한 '데이터센터 투자 가이드북' 발간",
+        "url": "https://www.yna.co.kr/view/AKR20261230165600003?section=industry%2Fall",
+        "reason": "가이드 발간은 비교했으나 핵심 변화는 기존 인허가·전력 절차의 안내다. 실제 신설 절차와 전력 계약의 진전을 우선했다."
+      },
+      {
+        "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+        "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+        "reason": "같은 플러그인 초기 버전이 12월 9일 이미 공개됐다. 공식 글의 설정 예제와 모델 목록을 검토했으나 신규 백엔드 출시로 볼 수 없어 이번 회차에서 제외했다."
+      },
+      {
+        "title": "국산 AI반도체 3사 나란히 혁신제품 지정…리벨리온·퓨리오사에이아이·딥엑스 공공시장 진입 시작",
+        "url": "https://www.jodaleconomy.com/news/articleView.html?idxno=2959",
+        "reason": "공개 기사 내용은 2025년부터 2026년 상반기까지의 혁신제품 지정 집계다. 새로운 지정일이나 구매계약이 확인되지 않았다."
+      }
+    ],
+    "count_reason": "24시간 신규 기사 5건에 48시간 내의 산단 국산 NPU 실제 배치·이용 일정 1건을 보완했다. 전체 GPU 배분계획, 금융권 도입, 용지·인허가, 대출 및 장기 전력 조달이 독립 사업이며 산단 실수요의 구체성이 다른 장비 및 반복 보도 후보보다 높았다.",
+    "company_overlap_review": "중심 기업집단이 중복되는 사례는 없다. 호남 산단 입주를 추진하는 반도체 기업과 산은 특별대출의 전후방 지원 범위가 산업 차원에서 연관되지만 두 기사의 새 사실은 토지이용안과 금융상품이다.",
+    "candidate_counts": {
+      "discovered": 4059,
+      "time_eligible": 2417,
+      "independent_events": 8,
+      "verified": 8,
+      "selected": 6,
+      "basis": "12월 월간 아카이브 385개 조각 38,402건을 모두 읽었다. 마감 전 72시간 이후 수집 기록 4,118건에서 고유 URL 4,059개를 확인했다. 원 보도 표시시각 기준 최근 48시간 적합 고유 URL은 2,417개, 24시간 적합 고유 URL은 1,129개다. 별도 검색에서 얻은 원문·공식자료는 기존 후보와 동일 사건의 검증에 사용해 수량에 추가하지 않았다. 시의성을 갖추고 공개 근거까지 확인한 정밀 비교 사건 8건은 선정 6건과 SK하이닉스 DUV 및 오라클 칩 금융 보도 2건이다. 정부 GPU는 B200 성능 환산 기준으로 1만3,000장과 1만 장씩 2개를 합산했다. NRG 예상 투자액 3.2 billion USD는 32억 달러, 0.2GW는 200MW다. 산은 4조원·2조원은 별도 상품이고 금리 우대 단위는 %포인트다."
+    },
+    "history_review": {
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-30",
+      "checked_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "note": "12월 17일~30일 실제 ready 14개 및 기사 85건의 제목, 핵심 사실, 사건 ID 및 검증 출처를 대조했다. BNK 서버 도입과 호남 산단 실행의 새 사실은 각각 이전 회차와 연결했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-24"
+        ],
+        "note": "12월 24일 금융 간담회 기사에서 BNK의 레니게이드 서버 구매 추진을 다뤘다. 같은 수요 건의 실제 도입과 내부 사용 범위가 확인됐다.",
+        "new_fact": "BNK금융이 레니게이드 서버를 도입하고 외부 인터넷 분리형 환경을 구축했다. 문서 요약·자료 분석·보고서 작성과 답변 근거 확인을 적용 업무로 공개했다.",
+        "evidence_url": "https://zdnet.co.kr/view/?no=20261230130831"
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 25일 게재는 임차·운용기관 공모를 다뤘다. 이번 의결은 전체 확보분의 배분 기준이어서 기존 입찰과 사건 및 정책 단계가 다르다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "동대구 H200 공동 인프라나 경북 제조 실증산단의 사업과 다른 수요처다. 산업부 12월 28일 자료에서 개소를 확인하고 30일 별도로 공개된 장비 배치와 서비스 시기를 이번 사건의 기준으로 삼았다."
+      },
+      {
+        "article_number": 4,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-23",
+          "2026-12-25",
+          "2026-12-29"
+        ],
+        "note": "23일 지정·전력·용수 일정, 25일 토지거래허가구역 조정, 29일 입주협약 추진을 모두 비교했다. 이번은 구체적 토지이용계획안과 그린벨트 해제 절차의 진전이다.",
+        "new_fact": "생산시설 224만5,000평 등 용지배치와 전략환경·기후변화영향평가 범위를 공개하고 개발제한구역 해제 절차에 착수했다.",
+        "evidence_url": "https://www.yna.co.kr/view/AKR20261230051400054"
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 29일 국민성장펀드의 망고부스트·천안 데이터센터 지원은 개별 승인 건이다. 이번 특별대출은 산은의 별도 일반 신청 상품이다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 21일 네이버 풍력 지분·PPA, 26일 미국 오하이오 데이터센터 금융 보도와 비교했다. 당사자, 입지, 발전원, 계약 기간 및 전력 공급 조건이 다르다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "12월 30 31 국산 NPU 리벨리온 퓨리오사 모빌린트 딥엑스 하이퍼엑셀 공급 실증, BNK금융 레니게이드 서버, 명지녹산 국산 NPU 144장, DX-Newton CES 2027",
+          "official_sources": "https://newsroom.deepx.ai/ko/news/deepx-ces-2027-physical-ai-preview / https://www.motir.go.kr/kor/article/ATCLb41cda0c5/29500/view",
+          "result": "BNK금융은 23일 간담회 이후 서버 도입과 외부망 분리라는 구체적 변화가 확인됐다. 부산 산단은 줄곧 발표된 개소 사실에 더해 30일 공개된 장비 구성·서비스 개시 예정일을 비교했다. 딥엑스는 공식 뉴스룸에서 DX-Newton CES 소개가 앞서 발표된 것을 확인하고 제외했다. 모빌린트 해외 검색의 빈 응답은 기업명과 해외·조달·실증 키워드의 직접 검색으로 확인했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "과기정통부 NIPA IITP 12월 30 31 국산 NPU GPU 조달 실증 공고, R26BD00320264, 광주 부산 대구 경북 경남 지방의회 테크노파크 예산 국비, K-Perf 도입, 산업부 산단 엣지 NPU",
+          "official_sources": "https://www.korea.kr/news/policyNewsView.do?newsId=148979053 / https://www.nipa.kr/home/totalSearch/result?curPage=1&srchText=gpu / https://www.kookje.ac.kr/sanhak/index.php?idx=786&mode=view&pCode=projectguide&pg=1 / https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795634 / https://presignal.co.kr/p/s/R26BD00320264 / https://www.nipa.kr/home/2-2/17072 / https://nipa.kr/home/2-2/17070",
+          "result": "과기정통부·NIPA의 의결 자료와 공고, IITP 신규 기획후보과제 공개 재게시, NIA 조달 사전규격을 분리 확인했다. GPU 배분계획 의결을 선정했고 NIA 범정부 NPU 사전규격은 28일 등록으로 확인했다. 부산 산업부·산단공 시범센터의 장비와 이용 일정, 광주 토지이용안과 환경평가 단계, 경북 포항TP 운영 실증, 지방의회·지역 국비·테스트베드 및 K-Perf 후속 구매를 검색했다. 새로 검증 가능한 K-Perf 연계 구매나 지방의회 NPU 개별 예산 확정은 찾지 못했다. IITP 당일 공고 본문은 직접 조회에서 확인되지 않아 확인 가능한 산학협력단 공시와 연계기관 자료까지 비교했다. 30일 AX원스톱바우처 공고는 GPU·IaaS 등 클라우드 인프라 국내 공급사 모집으로, 업체별 배정 결과는 아직 공고 내용에 없다. 같은 날 AI바우처는 자체 AI 솔루션 공급사 등록을 모집한다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "December 30 31 AI chip Nvidia AMD Google TPU, Broadcom Oracle 15.7 billion Jalapeno, NRG data center 1.2 GW, 12월 30일 국내 기업 글로벌 협력·공급",
+          "official_sources": "https://github.com/vllm-project/vllm-omni-torchtpu / https://www.sec.gov/edgar/search/ / https://newsroom.deepx.ai/ko/news/deepx-ces-foundry-physical-ai-panel",
+          "result": "오라클 대출의 공급자 관련 The Information 보도를 로이터와 기존 공시 설명에 대조했다. 공개된 거래 식별 근거는 간접 확인 수준이며 48시간 보완 범위로 비교했다. 구글 생산 전망과 메타 TPU 임차 재보도는 전일 선정과 동일했다. 구글 TPU에서 이미지·영상 서빙을 하는 공개 기술 글과 이전 공개 버전을 대조했다. NRG의 전력 계약은 보도와 기업 발표문을 비교해 신규 계약으로 확인했다. 국내 기업의 신규 해외 협력은 딥엑스 CES·하이퍼엑셀 해외 실증의 공식 공개와 대조했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "December 30 vLLM Omni Cloud TPU torchtpu image video, ROCm CUDA SGLang release, 아이에이클라우드 분산 추론 전주 포항테크노파크 공개일",
+          "official_sources": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu / https://github.com/vllm-project/vllm-project.github.io/commit/9ec234924da8d3947eb64a77cd17f29ac0966d0e / https://github.com/vllm-project/vllm-omni-torchtpu/blob/main/docs/ROADMAP.md / https://github.com/vllm-project/vllm/releases",
+          "result": "vLLM-Omni의 TPU 백엔드에 대해 공개 기술 글과 리포지토리의 시점을 대조했다. 아이에이클라우드는 통합운영과 전주 상용 구축이 10일 원보도 및 15일 성과 발표에 포함돼 있다. 17일 수행한 분산 추론의 결과는 따로 비교했다. SGLang MAGI-2와 기존 ROCm 설치 문서는 앞선 원고·공개일과 대조했다. TPU 플러그인은 12월 9일 공개 릴리스와 대조했다. 새 공식 글의 설정 예제를 확인했으나 핵심 백엔드 공개 자체는 이미 알려져 기사에서는 제외했다. 엘리스그룹의 GPU 학습·국산 NPU 추론 운영 설계를 선정했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "12월 30일 호남 224만평 환경평가 토지이용안, 산업은행 4조원 메가프로젝트, NRG Texas PPA, SK하이닉스 ASML DUV 9.3조, HBM 패키징 인터커넥트, 데이터센터 가이드북 12월 31일",
+          "official_sources": "https://www.kdb.co.kr/CHBIPR25N00.act?_mnuId=IHIHIR0089 / https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801172 / https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796146",
+          "result": "호남은 토지이용안·환경 절차 착수를, 산은은 전후방 포함 신규 특별대출을 비교했다. NRG는 발표문과 로이터 본문에서 전력구매계약 체결, 발전설비 투자 계획, 상업 가동 목표를 구분했다. 하이닉스 장비 취득은 공시 재게시로 규모와 DUV 구성을 대조했고, 기존 HBM 수요 전망의 반복 기사와 구별했다. 가이드북은 전력·인허가 정보 제공과 법·계약 변경을 구분했다."
+        }
+      },
+      "alternative_sources": "공개 브리핑과 기사 본문을 대조했다. The Information의 오라클 보도는 구독 제한으로 로이터 공개 본문과 공개 재배포를 검토했다. 지자체 고시의 직접 공개 원문은 확인하지 못해 연합뉴스의 동시 보도 두 건과 뉴시스 지방 보도로 계획 내용과 평가 단계를 대조했다. 기업 풀텍스트 접근이 제한된 경우 부산 사업은 산업부 자료·벤처타임즈·벤처스퀘어 등 공개 본문에서 운영 내용을 확인했다. IITP 공고는 산학협력단 공개 재게시로 교차확인했고 미확인 영역을 신규 공고 부재로 판단하지 않았다."
+    }
+  }
+}
