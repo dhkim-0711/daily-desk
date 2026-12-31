@@ -1,7 +1,464 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-31T06:46:25.610Z",
+  "updatedAt": "2026-12-31T07:04:10.824Z",
   "articles": [
+    {
+      "title": "S&P 500 Stock in Focus: Memory Chips and HBM Products Shape the Micron (NASDAQ:MU) Story - Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPekkyMTA0NVIySEhIX1hudzFhNjF1dEZvbU0zQTdNeUV5SDMxazlhbFl1SEZLLXh0c2g3OWNpbjFYeUNaNE9xYTk2UnV4ZUlnX0kySUZZNExWT24ycE52NV9ndnVjUmVhZ1d3cFNsTU9qQU14TEJWenJDbEluczBkY0tNeE5PTHpKYU8tbkhuREZHY3FPVjQzYUpzNDlnaU9lVHlpOUFCY3Q3Z081SVVLb1J0UU5fUjVIZk5oUnRBOHlOSUhBN2NYZg?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:19:00 GMT",
+      "summary": "S&P 500 Stock in Focus: Memory Chips and HBM Products Shape the Micron (NASDAQ:MU) Story &nbsp;&nbsp; Kalkine Media",
+      "outlet": "Kalkine Media",
+      "outletUrl": "https://kalkinemedia.com",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-24T17:57:14.028Z",
+      "lastSeenAt": "2026-12-27T01:25:54.307Z"
+    },
+    {
+      "title": "Chinese Firms Signed $512M for Banned Nvidia Chips: Report - NVIDIA (NASDAQ:NVDA) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk94cE1CdkFiWjQ2dk9UWENZUnJrdW00SVdxelpBSmNkZzNVRlZrQmNPdWpuRGdKMVNzcnRxdDVEblVKaUJabW51U3pqMjhwemVaeGpoYmdPYTk0MGxuWEM4WXExR1c0N25wbUV1X0lLa1djSER2RlFhNXl5bmpVT2htQTRPU2g5WmwwMjJGejJHbXlkTklacHROMkkxeTlkeG5UZ19RVUtKRE52aDNHZTIzaDRnNkFzZFRTMXRESmctcWU5SFNWeDUtTHo?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:17:15 GMT",
+      "summary": "Chinese Firms Signed $512M for Banned Nvidia Chips: Report - NVIDIA (NASDAQ:NVDA) &nbsp;&nbsp; Benzinga",
+      "outlet": "Benzinga",
+      "outletUrl": "https://www.benzinga.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-24T06:21:52.415Z",
+      "lastSeenAt": "2026-12-24T19:30:44.661Z"
+    },
+    {
+      "title": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcHoyVkV0UHJ6WHhuLUY2WV9SNnBFbGhIZmg1cjdaS3J0ZFVGdmo5ekpVSTAwN3NtQ1BaemZRX1Q0SzZKeGl0RDhZUDNuWDN2UXh1Z2lWTVRkT2Q4Y0lRaWxlNUQ4STROZC1Sb2RlU1dSaS14MF9CMk85Y3dxUkIwVFZpM3JHNk8wOUtaeW0zTjNmaEt0cDZ3bnFB?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:17:00 GMT",
+      "summary": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 22,
+      "firstSeenAt": "2026-12-26T06:11:22.464Z",
+      "lastSeenAt": "2026-12-26T06:28:13.287Z"
+    },
+    {
+      "title": "엔비디아 전량 매도한 버리, 브로드컴에 새 베팅 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55VWJoVlJRdlVDeV9URFQ2UHRSdEIyM1d3dWtqc1JWUWVHS0NMRWYyV1MyMENKLWFzQUhIMGN2Zkx1dVh0aURYcnJBQQ?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:15:28 GMT",
+      "summary": "엔비디아 전량 매도한 버리, 브로드컴에 새 베팅 &nbsp;&nbsp; 재경일보",
+      "outlet": "재경일보",
+      "outletUrl": "https://news.jkn.co.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-24T06:34:17.954Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "55세 미만 대한민국 대표 과학인은?···국가 미래 개척 기대주 - 헬로디디",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VN252a18yZVEwTUtlUm9SaFZpbWNRUTFIeFpiZlg1bUZiN25pTWpDZU5vQ3F2MGJDV3Vhc2JnOHd0NmxaclEzNTM5Vzc2STBNRl9lTHhZUDFTcURaQjJScVRUVUZqakR3N1E?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:15:00 GMT",
+      "summary": "55세 미만 대한민국 대표 과학인은?···국가 미래 개척 기대주 &nbsp;&nbsp; 헬로디디",
+      "outlet": "헬로디디",
+      "outletUrl": "https://www.hellodd.com",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 6,
+      "firstSeenAt": "2026-12-27T05:58:50.562Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "Anthropic’s AI Agent Empire Raises Alarm - varindia",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNEdSTTY1bnlLRTZiMlJZMVYwelM5MVBYOEd4RzVGZnh3LUJPdUotQWxiSkNxbzcyVjloR1RVZXBDRDRpTEo2S21pbGVva1B1X05VeWVuTTRjOG0tQkNNREZHZTdWOTZIakxncEFsX1E3MVluT0FlQ242dzdoMUJIaW1nNk4?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:14:48 GMT",
+      "summary": "Anthropic’s AI Agent Empire Raises Alarm &nbsp;&nbsp; varindia",
+      "outlet": "varindia",
+      "outletUrl": "https://www.varindia.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Arm"
+      ],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-24T06:21:52.415Z",
+      "lastSeenAt": "2026-12-24T17:57:14.028Z"
+    },
+    {
+      "title": "SK스퀘어, 日 소부장 스타트업 ‘엘레판테크’ 투자…AI 반도체 투자 확대 - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00N2tfc0VSRVlkeWNLdElKaFJJYTFLRzIxcEt0LWpMZzJlSDNaN0dZTElnQzBwSTR6ZVZUWWg1TWJBYTdMQWY5dzRWSGdGbUItY2s5TU1SUGJKMVZldDFMSw?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:11:58 GMT",
+      "summary": "SK스퀘어, 日 소부장 스타트업 ‘엘레판테크’ 투자…AI 반도체 투자 확대 &nbsp;&nbsp; 아시아경제",
+      "outlet": "아시아경제",
+      "outletUrl": "https://www.asiae.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-24T06:21:52.415Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "제논, 코스닥 신규 상장… 공모금액 140억8000만원 - 한스경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qeXFkUE93TElFeTY2QUJ1Y2lvTDEyaEJfOUVJdklBZkpVUlRmQV9WVnlmTnhKMWFsUWt1RU0yNUpQMWw2bFFOd2luQXh3YXZUT3BVeTNHYXBCenM1dmgtV09CbVE1cWN6ZGZmNtIBb0FVX3lxTFBJbnU1Q0xBNDFfVFpHRmxtX0s0NV9KZy1vaVZjTlRRVGNIdl91dV9uNkQ4QWFsOHUxLXpzTUVZbVdaaDViZUNHa1EydWpleTNDOURELXJBeHI2Y3RPWmk1TmdBS2ViTmJCeE5NMjdoUQ?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:11:47 GMT",
+      "summary": "제논, 코스닥 신규 상장… 공모금액 140억8000만원 &nbsp;&nbsp; 한스경제",
+      "outlet": "한스경제",
+      "outletUrl": "https://www.hansbiz.co.kr",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 24,
+      "firstSeenAt": "2026-12-24T10:58:03.426Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "3 Japanese AI Stocks Investors Are Watching As The Bank Of Japan Shifts Tone - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSUo1dDZ5bUkxM2hwMnVwUWhiTHZUR25QdWJmZFV4NEtXZ1BkZVltVm9rTzdBaUtVU29YWS1zaExid1JZWDNwZzRXamRsZ0MyVGpZeENndEswUXJBUFBNOG5UWWc5VGluQ1VmV3h0OEM1cGh0ek5RbTZzb3JRc251ZTVNQi1wdy0yUXEwdDVMbEdCMWdsUXVpRkRHaTViNXFLbzQxd0plMUVKbmE2X0FQVjBjTzR4X2hPNzlPU1FXbXU1aWFnSVJMckp4Q3Fpa3ZoWXB0NDR3N1oydFc50gHiAUFVX3lxTE13RFFHNjFHYVVocGNWeDFFR3kxdUlGZ1hCT1dOOHRWbkpvakl5S2tIS1BKNnNRTmJqdXZfMnltcmI5TmRKcjlvam9GaU5TZTdwYnJWQlU4cGY2cU5xR1BUR0VTWC11TmVpZWZYZWlDTHkzb0poVktYLWxNR1NuQ1lWSzJZQUtvazYzam55c2VTcUZhc1d0aHJ5Qmllb0NOYS1VYUIwRFllalF3LVJydUtvcVNNbUN0N1lVNTFkRWkyT3lqbUZxYTgzdkhDQjYydGxEOUVkY1o0RTBoOThNS3R6dXc?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:10:32 GMT",
+      "summary": "3 Japanese AI Stocks Investors Are Watching As The Bank Of Japan Shifts Tone &nbsp;&nbsp; Simply Wall St",
+      "outlet": "Simply Wall St",
+      "outletUrl": "https://simplywall.st",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 13,
+      "firstSeenAt": "2026-12-24T10:58:03.426Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "3 Japanese AI Chip Stocks Riding Data Center Demand - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHpXejBhQ0JFeHBKYnZmU25LZ0pTZVFESmpwWDNwbkl4WTNNTi1YakU2R0ZJNlR4MFVvWFI4RWhteWwtRE9vZG9ONEZldWIwRkhYR0lONzVOOTVVSXdsRzBpTXZYbU9hRDVyMTlUVjNaNnIwaDVDLXd3WDBRbGNvU2NmVF9XZnlfMWExb2piaDNyTzg?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:10:00 GMT",
+      "summary": "3 Japanese AI Chip Stocks Riding Data Center Demand &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "해외 AI반도체",
+      "sourceIds": [
+        "global-ai-chip"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "AI시장",
+      "score": 14,
+      "firstSeenAt": "2026-12-27T01:25:54.307Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "China's Generative AI Users Top 700 Million, Report Says - Yicai Global",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYk5Kc3BoZ01TWjZhNFl0Y2hLeWZKaUdXNmRNRWVyS0tTaFg1ejRMUU1JWFgyeHl4eURzdnlEem9Zc1lJQUpkNmJmbmVaTkJqcU9QZDNXTW1JeS1CV0V5NHhwX1BueWxJMFRjUGpFaTJCWVF3LW93azVHZC1QQ0N1Y3piUlFQOVpwSEJnWWppd1o?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:08:06 GMT",
+      "summary": "China's Generative AI Users Top 700 Million, Report Says &nbsp;&nbsp; Yicai Global",
+      "outlet": "Yicai Global",
+      "outletUrl": "https://www.yicaiglobal.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 16,
+      "firstSeenAt": "2026-12-24T06:21:52.415Z",
+      "lastSeenAt": "2026-12-24T11:24:26.539Z"
+    },
+    {
+      "title": "Panmesia hooks up with AMD on CXL - Electronics Weekly",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMC1YaUhsbU1qQzZiYW5hTFdTYmh3RGUwZFZSWlFYR2lLcThEMjdrOEVrYTBZTEZfb1Z2cElWdTdVUUNxWHdrZTlFM3VTemVIT0pwNmxTVXB1Rjl5aFFFQ2plX2hCM3BiVEJTbUNvOGpud01OTU1XVFUxSjhEV1Q1WWNCUDhpdTJOTmxmd0tOS1JRbEl6?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:07:51 GMT",
+      "summary": "Panmesia hooks up with AMD on CXL &nbsp;&nbsp; Electronics Weekly",
+      "outlet": "Electronics Weekly",
+      "outletUrl": "https://www.electronicsweekly.com",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 10,
+      "firstSeenAt": "2026-12-26T18:01:55.917Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "과기정통부, AI 연구 플랫폼 '과학 AI-Lab' 공개…국산 AI로 연구 혁신 지원 - 테크데일리",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tQmZ4eWd1dVNOeFZvSjFUSldZN2RVSmxFWDd4bi1GQkN5Ymc1eWVFaUVHTWhyVC05UnZCckdJYmdYV2JTTWFvOUtPNFdpeGx4dmxOR01LSlBLLVQyc2hqQXB3TEJIMGxrVm5NbERR0gFyQVVfeXFMUGs0Nkg2T1RhZ3I1QlBMRUxDV3BYbXEza1RUMXVJUmcwc0pqaW1ZZnlXdXZTVVJVQVc1WGF6Z1dBVkd3QUxzUVdJZDJiYlg5dFRyS0Z4S094T0R3MkVrWW5HSUZiNGNSdkFsdHJNZmRjekJR?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:07:33 GMT",
+      "summary": "과기정통부, AI 연구 플랫폼 '과학 AI-Lab' 공개…국산 AI로 연구 혁신 지원 &nbsp;&nbsp; 테크데일리",
+      "outlet": "테크데일리",
+      "outletUrl": "https://www.techdaily.co.kr",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "정책",
+      "score": 24,
+      "firstSeenAt": "2026-12-26T10:39:11.128Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "[미국주식 분석] 엔비디아 3개월 만에 -41%, AI 바스켓 전반 '버블 경계' 신호 짙어져 - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1udTdDeGVMalg2VUZSYjRSS1o2cVRtcTZNT1VFcEZFaXFVM29BTDlPLXdONzlnOWFiU1BEZWxjNHN4dXN5a0ZDWEw1SHF2U3U2c01xRGVNVWM1WjdRMXRHV29rdmZJUQ?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:07:24 GMT",
+      "summary": "[미국주식 분석] 엔비디아 3개월 만에 -41%, AI 바스켓 전반 '버블 경계' 신호 짙어져 &nbsp;&nbsp; CEO Economy",
+      "outlet": "CEO Economy",
+      "outletUrl": "https://ceoeconomy.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies",
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-24T23:16:05.273Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "AI끼리 하루 수천만 건 떠들고 지시까지…인간은 감독조차 벅차다 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IdDBaclVxMWJZbDZOOHl6dWMxOWRwRmhuejJDRFJiWkdxczBvUXRHNU9xR1hYUG1QbGtCaUFFZTAtRnV3Vk9vRTFpV3M1UnJRRFhuR2JjSmdFN1g4Zko4OU50eVpXWHda0gFuQVVfeXFMTmRtTnEwc210UDBvZU5Yb1Nqb1pQM2lvMTBmRE9rVjB2MVFld2ZReEQ0WmVRV3BfNi1BSW9rZjhNS2d1b09JRFI4elllY1Q1Vkx0TGVNRkRpd3c3NFZsUUlaWXJMWUx1emc5cUNHcEE?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:06:56 GMT",
+      "summary": "AI끼리 하루 수천만 건 떠들고 지시까지…인간은 감독조차 벅차다 &nbsp;&nbsp; 머니투데이",
+      "outlet": "머니투데이",
+      "outletUrl": "https://www.mt.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-24T11:24:26.539Z",
+      "lastSeenAt": "2026-12-26T02:17:21.173Z"
+    },
+    {
+      "title": "SK hynix to Build New Office Tower in Seoul's Gangnam - Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU204Rk1oXzRmZDVwT2J6OVJTN0hGaGdQZjJMZGNVMGtBS2NZR0ttX2RTczByZVliNnJiakdNVXFkaWVCeFVwdDJoX2pJR2g3X19aTDV2c245eHZ3U0ZHS2FLemJLZFpJV1dXY01UREt4QnNjZ3pSNGVINmw4b2JLeHFHRjkyNjlEb2V6MHNxdHF3NFU2VHRJdXZyZw?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:06:45 GMT",
+      "summary": "SK hynix to Build New Office Tower in Seoul's Gangnam &nbsp;&nbsp; Seoul Economic Daily",
+      "outlet": "Seoul Economic Daily",
+      "outletUrl": "https://en.sedaily.com",
+      "source": "해외 AI반도체",
+      "sourceIds": [
+        "global-ai-chip"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 7,
+      "firstSeenAt": "2026-12-25T23:13:39.448Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "Tencent Releases Hy4-1-Flash Model Weights with vLLM Support - KuCoin",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGxURnNfWFhsWERBZElEVEg4OVVHbWR2QWdnSU5wSjliNW1XSzdlOEhmeWtMNmtENEF3N1R5cE50WUtVS0lfWE03Y0xUUkZSa04yWXJPUWFqMFBWdjlWUnJUMVJ1R3NvMmZJYXR5TER1d2hxU1dMX2xXcjEzX0JHem5mRlBYM1BIUUVkcDZwaUJnQW5Yb3NhSnpn?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:06:09 GMT",
+      "summary": "Tencent Releases Hy4-1-Flash Model Weights with vLLM Support &nbsp;&nbsp; KuCoin",
+      "outlet": "KuCoin",
+      "outletUrl": "https://www.kucoin.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-24T06:21:52.415Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "Ann Marvin: Middle Management Gaps Stall AI Adoption - StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUS00dmhzZF9OaERCVG43eVpIR3JTNjduVjVoZDFTRjltNHVnNEpoU3loVF9CdE11d2lZXzd6OTM2LUZpYWZsQ0RFQUE2UDFQYWtrTjFvSVdsTWdxM0t5Y3liOFoyXzNhRXh5bmpNelFTazBrTjE1TFZhbDlJYzRvclhtblhuZ1VCMm9uRk5hQ24zLW54WHF2M1hoV0tabW5EVzlrWXExNWdWSlBlQXVlVjJ5OA?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:05:23 GMT",
+      "summary": "Ann Marvin: Middle Management Gaps Stall AI Adoption &nbsp;&nbsp; StreetInsider",
+      "outlet": "StreetInsider",
+      "outletUrl": "https://www.streetinsider.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-24T10:58:03.426Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "SK하이닉스, AI·반도체 펀드 100억달러 출자…운용처 다변화 By 알파경제 alphabiz - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTE0xa3NRRGNYQnJTSG9ubXozaEJHbHNwTFFQZ0xiWTg3QmdpTTVJWThQSkd2UUJ4dDBtRjBPbENQNWhEMVA2YUlabi0tRlNfbFdEQUFkRUFYVVBuV1ZZRGhiS0dKaTNEQ1ZHeVlIOEE?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:05:00 GMT",
+      "summary": "SK하이닉스, AI·반도체 펀드 100억달러 출자…운용처 다변화 By 알파경제 alphabiz &nbsp;&nbsp; Investing.com 한국어",
+      "outlet": "Investing.com 한국어",
+      "outletUrl": "https://kr.investing.com",
+      "source": "AI반도체 정책금융·집행",
+      "sourceIds": [
+        "ai-chip-policy-finance"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-24T06:21:52.415Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "최태원, 9년 법정공방 끝내고 '지배구조 리스크' 털어…AI·반도체 경영 역량 집중 - 소비자가 만드는 신문",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TeXN5UG4yX2J5RGp2WVQwSzFYcF9RVGZZY1BncFZHWEZJYVZtdWNxMEx5c1Q5Wlc4YXo5X3Y5TWpYV0Y3dU1SbXZKM2JCNEIzcFY2WElKYlpkaTFLVTc4RkNZOHUyT0RNdG5pbWxKQ2ctOTg?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:03:19 GMT",
+      "summary": "최태원, 9년 법정공방 끝내고 '지배구조 리스크' 털어…AI·반도체 경영 역량 집중 &nbsp;&nbsp; 소비자가 만드는 신문",
+      "outlet": "소비자가 만드는 신문",
+      "outletUrl": "https://www.consumernews.co.kr",
+      "source": "AI반도체 정책금융·집행",
+      "sourceIds": [
+        "ai-chip-policy-finance"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 11,
+      "firstSeenAt": "2026-12-27T01:25:54.307Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
+    {
+      "title": "[안산소식]고유가 피해지원금 집행 '우수 지자체' 선정 등 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMkxKeThwQXUyalR3ZW5UbHpycEJpRHJQUzN0SjJIZDBtV2t2RFNFV3R0bDRxNnkyem82UTZ2Zm9MdWloYlFPYmFhZ2w5YTBFMWdVRWlsVmd6cjVnNDBqedIBeEFVX3lxTFBTVjNuR29SV2p0U1hETnRRSGNPWWdGMWd5eTVEbDlvTTlvLUxVM1dvc3VQWnBPSXd0R1V2cEJWSkhnRHRvbVFEU2NFQUMwZTUwOXpjQ2RuZHpSNlpYaHJZWnpTdUpjN2pnRTYwaG1rNjNwZXlsTkNUTA?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 06:02:59 GMT",
+      "summary": "[안산소식]고유가 피해지원금 집행 '우수 지자체' 선정 등 &nbsp;&nbsp; 뉴시스",
+      "outlet": "뉴시스",
+      "outletUrl": "https://www.newsis.com",
+      "source": "지자체 NPU 정책·사업",
+      "sourceIds": [
+        "local-government-npu"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "정책",
+      "score": 8,
+      "firstSeenAt": "2026-12-24T06:21:52.415Z",
+      "lastSeenAt": "2026-12-27T05:58:50.562Z"
+    },
     {
       "title": "Samsung Projected to Lead HBM Revenue With 40% Share in 2027 - TOKENPOST",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hcTAxc0lwSVpvb3piNTRSNU92Yi1DS2hya3FBQW9KOXpIbGJPUUhvbWxXcmdLb09hbXVnWU9sTDc1a04zMC1pQ0RlWWFHY2FHcWttMGNQVFE?oc=5",
@@ -1767,461 +2224,6 @@
       "score": 13,
       "firstSeenAt": "2026-12-24T06:21:52.415Z",
       "lastSeenAt": "2026-12-26T18:01:55.917Z"
-    },
-    {
-      "title": "제논, 코스닥 상장 첫날 공모가 대비 250% ↑…AI 플랫폼 사업 확대 - 테크월드",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HMjA3enpydmpSMWpwVDdYUGVqRFB2VGlrd1ZqUEtqVUdLcjYwQTVzN1JlcVlYYThKOXlJeVo3ZmlOQlFqYWpTR3RoeC04TjFqVV8xcWFYd214UEhjMC1yQldxeDcyYWV3?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:40:37 GMT",
-      "summary": "제논, 코스닥 상장 첫날 공모가 대비 250% ↑…AI 플랫폼 사업 확대 &nbsp;&nbsp; 테크월드",
-      "outlet": "테크월드",
-      "outletUrl": "https://www.epnc.co.kr",
-      "source": "국내 AI 시장",
-      "sourceIds": [
-        "korea-ai-market"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 29,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "NEWEN AI Market Cap – KRX:463020 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNdklYblU1ajlpZ080QjlyeWNvdVFHMEF1UGgzREtiMXU0bUQ4Y3RKZ2RtdU9JNjAtdVRKMUNtbnhfR0dIekplbGpXQ2dKakZZNnlSM0c5dTJFVUFPOEtPMTZaMFUxcVR3S1FZNU9VT2pKVm9XVkdwXw?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:39:00 GMT",
-      "summary": "NEWEN AI Market Cap – KRX:463020 &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T00:03:14.175Z"
-    },
-    {
-      "title": "아이엔소프트, AX 전 과정 지원 솔루션 3종 공개 - 데일리안",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51T21rUGY4ZHFvVXMwdHJMeUVHVEhXd21Tcnplc3hnRHJUSmlqWTJUOHQ2SkMzazBwZ245ZFowd2RNai1UeUN6ZW40a2d3TXppOURJ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:38:00 GMT",
-      "summary": "아이엔소프트, AX 전 과정 지원 솔루션 3종 공개 &nbsp;&nbsp; 데일리안",
-      "outlet": "데일리안",
-      "outletUrl": "https://m.dailian.co.kr",
-      "source": "국내 가속기 운영 SW 보도",
-      "sourceIds": [
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "美운용사 블랙스톤, 50억 달러 규모 아마존 데이터센터 투자 완료 - 더구루",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ja2xBRktDSHA5QlQ0V2huam9XSWtZc3d5UXVvYklyeGMzVTlXLVlrYmxtRWJtOU1hUUxfUGFULTZFQmJKa3U5anZTOXdta2N5cmNEWkhiOVNyakRMSVppS3Z5WQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:35:40 GMT",
-      "summary": "美운용사 블랙스톤, 50억 달러 규모 아마존 데이터센터 투자 완료 &nbsp;&nbsp; 더구루",
-      "outlet": "더구루",
-      "outletUrl": "https://www.theguru.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 14,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "NYT “스페이스X, 내년 엔비디아 칩 334조원어치 구매할 듯” - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWU9lZ1NtM1lUX19aVkxtcW9XY09zU2JpRTRjZWI0MWpuVFNMdVRmYlU5TXg4UGk3M3BpcjlmTUlVcXE0UEd1Yi1IeExISkx2bWFWSmhwY3c2cjFjd19lOWRYSWt3bW5mZVdVM1hTaGxqLWpnaC1KM09EM0N4ZWU4UUc3WGlCZmpPUVBuZtIBoAFBVV95cUxQeVRaTWlmUFRwMW1ka2Q0LTEwY2hkZVRELTdoNTRodENja3FXblBwRGE1SXhVanVPYmxMT0JUOGFEVFc5TGh6Qk9TMUw5VXBVZFdHVC1OM1RHQy1zVjV5MnJPR1VyUG02R0ZNOEhGUkt1UFNCX1preVpjeWpRakNSNzJrRHpEOHJzMzF3R202WlVEWExNMndaNklybWpnX1lJ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:33:50 GMT",
-      "summary": "NYT “스페이스X, 내년 엔비디아 칩 334조원어치 구매할 듯” &nbsp;&nbsp; Chosunbiz",
-      "outlet": "Chosunbiz",
-      "outletUrl": "https://biz.chosun.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-24T23:16:05.273Z"
-    },
-    {
-      "title": "용인 반도체 방류수 추가 협약…안성 농업환경 보호가 관건 - 광교신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kckNRS2wyWnZoX0E1Y2RkM3VrdV94bWZmR21jZVl6dzF3VWgwaXAtQ2lnZ2FFVW5hQjVlM1VNdWkwUVJ6dFZsNXM0ZWpRU09tZ1I0X1c3alB2UFk4RkxOZDIxMHNGRXhJ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:29:33 GMT",
-      "summary": "용인 반도체 방류수 추가 협약…안성 농업환경 보호가 관건 &nbsp;&nbsp; 광교신문",
-      "outlet": "광교신문",
-      "outletUrl": "https://www.kgnews.net",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 7,
-      "firstSeenAt": "2026-12-26T02:17:21.173Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONk1QTU54V3UzWmx4bkRPdnByVUFfVW1HQ24xNHFaTEFKdE53Q19xMmY5MG1kOGQ4Uzd2UThUZFBodE9iY3llaTFYRDFsSzlKSkZpOWxEYW12V0Q2bkhfZ1lPRTROV3loUl9kUjhZdmJKd2hNUFNMY19oOUsxRmJEX3IyY2hRN0MzRVN1eE1FSzg4MUNEamstNFplbVdWNlNFSXJldkxLSnI4NG5VY3I4TEVMVzlMZkZJMzZua3I4MWRCSGhfVWJuU2k1OU1QeWViZzZqYUJPZUtRc2cz?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:29:00 GMT",
-      "summary": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Broadcom"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 17,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T06:18:37.323Z"
-    },
-    {
-      "title": "Best Tech And AI Stocks To Buy In 2027: JBL For Value And AI Growth - TalkMarkets - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5RcnRVMVkyLVF2THVVeHNOQXU5Skh0aFhUX3MzV3Ytc0cya0tjUzRHZW9DdUp6VFB3UzJZ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:29:00 GMT",
-      "summary": "Best Tech And AI Stocks To Buy In 2027: JBL For Value And AI Growth - TalkMarkets &nbsp;&nbsp; Howl.link",
-      "outlet": "Howl.link",
-      "outletUrl": "https://t.co",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-12-24T17:57:14.028Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "SK브로드밴드 분할 조건부 인가…5년간 통신망 투자 4조1700억 의무화 - 블로그",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9acU9XVG5pS3pvNUFTMkhRQ1BIM29sYUJweTRuSVhFTF9Sc2lTQURhQWV4cUoxTXMyM3NIeFQzM0MyU3ZibjJHU2tBTkd4UG9ZcHQ5NEhkWTBOajFmQU82VTFzRXJmdlJTeXJNZHlXLVIzZTJUOFR6Yjc0UHM0WGc?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:28:50 GMT",
-      "summary": "SK브로드밴드 분할 조건부 인가…5년간 통신망 투자 4조1700억 의무화 &nbsp;&nbsp; 블로그",
-      "outlet": "블로그",
-      "outletUrl": "https://m.blog.naver.com",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 10,
-      "firstSeenAt": "2026-12-26T02:17:21.173Z",
-      "lastSeenAt": "2026-12-27T00:03:14.175Z"
-    },
-    {
-      "title": "일반경제신문 국민매일 - busynews.net",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZTNtZW4tOElzMG5WMlF1WlpVTExLUURQcUtoSEVWM1FqS2tHVVlWYVBJa0owRTRzcEk4ZlJxemk2aU9iQWphbGtsY0xWNEoxZ0phcHdmaUMteTZSTVNwRUliWFk?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:28:00 GMT",
-      "summary": "일반경제신문 국민매일 &nbsp;&nbsp; busynews.net",
-      "outlet": "busynews.net",
-      "outletUrl": "http://www.busynews.net",
-      "source": "국내 NPU 기업",
-      "sourceIds": [
-        "korea-npu",
-        "deepx",
-        "ai-chip-public-program",
-        "npu-commercialization"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "유니테스트, HBMㆍSSD 차세대 규격 장비 대응…반도체 풀캐파 2000억 준비 OK - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzcVV6LTdreDNGNzVVcVVCODRpcVJVc0RXWGViT3Y2Ti1ydlFqMmEyREtXR19DNlZZWHJrVGJ1b056OVpMeTc2NnU3WjduRkxfaDBUbQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:28:00 GMT",
-      "summary": "유니테스트, HBMㆍSSD 차세대 규격 장비 대응…반도체 풀캐파 2000억 준비 OK &nbsp;&nbsp; 이투데이",
-      "outlet": "이투데이",
-      "outletUrl": "https://www.etoday.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "하늘 위에서도 HBM 전쟁···SK하이닉스, 전용기 유지비만 209억 쓴다 - 뉴스웨이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GenJraFpsbm9odlZ4UUh1TF9sU085enFlQXpuNnJlVHRzYmsySTRvbHk3aDFaRTFyOVdENzdFVGlubnNOTGsxN1Bfc1VpUS1LUWtuQnpDZUMzRHM0NHhMUE1FSXJ6SFQzWnc?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:26:08 GMT",
-      "summary": "하늘 위에서도 HBM 전쟁···SK하이닉스, 전용기 유지비만 209억 쓴다 &nbsp;&nbsp; 뉴스웨이",
-      "outlet": "뉴스웨이",
-      "outletUrl": "https://www.newsway.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 7,
-      "firstSeenAt": "2026-12-25T23:13:39.448Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "AI·반도체기업 상장문턱 확 낮춘 中 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6MlZQMXY5NVRpNXRKWlB5NXZ3LUFUZVY5UGw2Z3lCdVBQWmhkTm5jZWhNT3VoaElMUHJZRFc5Y3RVSW5nM0JWWUZkQVVqM3BqbEdlcHN2TzJQSTZfLU1rR0NfVVhLNGpm?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:25:16 GMT",
-      "summary": "AI·반도체기업 상장문턱 확 낮춘 中 &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://fr.tradingview.com",
-      "source": "정부 NPU 정책·예산",
-      "sourceIds": [
-        "government-npu-policy",
-        "ai-chip-public-program"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-12-25T06:24:03.331Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "[고양 24시] 일산신도시, 내년 ‘특별정비구역’ 지정 가능 규모 3만1012호 확보 - 시사저널",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12Z0tnMDlZZ3hIZFNLLWFDeTAzRGt4dF85am5ubUp4d0hGRVBnZ2ptOG54elpZQTBGTVV0U0NTQlhoeGFNbzVvUDlDNXlmeE9YaktHUS1SZHljMEFaODVVWnlxR3JKalN1U3JzYWNzUdIBc0FVX3lxTE9zSVd4Yk80LWN5ZDUxNV9RYklJSldaRER6TUhlNkRtZmFQWnJPQUMwZ2NqSmo2QW5JVkU4bTRIYjZCTFZCTXVndzJQdXZFbHFCd0E0UlQxQmtCb2NRT0liVnZBUWJrekxkQ0xZc1JzOG1FVlU?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:25:00 GMT",
-      "summary": "[고양 24시] 일산신도시, 내년 ‘특별정비구역’ 지정 가능 규모 3만1012호 확보 &nbsp;&nbsp; 시사저널",
-      "outlet": "시사저널",
-      "outletUrl": "https://www.sisajournal.com",
-      "source": "국산 NPU 실증·협력",
-      "sourceIds": [
-        "npu-commercialization"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 6,
-      "firstSeenAt": "2026-12-27T00:03:14.175Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "Japan's Central Bank Sees AI Demand Adding To Inflation - Finimize",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00MTR5dk5taE0yUlVRT3R6RGdFc2dwOWxWQVJRRU9uRWhOY0VDS1F5QXUtSXZORnpBYVdhV2ozU190c3VoMmdvYlVpYmZLdzMwVU5PYUlFNTU3MktQb0UyRkZLSnE2NE1VYkpZOHZZYzFRTTJwT0FKZDkzTklWUQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:22:08 GMT",
-      "summary": "Japan's Central Bank Sees AI Demand Adding To Inflation &nbsp;&nbsp; Finimize",
-      "outlet": "Finimize",
-      "outletUrl": "https://finimize.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "AI Demand Adds To Japan's Inflation Pressures - Finimize",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00MTR5dk5taE0yUlVRT3R6RGdFc2dwOWxWQVJRRU9uRWhOY0VDS1F5QXUtSXZORnpBYVdhV2ozU190c3VoMmdvYlVpYmZLdzMwVU5PYUlFNTU3MktQb0UyRkZLSnE2NE1VYkpZOHZZYzFRTTJwT0FKZDkzTklWUQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:22:08 GMT",
-      "summary": "AI Demand Adds To Japan's Inflation Pressures &nbsp;&nbsp; Finimize",
-      "outlet": "Finimize",
-      "outletUrl": "https://finimize.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-24T10:58:03.426Z",
-      "lastSeenAt": "2026-12-24T11:24:26.539Z"
-    },
-    {
-      "title": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaHhOLU8wQlQ5MUFwWTBISmlZbW5UMWUzWFRBd3RNUHdPbUJiRERZaGhfeV9NUVMwOGNFVy1WcmtSR1cwZjlSeGNidUVuNzVoQXZuOEpVMlRtMUxyWm50ZUtwQVN4NDBSMGJSczMyc291YlRnSERGdTZNZF84TjQ3SlBTbVl3cG9UZzJYX0JPTm5uY0pleHA4QQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:20:00 GMT",
-      "summary": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…투자 보폭 넓힌다 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdE1lZ1N1S09zd1Z4WjNrWURuVlFWSzk2QXpJOUZhazM5LW1CTzZrWTZmeTB2QjQzMlFwMFp0cE1LLVFUTGdxMzhDbXpLZ2lJQmgycTFTb3BDbm5oTktselNfRmEwcU1US2ZuTHlYRzBERnJSWndhNmZjS21NWlFmXzZR0gGWAUFVX3lxTE1xNjh2dmpGc1FkaWk1SlN5V3ZhbzR3aEN0TURrbVBneG56eGhGMDgyU3ViUmZKTER6a3lEWThablQzX3lrUjVOeF8xcTlqbF9kbGZoX0xRUzRxWEMzU1FvTkxSMmhpaTk4RHNmVkhBUk9CTHJRQThLUFpPVjIwaFFJcHFzUDIzN1BWbXhtSXhGQlp3VjZ1UQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:20:00 GMT",
-      "summary": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…투자 보폭 넓힌다 &nbsp;&nbsp; Chosunbiz",
-      "outlet": "Chosunbiz",
-      "outletUrl": "https://biz.chosun.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy",
-        "ai-chip-policy-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "AI 판 키우는 SK하이닉스..내년 AI·반도체 펀드 13조 투자 - 브레이크뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41UGpsVGFIZ3VMRUtIZ0JNanFvVXJ2TW1OYTB4OXlSN0JCMEQ2NVJTblhBMkZCYlYxUTdCb1lMNExGUQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:20:00 GMT",
-      "summary": "AI 판 키우는 SK하이닉스..내년 AI·반도체 펀드 13조 투자 &nbsp;&nbsp; 브레이크뉴스",
-      "outlet": "브레이크뉴스",
-      "outletUrl": "http://breaknews.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy",
-        "ai-chip-policy-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…자금 운용 다각화 - 더나은미래",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTWlxV2xtWmZsdU9MQk4tdzNDZS1qdDBwZUwyeTdHMk4tZ3V3NVgzSDQ5R2xZOExnNjFPaWRmUHN3aU1mY2Z2NzM4bDFJV0JJNGc?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:20:00 GMT",
-      "summary": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…자금 운용 다각화 &nbsp;&nbsp; 더나은미래",
-      "outlet": "더나은미래",
-      "outletUrl": "https://futurechosun.com",
-      "source": "AI반도체 정책금융·집행",
-      "sourceIds": [
-        "ai-chip-policy-finance",
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-24T06:21:52.415Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
-    },
-    {
-      "title": "SK Hynix to invest $10B in new AI and semiconductor fund in 2027 - Next Unicorn Ventures",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pbjlsOVNtTGNweExFSkxoZjRCdnpMeno0RzI2ZlI3NlM1UHlnckV3NERWNG1vUDdWa21SejdlZjJ2MExUQTJiQlNsODc4eEtCUjhrY2lMcnRUZHRiQVZoTk1UTmtMc0F1ajc1OVVUT0lYQUFRQzB2ZQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:18:00 GMT",
-      "summary": "SK Hynix to invest $10B in new AI and semiconductor fund in 2027 &nbsp;&nbsp; Next Unicorn Ventures",
-      "outlet": "Next Unicorn Ventures",
-      "outletUrl": "https://nextunicorn.ventures",
-      "source": "해외 AI반도체",
-      "sourceIds": [
-        "global-ai-chip"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-25T02:28:35.793Z",
-      "lastSeenAt": "2026-12-27T01:25:54.307Z"
     }
   ]
 }
