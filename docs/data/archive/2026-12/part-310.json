@@ -1,7 +1,190 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-31T07:04:10.824Z",
+  "updatedAt": "2026-12-31T07:22:00.573Z",
   "articles": [
+    {
+      "title": "\"대만 엔비디아 직원, AI서버 74대 中 밀수출…일부 日 경유\" - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BLWtHNjU4Q0x5WWR3T2JjQVZYYURGeWlGWG40d2VHeVpHNlhPdTk3eXQ4SGJOaXR5UHBJazF1cDZNaEJKY24wMzM2YjE4V0QwLUNGanlWNmZ0Z0xUWHZvaGRqREZ0WWM?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:35:00 GMT",
+      "summary": "\"대만 엔비디아 직원, AI서버 74대 中 밀수출…일부 日 경유\" &nbsp;&nbsp; 연합뉴스TV",
+      "outlet": "연합뉴스TV",
+      "outletUrl": "https://www.yonhapnewstv.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-07T03:22:19.173Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "Amid 'Pickle' Controversy... Government Moves to Establish AI Agent Safeguards - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fV3ZhaG5zMm5VSEVvOGFMSGhMM1NpcmVVR3hKcTI5Nm1tekRCRlJoTzB4S2V0YXhwMTFjNWFRcUhOek5NeWp5WHh3bFVQcFVLR2RhdTlaMV9WVk1jUnJqS0NTTGVSNmQzT2dOM3JFZw?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:34:39 GMT",
+      "summary": "Amid 'Pickle' Controversy... Government Moves to Establish AI Agent Safeguards &nbsp;&nbsp; 아시아경제",
+      "outlet": "아시아경제",
+      "outletUrl": "https://www.asiae.co.kr",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-07T03:22:19.173Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "GPU Shipments Fall 9.9% to 11.2M as AMD Gains Share - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1hjdEpTTklWOEozMnhQUHlMVEpnOW1NSnhfcmRCLW1ZaTg1NmJoSkFKanhWRXVtOXIyVmdMZklBMVl2c0NiMllGSFB1M2N1bXZveWRpRVgyU3lsOGRDcTBtQU5TckpjUjA5RlZ1QWhNdUNXMWlPS2hyUFFBalplNDhPUnVIR0lLTEczcDZSVDU0aWhoV19MZzR0SVpIbk03azZmb0FaS28?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:34:24 GMT",
+      "summary": "GPU Shipments Fall 9.9% to 11.2M as AMD Gains Share &nbsp;&nbsp; shattered.io",
+      "outlet": "shattered.io",
+      "outletUrl": "https://shattered.io",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 17,
+      "firstSeenAt": "2026-12-07T03:22:19.173Z",
+      "lastSeenAt": "2026-12-07T03:22:19.173Z"
+    },
+    {
+      "title": "中, 화웨이 AI칩 8192개로 대형 AI 훈련⋯독자 생태계 구축 가속 - 포커스온경제",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IdUh4eDVKVjlaMUNjbWtyR19vcEtmMkdCWmNxM3h2OEpsRFhYcGgtRzVna0thVUxPWEUxUGxjWTFIcFdTQ2Q4ZlFmSlVxVkJWcXgweUpjMlZuYm9IUGhN?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:34:01 GMT",
+      "summary": "中, 화웨이 AI칩 8192개로 대형 AI 훈련⋯독자 생태계 구축 가속 &nbsp;&nbsp; 포커스온경제",
+      "outlet": "포커스온경제",
+      "outletUrl": "https://www.foeconomy.co.kr",
+      "source": "국산 NPU 실증·협력",
+      "sourceIds": [
+        "npu-commercialization",
+        "korea-global-chip-cooperation",
+        "accelerator-strategic-deals-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-07T03:22:19.173Z",
+      "lastSeenAt": "2026-12-08T11:08:50.168Z"
+    },
+    {
+      "title": "우상호 강원지사 \"서명해야 예산 통과? 처음 봐\"…도의회 예산심의 방식 비판 - 동방일보",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTUNMSU1zeFdtY0VLS1c0SWxhdEgwMGlGenFub1JVM0lEd0RUWXRzbkNreDZHd1FGNmNyelJja3d6ajAzTGxuamVTNHN3RVc4RGw2aGJReGQyZndJZEJrajBQR1ViWVo4YU1HT3lQY1lDQWs?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:33:29 GMT",
+      "summary": "우상호 강원지사 \"서명해야 예산 통과? 처음 봐\"…도의회 예산심의 방식 비판 &nbsp;&nbsp; 동방일보",
+      "outlet": "동방일보",
+      "outletUrl": "https://www.dongbangilbo.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책"
+      ],
+      "issueCategory": "",
+      "score": 11,
+      "firstSeenAt": "2026-12-07T03:22:19.173Z",
+      "lastSeenAt": "2026-12-07T03:22:19.173Z"
+    },
+    {
+      "title": "구글 지도, AI로 교통 체증까지 줄였다…우회 경로 바꾸자 도로 속도 2%↑ - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01T1VvUEF6cnZJSlVPUzJNMGNGN1J4ZU9rSWtEV2JNdDN6Q3k0bXhOc083aDBLaUVIU1ZCNmVLV3ZYSGczNWdxNkpRVW9iUENtLXpFamthdFlNdHRkMHJnYkk5VUhCLTd1LU05ek5kWDVXVTQ?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:33:16 GMT",
+      "summary": "구글 지도, AI로 교통 체증까지 줄였다…우회 경로 바꾸자 도로 속도 2%↑ &nbsp;&nbsp; 디지털투데이",
+      "outlet": "디지털투데이",
+      "outletUrl": "https://www.digitaltoday.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-07T03:22:19.173Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "Google AI Defies Conventional Norms: Analyzes 28000 Human Academic Papers to Re-Verify 2300 Years of Recorded Human Mathematical History - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6TXlGcEZRcFRNRlNrM3l3bndrbm84ZnFNYzNFam5mQW1NNmhjNnd6MndDV2ZjSHE4VUJzUW9jUEc4a01hbjN2NmQyeUFPUE9YRFVJ?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:32:55 GMT",
+      "summary": "Google AI Defies Conventional Norms: Analyzes 28000 Human Academic Papers to Re-Verify 2300 Years of Recorded Human Mathematical History &nbsp;&nbsp; 36Kr",
+      "outlet": "36Kr",
+      "outletUrl": "https://eu.36kr.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-07T03:22:19.173Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "대한상의·산업은행, 첨단산업 민간투자 확대 모색 - 스페셜경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUWZVbU85NU5lWEFOSF8tS09XUGZYcnBWTkNka0s0Q0RTR3daUU9WN1ZCZ2RJN2xnbmJIcEtYb2RTQ0QxVWFpMTUzMXhNTjRBZFlpZFBHc1dTa2NvVzBUNGRldl94enZBZlJ3bQ?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:32:47 GMT",
+      "summary": "대한상의·산업은행, 첨단산업 민간투자 확대 모색 &nbsp;&nbsp; 스페셜경제",
+      "outlet": "스페셜경제",
+      "outletUrl": "https://www.speconomy.com",
+      "source": "AI반도체 정책금융·집행",
+      "sourceIds": [
+        "ai-chip-policy-finance",
+        "regional-industry-finance"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 11,
+      "firstSeenAt": "2026-12-07T15:05:02.952Z",
+      "lastSeenAt": "2026-12-08T07:38:11.910Z"
+    },
     {
       "title": "딥노이드, 의료 특화 AI '메드제로' 연내 개발 완료…구글 의료 AI모델에 성능 앞서 - 전자신문",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZTVBxWHVsWE9nT2JFVENweTZXUENMbTFndHNLak56ak9wYW5rbUNueHhZYkVtbFhqOXl6Q2xSVUVPMnMtZkRlMGYxQUVrUQ?oc=5",
@@ -2091,182 +2274,6 @@
       "score": 23,
       "firstSeenAt": "2026-12-07T08:32:12.599Z",
       "lastSeenAt": "2026-12-07T15:05:02.952Z"
-    },
-    {
-      "title": "전남광주, 2029년까지 ‘청정대기산업 클러스터’ 조성… 반도체 소부장 경쟁력 강화 - 기계신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OaWgtdXNOdWF2dlU5X1FkTVhGbHVvbUczOFlqMEx1T19tSEJ2eFZyYnFGYlJiWDlwaUI1TmprUjFxOWxsYnNKWFFqSVNPMHQwb1FOOUpnLXR5ZTQtNmY4SUxLQVZRT0k?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:28:15 GMT",
-      "summary": "전남광주, 2029년까지 ‘청정대기산업 클러스터’ 조성… 반도체 소부장 경쟁력 강화 &nbsp;&nbsp; 기계신문",
-      "outlet": "기계신문",
-      "outletUrl": "https://www.mtnews.net",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "기술통 CEO에 AI 데이터센터·전력 전담조직…건설사 연말 인사 '비주택' 승부수 - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOSngyRHJLcFFqZDJLUUxEVVd6d0lPRW1GcWxObThGb0tVUzhGbnFyMHJTSFloUnNfUWNtb1FWRXNhajhiNDBaODNfUWt5M0VMWEo5VzkwN1FsbTktUVRNZg?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:26:56 GMT",
-      "summary": "기술통 CEO에 AI 데이터센터·전력 전담조직…건설사 연말 인사 '비주택' 승부수 &nbsp;&nbsp; 아시아경제",
-      "outlet": "아시아경제",
-      "outletUrl": "https://www.asiae.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 16,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-07T15:05:02.952Z"
-    },
-    {
-      "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329 - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGVHdkJFNGdxQkZYWktwRFVmWGNXMDhUdzI0d0xqc3EyOE9OZzVndnNFY0t5YnJJbDZQLVVsTUtKcXFYcnp0azlyS2lJaHBJX0NZZ2JuMk9QSUF3TTE4ck8yRFN4aU8tQ3psd2l1aFUxNzRHYUxRWDg4SHFYSkIzXzJvWVJjWWNweUwtNGZ2bmQ0MXQ2a3VtOVRicDlFLVRJeEQwdFFB?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:26:18 GMT",
-      "summary": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329 &nbsp;&nbsp; TIKR.com",
-      "outlet": "TIKR.com",
-      "outletUrl": "https://www.tikr.com",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 12,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "\"Preparing for Greater AI Market Turbulence,\" Hedge Funds Increase Bets on Long-Term Options - news.sbs.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jVkdfcEhsWU9xVFlJSUJ2SkNIV0kzV0pHX0NPcE5IVlRsZks0V0MwS25aaXJpODdJSlJTRkt2cy04WW1SbG1SYnNMR3RxdGluUnpkZzJtQzgwZHVWeVRIX1dlZWJYNjVEc0hUUk9B?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:26:05 GMT",
-      "summary": "\"Preparing for Greater AI Market Turbulence,\" Hedge Funds Increase Bets on Long-Term Options &nbsp;&nbsp; news.sbs.co.kr",
-      "outlet": "news.sbs.co.kr",
-      "outletUrl": "https://news.sbs.co.kr",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMktZZkNQaGFlQTJRNXFfWEJEVFJGWGNCR3BMMkdLcU5JYW0xOElwY29EMlRvZzdiY3JielRIQ1NON1FGSU5UUkViVWliMXYxc2s3YnppSnRWZ3ZHU2Q5dExmTWVSdlBfMUhTNE05cDdLLWM1anJZN1h3b1pScHQ3bUw0c0xhbVpMTThEVE40Y0tfNUhoVTFnbW1ITlNSUVl0aUhEOG55RlAwNlRBbmxaQQ?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:26:00 GMT",
-      "summary": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning &nbsp;&nbsp; Nacionale",
-      "outlet": "Nacionale",
-      "outletUrl": "https://www.nacionale.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "NHN클라우드 광주 리전 해킹… 일부 고객 서버 외부 통신 확인 - 파이낸셜포스트",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RUHdHSjdlVmhMSTNvRUdGSmljZ01UNFRJVUdEYlEzWjV4SFJJNGVVSGRBcXVURVVwZDNkTm8tYmQ0MUFhSVVCcUYyblhYSHZwZ3h6NGhGemRYb0lLUHppbnc0c2MxNm5JUV9Xc1RCZzg4V3Nu?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:25:57 GMT",
-      "summary": "NHN클라우드 광주 리전 해킹… 일부 고객 서버 외부 통신 확인 &nbsp;&nbsp; 파이낸셜포스트",
-      "outlet": "파이낸셜포스트",
-      "outletUrl": "https://www.financialpost.co.kr",
-      "source": "국내 가속기 운영 SW 보도",
-      "sourceIds": [
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "타임X AI 주가, 상한가... 이유는? - 금강일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2LWlSUjQ4UnNXWEt4UEotN0t3NG1ZLWszbjNVdVdSbWVWYlNRYU9zUndFWnZkVjFjWVRzcko5V2Vta09INmJJZ2xFdE1hTURfaDkxQUVJNHVhZXBIQkZ4QjBwQ0hsWXJHQXc?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:25:14 GMT",
-      "summary": "타임X AI 주가, 상한가... 이유는? &nbsp;&nbsp; 금강일보",
-      "outlet": "금강일보",
-      "outletUrl": "https://www.ggilbo.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 13,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-07T03:22:19.173Z"
-    },
-    {
-      "title": "대한상의 “정책금융 발판 삼아 첨단산업 민간 투자 확대” - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDZxOEZJSVpyQTRwYnRfTlFJTEc0WGREQkt4TkttMWJKcDBBRXZNZnpVNDF2RS1nNVhBanM1azlWUzdSSWljUlhhOGpmR3paeXBBTm9JY3dFQS1OR18xVlcyRFJqZFFVZXdWcEVLTHdPTlhFWlR5YVJtTWhETVpnTWxCaDl6dzlKbTNCV0RYcEY5Z3hsWHF5UNIBmAFBVV95cUxONDZxOEZJSVpyQTRwYnRfTlFJTEc0WGREQkt4TkttMWJKcDBBRXZNZnpVNDF2RS1nNVhBanM1azlWUzdSSWljUlhhOGpmR3paeXBBTm9JY3dFQS1OR18xVlcyRFJqZFFVZXdWcEVLTHdPTlhFWlR5YVJtTWhETVpnTWxCaDl6dzlKbTNCV0RYcEY5Z3hsWHF5UA?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 01:24:00 GMT",
-      "summary": "대한상의 “정책금융 발판 삼아 첨단산업 민간 투자 확대” &nbsp;&nbsp; Chosunbiz",
-      "outlet": "Chosunbiz",
-      "outletUrl": "https://biz.chosun.com",
-      "source": "지역 AI·반도체 산업금융",
-      "sourceIds": [
-        "regional-industry-finance",
-        "ai-chip-policy-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 14,
-      "firstSeenAt": "2026-12-07T03:22:19.173Z",
-      "lastSeenAt": "2026-12-09T22:20:37.153Z"
     }
   ]
 }

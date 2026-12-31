@@ -1,5 +1,5 @@
 window.__DASHBOARD_DATA__ = {
-  "generatedAt": "2026-12-31T07:04:10.824Z",
+  "generatedAt": "2026-12-31T07:22:00.573Z",
   "news": {
     "articles": [
       {
@@ -919,6 +919,26 @@ window.__DASHBOARD_DATA__ = {
         "score": 27
       },
       {
+        "title": "과기정통부, 산학연에 GPU 3072장 지원…과제 공모 개시 - 아주경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04UjNvaF9GNkxKTDBWeDdyUy1BSWZUQ0NNSmQ2S3ZWVWxkRnJ0V2VweEY3MnpMYWpZdEtDdTVXb0k1UDc2S2gyX2hPdmUwTi1fVU5SZ2kzMVczZw?oc=5",
+        "publishedAt": "Thu, 31 Dec 2026 07:19:13 GMT",
+        "summary": "과기정통부, 산학연에 GPU 3072장 지원…과제 공모 개시 &nbsp;&nbsp; 아주경제",
+        "outlet": "아주경제",
+        "outletUrl": "https://www.ajunews.com",
+        "source": "NIPA·과기정통부 정책",
+        "sourceIds": [
+          "nipa-msit-policy"
+        ],
+        "sourceLang": "ko",
+        "region": "domestic",
+        "companyHits": [],
+        "taxonomyHits": [
+          "정책"
+        ],
+        "issueCategory": "정책",
+        "score": 26
+      },
+      {
         "title": "대전 동명중, AI 활용 치매 어르신 실종 예방 아이디어 과기정통부 장관상 수상 - 더팩트",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pOTM1M0NXekZVd1FTeTdaMDktbV83U2lKVXRqZjBjYnYwM2dCa1h3N3M3enU3aHZuN3YwWlBsdDVuZzhxU2VsNE1PWVNFdVo2OF8tRGlQWkRpZUnSAVZBVV95cUxNRlFhUnJnejE0MmVWX1RWYW1fY24tdEZQb0dhNTdkRkR6b2lvRUc4UmVwVUZrcm4yYk9VaUhoRFJHLXY5YWU3ODllRk1jS3owZl9jeVVLdw?oc=5",
         "publishedAt": "Thu, 31 Dec 2026 05:40:14 GMT",
@@ -1257,30 +1277,6 @@ window.__DASHBOARD_DATA__ = {
           "정책"
         ],
         "issueCategory": "",
-        "score": 26
-      },
-      {
-        "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - Morning Journal",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RTGd4THVCcWJhMm0xRzUtQ1FoaWxlTTZXYzJINEVxeGJIbXg3TXRKYlpISzhrZHhNd2FrXzNLRkFFWkc3Wk1LMXZuR1NHazFBcGlySEhFS3p2U09BSFlwSzU2TDFrZ0RMN0JPaw?oc=5",
-        "publishedAt": "Wed, 30 Dec 2026 13:01:54 GMT",
-        "summary": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal &nbsp;&nbsp; Morning Journal",
-        "outlet": "Morning Journal",
-        "outletUrl": "https://www.morningjournal.com",
-        "source": "NVIDIA 이슈",
-        "sourceIds": [
-          "nvidia-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "NVIDIA"
-        ],
-        "taxonomyHits": [
-          "AI에이전트",
-          "NVIDIA",
-          "수출통제·공급망"
-        ],
-        "issueCategory": "AI에이전트",
         "score": 26
       },
       {
@@ -1642,8 +1638,8 @@ window.__DASHBOARD_DATA__ = {
       },
       {
         "title": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so - Invezz",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTBJcTJibjJLNTJEX0F1bWhpVi1xbnd6NFltdGktYXVVM3paWGJmWnh0MmxNVjg1ZkxVZGhnV0o1R3lJc2NyUjZ6cl82ZkU2YlNYbTJVMXZpZzFsNzlKZUJOLW5fVzB1bm9rWE1tZ3Y0MVdYNGlqclJwWE9HSHdfVGRXWWtiWDlDWG5Obk4yRmxwV0ExWjhVY0t2U3BlRGRYQjEwajlIZUxUa0U0SlJn?oc=5",
-        "publishedAt": "Tue, 29 Dec 2026 12:26:03 GMT",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU20zd2Y1T25yamxkX0NPZDdpUEVpTDVYdmtoTkkwbXREQXZTVm9zQW1nVW9WR1NMT05LR0Nxc1VvQkIxZzlNNmE1eWx4c3ZoR2J3LUJWZ2F6RE13elF0Njk2VXF4eld3NWZUUGZpYV9KalZjbTE4alVIVDF1UFM4RUprbE1Sb0NLNlpXOTBsSjBoMVVrcEpncTdlWkszYzJsWUh3b0E0akhPYXhQYmQ4?oc=5",
+        "publishedAt": "Tue, 29 Dec 2026 12:24:03 GMT",
         "summary": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so &nbsp;&nbsp; Invezz",
         "outlet": "Invezz",
         "outletUrl": "https://invezz.com",
@@ -2510,26 +2506,6 @@ window.__DASHBOARD_DATA__ = {
         "score": 24
       },
       {
-        "title": "과기정통부, AI디지털배움터 교육생 159만명...내년 ‘작은배움터’ 도입 - CWN",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHbmQyc0JOYjB5eVZmQ1hRSk9JQVNDTFlld3V3d2FtSWRuVTBYaEpMb2VXdHd4Qm9lbThhaW5mNndyWnZsTWMtbW02aW9SLUZfTVk3MWpzTHdVYzY3dmp2Qndn?oc=5",
-        "publishedAt": "Tue, 29 Dec 2026 04:53:02 GMT",
-        "summary": "과기정통부, AI디지털배움터 교육생 159만명...내년 ‘작은배움터’ 도입 &nbsp;&nbsp; CWN",
-        "outlet": "CWN",
-        "outletUrl": "https://www.cwn.kr",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책"
-        ],
-        "issueCategory": "",
-        "score": 24
-      },
-      {
         "title": "과기정통부 “보안 특파모, GPU 추가 투입해 내년 1월 현장에 조기 적용” - Chosunbiz",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzZYTWxpV0cteG96YU9mNF92S1NjX3hiZVZlazJWZW1mOEEtaDljVkMzVHZveGMxQjF6Ump2aHEzUlV4TlVSeWRuNUhEcWdsZmFTU2JjaThwXzB4TnAxLWxtVmlWTGZ3azFoUi1weUpQN3phQ19oc19NM00yMlBMcjhR0gGWAUFVX3lxTE1kQnpUSnBHYU5SeUlwVDN1aFVSRHZjVEdNdzBLZmktdVV0ZWNJSkk3V2E2SmhaYndoYzdpOUN1YVBGWnYycUJVRkl6bXV0NU5FX3VuTnRiLTZRc3NNSS1UN181cmYza2Nxc1hiYm1Qem15RTA2SkxQMmlkSlBmQ1hnVmhEUVgxajZhMExCUzUzWGtPV1Y3UQ?oc=5",
         "publishedAt": "Tue, 29 Dec 2026 04:41:00 GMT",
@@ -2850,6 +2826,29 @@ window.__DASHBOARD_DATA__ = {
         ],
         "issueCategory": "",
         "score": 24
+      },
+      {
+        "title": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch - Yahoo Tech",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjN1WjZJbkxpUmcwRWtKa3gyOG9FWURCUUJ4cTFveVQ3NkxpWHgzZnlFWXFtdWxKZ3JMa1pjMzlfbEtyWmx0N3lTWWJkaUo4SGhTSGVOSUUyVGw4NEx1ZkZtVFpuS3R6NUs1TllPZ09RenVnUm95dTg5akRoNGtyTzJNakpwbVd3VVpLdW8ycmk3M1I3U21PS3hR?oc=5",
+        "publishedAt": "Thu, 31 Dec 2026 06:53:00 GMT",
+        "summary": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch &nbsp;&nbsp; Yahoo Tech",
+        "outlet": "Yahoo Tech",
+        "outletUrl": "https://tech.yahoo.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google"
+        ],
+        "taxonomyHits": [
+          "데이터센터",
+          "Google"
+        ],
+        "issueCategory": "데이터센터",
+        "score": 23
       },
       {
         "title": "구글, 차세대 AI 서비스 찾으려 아이디어마다 개발자 1~2명만 투입 - AI 매터스",
@@ -3291,6 +3290,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 23
       },
       {
+        "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+        "publishedAt": "Wed, 30 Dec 2026 01:32:00 GMT",
+        "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts &nbsp;&nbsp; Bloomberg.com",
+        "outlet": "Bloomberg.com",
+        "outletUrl": "https://www.bloomberg.com",
+        "source": "Google AI 이슈",
+        "sourceIds": [
+          "google-ai"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "Google",
+          "Arm"
+        ],
+        "taxonomyHits": [
+          "Google"
+        ],
+        "issueCategory": "AI시장",
+        "score": 23
+      },
+      {
         "title": "클라우드발 연쇄 피해 막는다…과기정통부, CSP 보안 강화 추진 - 아이티데일리",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVNGpvbDZQOFZTTmstUlIzQVdGbHRObHNDZXlWSzluQUV0ckV3LURJLV9hb3Q5V1hwSHZ3ekZGOXEzbE9wblhhVkF5RVh3Z0lLZHNkNHVFd1pXdms1eEhuUU9KT2paUkJL?oc=5",
         "publishedAt": "Tue, 29 Dec 2026 23:44:03 GMT",
@@ -3355,29 +3377,6 @@ window.__DASHBOARD_DATA__ = {
         ],
         "taxonomyHits": [
           "NVIDIA"
-        ],
-        "issueCategory": "AI시장",
-        "score": 23
-      },
-      {
-        "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-        "publishedAt": "Tue, 29 Dec 2026 15:15:16 GMT",
-        "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts &nbsp;&nbsp; Bloomberg.com",
-        "outlet": "Bloomberg.com",
-        "outletUrl": "https://www.bloomberg.com",
-        "source": "Google AI 이슈",
-        "sourceIds": [
-          "google-ai"
-        ],
-        "sourceLang": "en",
-        "region": "global",
-        "companyHits": [
-          "Google",
-          "Arm"
-        ],
-        "taxonomyHits": [
-          "Google"
         ],
         "issueCategory": "AI시장",
         "score": 23
@@ -3812,6 +3811,29 @@ window.__DASHBOARD_DATA__ = {
         "score": 22
       },
       {
+        "title": "Nvidia Faces Competition In AI Market Amid Recent Troubles - Forbes Middle East",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcTdqZnNpRFF0eldwV1VtRXpLQUgwUXdDaS1zQ0ZMZURrTmN5VXFBT2xVcDNGOTR5WVN6eFBsQVc0dUxBbzVER2wtajNoX0ViU2RNel8zYUpTdmZ1ZVFhVVBGYkZCWlVFY2hNdnJRNDhubWtZMnNobkdrSGcwQnJoQ0hhSzh1aF92Z2JNZWhFRXlJN1pjR29UcVY4TDR5MzZ0NXpLWE91UGpaeDVGamlWNjkwZWhkM3NlV0gtbEloRVVEM3R2OWNqUTE0MEdDdEptMmdDX21B?oc=5",
+        "publishedAt": "Tue, 29 Dec 2026 21:40:34 GMT",
+        "summary": "Nvidia Faces Competition In AI Market Amid Recent Troubles &nbsp;&nbsp; Forbes Middle East",
+        "outlet": "Forbes Middle East",
+        "outletUrl": "https://forbesmiddleeast.com",
+        "source": "AI 시장 전체",
+        "sourceIds": [
+          "ai-market-global"
+        ],
+        "sourceLang": "en",
+        "region": "global",
+        "companyHits": [
+          "NVIDIA"
+        ],
+        "taxonomyHits": [
+          "AI시장",
+          "NVIDIA"
+        ],
+        "issueCategory": "AI시장",
+        "score": 22
+      },
+      {
         "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption - Yahoo! Finance Canada",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3ROOG50WlR5bUNpWkpxVkQ3TDIzSUNQYVFwZ1FiOEFBQ1BweElweWdoell4VWVjQU1HSVFqRzhUU21yRnJvYXc3QW1uV0RJdndoNHNSR2hnZEtLNmhQclNWdEs5VXZ0bDhsYXFYUU04emZpbWhRLXdJM3V6WjJ2TGROMi15T0RFb3BQbzNVWHRSYWdfT2wwTndVYkkwb28tOWM0Q3BSSVFQVjZhU242dDBFMA?oc=5",
         "publishedAt": "Tue, 29 Dec 2026 21:37:55 GMT",
@@ -4051,27 +4073,6 @@ window.__DASHBOARD_DATA__ = {
         "summary": "과기정통부, 클라우드사 보안점검책 긴급마련... CSP들과 간담회 &nbsp;&nbsp; 보안뉴스",
         "outlet": "보안뉴스",
         "outletUrl": "https://www.boannews.com",
-        "source": "NIPA·과기정통부 정책",
-        "sourceIds": [
-          "nipa-msit-policy"
-        ],
-        "sourceLang": "ko",
-        "region": "domestic",
-        "companyHits": [],
-        "taxonomyHits": [
-          "정책",
-          "AI인프라"
-        ],
-        "issueCategory": "AI인프라",
-        "score": 22
-      },
-      {
-        "title": "과기정통부, 클라우드 기업 대상 보안 간담회 개최 - 아이뉴스24",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ueWJJWkZNT3pUNmttQVBINm9Rb3NreThVcnAtUzI5TW5MWUR5YU9QRDFBQ2RiOENDUHJsYU1fMm5XTmU1Z2J1c1QzQQ?oc=5",
-        "publishedAt": "Tue, 29 Dec 2026 06:00:01 GMT",
-        "summary": "과기정통부, 클라우드 기업 대상 보안 간담회 개최 &nbsp;&nbsp; 아이뉴스24",
-        "outlet": "아이뉴스24",
-        "outletUrl": "http://www.inews24.com",
         "source": "NIPA·과기정통부 정책",
         "sourceIds": [
           "nipa-msit-policy"
@@ -6939,13 +6940,13 @@ window.__DASHBOARD_DATA__ = {
         ]
       }
     ],
-    "generatedAt": "2026-12-31T07:04:06.951Z"
+    "generatedAt": "2026-12-31T07:21:57.815Z"
   },
   "briefing": {
     "date": "2026년 12월 31일 목요일",
     "summary": [
       "오늘의 최상위 이슈: [News] AI Compute Race Drives Unlikely Deals in 2026, From SpaceX and Google to NVIDIA and Cerebras - TrendForce",
-      "강한 기술·시장 신호: NPU 8, AI인프라 13, 데이터센터 14, 온디바이스AI 1, 추론 6",
+      "강한 기술·시장 신호: NPU 8, AI인프라 12, 데이터센터 15, 온디바이스AI 1, 추론 6",
       "주요 기업 신호: 리벨리온 3, 퓨리오사AI 3, 딥엑스 3, 하이퍼엑셀 2, 모빌린트 0"
     ],
     "leadArticles": [
@@ -7191,11 +7192,11 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "AI인프라",
-          13
+          12
         ],
         [
           "데이터센터",
-          14
+          15
         ],
         [
           "온디바이스AI",
@@ -7207,7 +7208,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "AI에이전트",
-          12
+          11
         ],
         [
           "파운드리·패키징",
@@ -7241,7 +7242,7 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "Google",
-          50
+          51
         ],
         [
           "AMD",
@@ -7352,7 +7353,7 @@ window.__DASHBOARD_DATA__ = {
       "metrics": [
         [
           "AI시장",
-          62
+          63
         ],
         [
           "NPU",
@@ -7360,15 +7361,15 @@ window.__DASHBOARD_DATA__ = {
         ],
         [
           "정책",
-          6
+          7
         ],
         [
           "국내 기사",
-          102
+          101
         ],
         [
           "해외 기사",
-          78
+          79
         ]
       ],
       "sections": [

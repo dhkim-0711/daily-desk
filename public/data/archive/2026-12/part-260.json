@@ -1,7 +1,183 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-31T07:04:10.824Z",
+  "updatedAt": "2026-12-31T07:22:00.573Z",
   "articles": [
+    {
+      "title": "Fujitsu’s 2nm MONAKA CPU: Japan’s Ambitious Return to the Global AI Processor Market - semivision",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWU4bGxWR2dQWXFSWjA4ZnBPYzF4ZUdEcGhKUHg1TlhGWmM5NHA0LXRPNlMtVE91LS02V2RucGUtckN2N2d2TEJlZWVlZ2x3S0lOX2toeEF5V2JJNWVEbDNIeEpvX0lhdUVLRFJGRkpYOXJvNlA1TVlMZWNlbGJ4a0FEdk8zeGRP?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:25:38 GMT",
+      "summary": "Fujitsu’s 2nm MONAKA CPU: Japan’s Ambitious Return to the Global AI Processor Market &nbsp;&nbsp; semivision",
+      "outlet": "semivision",
+      "outletUrl": "https://tspasemiconductor.substack.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "파운드리·패키징"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-13T03:18:44.747Z"
+    },
+    {
+      "title": "Sciforium and AMD Deploy DeepSeek-V4.1-Flash With Full 1M-Token Context on AMD Instinct MI355X GPUs - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTmM1WmtFTDhXbzV5R0JYMC1jRVZ0RkxvSFQtMWo1VnVWX29LU2tsLTJ5LTBfcWdGNlgwdm84WFFWYndEM1pGU1pNTjd1Y01mR0NzTzZkUXd1ZFJzeXBTTzFicGxDOWI3T1FPZFg1cENLYjRJeVlUWnV2RC1CM3dOalFfLV8zZw?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:24:00 GMT",
+      "summary": "Sciforium and AMD Deploy DeepSeek-V4.1-Flash With Full 1M-Token Context on AMD Instinct MI355X GPUs &nbsp;&nbsp; Wisevoter",
+      "outlet": "Wisevoter",
+      "outletUrl": "https://wisevoter.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 17,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-12T23:02:24.774Z"
+    },
+    {
+      "title": "물 사용량 공개하고 전력망 비용 직접 부담…美 데이터센터 연합, 회원사 6대 의무 신설 - 임팩트온",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jWG1zNmFkOXVXTGlGcGZPUGE0akd4dzhsZTZiNkpvODc5RVQxQTVIaWRfTVJqWDNvX3J3Rm1jWWI2a3ZsbkRPZlp5LURLOEFWOUQwUlNzeEhYRmt0N2NzR3ByMm95bXBJUFE?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:21:13 GMT",
+      "summary": "물 사용량 공개하고 전력망 비용 직접 부담…美 데이터센터 연합, 회원사 6대 의무 신설 &nbsp;&nbsp; 임팩트온",
+      "outlet": "임팩트온",
+      "outletUrl": "https://www.impacton.net",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 11,
+      "firstSeenAt": "2026-12-10T14:34:55.375Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
+    {
+      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSdIBgwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSQ?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:21:02 GMT",
+      "summary": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed &nbsp;&nbsp; MarkTechPost",
+      "outlet": "MarkTechPost",
+      "outletUrl": "https://www.marktechpost.com",
+      "source": "메모리·패키징·인터커넥트",
+      "sourceIds": [
+        "memory-packaging"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-13T03:18:44.747Z"
+    },
+    {
+      "title": "[셀럽의 한 수] SK하이닉스 출신이 본 삼전닉스 반도체 고점론, 사실은... - SBS Biz",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BVkc3VGJobTduU3BwVnVUdHVUT1VRbXA2S1p3MC1HaXBwWEZWV2dWdkdQMXRha3ZwMjBVQTdFUWRjVVFmZ1ZDSDQzUG9LRFNQOWZJ0gFYQVVfeXFMUC1QNzJwdjZrWF9wc2dFcVFyazd6TXZEV09mRkVpNXRoeERTS1pBZmdxZi1zc2JTeWFKNXRaR3pTWjFRYUM2cjY1N0hMaW52Y0d2Y0hVNS1ZRQ?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:21:00 GMT",
+      "summary": "[셀럽의 한 수] SK하이닉스 출신이 본 삼전닉스 반도체 고점론, 사실은... &nbsp;&nbsp; SBS Biz",
+      "outlet": "SBS Biz",
+      "outletUrl": "https://biz.sbs.co.kr",
+      "source": "글로벌 기업·한국 반도체 협력",
+      "sourceIds": [
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 6,
+      "firstSeenAt": "2026-12-12T23:02:24.774Z",
+      "lastSeenAt": "2026-12-13T03:18:44.747Z"
+    },
+    {
+      "title": "Huang’s big problem just got bigger. And the AI trade has a fresh worry - AFR",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWV8zbmlTV3ZvZDA4djNRZEZGcm9oazdBQVJOdGhWaTVLMFU5VFJqbGJITEh6MFE0ZVRDZGpSUU5tQmJrNU5fRzlQWGpVaUZMcU9laDkzRXM0bDBDNmpyNTV4NGtmSnBuNWoyM0luNUI3WWZjY1g0aEFLWGkzU0Y0LUVITldJX0VwcGZmWl9pTFJldE9RUVZFNjhlRU9xT2c0ZzQxNmZnVjh3dmI5cXlLN0w0bDN0RXhPVmc?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:18:00 GMT",
+      "summary": "Huang’s big problem just got bigger. And the AI trade has a fresh worry &nbsp;&nbsp; AFR",
+      "outlet": "AFR",
+      "outletUrl": "https://www.afr.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
+    {
+      "title": "시흥시, 퓨리오사AI·리벨리온 등 국내 AI 유망기업 초청 산업 특화형 워케이션 가져 - NSP통신",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ydWJyc293VlVVSmREcGJLaGJpQXktaEJLQXJpWFZ0SUZKekdZQzBsc19SaEgtbWxEVk9jak5BUk1sVGY2MHBsYmZLcXE1Q3htVTN6bG9wRXVEbmF5a19vSA?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:16:39 GMT",
+      "summary": "시흥시, 퓨리오사AI·리벨리온 등 국내 AI 유망기업 초청 산업 특화형 워케이션 가져 &nbsp;&nbsp; NSP통신",
+      "outlet": "NSP통신",
+      "outletUrl": "https://www.nspna.com",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "리벨리온",
+        "퓨리오사AI"
+      ],
+      "taxonomyHits": [
+        "리벨리온",
+        "퓨리오사AI"
+      ],
+      "issueCategory": "NPU",
+      "score": 27,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-13T03:18:44.747Z"
+    },
+    {
+      "title": "[News] Broadcom Lifts FY2027 AI Revenue Outlook to $125B, Eyes 5+ XPUs for Four Customers in FY2028 - TrendForce",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSlZzeUltTDdtRlpuYzMydTUyNHJKSDdhMlA2bHZIdTJrRU15dnlDVXdqVnBTRVpjYklubEhGMVZ5aHlNZ252a2FWRm5FdktmU3hFZzBNNFJmUkQyc2Q1R1p6Y2VleGQ4SkRCbXdSWUxXQjcxY1ptOHhDYlhhUk5CUWM0VjJodnJycU1faE9FZDlLZDJmS3dPUlRvUGV2QXNlMkhzbDVOQzVYNlFlUFoxRk80bU5TazZsX0dEcHhRXzFiY01nQzFNOVhfVmtDYVFSc1hJeg?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 04:14:43 GMT",
+      "summary": "[News] Broadcom Lifts FY2027 AI Revenue Outlook to $125B, Eyes 5+ XPUs for Four Customers in FY2028 &nbsp;&nbsp; TrendForce",
+      "outlet": "TrendForce",
+      "outletUrl": "https://www.trendforce.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-10T15:18:58.997Z"
+    },
     {
       "title": "Sciforium and AMD Deploy DeepSeek-V4.1-Flash on MI355X GPUs - www.tokenpost.com",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5scVIyeGVuVDV1V3h1QXVxU2RVdkhQNDBnX3RzY0RUaTVQSmpIRWlaYlktNVZ1ODdpUjdlQ0JHdzZyN0RNTnE0LXE3WFh6ckV2WURHaVYxN0FKQUU?oc=5",
@@ -2077,188 +2253,6 @@
       "score": 21,
       "firstSeenAt": "2026-12-10T14:34:55.375Z",
       "lastSeenAt": "2026-12-12T23:02:24.774Z"
-    },
-    {
-      "title": "부산지방국토관리청 기관운영감사 - 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rMHZ1blNjWVFsR3VOcFg0Wk95U1pUSXZ6aE1LQnJ2bGo1b2VNeWFlLTRYOXhHZ0VocUhLOUhCbUE5dlQ2V0NJbmg1RkhBR2tNeDFhWHVLMFhnSDUwbFFYVUcxZU5UT2dkNS1zU2psRDVXZWlF?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:36:18 GMT",
-      "summary": "부산지방국토관리청 기관운영감사 &nbsp;&nbsp; 정책브리핑",
-      "outlet": "정책브리핑",
-      "outletUrl": "https://www.korea.kr",
-      "source": "정부·공공기관 공식자료",
-      "sourceIds": [
-        "official-korea-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "",
-      "score": 9,
-      "firstSeenAt": "2026-12-12T06:30:48.241Z",
-      "lastSeenAt": "2026-12-12T23:02:24.774Z"
-    },
-    {
-      "title": "Google AI Ultra Pilot Opens Third-Party Coding - remio",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YT0FBU0ZoU0I2Z2owTERTbGhiZThMYnRJX1QtUEI1cTcyTU5iQ3hFT3dhQl9fUm1UcTczZzVSMUtPWk1rUUpwak1sSEhRSklDWTEtZGVXOGJFajBpLXp1NUp3OFJnYXQ5S3RJTnZ2UjBYdVpQNDUxWVNXRG4?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:35:13 GMT",
-      "summary": "Google AI Ultra Pilot Opens Third-Party Coding &nbsp;&nbsp; remio",
-      "outlet": "remio",
-      "outletUrl": "https://www.remio.ai",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google",
-        "실증·조달"
-      ],
-      "issueCategory": "실증·조달",
-      "score": 23,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-10T09:59:27.031Z"
-    },
-    {
-      "title": "JPMorgan Launches AI Market Lab to Build Financial Foundation Models for Predicting Asset Prices - finance.biggo.com",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SUEo2OTBjSUZuWDJxVXJmbG5qUlRjSms3bjJ5VGRzSm5xb1ZxVjRQX0M2bTZqQkd2N0pnblVlLXZBQWdFUHBhSVo3RkFXM1R0Q24wNnMzLWh3TFdzV3FUeF9VSEZRc3BMMG5vc2kxUnhEVmt5c3c?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:35:00 GMT",
-      "summary": "JPMorgan Launches AI Market Lab to Build Financial Foundation Models for Predicting Asset Prices &nbsp;&nbsp; finance.biggo.com",
-      "outlet": "finance.biggo.com",
-      "outletUrl": "https://finance.biggo.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-10T15:18:58.997Z"
-    },
-    {
-      "title": "이억원 금융위원장 “국민성장펀드 내년 지원 40조로 확대” - 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mSzVUdlVkVGhOeW9LRFAzZ0tkUTJuOGNHc2Qzb0s2UE5SUGxEbXdqTFVabkk5N3lONFp6R01qTC1HNEJoR196alRsa00wZS1TdkFOQzJ3?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:34:28 GMT",
-      "summary": "이억원 금융위원장 “국민성장펀드 내년 지원 40조로 확대” &nbsp;&nbsp; 헤럴드경제",
-      "outlet": "헤럴드경제",
-      "outletUrl": "https://biz.heraldcorp.com",
-      "source": "지역 AI·반도체 산업금융",
-      "sourceIds": [
-        "regional-industry-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-12T23:02:24.774Z"
-    },
-    {
-      "title": "Google DeepMind Showcases 16 Climate AI Startups at Demo Day - The Tech Buzz",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHJuNHZwZEItdkc1b1NXX1ZrRHR2SzBScG82WEpLLUg0Vm5OdkJXSWRHMndOQWZhNkdTYUphcjZhYUtReVVOdmZqVWxiTUZINEtBZkVqX2RxV3NrNFowU2ZpRHdQOWF2S2JBUFd6Y0FqajFkTUpsR3RBZnBRdFczU282R05HRGJjN2FIcXllZWVZRmtFWHVZbg?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:32:57 GMT",
-      "summary": "Google DeepMind Showcases 16 Climate AI Startups at Demo Day &nbsp;&nbsp; The Tech Buzz",
-      "outlet": "The Tech Buzz",
-      "outletUrl": "https://www.techbuzz.ai",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI시장",
-        "Google"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-10T15:18:58.997Z"
-    },
-    {
-      "title": "국내 상장 대기업, 호주서 1800억 규모 AI 컴퓨팅자원 임대계약 - 임팩트온",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IYThWOW9DZ294VmJydEJYMnh0bExod3VZdlg5V1dxZUlwQjVYVFowUDNjcEF5b0pXVFc4dEIwUTNaLVdlY1lTMzZHYWVFNlVUR3E5a013OUstQmpPZTZ2Y2NsdGtsb0k0Z3c?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:30:10 GMT",
-      "summary": "국내 상장 대기업, 호주서 1800억 규모 AI 컴퓨팅자원 임대계약 &nbsp;&nbsp; 임팩트온",
-      "outlet": "임팩트온",
-      "outletUrl": "https://www.impacton.net",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI인프라",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-10T15:18:58.997Z"
-    },
-    {
-      "title": "Nscale, Anthropic 데이터센터 건설 잠정 중단…자금 조달 추진 - Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBczZPa3hrdmRYNl9HUk1YaXNNN0tNdWZ4YzZwTXgtQ2cyWXU5dlp2NzFUQk1fT0UyQzNwYlRYYUpfWFlqbW9xMjY2Y0twaXdmZUhqRXZqc0FiRWNXbmZMTG1QN2llemc4bDNxdUphX0g?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:30:00 GMT",
-      "summary": "Nscale, Anthropic 데이터센터 건설 잠정 중단…자금 조달 추진 &nbsp;&nbsp; Investing.com 한국어",
-      "outlet": "Investing.com 한국어",
-      "outletUrl": "https://kr.investing.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "실증·조달"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 14,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-10T09:59:27.031Z"
-    },
-    {
-      "title": "Nscale, Anthropic 데이터센터 건설 일시 중단 - Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBczZPa3hrdmRYNl9HUk1YaXNNN0tNdWZ4YzZwTXgtQ2cyWXU5dlp2NzFUQk1fT0UyQzNwYlRYYUpfWFlqbW9xMjY2Y0twaXdmZUhqRXZqc0FiRWNXbmZMTG1QN2llemc4bDNxdUphX0g?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 02:30:00 GMT",
-      "summary": "Nscale, Anthropic 데이터센터 건설 일시 중단 &nbsp;&nbsp; Investing.com 한국어",
-      "outlet": "Investing.com 한국어",
-      "outletUrl": "https://kr.investing.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 11,
-      "firstSeenAt": "2026-12-10T14:34:55.375Z",
-      "lastSeenAt": "2026-12-10T15:18:58.997Z"
     }
   ]
 }

@@ -1,7 +1,222 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-31T07:04:10.824Z",
+  "updatedAt": "2026-12-31T07:22:00.573Z",
   "articles": [
+    {
+      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUFhacExBVDZONW42Wm1Lbm8xZ0o4LS1RV1ZmWkRfV1pCeVR2UmFPdzZudTJpSEJuQlZtSGF5MGc5X1RKVWxLQ0xiS3g5Z0twRzBQSDI4MFAxMEM5TzhLUTBVUWdHRWNEQ1k2ejNKbUlTZ2560gF6QVVfeXFMTngzMG5xTkRpRlJBeGpYMTZadENSVHhiUU41U1k2QWhlWjloRDh1V1FqMVJfa3M0QnB5aWszbW9NOEJmUjF3UXF0cVVuUEJMQ1BENzhpanp0R014TFh3LTA1RkJ1cTVGMUJwRkptTzRqa0R2SVBhUTlrRHc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:01 GMT",
+      "summary": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm &nbsp;&nbsp; CNBC",
+      "outlet": "CNBC",
+      "outletUrl": "https://www.cnbc.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-01T16:28:35.218Z"
+    },
+    {
+      "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+      "link": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "summary": "Cerebras and NVIDIA today announced a multiyear strategic collaboration to bring NVIDIA accelerated computing and Dynamo inference software together with Cerebras’ ultrafast Wafer Scale Engine to accelerate AI agents with disaggregated inference.",
+      "outlet": "NVIDIA Newsroom",
+      "outletUrl": "https://nvidianews.nvidia.com",
+      "source": "NVIDIA 공식 보도자료",
+      "sourceIds": [
+        "nvidia-official-news",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "AI인프라",
+        "추론",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 29,
+      "fullSummary": "About NVIDIA NVIDIA (NASDAQ: NVDA) is the world leader in SI and accelerated computing. About Cerebras Systems Cerebras Systems (NASDAQ: CBRS) builds the world&rsquo;s fastest AI infrastructure. The Cerebras team of pioneering computer architects, computer scientists, AI researchers, and engineers of all types came together to make AI blisteringly fast through innovation and invention. Cerebras believes that when AI is fast, it will change the world.",
+      "summarySource": "article",
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-03T15:49:24.955Z"
+    },
+    {
+      "title": "Compal Plans to Offer NVIDIA Vera RTX PRO Servers to Accelerate the Tools and Knowledge Enterprise AI Agents Depend On - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU1ZOd3V4blFRSF9ZVnNxanJSS0hhOVFCUVBRcU9HUHRmRThqY3l0eFdnbEx5ck9NcG5FM3V1cnBJXzlRWGVlQ0tQY1ZHR29lYjFLTzdLNmxwejFtbmE1R3A0ZDZUdzAzRFhxeU5uRG9FS1hIalgzSkhVNF9kUGVJclFxQnJwa0RDS3BnWkxvODFHNXduNTA1UDdNZTNlc25GX0J3amYtcG5ic2kyTnZXcWhKbHhqM0NNVDVEWExrY1RWUGQwNi1kX3FkXzlUblJZbDdFbWNXcWUyeEItQmwwaUFXUFZybzFXTXlhUDA2YzBxZ3lGMTdMSzI1STd6M2hlYU04b1NrekdkdWs?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "summary": "Compal Plans to Offer NVIDIA Vera RTX PRO Servers to Accelerate the Tools and Knowledge Enterprise AI Agents Depend On &nbsp;&nbsp; Morningstar",
+      "outlet": "Morningstar",
+      "outletUrl": "https://www.morningstar.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI시장",
+        "AI에이전트",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 26,
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-01T16:28:35.218Z"
+    },
+    {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "link": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "summary": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers.",
+      "outlet": "NVIDIA Newsroom",
+      "outletUrl": "https://nvidianews.nvidia.com",
+      "source": "NVIDIA 공식 보도자료",
+      "sourceIds": [
+        "nvidia-official-news",
+        "nvidia-ai",
+        "accelerator-strategic-deals-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 26,
+      "fullSummary": "GTC Washington, D.C. &mdash;NVIDIA today announced NVIDIA Space Computing , a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers. The platform helps expand computing capacity to orbit and turn satellite data into insights about Earth that support disaster response, climate monitoring and geospatial research. &ldquo;Space is the next frontier for accelerated computing, opening new possibilities for how we build computing infrastructure and understand our planet,&rdquo; said Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA.",
+      "summarySource": "article",
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-04T11:01:19.839Z"
+    },
+    {
+      "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
+      "link": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "summary": "NVIDIA today announced NVIDIA infrastructure and software that accelerate the tools agents use to get work done and give organizations greater control and stronger governance over how AI agents operate.",
+      "outlet": "NVIDIA Newsroom",
+      "outletUrl": "https://nvidianews.nvidia.com",
+      "source": "NVIDIA 공식 보도자료",
+      "sourceIds": [
+        "nvidia-ai",
+        "accelerator-software",
+        "nvidia-official-news",
+        "accelerator-strategic-deals-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 23,
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-04T21:28:16.566Z"
+    },
+    {
+      "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmNMNVJRcU1IakloNEZEQ0JQVHA3aVpSQjFYb3kxVmpLcmNfSVVpN2Q4eUpFbDl5M2lNZlRYLVhsN2JhcDlaV0xfVXM1QlhHRm9PM2I4anlldlgwakdKYWlqWXp5MmNFQ1B2TVhiS1J5alpsSjJOLWNwelBEc2M4S3RxV1lic2V5cVJtd29FUnhQTVBtT01RQTltMDIyRmxaZjJCR2ZJeng1d09SLTIwRjcwTjdXdXhBQWRLUkt6R01aVDNJaGNtaktpbzFPU2RxTlE?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "summary": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 23,
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-01T10:46:43.265Z"
+    },
+    {
+      "title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1FSX29BS245c0tjZVR6UElrbURFbWVORGlEelFZYTFGUkFPRWdjSFJhcjF2YVNTRjdTa2NYX3lmdlUzUENNWG0yZFBFRFB5cGFlaVV3QkxCTm1Gdmh4d2ZWNFhINFVCTU1JYW9PUFpNYWpMMzFNSjA4bGxMdVZ4RDFweThsaHh4S2tpV29PUVRyWmVhb1pVWVBQRXE4SHFFX0Vkbno2allVRC1kU19PVUttUnFZeDRfOW5EXw?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "summary": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform &nbsp;&nbsp; SiliconANGLE",
+      "outlet": "SiliconANGLE",
+      "outletUrl": "https://siliconangle.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 23,
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-02T00:21:45.931Z"
+    },
+    {
+      "title": "Overture Maps Foundation Brings Planetary-Scale, Trusted Geospatial Data to New NVIDIA GeoNeMo Agentic AI Toolkit - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLW1IcjU1RE54RVNmTnE5bXpFRnZ0V2lKYUNRTExYUWlEa3hSSDN3aFE5QS1vanB0dFNpU0MzeVJCNkNtSlBXMER5S0NHRDllOTBiV19PdXpsVjVDa1Jad0xJVXRPLWRyTm9vbXdYeVVXc2NJb2ljSHlSck9zRUJIZnpJaGstd3pRNDNNTmtIaDBxcnJMVjBsRzRZVTBkQ25aWDI5WmtkWlU?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "summary": "Overture Maps Foundation Brings Planetary-Scale, Trusted Geospatial Data to New NVIDIA GeoNeMo Agentic AI Toolkit &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI에이전트",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 23,
+      "firstSeenAt": "2026-12-01T10:46:43.265Z",
+      "lastSeenAt": "2026-12-01T10:46:43.265Z"
+    },
     {
       "title": "NVIDIA and CrowdStrike bring a way to stop rogue AI agents as they run - Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2FWSkttZmwtbVFPUmlMSzBnQ1BGclR0a2tDMkJvMThpYXgwOGpKclJJN3YwdGhoOFVLN09XMHpzYWk3TnVHTjNyemFxZzFYZHVlc191YTVaYWt5OWUwakJOWkxQTGRLUzU1MDBUSXYzaFl1NmV5Q1NHeW4zR016YmkwSGFuRzlIQXJtRHk0cmZLZEFZcWhjSktIdVpvUG5wZU1YbUU4MFVkclM4Mlhqc0Fn?oc=5",
@@ -2070,180 +2285,6 @@
       "score": 16,
       "firstSeenAt": "2026-12-01T10:46:43.265Z",
       "lastSeenAt": "2026-12-01T10:46:43.265Z"
-    },
-    {
-      "title": "바이브 코딩에 검토 폭증... AI 보안 민관 협력 돌파구는? - 보안뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CTjRXbFJOQ0xyM2pWYkdZYjFfcjU5Y3ExamFsRnVKOElmQzFidDhqM0hBUlJHQ2YxLXh1SnBmam1DLUhQLUZkSlpoYVIwTmpSZHJSeXNNVXY1NExYSy0tNUtONVdnZm0wZGxn?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:44:43 GMT",
-      "summary": "바이브 코딩에 검토 폭증... AI 보안 민관 협력 돌파구는? &nbsp;&nbsp; 보안뉴스",
-      "outlet": "보안뉴스",
-      "outletUrl": "https://www.boannews.com",
-      "source": "국내 가속기 운영 SW 보도",
-      "sourceIds": [
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-01T16:15:44.587Z",
-      "lastSeenAt": "2026-12-02T00:21:45.931Z"
-    },
-    {
-      "title": "포항시, 3.2조 규모 AI 데이터센터 투자 유치…AI 산업 거점 도약 - 뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCcl9kQnlsdHRqc25iTjZRc3ZEemNKZEcwWW4tT0lDcUcxa3IyR0FKdU9IUmw1dDFMN09BWWdHWU90ZnpKSzZKUkFaenA2Rmo2OHFnYUpIWFZfSzhQcmprTXRkT2ZpRmU3ZEdBT3NOb9IBc0FVX3lxTE9JOXlnaVloMmxqemVFUE5ld1FmOEFvSmJjZ21OWGxVZnFkWDNVRWhFd08wMzBPZGxPenBYS3lLTHJCMTA2a1FrZ0xfQ3ZaWkF3d1JsTkE5SVVVUTBxNE0wX3pRNTY1VGIyQUdFWW03QndzbTQ?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:44:09 GMT",
-      "summary": "포항시, 3.2조 규모 AI 데이터센터 투자 유치…AI 산업 거점 도약 &nbsp;&nbsp; 뉴스웍스",
-      "outlet": "뉴스웍스",
-      "outletUrl": "https://www.newsworks.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-02T21:53:48.841Z"
-    },
-    {
-      "title": "하수 정화해 반도체 용수로…전남광주, 하루 30만t 공급한다 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wYUxMYVVUMHJtQ1BmWGRjbE5BaUp0N19vSFh0eFN6b1RrQ1lFZzRJNVFYbElJd1NUMWlTbTRacEVrTl9PTVpTTWNfTE91VGh4MDY0UnI2cWJoSlJJQ0tjSA?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:44:00 GMT",
-      "summary": "하수 정화해 반도체 용수로…전남광주, 하루 30만t 공급한다 &nbsp;&nbsp; 한겨레",
-      "outlet": "한겨레",
-      "outletUrl": "https://www.hani.co.kr",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 7,
-      "firstSeenAt": "2026-12-02T11:45:35.670Z",
-      "lastSeenAt": "2026-12-02T21:53:48.841Z"
-    },
-    {
-      "title": "전남광주 반도체특위 \"군공항 지연 대비 단계별로 대응\" - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Bd0pGV1kyRzAzYlJqU3BBd2NZdXVyYkZkWDVoMlh1Y1dnTHljX3dhbjFldUZVV1ZyTnN4UlQ2bFJSRWhlM19jOXN4bFgxa1hEYVZRMW9BQ1VqelFuc0sxaNIBeEFVX3lxTFBhR1FLUzJSTVZNdU9xZDJJNk9PWnRLRE94S0d3a1lMNUozdWhtenRzbXZrdldBSGI5c1gxYkVZTnpBb19LVFVMaFFwaXpSM1l0MEJpU3pza3FQUG9MWG5JMWIyX0pPZ3ZDUldXVFotV3hoT01sc2t6Nw?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:43:02 GMT",
-      "summary": "전남광주 반도체특위 \"군공항 지연 대비 단계별로 대응\" &nbsp;&nbsp; 뉴시스",
-      "outlet": "뉴시스",
-      "outletUrl": "https://www.newsis.com",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-02T21:53:48.841Z"
-    },
-    {
-      "title": "AI Chip Stocks Diverge: Nvidia vs Micron vs Broadcom After November's Selloff - MEXC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCcEdEaDN0WURhN193R21EblBGanZpZHFSczBqZjhfWS1leFROMUJWcGpjaW5sbnRnV2ZOdGp4WUlfZWNmODNoTGJpajBYQ3pGM3BGaUVFMEVsUWR5Z1R3akJBZElrWWJSeXp5Q1A1VENjaUtZTkhIQ045QQ?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:42:26 GMT",
-      "summary": "AI Chip Stocks Diverge: Nvidia vs Micron vs Broadcom After November's Selloff &nbsp;&nbsp; MEXC",
-      "outlet": "MEXC",
-      "outletUrl": "https://www.mexc.com",
-      "source": "해외 AI반도체",
-      "sourceIds": [
-        "global-ai-chip"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "Broadcom"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 24,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-02T00:21:45.931Z"
-    },
-    {
-      "title": "전남광주 서구 하수처리장 물, 반도체 공장으로 간다…7200억 들여 하루 30만톤 - 폴리뉴스 Polinews",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qb1J5ZE80dE5YUGF2ZHhIQTVuTy1qMjFvUGpLakZkUVAyMFY4WE45blZsX0NlNGJsRDI5Qm8wb0tsLUxYdGMwbldpWEJjVEhnSzNXQWJXTzVQR2RIXzRmVWtrRmdQUTdqaDlJM253?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:42:16 GMT",
-      "summary": "전남광주 서구 하수처리장 물, 반도체 공장으로 간다…7200억 들여 하루 30만톤 &nbsp;&nbsp; 폴리뉴스 Polinews",
-      "outlet": "폴리뉴스 Polinews",
-      "outletUrl": "https://www.polinews.co.kr",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-02T00:21:45.931Z"
-    },
-    {
-      "title": "NVIDIA reportedly has a release schedule for GeForce RTX 60 \"Rubin\" GPUs - VideoCardz.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcjNaYUtMNVAtOGpPenVYZlRKQmtJLTJ0TU01RTVYdmtEMDFfU3Nrb25jTnRNczJxQmNReGlkMWI3bm43LS1aUlA3TEsyRllDcENiRjMwNUlhSFlsTjZXOGlZeG5Jdzh6dkxiWnI5R3JUSmJBczB6UmpqbU9rUHBzQW1sQnBnbEFDWEFvbzZ5elZwOVIxTUdEbktoN25XTHM?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:41:56 GMT",
-      "summary": "NVIDIA reportedly has a release schedule for GeForce RTX 60 \"Rubin\" GPUs &nbsp;&nbsp; VideoCardz.com",
-      "outlet": "VideoCardz.com",
-      "outletUrl": "https://videocardz.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-01T16:28:35.218Z"
-    },
-    {
-      "title": "노타, SBVA·SK네트웍스서 334억원 규모 전략적 투자 유치 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vT1lZQkNUUDg4VktBbnEyLWx0NXlIMUdqN0dYcnRIazVoWVlOelBpN1JEcXNoU2JsRloxVlQ2TDJmTVlaQ0g4dUhUOHc0Nlh0WnNCdHM3eTlRLURX?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:41:00 GMT",
-      "summary": "노타, SBVA·SK네트웍스서 334억원 규모 전략적 투자 유치 &nbsp;&nbsp; 뉴스핌",
-      "outlet": "뉴스핌",
-      "outletUrl": "https://www.newspim.com",
-      "source": "하이퍼엑셀",
-      "sourceIds": [
-        "hyperaccel"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-12-01T10:46:43.265Z",
-      "lastSeenAt": "2026-12-04T01:21:32.710Z"
     }
   ]
 }

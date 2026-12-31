@@ -1,7 +1,191 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-31T07:04:10.824Z",
+  "updatedAt": "2026-12-31T07:22:00.573Z",
   "articles": [
+    {
+      "title": "NVIDIA Dynamo 1.8.0 Adds Sidecar Deployment for Inference Engines - www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9raFFjemlIRlc3bXFXcWEwV3FZTkxua05ab1EtM1FjU2JUUTNKanpDMUZkM1REOWk1RWJ5eTBMSVpkUkVtWlI0eEFQQWhmdV9WTk9nT1ZmSEF0OEU?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:58:30 GMT",
+      "summary": "NVIDIA Dynamo 1.8.0 Adds Sidecar Deployment for Inference Engines &nbsp;&nbsp; www.tokenpost.com",
+      "outlet": "www.tokenpost.com",
+      "outletUrl": "https://www.tokenpost.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "추론",
+        "NVIDIA",
+        "실증·조달"
+      ],
+      "issueCategory": "추론",
+      "score": 21,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-20T01:27:37.708Z"
+    },
+    {
+      "title": "구글, AI 비용 절감 승부수…'제미나이 헬륨' 출시 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TcDFMYzVyZkhSSENHQmtnUmJ0aS1zREVRcmNSVXRrWXBFTzBlSzhkYl9lQmZqV1pwN3VhVm1xSzY5MFR4QVNWMW42MWpuZlJWU2hlRDBKN09teGZXVXlDUdIBeEFVX3lxTE82WmFMUnA1NHhzNGUyRnAza0pBUEhoWG5JT3NyYmptWlYxXzlQUEJhSjRBVEdKR2JBcmJhaXZ0UXUySjdOR1oyNURDa09tT3VWaTN3OWlrenNKNWVPOXlaVmV2SERPcGZLX2w5U1dudUpMb3ZlM2JyUQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:58:09 GMT",
+      "summary": "구글, AI 비용 절감 승부수…'제미나이 헬륨' 출시 &nbsp;&nbsp; 뉴시스",
+      "outlet": "뉴시스",
+      "outletUrl": "https://www.newsis.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-21T01:12:02.793Z"
+    },
+    {
+      "title": "Deploying Qwen3.8-27B on AMD Instinct MI300X via ModelScope - Blockchain News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHhwdEFNaGxSdDgtMW1IZy1QMWVDWkhocktsMUhuYVpEcWE0MU9tb1lyc3hpSzdjVG90ZHpCV2stUGtDWl9keVd6MlQ2Xy1rTUxFRkNqUXZKckxIVU1KVFlCc0Z2YVM2Z2w3RFRiVGJLc2s0ay1MWGJmRHFLa3RESWk4Rzh3bDRB?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:58:00 GMT",
+      "summary": "Deploying Qwen3.8-27B on AMD Instinct MI300X via ModelScope &nbsp;&nbsp; Blockchain News",
+      "outlet": "Blockchain News",
+      "outletUrl": "https://blockchain.news",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "AMD"
+      ],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 12,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "NY Fed's John Williams Warns AI Demand Could Push Inflation, Rates Higher - Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFpjV3dtRm9ESG8tY3hTTFZURTlxVkZSQ2preU5VZEdhTWlubXV1akIzZ1VNVHFoUW1DR1ZSQnNKQ0VNLVU2OU80c0F2eUR0NnpLb1VLVXBHYkF4NERRSmw4S29vbWYzcE9XQ2U2eVdJeTgzb3BxbDl5am1WR1hqSE9jUXlJUUdsdUNlZ0l6S3E?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:57:00 GMT",
+      "summary": "NY Fed's John Williams Warns AI Demand Could Push Inflation, Rates Higher &nbsp;&nbsp; Briefs Finance",
+      "outlet": "Briefs Finance",
+      "outletUrl": "https://www.briefs.co",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-19T09:59:13.319Z"
+    },
+    {
+      "title": "Teaching About the Role of Generative AI in Personalized Persuasion - Association for Psychological Science",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOWg5YUZ2THgxOVJYdmJXdjZPQlhiakJXTHJkbHNmMVpNbl9rTlZUZkdXZV9YTmIxVnlZSmtTUGVVeXNWLXNEOG9GYkNVUDAxTXB6S2psbFhpem5FaHBfMkpPSEdwZWFSYXVVRjdKcl9sMURINDBNeDlvOVVOeTNfam9ZWDE2RXZZckJjY2k3S1c1bmRuQjFUSkZpT1U5czNfQzFPVDlwZkFpOFhmV0YzcFY0T19tQQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:56:34 GMT",
+      "summary": "Teaching About the Role of Generative AI in Personalized Persuasion &nbsp;&nbsp; Association for Psychological Science",
+      "outlet": "Association for Psychological Science",
+      "outletUrl": "https://www.psychologicalscience.org",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Specialty Building Products’ Shawn Greenwald to Detail AI Investment Priorities at DSG’s Dallas Forum - Distribution Strategy Group",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZDVsS2JreDhIamlrQll2Q0hFZXFIaVljNW93QTNtX01DekF2OXV3Mml3Ym5GSERfSGFBaVF4QW4tUEJpNGNGdTBvQ2ZQblZqMktWOTM1RnJ2YWI5NHpsY2NGSExheDVQZ1U3eGxzdmJFR3dMZ3huMGpkdmZzU3dkcmUtQ0FMVTF1M01GcjRVN056THNoUHRtWERBWUh2WklCcWxGakxBUk0wRV9VOXM5WHo1b1lrZkJPVy1sZ0E3aEYtUGdybE9Nbnh1OHRJMGlrdjZRYjFRVzI?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:56:31 GMT",
+      "summary": "Specialty Building Products’ Shawn Greenwald to Detail AI Investment Priorities at DSG’s Dallas Forum &nbsp;&nbsp; Distribution Strategy Group",
+      "outlet": "Distribution Strategy Group",
+      "outletUrl": "https://distributionstrategy.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-20T13:13:26.755Z"
+    },
+    {
+      "title": "Kovrr Recognized as a Rising Star as CISOs Report Losing Sight of Enterprise AI by KuppingerCole Analysts - citybiz",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQalNhdUMtb21wdHFTVUhJZmFEd3FJdTVNNjEtOFZvZ21lTU16ZTNPbTVoSThUM01oaElwcU5vUVRRNHdQZ3dVbDlESGU5WWpqQjdFVjlGakE0bHJubFFBa3Q1S1BJeXc5emRqM0x6N0pZUDFubHZHRWNWc3FLRk5jZFlPWlJDMFd4UmNLVUFMVmJMU19xMFN4c1RNXzU1SnpFU3gyWUZHVFVKVmNTNWNUcTdaSDdKS2JJZ2lyS0t4MnViVEdyWE9RbXlYMWJWbVVXb1hZTmc4cFVJOUNt?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:50:55 GMT",
+      "summary": "Kovrr Recognized as a Rising Star as CISOs Report Losing Sight of Enterprise AI by KuppingerCole Analysts &nbsp;&nbsp; citybiz",
+      "outlet": "citybiz",
+      "outletUrl": "https://www.citybiz.co",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business",
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-18T23:05:36.473Z",
+      "lastSeenAt": "2026-12-21T11:43:12.333Z"
+    },
+    {
+      "title": "Google agrees to let schools turn off AI features in search engine - WTHI-TV",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2pUT1UxeFZ6Q3dWY2lsNUhOVUtoRkN1QjROZ0tISDBmUmdWRXRrYjBVRWNyYTN6ZDJ4dkFyeHl0V3FybzNaWkhMYVUzbk5wMTFOTjBSd1J1SEVzczB0eFNxcUQtbDRDR0sxaTY3R3lINnppWWdzUmNObkZMdWRpY1hURVQxSXdEenYybGY5RFVRXzY5RENrbzNBMNIBrwFBVV95cUxOUVpnc0MzemVtVEI3OW5OMThyOENNQnRndjBPMDlmdG96eFNiUE1YSDJ2bjdYTnB3Njc0RFNkZFpHVHZtWWVvTjJLVjBkN1J2bi1wd085N1NFQUktLXI4OWFiUDB3TUZjRkYtOVAtb29tQ0VocDlvT0ZPaG10WmRMd0dueFI4RlFaWkhUajB5cjQ1NTVSTl9zcEd4Q1lZSjVyeXJVMTFUc1FIZmlwT1pr?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 18:50:00 GMT",
+      "summary": "Google agrees to let schools turn off AI features in search engine &nbsp;&nbsp; WTHI-TV",
+      "outlet": "WTHI-TV",
+      "outletUrl": "https://www.wthitv.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-19T14:39:20.724Z",
+      "lastSeenAt": "2026-12-21T09:42:22.070Z"
+    },
     {
       "title": "엔비디아 수출통제 강화…AI 클라우드 '고객의 고객'까지 심사·출하 지연 우려 - 제민일보",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10cXh6T0pBWFYzd1NZeVJIOGliRVVkMmVaTTUzeklYN21CdFU4TWFPMW9TTjdCR0pVVmhfSU9fS2FRcG5GM2N5dTVYeV94d2lET0hOa1BWUklYbXREeVUxR0R4WWl4X0E?oc=5",
@@ -2145,199 +2329,6 @@
       "score": 23,
       "firstSeenAt": "2026-12-18T18:04:41.048Z",
       "lastSeenAt": "2026-12-18T23:05:36.473Z"
-    },
-    {
-      "title": "Nvidia Tightens Export Compliance Checks for AI Cloud Customers, Raising Risk of Shipment Delays - bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LVExGZWY3TE9zR0p4RXNDXzdMV2R0d2VuaHNoMUl3MVZ2UVo2ZWkwZFFwZWNaU1FIcWY0MGgyc0VJeGtXY0Zka2pYYlJKelNRdGZmSA?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:59:34 GMT",
-      "summary": "Nvidia Tightens Export Compliance Checks for AI Cloud Customers, Raising Risk of Shipment Delays &nbsp;&nbsp; bloomingbit",
-      "outlet": "bloomingbit",
-      "outletUrl": "https://en.bloomingbit.io",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud",
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-18T23:05:36.473Z"
-    },
-    {
-      "title": "It Turns Google’s Attempt to Force AI on Children Was Even Worse Than It Sounded - Futurism",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkM2Vm4zWTNxaXp3NnRyVkpkRnozemZ2cjBNM0JwSXBLZmhwLXZHM1BqMnJrSEJoZVhHVjFFZC1mbkVqQ3RkcG1sWW9vdDR2UWU5V1hnZl9Rb0dYRm41bW5JSEZSbHl5cDBJdUluRW9qemVTbE50ZTl2eE1DbXRKWkZ4WQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:59:22 GMT",
-      "summary": "It Turns Google’s Attempt to Force AI on Children Was Even Worse Than It Sounded &nbsp;&nbsp; Futurism",
-      "outlet": "Futurism",
-      "outletUrl": "https://futurism.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-21T06:02:27.260Z"
-    },
-    {
-      "title": "엔비디아, AI 클라우드 고객 수출 규정 점검 강화…일부 출하 지연 가능성 - 블루밍비트",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wdlBtcU5LY181bTFDQTBiYUxMcU91aE5hSFNSMURZdHZ1Y3FPWmpVRXpDUmNkQXlTakx3bUJQQl90NEMtSzVRRDFfN3FvSFBy?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:59:03 GMT",
-      "summary": "엔비디아, AI 클라우드 고객 수출 규정 점검 강화…일부 출하 지연 가능성 &nbsp;&nbsp; 블루밍비트",
-      "outlet": "블루밍비트",
-      "outletUrl": "https://bloomingbit.io",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-21T01:12:02.793Z"
-    },
-    {
-      "title": "PaleBlueDot AI Launches Global Inference Partners Program to Accelerate Enterprise AI Deployment - PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVhnQ2xWX0NDUFhfcHRvaElOZUtaN3NhTVllT0tqc3lSenpvOFlNdUdDa3o4NWdDaDJoeVFSb0JoR0tLRGVnUXpUbUxKSzNGaGlEQUM3QnM1ZFNjajFkZ0dXM2JJenV1YTQyZ3pWNlN0SkRPakdxLVJtUTBlTWY5RDJhNWVZRUY0TmJMMEZNSnBFQXd2emxmZHRqeEtvaXZ1SGR0VlRvclZfcEFEa1I3SkpmMXNhOTFrclR3NEdwOWQxU2ZZOXZ1Y3dsQ1Q0RlVwZldZdDk5SjBUcmFoN1lUR185V2FybG8?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:57:00 GMT",
-      "summary": "PaleBlueDot AI Launches Global Inference Partners Program to Accelerate Enterprise AI Deployment &nbsp;&nbsp; PR Newswire",
-      "outlet": "PR Newswire",
-      "outletUrl": "https://www.prnewswire.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "추론",
-        "실증·조달"
-      ],
-      "issueCategory": "AI시장",
-      "score": 22,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-23T06:24:47.800Z"
-    },
-    {
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer - Google Research",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllOODlNcmN0Y1pPYzlZeVZYVWtucUtUNWhkOXFBTTU4OXpQbG9uTlRYb0xyT1A2eTBHWmp1akgzMU5UREdJaTVVeFgtSWNBdVE4bmRxajRFb0FGRW9INDl2XzRQOVRnNEU4QVdlVGxUSUVQQm0zdmlCVU5XY0tNeC1hOV9iZEs2d2lPZGRWcXlXYmJueF8zREpvdw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:56:43 GMT",
-      "summary": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer &nbsp;&nbsp; Google Research",
-      "outlet": "Google Research",
-      "outletUrl": "https://research.google",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T23:05:36.473Z",
-      "lastSeenAt": "2026-12-21T11:43:12.333Z"
-    },
-    {
-      "title": "Google Ships Gemini Helium at $1.50/M Tokens, Cuts Output 40% - AI Weekly",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTc5dkowa3BHenlKdHRnNTZXV09nZWREa0FQb1A4SG5lOThaRW42bG14bEVVZTN5elRQLWxyYzJfV2xpMjVVSkM4U0R2MERTMWZyaG9pSC1yb1l0Mi1UQTdWSThZNzRJb2ZZOXdhYmwyZmYza0k0M2xxZmFaVEpkT051RThhcGZUdWpV?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:55:36 GMT",
-      "summary": "Google Ships Gemini Helium at $1.50/M Tokens, Cuts Output 40% &nbsp;&nbsp; AI Weekly",
-      "outlet": "AI Weekly",
-      "outletUrl": "https://aiweekly.co",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
-    },
-    {
-      "title": "Why bloggers will win AI search in 2027 (and how to get in on it) - Inman Real Estate News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkM2RWZMcmk0NmpGQ0pPYTVRa0lPekhfeXUzUkpOM3d6R1hqRURTa2Vkd2Ixb1d5WjdkQ1RwWndSSk5GbXZpM29NbUdSS2tVMlZQTFhidldmUzJjV1ZVb3lESFpuTXlIR2VJMVBKNWhtdXh6QXk1aUdUbUtmQW9UejhFQQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:55:17 GMT",
-      "summary": "Why bloggers will win AI search in 2027 (and how to get in on it) &nbsp;&nbsp; Inman Real Estate News",
-      "outlet": "Inman Real Estate News",
-      "outletUrl": "https://www.inman.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-19T09:59:13.319Z"
-    },
-    {
-      "title": "EFF asks Google to make AI Overviews optional for everyone, not just kids - The Register",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNDZzM0t5RGpBQmJ0ZHhVM1RYTTVkRlRXdlpQOFA4bENQRlpUQ1l6YTIxNE1BQWU3UEh6b2E4Z3lxeE1naGdXdXZxRUxvYXYzUUhsbjMxV1lCY24wUXRkTHdYMEdKTzRLS2JWTk51eWhoUi1tUnVQZ3B0dXJoekU1ZlhOSkZ6SkpTNHRreVRDMHY3dGpCa3VyZm91S3dKeVl4RUZPYkZjbmIxR2hyb1paSDVCNU9md0xubEktVzJTelo3ODVwYzFReA?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 16:55:00 GMT",
-      "summary": "EFF asks Google to make AI Overviews optional for everyone, not just kids &nbsp;&nbsp; The Register",
-      "outlet": "The Register",
-      "outletUrl": "https://www.theregister.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-18T18:04:41.048Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
     }
   ]
 }
