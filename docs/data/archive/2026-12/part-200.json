@@ -1,7 +1,51 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T20:30:28.909Z",
+  "updatedAt": "2027-01-01T20:50:56.324Z",
   "articles": [
+    {
+      "title": "How EOS built an AI agent for field service - Databricks",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DU25MSUhKbEpDbGlHOHFSd1RwbExTc3E0RjhnOXBIUEI3TDAtNG5KRXZQMzB1ekRfdkwzdjRoYnBRb1ptQ1AxUHJWU1ZHb2d6TjJuZkQzZXZlT0ZSaW1laXVCa2NsbzF2MXowUU5yUWxIb3gtUzdV?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:24:14 GMT",
+      "summary": "How EOS built an AI agent for field service &nbsp;&nbsp; Databricks",
+      "outlet": "Databricks",
+      "outletUrl": "https://www.databricks.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "철강산업 뉴스 - www.ebn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91RjRIRkZmWW03cTVEU252RURfRmVjQVZrNUNvZVlmdXBkOURkYmlQZUpMdXc0aXlCbFVNWHJlSFpRZGhkeEVCTnVnSjA3TDhIUTNXbmZqUmVJQ3Y1YllvR3VaYXRaNXJJalJJci0wS2NfUQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:23:24 GMT",
+      "summary": "철강산업 뉴스 &nbsp;&nbsp; www.ebn.co.kr",
+      "outlet": "www.ebn.co.kr",
+      "outletUrl": "https://www.ebn.co.kr",
+      "source": "퓨리오사AI",
+      "sourceIds": [
+        "furiosa",
+        "ai-chip-public-program",
+        "npu-commercialization"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-16T11:48:41.076Z",
+      "lastSeenAt": "2026-12-19T01:13:28.377Z"
+    },
     {
       "title": "AI demand driving trade growth despite year of disruption, WTO finds - Global Trade Review (GTR)",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb19MTGZNbXRYV0x3QVNPWU4yNEFXMUh5MklOZE1iZTEwYmd2b2M1VUJkenlvLXMwQXpTdTlMNkRxSUdUaW1mZHpiVkVrWmJMTTBiSDdNbXRvYUdVajJmNkY1ZDBWVmNrQTNJUmpKWDMyUG5sNVY2blVRR1EwUlJiT3ZfU1E4c25wRWhzNlNQdjFmWWplZ3gxNWJpOExpcnZDZzMwRUVHYXM?oc=5",
@@ -2282,48 +2326,6 @@
       "issueCategory": "AI시장",
       "score": 17,
       "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-18T18:04:41.048Z"
-    },
-    {
-      "title": "Meta Brings Muse AI Agent to Windows With PC Control - SQ Magazine",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NUk53eHdvai1pbW9ZRkpjeGI2TENuTE1GSE5sOVBnS0VoNnNsSm9FY1FucktoZ1JJaFNxSF9QblM4T3h3dG5DZFp5UGJMaTc2Vk5iN0R3MkFUZnpDc3EwVk1wOThWNjB6T3pubEotZW0?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 18:12:27 GMT",
-      "summary": "Meta Brings Muse AI Agent to Windows With PC Control &nbsp;&nbsp; SQ Magazine",
-      "outlet": "SQ Magazine",
-      "outletUrl": "https://sqmagazine.co.uk",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Hugging Face downloads drop 40-50% after library caching fix - AI Weekly",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlBLTFY5OGdpWl9hUlBrRkFQcUFKNlN4Qk1uZUstalRYb0twR3RlYkZ5SjBtbnNqUWNZNzg0YWxCUno2N1EzVFlYc3phSXJTVWM0bHVsR0g5bUl0NWU5ZDJ4M0U3TC01LWV1N3RJX1RrOV9JWllQWFNxbWJHRk5nMDlHaFNFQi1zMDJNVWpKcw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 18:12:01 GMT",
-      "summary": "Hugging Face downloads drop 40-50% after library caching fix &nbsp;&nbsp; AI Weekly",
-      "outlet": "AI Weekly",
-      "outletUrl": "https://aiweekly.co",
-      "source": "가속기 운영 SW",
-      "sourceIds": [
-        "accelerator-software"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-16T04:45:10.350Z",
       "lastSeenAt": "2026-12-18T18:04:41.048Z"
     }
   ]

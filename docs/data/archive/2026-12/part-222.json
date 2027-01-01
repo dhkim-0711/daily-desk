@@ -1,7 +1,52 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T20:30:28.909Z",
+  "updatedAt": "2027-01-01T20:50:56.324Z",
   "articles": [
+    {
+      "title": "구글 클라우드, MBC에 ‘비즈니스용 제미나이’ 제공 - 바이라인네트워크",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00YkZEcm5Bdm52a1poTlV3cExDTzVPY01TVEt1dmk0VkVtajZ3dmJFTnpQbm8tSFhSbHpqWWV2dFJfRUNDSkNhRmhYQ0N5a3M?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 08:29:08 GMT",
+      "summary": "구글 클라우드, MBC에 ‘비즈니스용 제미나이’ 제공 &nbsp;&nbsp; 바이라인네트워크",
+      "outlet": "바이라인네트워크",
+      "outletUrl": "https://byline.network",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "Google"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 18,
+      "firstSeenAt": "2026-12-14T14:27:26.926Z",
+      "lastSeenAt": "2026-12-14T14:43:34.064Z"
+    },
+    {
+      "title": "[IB토마토]한미반도체, HBM 호황에도 현금 반토막…매출채권의 역습 - 뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14NUJkLVpmdUZobXkxbFJ4MUU0QWtSNU5GTEpRaVZuYTdBeUlPS2tXWnQyMWc3cG5Ja2ozRHpSU2JjaXFyUGFOQmZoOWVYaHZJeW5QaTdxRmotc09BUFBUZw?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 08:29:00 GMT",
+      "summary": "[IB토마토]한미반도체, HBM 호황에도 현금 반토막…매출채권의 역습 &nbsp;&nbsp; 뉴스토마토",
+      "outlet": "뉴스토마토",
+      "outletUrl": "https://www.newstomato.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 7,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-17T06:23:06.629Z"
+    },
     {
       "title": "Sandboxed AI agents can signal each other through shared GPUs, studies show - MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1JkVGVrbEI1SU1PWDNRS0FoSXNTT05KN0RUOWREMkluSXZBQVE5cVdBUHRWWlNMaE93VmNHakUzcXN1aGp5QU9UZTkwVmF3ell0b2kwcVpIeHY2dHdkM0xCY1VCNmZ3N1E5NnI2d0NmcDlYSXhKVTVnejNSOEp0UF82dG1ESE4yVUpsY3FqUGZKcGZjcE1pX2JDYw?oc=5",
@@ -2199,48 +2244,6 @@
       "score": 16,
       "firstSeenAt": "2026-12-14T08:17:27.670Z",
       "lastSeenAt": "2026-12-14T14:27:26.926Z"
-    },
-    {
-      "title": "메이머스트, 엔텔스와 AI 데이터센터 전략적 사업제휴 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92T3pLNXpMT0tZeDh1RDdyQVgtQjZ3R2RCTjFULXpDNmQtaXA0UWlGVUZ5WGZ0N2lqbEEwakQtbVpWUkFTbVpGSGJsdGVrNnd6dUt1cVJ5eGpkNVBv?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 07:40:00 GMT",
-      "summary": "메이머스트, 엔텔스와 AI 데이터센터 전략적 사업제휴 &nbsp;&nbsp; 뉴스핌",
-      "outlet": "뉴스핌",
-      "outletUrl": "https://www.newspim.com",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 16,
-      "firstSeenAt": "2026-12-14T08:17:27.670Z",
-      "lastSeenAt": "2026-12-15T19:46:35.108Z"
-    },
-    {
-      "title": "우리금융, 생산적·포용금융 37조8000억원 공급…2027년 지역·중소기업 지원 확대 - 폴리뉴스 Polinews",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CSThCQklWRlhwRk5SemRlODRBQW16RjhrX181MGtUb2ZxdTUxbS1HOXlVNWV5TExCZVA4MFBjU0tMUWItZktoZzBmZ2ljdmhxcWJvUkZSb2ZSTG10SV9uMC1oamp4QlNLX0VyNjB3?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 07:39:28 GMT",
-      "summary": "우리금융, 생산적·포용금융 37조8000억원 공급…2027년 지역·중소기업 지원 확대 &nbsp;&nbsp; 폴리뉴스 Polinews",
-      "outlet": "폴리뉴스 Polinews",
-      "outletUrl": "https://www.polinews.co.kr",
-      "source": "지역 AI·반도체 산업금융",
-      "sourceIds": [
-        "regional-industry-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 8,
-      "firstSeenAt": "2026-12-15T05:40:32.498Z",
-      "lastSeenAt": "2026-12-16T01:35:09.068Z"
     }
   ]
 }

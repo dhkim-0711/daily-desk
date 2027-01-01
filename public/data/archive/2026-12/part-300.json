@@ -1,7 +1,54 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T20:30:28.909Z",
+  "updatedAt": "2027-01-01T20:50:56.324Z",
   "articles": [
+    {
+      "title": "KT, 엔비디아와 6G 기술 공동 개발…피지컬 AI 시대 대비 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Z3NGczE1SnQ0U3pkaEtoQ0pFeDRoSEZNUU81ajczNUFfX2kzeXZmTzFJNzhpNWtQZ19ONVBuSENyS0UzWjBlcHp5THdzMExxVjYyRWVUWFhxTk1k?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 04:55:00 GMT",
+      "summary": "KT, 엔비디아와 6G 기술 공동 개발…피지컬 AI 시대 대비 &nbsp;&nbsp; 뉴스핌",
+      "outlet": "뉴스핌",
+      "outletUrl": "https://www.newspim.com",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-08T07:38:11.910Z",
+      "lastSeenAt": "2026-12-08T21:55:32.714Z"
+    },
+    {
+      "title": "South Korea's KDI: AI Infrastructure Investment Drives Growth, but Consumption and Youth Employment Lag - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSmNsa2dtcmZONkZqZXhBeGlha0pDYmNoUDhrYlN5UEZUS3p1bVI3QzdNOXlhNW11bFNmNGRWdWpTc1dxNTBHMkFHS1g4d1FZZVRSQlh0VklIMFloTjc0ZXVxWjRUV1AtTTRQOF83UWF3b1RXQUE?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 04:55:00 GMT",
+      "summary": "South Korea's KDI: AI Infrastructure Investment Drives Growth, but Consumption and Youth Employment Lag &nbsp;&nbsp; BigGo Finance",
+      "outlet": "BigGo Finance",
+      "outletUrl": "https://finance.biggo.com",
+      "source": "해외 정책·투자",
+      "sourceIds": [
+        "global-policy"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI인프라",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-08T07:38:11.910Z",
+      "lastSeenAt": "2026-12-11T03:52:20.483Z"
+    },
     {
       "title": "[AI 트렌드] KT·엔비디아, 피지컬 AI 겨냥 '6G 기술' 검증 - 파이낸셜포스트",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GTzk5WURYQWlJN1E5RVdJajZPd2N6TlNpSlNWUTFOWUVwWW1rMjQxemNDaWZLNFdkSnI4MGVBTWlvRDlrNVVJQ0EyLW53NVJ3ZWFGU0l3MENxMHE5Ty1DcjVSWnZFaW1UcHZtR0xiWE53MFd0?oc=5",
@@ -2282,57 +2329,6 @@
       ],
       "issueCategory": "AI시장",
       "score": 16,
-      "firstSeenAt": "2026-12-08T07:38:11.910Z",
-      "lastSeenAt": "2026-12-08T21:55:32.714Z"
-    },
-    {
-      "title": "Why NVIDIA Fell Even As Profit Rose - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNXzQ1WlM0d28tZWpiQ3FqQXFxaHkwQ0MxV0VJd09QbHp1WFFnUkx6SWxYLU51eU5maUk4YUlIQzBLZXpzOTB3clJHTkR2alpvXzBHeDRCNS1aQnBPN2d4UlNCdTJjQkhzblA4RlQwYzRBY3IzYlZ6ay1xTk9KUThRLXVzYTZ3V3FHYWIyMlMwanM2NTBGMXBv?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 03:19:00 GMT",
-      "summary": "Why NVIDIA Fell Even As Profit Rose &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-08T07:38:11.910Z",
-      "lastSeenAt": "2026-12-08T07:38:11.910Z"
-    },
-    {
-      "title": "엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세 - AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yWjg1Z01SZF9McWNwS1ZtSXRCMmJlZUVubG1Xd0xsY0NiUHNwYmVreFhXWjZMZXZaU2pNTVdCbktITXhMWjZNX2tUNUV2UDhDa0xkZmhTdzZ0MlVHVjVLOXpiMGNsMzQ3S3c?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 03:18:19 GMT",
-      "summary": "엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세 &nbsp;&nbsp; AI타임스",
-      "outlet": "AI타임스",
-      "outletUrl": "https://www.aitimes.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies",
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "데이터센터",
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 26,
       "firstSeenAt": "2026-12-08T07:38:11.910Z",
       "lastSeenAt": "2026-12-08T21:55:32.714Z"
     }

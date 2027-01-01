@@ -1,7 +1,55 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T20:30:28.909Z",
+  "updatedAt": "2027-01-01T20:50:56.324Z",
   "articles": [
+    {
+      "title": "F5 (FFIV) agrees to buy AI agent security firm Zenity - Mugglehead Investment Magazine",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wWjhKX3pmZHJ1MHkwVVRnbzZLZkM0cmRiQXliZTF5d2NiU1YyWFB4V2xLN0k3dVM5M2tadGcybkZuekpnQmFqRW5scnJDR2s3OVVreXBMTmF4dEpxQ0RFSUl0b2ZBYXRnTkJxYkRSakpONy1vcFdLTTZfMkE?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 13:26:37 GMT",
+      "summary": "F5 (FFIV) agrees to buy AI agent security firm Zenity &nbsp;&nbsp; Mugglehead Investment Magazine",
+      "outlet": "Mugglehead Investment Magazine",
+      "outletUrl": "https://mugglehead.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T08:32:12.599Z"
+    },
+    {
+      "title": "SemiAnalysis: TPUv7 gives Blackwell a run for its money on GLM-5.3-Flash - Digg",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE15XzZoRWZrdjFFbTk4SWVKT1VYb3lwejE3NFR0dWw5N3ZmR3Zmdk5SZERQVW1yQ3VaZmtlUldRZXhOdw?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 13:26:15 GMT",
+      "summary": "SemiAnalysis: TPUv7 gives Blackwell a run for its money on GLM-5.3-Flash &nbsp;&nbsp; Digg",
+      "outlet": "Digg",
+      "outletUrl": "https://digg.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 23,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-06T07:59:47.058Z"
+    },
     {
       "title": "Best AI Agent Platforms for Production (2027): Frameworks, Runtimes & Orchestration Compared - HackerNoon",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdDdHbkp6QXhwb01haE9aRUx3OTlmamlrYmNIX25UaVhPTXo2aE9FNHVqYmdSWmVhU1phTWNjZGlFMVhLdHhfQkt0SEZGcUxUU2Y2Qlk0cFhEMG92MjRzUHZyX2ZQVDFiS3l6SzZzQjVDd2hsSzd2c0dXRGYtMUVZcmk5V1Z1aEphTGNtNUpvdWlUWFdNaXJBeERxM01CUkxvVlh0cWtmOE9BVUtTM1N1NVlNYw?oc=5",
@@ -2220,51 +2268,6 @@
       "issueCategory": "",
       "score": 20,
       "firstSeenAt": "2026-12-06T01:15:34.562Z",
-      "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "AMD vs Nvidia GPU for Local LLMs: ROCm 10.2 vs CUDA 13.5 - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbG5BbldDT3pleXlzb1AzTWEyb1BZNFplSFVOWXd6dVJ5emtjZllqdTNWMlpYdTJLWnV1dGVHXzYzaXUwaUFpYjRxeHRFNFZJWHRCa29aNnZBMG94VHhXanRpMjdfa3BBWlBrTlhZVFVtVHEwSEM3MDFMaEZQTm5ZNENZRk4yOEJIckxGRA?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 11:14:25 GMT",
-      "summary": "AMD vs Nvidia GPU for Local LLMs: ROCm 10.2 vs CUDA 13.5 &nbsp;&nbsp; shattered.io",
-      "outlet": "shattered.io",
-      "outletUrl": "https://shattered.io",
-      "source": "가속기 운영 SW",
-      "sourceIds": [
-        "accelerator-software"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA",
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-06T07:46:59.387Z",
-      "lastSeenAt": "2026-12-11T15:34:59.826Z"
-    },
-    {
-      "title": "Cardano Partners with UNDP, IOM and UNICC - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUgxQXZaeVNIcjRNalZ2V2ZPbERhTkFRYkZNT1dxMlRpRUVUeXRBdDBGRmRzUmdMckZZOEdXQUpEMGpnajkyaXo4TTZFd2IwUDhiVW5Oa2tvOTVzdzBtMWlMVUJkQ0g3NUFFcERjTTNqd04wQjhzTnJCbGJSZzVKTVQ3U1Y1NWx6NzZvU1p0VmNtSURUcXE1MXRWMnprUk0?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 11:13:14 GMT",
-      "summary": "Cardano Partners with UNDP, IOM and UNICC &nbsp;&nbsp; TradingView",
-      "outlet": "TradingView",
-      "outletUrl": "https://www.tradingview.com",
-      "source": "글로벌 가속기 전략적 거래",
-      "sourceIds": [
-        "accelerator-strategic-deals-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-04T19:54:35.561Z",
       "lastSeenAt": "2026-12-07T08:46:46.281Z"
     }
   ]
