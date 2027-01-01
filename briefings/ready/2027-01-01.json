@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2027-01-01",
+  "cutoff_at": "2027-01-01T09:30:00+09:00",
+  "window_start": "2026-12-31T09:30:00+09:00",
+  "created_at": "2027-01-01T00:51:07Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "메타뷰가 딥엑스 DX-M1 시험 단말에 음성·손동작 인식과 측정값 입력을 통합. 공장 소음 녹음 평가에서 음성 명령 인식률 27.1%→76.5%.",
+        "2027년 제조기업 4곳·교육기관 2곳에서 품질 확인과 공구 마모 경보 등 6개 시나리오 실증 계획."
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "과기정통부, 2027년 1월 31일까지 GPU 3,072장 활용 과제 접수. 중견기업도 신청 가능.",
+        "장기는 B300 744장을 최대 12개월, 단기는 B200 1,200장과 H200 1,128장을 최대 3개월 지원."
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "용인 원삼 일반산단의 SK하이닉스 1·2기 팹을 위한 1단계 공업용수 공급시설이 1월 1일 가동.",
+        "여주보 취수장과 36.8㎞ 관로의 공급능력은 하루 최대 26만5,000톤. 3·4기 팹은 별도의 2단계 통합관로 계획과 연계."
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "한국경제, 엔비디아가 삼성전기의 AI 반도체용 FC-BGA 설비 확충에 세종 약 7조원·부산 약 2조원을 투자하는 방안을 보도.",
+        "기존 기판 협력의 증설 거점과 규모가 구체화. 보도는 2027년 1월 계약과 2029년 첫 가동을 예상."
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "산업부·과기정통부가 코트라·한국데이터센터연합회와 국내 데이터센터 투자 안내서의 한국어·영어판 공개.",
+        "사업기획부터 구축까지 필요한 인허가·주민수용성·환경규제와 전력계통영향평가, 3월 시행 예정 특별법을 한 문서에 수록."
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "엑셀에너지가 공개하지 않은 대형 고객과 데이터센터 전력서비스 20년 계약을 체결. 신규 발전자원 약 4.4GW 계획.",
+        "자체 발전 3GW와 전력구매계약 1.4GW를 조합. 약 80억달러는 신규 자원 관련 추가 투자 추정액."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "메타뷰, 딥엑스 NPU 탑재 산업용 XR 단말 검증…제조 현장 실증 준비",
+      "category": "국내 NPU 기업",
+      "collected_at": "2026-12-31T12:11:30.347Z",
+      "original_published_at": "2026-12-31T09:04:48.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81N2kxSW43VGw3RVkyY2ZZaUJDRjBMbFR2WFpTeF9Ubmw4ZVJhdTdBY3NFcDU0QTAxYXVQbk5hUXJVSzhraVBIMWRZYngtRHpEVkRwVmEwYXpzSk5UQjFjcC1wVkRYcTNqREhyNtIBckFVX3lxTE85Z3RpSllvZjIzaFVtNThJXzFmb3ZFMXpzak0waUhmeHAxN1BMbGdDcEx0RUpJZDdjbTRRSGNzZmQxNUE4U3dtSW5tSWdURmRxN2NmZGFPT3UzRlhNU3B0Z2lCeExZU3FadENCM0dxc3NqZw?oc=5",
+      "main_points": [
+        "메타뷰는 산업통상부와 한국산업기술기획평가원(KEIT)이 지원하는 국산 NPU 기반 산업용 XR 과제의 2차년도 결과를 공개했다. 한국플랫폼서비스기술과 페네시아가 참여했으며, 딥엑스 DX-M1 탑재 시험 단말에 음성 명령과 손동작 인식, 측정값 입력을 구현했다.",
+        "회사 발표를 인용한 머니투데이에 따르면 83~103dB의 기계음이 섞인 현장 녹음을 쓴 오프라인 시험에서 음성 명령 인식률은 범용 인식 기준 27.1%에서 76.5%로 높아졌다. 공개 영상 평가에서 비명령 동작에 대한 오작동은 분당 38.1회에서 1.8회로 줄었다. 작업자가 장갑을 낀 상태에서 측정기 연동, 음성, 카메라 판독 등으로 수치를 입력할 수 있게 했다.",
+        "메타뷰는 공정 품질 확인과 초품 측정, 공구 마모 경보 등을 포함한 6개 시나리오를 개발했다. 2027년 제조기업 4곳과 교육기관 2곳에서 실제 작업과 교육에 시험 단말을 적용할 계획이다."
+      ],
+      "importance": [
+        "산업용 XR에서 국산 NPU의 가치는 현장 입력 처리에서 검증된다. 공장 소음에서 음성이 얼마나 안정적으로 들어가고 비명령 동작을 얼마나 억제하는지가 작업 기록의 정확도와 재입력 부담을 좌우한다. 이번 결과는 두 항목을 구체적 지표로 제시했다."
+      ],
+      "implications": [
+        "현장 시험에서는 설비별 소음과 조명, 보호장비, 다수 작업자의 움직임이 동시에 영향을 준다. 명령 성공률과 오작동률에 작업 완료시간, 수정 입력 횟수, 착용 중 발열을 더하면 사업장별 도입 판단에 필요한 데이터를 얻을 수 있다.",
+        "XR 단말 제조사와 NPU 공급사가 센서 입력과 인식 모델을 함께 최적화하면 검사·정비 등 유사 공정으로 적용할 여지가 있다. 측정기와 기존 생산시스템 연결에 필요한 작업량이 커지면 사업장마다 통합 비용이 달라질 수 있다."
+      ],
+      "event_id": "metaview-deepx-dxm1-industrial-xr-year2-test-2026-12-31",
+      "event_first_published_at": "2026-12-31T09:04:48Z",
+      "event_evidence_url": "https://www.mt.co.kr/amp/industry/2026/12/31/2026123112194629594",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "메타뷰, 국산 NPU 기반 산업용 XR 단말 기술 개발 2년차 성과 공개",
+          "publisher": "머니투데이",
+          "published_at": "2026-12-31T09:04:48Z",
+          "url": "https://www.mt.co.kr/amp/industry/2026/12/31/2026123112194629594",
+          "verification": "full_text",
+          "verified_at": "2027-01-01T00:48:55Z"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "정부, GPU 3,072장 활용 과제 공모 개시…중견기업까지 확대",
+      "category": "NIPA·과기정통부 정책",
+      "collected_at": "2026-12-31T07:22:00.573Z",
+      "original_published_at": "2026-12-31T07:10:41.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiX2MzLTByTlhNOHpfZ2xST2I4Qy1UcG51dTFWa1h2ajMwQXh0SndPbUdjVW1CN3VKandjUldSREpVcm9UaWNWa0d5UHdvVVpoUFBDaUE4ZEZDdzVFUFd1adIBeEFVX3lxTE1pVl9iR0tnRDFVbE5mQXdBMHdoYnhMREhEdHRmUTdkejhOYkFlSlFGUVpfVW55eDdHcnFUUTVpZ01sMkxiT3Z5NkRzN2FrTDFhaFA3d3JNMUZDU0VLNEcySjlJanV4SFV3Z2dWM0Z5RU9QUGZLUDRNMw?oc=5",
+      "main_points": [
+        "과학기술정보통신부는 산학연을 대상으로 첨단 GPU 3,072장을 활용할 과제를 12월 31일부터 2027년 1월 31일까지 모집한다. 산업계 참여를 중견기업까지 넓혔으며, 중견기업은 AI 생태계 기여 계획을 제출한다. 전문가 평가를 거쳐 2월 중 지원 대상 과제를 고를 예정이다.",
+        "장기 과제에는 B300 744장을 최대 12개월, 단기 과제에는 B200 1,200장과 H200 1,128장을 최대 3개월 제공한다. 기종과 지원 기간별로 과제당 8~256장을 신청할 수 있다. 이 물량에는 산학연 배분분 일부와 정부 AI 사업 투입 전 단기간 사용할 수 있는 자원이 포함된다."
+      ],
+      "importance": [
+        "전날 공개된 연간 배분계획이 신청 자격과 기종별 이용기간을 갖춘 공모로 이어졌다. 중견기업의 참여와 지원기간 차등화는 자체 장비를 확보하기 어려운 수요층의 접근 범위와 신청 전략을 바꾼다."
+      ],
+      "implications": [
+        "장기 과제의 중간 산출물과 단기 과제의 자원 회전율을 함께 보면 이용기간이 실제 개발 일정과 맞는지 판단할 수 있다. 신청량과 최종 배정량을 기종·기간별로 집계하면 장비별 수요와 준비도 격차도 확인할 수 있다.",
+        "중견기업이 신청하는 생산·서비스 업무가 개발 이후 상시 운영으로 전환되면 추론 자원 수요도 드러날 수 있다. 신청 단계에서 학습과 배포 자원을 구분해 파악하면 후속 지원 및 민간 서비스 연계 범위를 검토하기 쉽다."
+      ],
+      "event_id": "msit-government-gpu-allocation-plan-2027-2026-12-30",
+      "event_first_published_at": "2026-12-31T16:10:41+09:00",
+      "event_evidence_url": "https://files.newsis.com/view/NISX20261231_0003931612",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "정부, 산학연에 첨단 GPU 3072장 지원…중견기업도 대상 확대",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-31T16:10:41+09:00",
+          "url": "https://files.newsis.com/view/NISX20261231_0003931612",
+          "verification": "full_text",
+          "verified_at": "2027-01-01T00:48:55Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "용인 원삼 반도체클러스터, 1·2기 팹용 공업용수 공급시설 가동",
+      "category": "반도체 클러스터·정책 실행",
+      "collected_at": "2026-12-31T22:14:20.298Z",
+      "original_published_at": "2026-12-31T21:05:55.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CellTbmNGbHRmanplc2kwR3NxY21Rb2V0SHg1R1hVY0ZHY3pkRnhfeWFJUTNaeThiQkVoU2NKc09FcWpMMUFVVVZkb2JuLWZCbklhaFJaM2FpTlF1eGxQQXZIQzVaNnhpTUtDMVVB?oc=5",
+      "main_points": [
+        "용인시는 SK하이닉스가 처인구 원삼면에 조성 중인 용인반도체클러스터 일반산업단지의 1·2기 팹에 공업용수를 공급할 1단계 시설을 1월 1일 가동했다고 밝혔다. 여주보 취수장과 가압장 2곳, 36.8㎞ 관로를 갖췄으며 설계상 하루 최대 26만5,000톤을 공급할 수 있다.",
+        "3·4기 팹은 삼성전자가 입주할 이동·남사 국가산단과 함께 팔당 취수장에서 공급하는 2단계 통합관로 계획에 연계된다. 용인시는 팹 일정에 맞춰 후속 시설을 설치할 수 있도록 정부의 사업 진행을 요청했다."
+      ],
+      "importance": [
+        "산업단지 조성 단계에서 생산 운영을 뒷받침하는 공업용수 시설이 실제 가동으로 넘어갔다. 초기 팹에서 사용할 물과 향후 증설에 필요한 공급 경로가 달라 각 공정의 기반시설 일정을 따로 볼 수 있다."
+      ],
+      "implications": [
+        "첫 팹의 장비 반입과 시운전이 진행되면 설계 용량과 실제 취수·사용량의 차이를 확인할 수 있다. 배관 전환, 시설 점검과 비상 공급 준비도 양산 일정과 함께 확인할 요소다.",
+        "2단계는 두 산단이 함께 쓰는 관로이므로 관계기관별 공사 일정과 가동 목표를 함께 점검할 필요가 있다. 팹 건설 속도와 관로 인허가·시공의 시차가 커지면 증설 일정의 여유가 줄어든다."
+      ],
+      "event_id": "yongin-wonsam-sk-hynix-phase1-industrial-water-operation-2027-01-01",
+      "event_first_published_at": "2027-01-01T06:05:55+09:00",
+      "event_evidence_url": "https://www.beyondpost.co.kr/view.php?ud=2027010108065752174c878f8fa1_30",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "이상일 용인시장, 새해 첫 일성 “반도체용수 공급 시작…정부도 2단계 계획 속도 내야”",
+          "publisher": "비욘드포스트",
+          "published_at": "2027-01-01T08:20:00+09:00",
+          "url": "https://www.beyondpost.co.kr/view.php?ud=2027010108065752174c878f8fa1_30",
+          "verification": "full_text",
+          "verified_at": "2027-01-01T00:48:55Z"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "엔비디아·삼성전기 기판 협력, 세종·부산 증설에 9조원 투자 구상 보도",
+      "category": "해외 빅테크 국내 보도",
+      "collected_at": "2026-12-31T06:46:25.610Z",
+      "original_published_at": "2026-12-31T05:14:37.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWklmTEdIUDlNV09Xejc1eVh1eEFySTU4RG4xWmlNR2MtZlhUb1V6N3pJQmx6aXozM2ZUSndKWmlITVoxTmdKbmNQSV9RZ19TUUNzaWV3aGpjZw?oc=5",
+      "main_points": [
+        "한국경제는 업계 관계자를 인용해 엔비디아가 삼성전기의 AI 반도체용 FC-BGA 기판 생산시설 확충에 약 9조원을 투자하는 구상을 보도했다. 기사에 따르면 세종에 약 7조원, 부산에 약 2조원 규모가 검토되며 양사는 2027년 1월 계약 체결을 추진한다.",
+        "이 보도는 양사의 기존 기판 공급 협력에 증설 거점과 예상 규모를 더했다. 한국경제는 삼성전기가 이르면 2027년 1분기 착공해 2029년 첫 가동을 목표로 잡았다고 전했다."
+      ],
+      "importance": [
+        "가속기 업체가 기판 공급사의 생산능력 확대에 참여하는 구상은 칩 생산량을 결정하는 요소가 후공정 소재와 기판까지 이어져 있음을 보여준다. 장기 수요가 공급사 설비 의사결정에 반영될 수 있는 사례다."
+      ],
+      "implications": [
+        "가속기용 대면적 기판은 생산설비가 늘어도 제품별 품질 검증과 수율 안정화가 필요하다. 향후 계약과 생산 조건이 공개되면 증설분 가운데 실제 양산에 이르는 시점을 판단할 수 있다.",
+        "장기 물량 약정이나 투자 방식은 삼성전기의 증설 위험과 엔비디아의 조달 안정성에 서로 다른 영향을 미친다. 거점별 설비 일정과 계약상 물량 조건이 후속 판단 자료가 된다."
+      ],
+      "event_id": "nvidia-samsung-electromechanics-abf-sejong-busan-investment-report-2026-12-31",
+      "event_first_published_at": "2026-12-31T14:14:37+09:00",
+      "event_evidence_url": "https://www.hankyung.com/article/202612313542i",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+          "publisher": "한국경제",
+          "published_at": "2026-12-31T14:14:37+09:00",
+          "url": "https://www.hankyung.com/article/202612313542i",
+          "verification": "full_text",
+          "verified_at": "2027-01-01T00:48:55Z"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "산업부·과기정통부, 데이터센터 투자 안내서 발간…전력·인허가 절차 정리",
+      "category": "국내 AI 정책",
+      "collected_at": "2026-12-31T06:46:25.610Z",
+      "original_published_at": "2026-12-31T05:04:04.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nd2xSQVRMUTVuekRTNmcxZjk2RlZiYUtkcm5LVTg4ejRUVS1PU2N6YmFVcGdCS2U1OGk5aThhYlcwSmV5czNPTVN1TjNfT3c3T1BYQUpaLVN3T2VjSlNzTEdjUUs1V1d1SzZUaVB30gFuQVVfeXFMTWd3bFJBVExRNW56RFM2ZzFmOTZGVmJhS2RybktVODh6NFRVLU9TY3piYVVwZ0JLZTU4aTlpOGFiVzBKZXlzM09NU3VOM19PdzdPUFhBSlotU3dPZWNKU3NMR2NRSzVXV3VLNlRpUHc?oc=5",
+      "main_points": [
+        "산업통상부와 과학기술정보통신부는 코트라 및 한국데이터센터연합회와 함께 ‘2026 한국 데이터센터 투자 가이드북’을 발간했다. 한국어판과 영어판을 제공하며, 코트라 인베스트코리아와 한국데이터센터연합회 웹사이트에서 무료로 열람할 수 있도록 했다.",
+        "안내서는 사업 기획부터 구축까지 필요한 인허가, 주민수용성과 환경규제를 정리했다. 전력계통영향평가와 2027년 3월 시행 예정인 인공지능 데이터센터 산업 진흥에 관한 특별법도 담았다. 2026년 11월 코트라와 한국데이터센터연합회가 투자 유치 협력 양해각서를 맺은 뒤 내놓은 첫 결과물이다."
+      ],
+      "importance": [
+        "전력 접속과 지역 수용성 등 흩어져 있던 초기 검토 항목을 외국인 투자자가 한 번에 확인할 수 있게 됐다. 외국인 투자 안내와 국내 AI 데이터센터 제도 운영이 같은 초기 검토 단계에서 만나는 지점이다."
+      ],
+      "implications": [
+        "투자자는 후보 부지의 전력 인입 일정, 인허가 담당기관, 지역 협의에 필요한 자료를 투자 초기부터 비교할 수 있다. 특별법 시행 이후에는 세부 적용 요건과 실제 대응 사례가 안내서의 활용도를 좌우한다.",
+        "지역 유치기관이 동일한 기준으로 가용전력과 구축 일정을 설명할 수 있으면 입지와 운영 리스크를 둘러싼 질의가 구체화될 수 있다. 설비계획이 수요기업 계약과 연결되는 과정은 개별 사업에서 확인할 부분이다."
+      ],
+      "event_id": "motir-msit-kotra-kdcc-datacenter-investment-guide-2026-12-31",
+      "event_first_published_at": "2026-12-31T06:00:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261230165600003",
+      "selection_tier": "supplement",
+      "sources": [
+        {
+          "title": "외국투자가를 위한 ‘한국 데이터센터 투자 가이드북’ 발간",
+          "publisher": "산업통상부",
+          "published_at": "2026-12-31",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172608/view",
+          "verification": "public_primary",
+          "verified_at": "2027-01-01T00:48:55Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "산업통상부 원문의 12월 31일 안내서 발간 사실과 연합뉴스의 2026-12-31 06:00 KST 공개 기사(https://www.yna.co.kr/view/AKR20261230165600003)를 대조했다. 동일 발간 사건의 NK경제 기사 최초 수집은 같은 날 15:46 KST다."
+        },
+        {
+          "title": "정부, 외국투자가를 위한 '데이터센터 투자 가이드북' 발간",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-31T06:00:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261230165600003",
+          "verification": "full_text",
+          "verified_at": "2027-01-01T00:49:06Z"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "미 엑셀에너지, AI 데이터센터 20년 전력계약…신규 발전자원 4.4GW 계획",
+      "category": "국내 AI 정책",
+      "collected_at": "2026-12-31T20:31:04.960Z",
+      "original_published_at": "2026-12-31T17:58:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84WFczZWt6bHJrRU5MUnlYbFU3TjlrTHV0blk3TG1qWDYycUhwV0hZSnFqQnZxLWRUd3FqUFQzMGMzQWszcFk1OXZCSlZCOWdPUmhRVy1B0gFbQVVfeXFMT3N0QWlIVFh6b1YwN2gxbDk0QlZKNVJNbXdmSTNrRWtRQzM2Qmk2SWptMFdYRGFoRG9wRnJUZHVZYjBMeDlrRzRWYWhPUExES3JUa0JBYy1VMVpGRQ?oc=5",
+      "main_points": [
+        "미국 전력회사 엑셀에너지는 SEC 공시에서 대형 고객과 AI 데이터센터에 전력을 공급하는 20년 계약을 체결했다고 밝혔다. 신규 발전자원 약 4.4GW를 계획하며, 3GW는 자체 보유 설비로, 1.4GW는 전력구매계약으로 구성한다.",
+        "공시에 기재된 약 80억달러는 신규 발전자원 확보에 따른 추가 자본투자 추정치다. 고객 실명은 공개하지 않았으며, 회사는 계약과 발전자원에 필요한 규제 승인을 2027년에 신청할 예정이라고 밝혔다."
+      ],
+      "importance": [
+        "신규 공급능력을 장기 고객 수요와 맞추면서 전력회사가 발전소 직접 보유와 외부 전력구매를 조합하는 사례다. 4.4GW는 발전자원 계획으로, 데이터센터가 실제로 소비하는 전력은 이용 조건과 가동 일정에 따라 달라진다."
+      ],
+      "implications": [
+        "장기 계약이 신규 전원 투자비의 회수 근거가 되려면 고객 사용량과 최저 부담 조건, 규제 승인, 발전시설 가동 일정이 뒷받침돼야 한다. 자체 발전과 외부 구매는 건설 지연·비용 상승의 부담을 나누는 방식도 다르다.",
+        "대형 데이터센터 입지 평가에서 계통 접속을 확보한 시점과 발전자원이 실제로 공급되는 시점을 구분할 필요가 있다. 발전 프로젝트와 연산 설비의 단계별 규모가 어긋나면 양쪽의 초기 가동률에도 영향을 줄 수 있다."
+      ],
+      "event_id": "xcel-energy-20year-hyperscale-data-center-electric-service-agreement-2026-12-31",
+      "event_first_published_at": "2026-12-31T11:36:28Z",
+      "event_evidence_url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Xcel Energy Inc. Form 8-K",
+          "publisher": "Xcel Energy·미국 SEC",
+          "published_at": "2026-12-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/0000072903-26-000195-index.html",
+          "verification": "public_primary",
+          "verified_at": "2027-01-01T00:48:55Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "SEC 접수 기록 12월 30일 20:49:18 미국 동부시간과 12월 31일 제출일, Stock Titan에 표시된 공시 Item 8.01 및 Reuters 12월 31일 11:36:28 UTC 공개 본문을 대조했다."
+        },
+        {
+          "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+          "publisher": "Reuters",
+          "published_at": "2026-12-31T11:36:28Z",
+          "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+          "verification": "full_text",
+          "verified_at": "2027-01-01T00:48:55Z"
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "reviewed",
+        "note": "DX-M1을 활용한 메타뷰 시험 단말의 음성·손동작 평가와 2027년 제조·교육기관 실증계획을 본문에서 확인했다. 리벨리온·퓨리오사AI 등 금융권 도입 재보도는 12월 24일·31일 이력과 대조했고 모빌린트 발표 재수록은 기존 행사 설명으로 분류했다. 당일 collection은 00:46, 05:30, 07:14 KST 세 실행을 기록했다. 세 실행 모두 ok 43, empty 2(Mobilint global, NIPA AI반도체), failed 0이다. 최신 아카이브 저장은 07:14:20 KST이며 09:20·09:27 결과는 확인되지 않았다. 1월 UTC 월 파일은 아카이브 인덱스에 없고 단일 파일 조회도 404였다. 12월에 기록된 1월 1일 KST 오전 자료를 포함해 12월의 393개 조각을 모두 읽고 마감 이후 공개 원문과 공식 자료 추가 검색으로 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "reviewed",
+        "note": "중앙 정책은 GPU 실공모·중견기업 요건과 산업부 가이드북을 확인했다. 지역은 용인시 공업용수 가동, 광주 AICA 실증 단계 및 취임 인터뷰, 포항TP 테스트베드와 광주TP 자율제조 공고, 용인시의회 회의록을 비교했다. 기존 광주 실증밸리 출범과 포항 공고 마감은 당일 신규 NPU 조달로 보지 않았다. 당일 collection은 00:46, 05:30, 07:14 KST 세 실행을 기록했다. 세 실행 모두 ok 43, empty 2(Mobilint global, NIPA AI반도체), failed 0이다. 최신 아카이브 저장은 07:14:20 KST이며 09:20·09:27 결과는 확인되지 않았다. 1월 UTC 월 파일은 아카이브 인덱스에 없고 단일 파일 조회도 404였다. 12월에 기록된 1월 1일 KST 오전 자료를 포함해 12월의 393개 조각을 모두 읽고 마감 이후 공개 원문과 공식 자료 추가 검색으로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "한국경제가 보도한 양사의 기판 증설 협력 조건을 선정했다. 오라클 자금 차입은 12월 29일 로이터 재전송을 확인했으며 해당 보도의 최초 공개시점이 이번 48시간 범위에 들어간다고 입증되지 않았다. 차이나텔레콤 학습 자원은 11월 프리뷰에도 공개됐고 최종 가중치 공개와 문서 수정의 시점을 추가 비교했다. 당일 collection은 00:46, 05:30, 07:14 KST 세 실행을 기록했다. 세 실행 모두 ok 43, empty 2(Mobilint global, NIPA AI반도체), failed 0이다. 최신 아카이브 저장은 07:14:20 KST이며 09:20·09:27 결과는 확인되지 않았다. 1월 UTC 월 파일은 아카이브 인덱스에 없고 단일 파일 조회도 404였다. 12월에 기록된 1월 1일 KST 오전 자료를 포함해 12월의 393개 조각을 모두 읽고 마감 이후 공개 원문과 공식 자료 추가 검색으로 보완했다."
+      },
+      "operating_software": {
+        "result": "no_eligible_candidate",
+        "note": "TPU v7x에서 이미지·영상 생성 모델을 지원하는 기술 내용을 확인했다. 제휴 자체는 9월, 별도의 텍스트 추론 백엔드는 10월 발표였다. 현 패키지와 12월 30일 문서의 첫 공개 시각을 단정하기 어려워 최종 제외했다. ROCm 비교·게임 드라이버 보도는 신규 산업용 기능 근거가 없었다. 당일 collection은 00:46, 05:30, 07:14 KST 세 실행을 기록했다. 세 실행 모두 ok 43, empty 2(Mobilint global, NIPA AI반도체), failed 0이다. 최신 아카이브 저장은 07:14:20 KST이며 09:20·09:27 결과는 확인되지 않았다. 1월 UTC 월 파일은 아카이브 인덱스에 없고 단일 파일 조회도 404였다. 12월에 기록된 1월 1일 KST 오전 자료를 포함해 12월의 393개 조각을 모두 읽고 마감 이후 공개 원문과 공식 자료 추가 검색으로 보완했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "원삼 실가동, 투자 가이드, 삼성전기 증설 구상과 엑셀에너지 공시를 독립 비교했다. 북천안 수주와 SK하이닉스 DUV 장비는 12월 30일 최초 발표 시점과 사업 독립성을 비교했으며 당일 새 사실·인프라 실행 판단 가치에서 선정 건을 앞세웠다. 당일 collection은 00:46, 05:30, 07:14 KST 세 실행을 기록했다. 세 실행 모두 ok 43, empty 2(Mobilint global, NIPA AI반도체), failed 0이다. 최신 아카이브 저장은 07:14:20 KST이며 09:20·09:27 결과는 확인되지 않았다. 1월 UTC 월 파일은 아카이브 인덱스에 없고 단일 파일 조회도 404였다. 12월에 기록된 1월 1일 KST 오전 자료를 포함해 12월의 393개 조각을 모두 읽고 마감 이후 공개 원문과 공식 자료 추가 검색으로 보완했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국산 NPU가 결합된 제조 수요처 제품의 정량 시험과 후속 실증 대상이 함께 드러났다."
+      },
+      {
+        "article_number": 2,
+        "reason": "연간 자원계획에 이어 신청기한·기종별 물량·중견기업 조건이 공개돼 실제 지원 집행을 판단할 수 있다. 744+1,200+1,128=3,072장으로 뉴시스 본문과 대조."
+      },
+      {
+        "article_number": 3,
+        "reason": "첨단 메모리 팹 기반시설이 계획에서 가동 단계로 넘어갔다. 하루 26만5,000톤은 공급능력이며 실제 사용량과 구분했다."
+      },
+      {
+        "article_number": 4,
+        "reason": "기존 글로벌 고객 협력에서 증설 거점, 투자 규모 추정과 시점이 구체화됐다. 업계 인용 보도 기준 세종 약 7조원과 부산 약 2조원의 합계를 약 9조원으로 표기했다."
+      },
+      {
+        "article_number": 5,
+        "reason": "공공 인프라 투자 유치의 사전 검토 항목과 AI 데이터센터 제도 안내가 실제 문서로 공개됐다."
+      },
+      {
+        "article_number": 6,
+        "reason": "기게재 NRG 계약과 다른 전력사의 20년 공급 계약이며, 공시에서 자체 자원과 PPA 및 투자 추정치를 나눠 설명한다. 3,000+1,400=4,400MW이며 80억달러를 계약대금으로 쓰지 않았다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "China Telecom claims to have trained a competitive 285B AI model on 8,192 Huawei chips instead of NVIDIA GPUs - TweakTown",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdGQyZ2w2Wm9XSzdWM2ZKSnNSNVZmTVlQRjlIQ0N0ZTRnS1FqYndxd3AyT1NnLTBVNmEzT3FqMXRxbnRxeUNWNkxSLUtoS0ZldzlRN1NHNHh0bi1uSFRWbzRrNGF5Y1hUTXlaSlJYN1lMajU0d3AzdG01NWdfcVNtT21XclJhOW9RVnl6VklsZUFWbGVUN3dOYjA0c3JmdnJCOHEtc0RCQl9HUEZBa2NmbEgwODBiSzhSbUc3aUJ1SUliOGE3czh2bWpNenJyRnhFSW5LdVV5bkFZNXRFN1RRbEhab1l6dWRPSzB0eWh3?oc=5",
+        "reason": "8,192개 가속기 훈련 자체가 앞선 프리뷰에 공개됐다. 이번 가중치와 배포 문서는 별도로 살폈으나 최초 공개 시각 및 보도 시점의 문서 버전이 불명확했다."
+      },
+      {
+        "title": "vLLM Details Image and Video Serving on Google’s TPUs - The Defiant",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd0VpZVI5SXk2Z1N3bnNVd2I0QjNkendrSEFJcDROTzZYd3dFenNHRWVlOEg1c1p6bm9lZmY4Qm8yMkRNMm8xYXJyMUI3SDZidHFYekRBcllKVkZ6TXB3eWg0bGRoV09ud2JHT0lUaUkwdW1GOTQ5dE90cmdBaWptaldfZW5vSkttUUFrTzFMdFo?oc=5",
+        "reason": "TPU 이미지·영상 경로 본문 확인. 기술 문서와 패키지 선공개 가능성을 비교했으나 신규 사실의 최초 공개 시각을 확정하기 어려웠다."
+      },
+      {
+        "title": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나 - 지디넷코리아",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44WW5qTUUwT3B2WDFVekZPaFZXd0xBNm9acGlRVWdMa3FVUHFKWEZGdFc5TGhLTDEtODNlbXUxakhfcDhGVS1XNW42SXZQLTFubFA2NDRn?oc=5",
+        "reason": "로이터 공개 전재에 12월 29일 기사임이 표시돼 48시간 적합성을 입증하지 못했다. 공급사 이름은 원 보도 취재 내용으로 공시 확인과 구분했다."
+      },
+      {
+        "title": "곽재도 체제 출범한 인공지능산업융합사업단…2027년 ‘AX 실증’ 본격화 - 테크월드",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03dURzWXhWSzYtc2UxM3B0a3lBZldCaVhaS1BSTHZ1UGp6eDdrQkxudlctNlBzUXI3OWhqTWh6MWVEUkpEc1I4X21UZllaVE5qZl8ta0RoYl9OWmZmc3ozRmkySW9icXBj?oc=5",
+        "reason": "본문에서 취임은 11월 24일, AX 실증밸리 착수는 12월 17일로 확인됐다. 구체적인 새 가속기 조달·배정 근거가 상대적으로 약했다."
+      },
+      {
+        "title": "대우건설, 6,500억원 규모 북천안 데이터센터 수주…80MW급 - 파이낸스투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15MWtGb3ZQUi1qbnF5c0d3VGtCQ0ZwaFN2UW1FY2FsT1lyYXlrTHlXQUhfck1FeWM5YnRNaXhUUUgtQnVNRjNHWVBFa2ZqNnBocnRaSE9WbTNIWWE5azlsRXJvV3BpR0IyNnJKdA?oc=5",
+        "reason": "대우건설 공식자료는 12월 30일자다. 12월 31일 재보도와 구분하고, 이번 회차에서는 전력 계약과 실제 용수 가동 사례를 우선했다."
+      },
+      {
+        "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence. - Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWC0xZXo0UXZMSE1mdlFGRjktR0RnOGkyaTBkdXdDWHQ4YXlnNy1XUFBCMjYzQ195NVhxTUUtZjJGam9URGUzb3R1Z0tMakFGQ3NXT2lyR1VkaFFnQ0JMeGhzOUpHdWllZHMyMG5GOUJmOXljSWVBQmFUTkQxLVlxMVQ5UVlmZVg5RzYtSi0yRlZ0M1MweG02Um10Rk1yMGgyTjZTczJnckJYb0RXWEF6Uzh3NlJFbnR4eGlBWXZCVXhYWVk2YmpuVGxYMGpyWXYyclpNUUxvNEU3MXF4MWd3V1FOR2RpOGgwTHBjQmdYVDM3S0JGT2JuT2hicmo?oc=5",
+        "reason": "SK하이닉스의 DUV 조달은 12월 30일 공시를 인용한 후속 기사다. 같은 날 신규 발표 후보와 비교해 이번 기판 공급망 협력과 팹 기반시설 가동을 선택했다."
+      },
+      {
+        "title": "망고부스트, 국민성장펀드 외국계 첫 투자 대상 선정…200억원 간접투자 - 지디넷코리아",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vbXBZMElwcTZCVVJXSFZsUGVYaDNaM3FuQlhWQ3pOQTc0U2ItODVBU3pnRmJ3bUg2X1ozTHpuSlY2U2xqMzFoVkk2bzZNUjJBOUNZQzh3?oc=5",
+        "reason": "12월 29일 회차의 간접투자 200억원 승인과 실질적으로 동일하다. 집행이나 투자 구조 변경은 이 보도에서 확인되지 않았다."
+      }
+    ],
+    "count_reason": "독립 이슈 6건. 주 분석 구간에서 국산 NPU 실증, 정부 연산자원 공모, 반도체 용수 가동, 기판 공급망 협력, 해외 인프라 전력 계약 5건을 선정했다. 다섯 영역 추가 비교 후 활동단계와 시점이 확인된 정부 투자 안내서 발간을 48시간 미게재 이슈로 보완했다.",
+    "company_overlap_review": "3번은 SK하이닉스가 입주하는 용인 산업단지 공업용수, 4번은 엔비디아·삼성전기의 기판 증설 구상으로 주체와 사업이 다르다. 국내 정부가 관련된 2번과 5번은 GPU 활용 과제 공모와 국내 데이터센터 투자 절차 안내로 각각 독립된 산출물이다.",
+    "candidate_counts": {
+      "discovered": 3476,
+      "time_eligible": 1915,
+      "independent_events": 13,
+      "verified": 6,
+      "selected": 6,
+      "basis": "12월 인덱스 등재 393개 전 조각에서 72시간 수집 구간의 3,476건을 발견했다. 그중 원 보도 메타데이터가 48시간 구간에 든 것은 1,915건이다. 1월 UTC 아카이브는 미등재 상태이며 공개 보완 검색은 별도로 수행했다. 검색으로 비교한 후보는 기존 아카이브 사건 또는 해당 사건의 공식자료·대체 본문이어서 아카이브 기사 수와 합산하지 않았다. 선정 6건 및 실제 제외 7건을 독립 사건 비교 수로 집계했으며 최종 원고용 공개 근거 검증 6건을 집계했다."
+    },
+    "history_review": {
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-31",
+      "checked_dates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "note": "해당 기간 main의 실제 원고 14개에서 제목, 주요 내용, 출처와 event_id를 읽어 동일 이슈 여부를 확인했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 22일 딥엑스 상업주문·DX-M2 개발 기사와 별개인 메타뷰의 DX-M1 적용 결과다."
+      },
+      {
+        "article_number": 2,
+        "result": "material_update",
+        "previous_editions": [
+          "2026-12-31"
+        ],
+        "note": "12월 31일 회차는 연간 B200 환산 규모를 다뤘다. 이번에는 실제 공모 개시와 장·단기 기종별 물량, 중견기업 신청 요건을 확인했다.",
+        "new_fact": "장기 B300 744장·단기 B200 1,200장과 H200 1,128장 공모 개시, 1월 31일 마감 및 중견기업 신청 조건.",
+        "evidence_url": "https://files.newsis.com/view/NISX20261231_0003931612"
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 30일 기사에 나온 이동·남사 국가산단의 생활용수 배수지 계획과 사업지·용수 종류가 다르다. 이번에는 원삼 일반산단 1단계 공업용수 시설 가동이다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "최근 14일 실제 원고의 앰코 테스트동 및 광주 증축과 주체·제품·고객이 다르며, 삼성전기 관련 동일 이벤트 기게재를 발견하지 않았다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "기게재된 SK브로드밴드 분할 인가나 개별 지역 사업과 다른 투자제도 안내서 발간이다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 31일자 NRG는 텍사스 1GW, 15년 계약이다. 이번 엑셀에너지는 주체와 공급계약이 다른 별도 사건이다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "reviewed",
+          "queries": "메타뷰 국산 NPU 산업용 XR 2년차 성과 2026 12 31 머니투데이 / after:2026-12-30 before:2027-01-02 딥엑스 퓨리오사 리벨리온 모빌린트 NPU 공동개발 실증 / site:deepx.ai DX-M1 2026 December Industrial XR DEEPX CES 2027",
+          "official_sources": "https://deepx.ai/ces-on/ 에서 딥엑스의 CES 2027 시연 안내를 확인했다. 메타뷰 XR 자체 성과와 구별했다.",
+          "result": "DX-M1을 활용한 메타뷰 시험 단말의 음성·손동작 평가와 2027년 제조·교육기관 실증계획을 본문에서 확인했다. 리벨리온·퓨리오사AI 등 금융권 도입 재보도는 12월 24일·31일 이력과 대조했고 모빌린트 발표 재수록은 기존 행사 설명으로 분류했다."
+        },
+        "domestic_policy_demand": {
+          "status": "reviewed",
+          "queries": "과기정통부 NIPA 첨단 GPU 3072장 과제 공모 2026 12 31 / after:2026-12-30 before:2027-01-02 IITP NIPA 국산 AI반도체 조달 지자체 광주 대구 경북 테크노파크 예산 실증 / 국산 NPU 테스트베드 예산 공고 12월 31 2026 site:go.kr OR site:or.kr",
+          "official_sources": "과기정통부 공모 보도자료 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796278 와 뉴시스 공모 본문을 대조했다. NIPA 공고 페이지는 직접 열리지 않아 부처 발표와 뉴시스로 보완했다. IITP 사업은 IRIS K-클라우드 공고와 보도 시점을 비교했다. 포항TP https://ptp.or.kr/main/board/view.do?board_idx=7904&manage_idx=15&menu_idx=116 공고는 12월 31일이 접수 종료일이며 당일 신규 공고가 아님을 확인했다.",
+          "result": "중앙 정책은 GPU 실공모·중견기업 요건과 산업부 가이드북을 확인했다. 지역은 용인시 공업용수 가동, 광주 AICA 실증 단계 및 취임 인터뷰, 포항TP 테스트베드와 광주TP 자율제조 공고, 용인시의회 회의록을 비교했다. 기존 광주 실증밸리 출범과 포항 공고 마감은 당일 신규 NPU 조달로 보지 않았다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "Oracle 15.7 billion OpenAI Broadcom chip December 31 2026 Reuters / China Telecom 285B 8192 Huawei December 31 2026 model / site:mk.co.kr OR site:hankyung.com 엔비디아 삼성전기 9조 세종 부산 2026 12 31 투자",
+          "official_sources": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash 모델 카드와 https://www.sem.samsung.co.kr/global/newsroom/news/view.do?id=10614 공식 협력 보도 검색문을 확인했다. 삼성전기 원문 직열 제한은 한국경제 본문의 새 증설 내용 및 공식 검색문으로 대조했다.",
+          "result": "한국경제가 보도한 양사의 기판 증설 협력 조건을 선정했다. 오라클 자금 차입은 12월 29일 로이터 재전송을 확인했으며 해당 보도의 최초 공개시점이 이번 48시간 범위에 들어간다고 입증되지 않았다. 차이나텔레콤 학습 자원은 11월 프리뷰에도 공개됐고 최종 가중치 공개와 문서 수정의 시점을 추가 비교했다."
+        },
+        "operating_software": {
+          "status": "no_eligible_candidate",
+          "queries": "Google Inferact Cloud TPU December 2026 vLLM December 31 / vLLM Omni TPUs images video December 29 2026 Google vllm blog / Intel AMD SGLang runtime release December 31 2026 site:github.com",
+          "official_sources": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu 의 Google·Inferact 기술 문서와 https://inferact.ai/news/google-tpu-partnership 의 기존 제휴 발표를 비교했다. https://huggingface.co/XingChen-AGI/Xing4.1-Flash 에서 SGLang·vLLM 추론 경로를 확인했다.",
+          "result": "TPU v7x에서 이미지·영상 생성 모델을 지원하는 기술 내용을 확인했다. 제휴 자체는 9월, 별도의 텍스트 추론 백엔드는 10월 발표였다. 현 패키지와 12월 30일 문서의 첫 공개 시각을 단정하기 어려워 최종 제외했다. ROCm 비교·게임 드라이버 보도는 신규 산업용 기능 근거가 없었다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "용인 반도체클러스터 1단계 공업용수 공급 시작 2026 12 31 대우건설 북천안 데이터센터 / 산업부 과기정통부 2026 한국 데이터센터 투자 가이드북 12 31 / Xcel Energy 20 year data center 8 billion December 31 2026 8-k press release / HBM packaging CXL ASML SK hynix December 31",
+          "official_sources": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172608/view 와 https://www.sec.gov/Archives/edgar/data/72903/0000072903-26-000195-index.html 및 https://www.daewooenc.com/news/news-view?idx=15875 를 확인했다. 용인 가동 보도는 기후에너지환경부의 이전 통합용수 착공자료와 구분했다.",
+          "result": "원삼 실가동, 투자 가이드, 삼성전기 증설 구상과 엑셀에너지 공시를 독립 비교했다. 북천안 수주와 SK하이닉스 DUV 장비는 12월 30일 최초 발표 시점과 사업 독립성을 비교했으며 당일 새 사실·인프라 실행 판단 가치에서 선정 건을 앞세웠다."
+        }
+      },
+      "alternative_sources": "메타뷰 머니투데이 일반 페이지 직접 열기는 실패했으나 공개 AMP의 색인 본문에서 입력·수정 시각과 평가 방법 및 실증 일정을 확인했다. NIPA 개별 공고 접근 제한은 과기정통부 원문과 뉴시스 상세 공모로 대조했다. 용인 초기 기사와 시청 보도자료 접근 제한은 비욘드포스트의 08:20 KST 공개 본문과 같은 날 동시 보도로 대체했다. 엑셀에너지의 SEC 문서 일부 형식 접근 제한은 SEC 접수 인덱스, 8-K 공개 재배포와 Reuters 기사로 대조했다."
+    }
+  }
+}
