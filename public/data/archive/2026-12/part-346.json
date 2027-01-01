@@ -1,7 +1,103 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40eE5DOUpKZXo1emFKRV9VX1hBTUFXczF3MVpHcHVSZUU5eHdSTWRuMjJWMDVJUWZwdmhJZWxFVkRmNmVWbjdIU19BLVRuUXVJYUV1UEFfNkhGS21QcGJpbjV2aTBUbHJrZjdFU0gtVdIBdEFVX3lxTE1OczdSQkVPQWg2bC0ySzgtWmY0YmFoamJfamEwWkJMNjFFQ3BnSnQ4ZU5kdlZPbkJIV3ByZWZERjRPQjhVQUpNWWJ6dW9yZ0d0U1Uta3BoaHB2ZlNkYVdaelRTekNDV3RWQ1NHMUVpXzZlYWQ0?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 23:53:46 GMT",
+      "summary": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers &nbsp;&nbsp; CNBC",
+      "outlet": "CNBC",
+      "outletUrl": "https://www.cnbc.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-04T01:12:58.743Z",
+      "lastSeenAt": "2026-12-06T13:18:54.818Z"
+    },
+    {
+      "title": "\"현대오토에버, 피지컬AI 투자 수혜…목표가 50만원으로↑\"-삼성 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QSlV4Y0FJbFJMYWlLUEI1NTYyS01xMUtCNmNQYkVjSGk2aXotZkFpUmFUcUN6YjNNU1pKQTJNdUtNYkd1aGtNSTF0N1JQT0k3eW1ES3BUcGRfbVBhcDJQNWVUelBPQlFlb1BxT0d30gFuQVVfeXFMT1BKVXhjQUlsUkxhaUtQQjU1NjJLTXExS0I2Y1BiRWNIaTZpei1mQWlSYVRxQ3piM01TWkpBMk11S01iR3Voa01JMXQ3UlBPSTd5bURLcFRwZF9tUGFwMlA1ZVR6UE9CUWVvUHFPR3c?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 23:53:44 GMT",
+      "summary": "\"현대오토에버, 피지컬AI 투자 수혜…목표가 50만원으로↑\"-삼성 &nbsp;&nbsp; 머니투데이",
+      "outlet": "머니투데이",
+      "outletUrl": "https://www.mt.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-04T01:21:32.710Z",
+      "lastSeenAt": "2026-12-04T01:21:32.710Z"
+    },
+    {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "publishedAt": "Thu, 03 Dec 2026 23:53:06 +0000",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&#8230;]",
+      "outlet": "NVIDIA Blog",
+      "outletUrl": "https://blogs.nvidia.com",
+      "source": "NVIDIA 공식 기술발표",
+      "sourceIds": [
+        "nvidia-official-blog",
+        "nvidia-official-news",
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "데이터센터",
+        "NVIDIA"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 23,
+      "firstSeenAt": "2026-12-04T01:12:58.743Z",
+      "lastSeenAt": "2026-12-06T13:18:54.818Z"
+    },
+    {
+      "title": "SK하이닉스 ADR 6.88% 상승…HBM 후공정 한미반도체 다시 주목 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lNUJzR09nTVYzb1ZVZGV1bjFTand4dnRDWFVyajQ0QVJ6QkhBSDRQc1VuZGNxWkJaYVdFOFB3SFRHZ2hURjRhdV9Da3VaVWlnSENXdHFlbS1jazVoRnZLUm9DWm5mZFFUNGE1aGJTeU1wb3hqTHVr0gF3QVVfeXFMTmU1QnNHT2dNVjNvVlVkZXVuMVNqd3h2dENYVXJqNDRBUnpCSEFINFBzVW5kY3FaQlphV0U4UHdIVEdnaFRGNGF1X0NrdVpVaWdIQ1d0cWVtLWNrNWhGdktSb0NabmZkUVQ0YTVoYlN5TXBveGpMdWs?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 23:52:12 GMT",
+      "summary": "SK하이닉스 ADR 6.88% 상승…HBM 후공정 한미반도체 다시 주목 &nbsp;&nbsp; 핀포인트뉴스",
+      "outlet": "핀포인트뉴스",
+      "outletUrl": "https://www.pinpointnews.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure",
+        "korea-ai-policy",
+        "korea-global-chip-cooperation"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-04T01:12:58.743Z",
+      "lastSeenAt": "2026-12-06T13:18:54.818Z"
+    },
     {
       "title": "데이터센터 전력·냉각 수요 커진다…LS ELECTRIC·HD현대일렉트릭 기회 잡을까 - 핀포인트뉴스",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84UXZBZmpISXNJSUg3WUJJOHpKcE1paklXemVicFdVeUg4amltQlJsb25oT2xuNTdIM3l2Mk1TbnNIdF81cjhGVnVjRTlTSHRSQmVMb3ZpTUJBZG9iRjMzT29BWnNOVjRLS3F3RzNxYzFQcm_SAXdBVV95cUxOWk9mQVBHYnZMajRnaG9oODVuck1YT0tmY1JpNUdHUWdpLW5nOHJaR2JEdzg3MmlGVEhoT2hQbEJXR09JN09MNXBHeXJ5RVkxVkc4S0xDcjJIVGhnc0J0MHYxQllCdDgwM0JXQkdCblVkeXZfRGtwcw?oc=5",
@@ -2218,91 +2314,6 @@
       "score": 20,
       "firstSeenAt": "2026-12-04T01:12:58.743Z",
       "lastSeenAt": "2026-12-04T19:54:35.561Z"
-    },
-    {
-      "title": "More than 1 in 3 US young adults report using generative AI for mental health support, study finds - 2 Minute Medicine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTG0wYzVzc212YmVWYmxOWXBUbGY4X0hnQXVwbzlFYVF2T3NuQTNqRGxKRFNpZDNqMnYzQnk0VWZGam0yWjJ5UWd3anNlMTVWdjluQ2JsdXNYUk16SFBtRDhEUU9vUkdsN01pTGpRaWRQRzFKSG5va191NjBKQjFOT1g0a056MmZpZWhJeFRBMnBnMU9MdzkyZmx3NDZ4emp5aktuYkJFem8ycGZNbHVWRllmWWw2eHNuVmdpNHk5Y1FKZUZMbXJWcDBR?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 22:24:05 GMT",
-      "summary": "More than 1 in 3 US young adults report using generative AI for mental health support, study finds &nbsp;&nbsp; 2 Minute Medicine",
-      "outlet": "2 Minute Medicine",
-      "outletUrl": "https://www.2minutemedicine.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-04T01:12:58.743Z",
-      "lastSeenAt": "2026-12-06T03:11:18.714Z"
-    },
-    {
-      "title": "Searchbloom Marks 12th Anniversary With New AI Search Lexicon - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclFDSzBCODY3QlVDZmRuZ2tyUElQSlR6V3lYVXk5RG15MGdpamRHRmxDLWZPOE9talVnWHN5eVUzVG9BUlNLcXkxWUE4RzRCMkZ5MTNreXI3QlhxcEcwbGhGRHFGZmRCODl5MzN1REpLN21wX052YUFEMVptTVFFdW81RXk2WGM2cGwteHVUZ25mT0lNZkExcUxzdjhoWGc4Sk4zWXdzLUEzRWw5amJ0TmdqTnpkQWpWUV91Qg?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 22:23:40 GMT",
-      "summary": "Searchbloom Marks 12th Anniversary With New AI Search Lexicon &nbsp;&nbsp; StreetInsider",
-      "outlet": "StreetInsider",
-      "outletUrl": "https://www.streetinsider.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-04T19:54:35.561Z",
-      "lastSeenAt": "2026-12-06T13:18:54.818Z"
-    },
-    {
-      "title": "Nvidia Issuing One-Time Stock Grants to Some Workers After Rout - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEk1QXllSTZQWEwtUHJ0eXUtZ3c1T1A0MHlZMmI2SE1UbmZvS3BXODk3SDhROTNjZTg5Sm1YWjFscnNfQWpNVU9hbGxHdnNHUjdYYjhRVk5hUEMyeS1EcU5rbHZBeFA0QlpmcjN4aWQ5NVRBdHotVGk4VzlybWlDVkZXVmVJdVhDbjBzbDB4dzhvSlNKR3FjYkRGdGMyd3VoRGlRWVZzU3hkblFFU1l3djhqeW4?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 22:22:44 GMT",
-      "summary": "Nvidia Issuing One-Time Stock Grants to Some Workers After Rout &nbsp;&nbsp; Bloomberg",
-      "outlet": "Bloomberg",
-      "outletUrl": "https://www.bloomberg.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-12-04T01:12:58.743Z",
-      "lastSeenAt": "2026-12-04T01:21:32.710Z"
-    },
-    {
-      "title": "Therapist AEO Launches to Help EMDR Therapists and Trauma Therapy Practices Get Found in AI Search (AEO) and SEO - Akron Beacon Journal",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pKMUpWMm41U05VQlVpNWwxRjU2Y1ZhS09NZkFmd2J3VS1xSi1VSHlfSkJCMFdRZ2ljME90SVpROWdrZnAyRGNIa0w4R1JvVlQxamVyemRFc1poZGQzTjI5VlNDUmFIUnVjXzgwV1VFWmZqaU52ZTIzQzBfV3pNejExcWVPX2ZZaTBMNDc2Qy1Hd2loWjRpTXZoYlVCU3dtdE91aWw5TGMya2lsSXRKOUZ2N3k4UGc1cHFLTlBDMWFZZTFFM1V6SmcyZFAtbDduWXVFc1V5b1hybTNuYXhyMXJLSGd4TlFBR09FSzZGXy1IOVNFYmR0SHNGSng?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 22:21:28 GMT",
-      "summary": "Therapist AEO Launches to Help EMDR Therapists and Trauma Therapy Practices Get Found in AI Search (AEO) and SEO &nbsp;&nbsp; Akron Beacon Journal",
-      "outlet": "Akron Beacon Journal",
-      "outletUrl": "https://www.beaconjournal.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-04T01:12:58.743Z",
-      "lastSeenAt": "2026-12-06T13:18:54.818Z"
     }
   ]
 }

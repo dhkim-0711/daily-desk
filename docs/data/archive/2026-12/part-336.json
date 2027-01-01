@@ -1,7 +1,101 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "Google Brings Search’s AI Slop Signals To Discover - Search Engine Journal",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmd4X3lGU3MtUS1NZ1k2Z2xYdDB6XzViVXZZRTRSWGREMUdZMVBvLXJjQkxHZ1FmdGtkaGdNaXRfY2IwOWJ4dHNKR083R1NnMG0yVk1RdHJMVjRUYTV4eG1jbXF6NHZLVk9Sc1J4dmcxWHIxMDVOM3d0YTh4WEJudDZrUm80ZS1SSzBhOF8xR3JGTFVZUEdn?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 15:20:38 GMT",
+      "summary": "Google Brings Search’s AI Slop Signals To Discover &nbsp;&nbsp; Search Engine Journal",
+      "outlet": "Search Engine Journal",
+      "outletUrl": "https://www.searchenginejournal.com",
+      "source": "Google AI 이슈",
+      "sourceIds": [
+        "google-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T08:46:46.281Z"
+    },
+    {
+      "title": "딥엑스, 국내 NPU 기업 최초 '200만달러 수출의 탑' 수상…전년比 500%↑ - IT타임스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cUJzc2h0R2g3U3hKa01PLXc5SVZDWFE0VGFVU2JrYzhsdFpQWFREMUM0c290VHZ4LXMxcmpWalN2eEdLN1pURHVSWFNJc2JtN21za1ZLamJpOXByMlZPcGxrVWM2enk0?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 15:20:00 GMT",
+      "summary": "딥엑스, 국내 NPU 기업 최초 '200만달러 수출의 탑' 수상…전년比 500%↑ &nbsp;&nbsp; IT타임스",
+      "outlet": "IT타임스",
+      "outletUrl": "https://www.ittimes.com",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "deepx",
+        "accelerator-software-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "딥엑스"
+      ],
+      "taxonomyHits": [
+        "NPU",
+        "K-엔비디아",
+        "딥엑스"
+      ],
+      "issueCategory": "NPU",
+      "score": 26,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T15:05:02.952Z"
+    },
+    {
+      "title": "챗GPT 점유율 76%→55.7%로 추락…삼성전자·SK하이닉스 덮친 ‘오픈AI 쇼크’의 이면 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XQUdyTV84VFIzUTduX09sQjFkWEhoM0lHNDFKSjZaTGhWWEpaSWI4WUZ5ZkdVU1FUbFotb1k3ajhyNGZHcmY5Wnk4UGM3SDN1ZE04ZDAxbTBHT3k0Ym5DSVU5aW5lbVZOZHVWOA?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 15:20:00 GMT",
+      "summary": "챗GPT 점유율 76%→55.7%로 추락…삼성전자·SK하이닉스 덮친 ‘오픈AI 쇼크’의 이면 &nbsp;&nbsp; 데일리25",
+      "outlet": "데일리25",
+      "outletUrl": "https://www.daily25news.com",
+      "source": "국내 AI 시장",
+      "sourceIds": [
+        "korea-ai-market"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-30T07:00:12.238Z"
+    },
+    {
+      "title": "Lam Research stock drops on downgrade and AI revenue miss - StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmFkR3d4eUwzaW5PZDlOYVdhTVgwTVUyRE1SX2JHeWM4MHJxcHhuSEM1emk4NUpEUG9USGVGelQzcDJWblNLaTNWS0ZmeFBXTEVmSGw1cDBlUDIxVHJiVEFXNHZyLS1GU1F2Y3NLSGNRMnNuOG9RZTZwV3dmdlBSVTBKY1FtekxtMDhBUnJEaU9uLUQyWUhORHBlMW9vZk4xY1hxX1hxU21NWjItZk01cA?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 15:19:48 GMT",
+      "summary": "Lam Research stock drops on downgrade and AI revenue miss &nbsp;&nbsp; StreetInsider",
+      "outlet": "StreetInsider",
+      "outletUrl": "https://www.streetinsider.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-04T19:54:35.561Z",
+      "lastSeenAt": "2026-12-07T03:22:19.173Z"
+    },
     {
       "title": "뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓ - 뉴시스",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yU0lwUzBsdklDQWJSa2JFV3JMTlExVXhwNUFWaHJMQjZLNFJaRGxYMVJGcXhzVnF2RHJaY3ktYk5OLXZMSkxxR2NlMmdlT2dkeVRJSV9fSjVxQWkxYXhUVzZGLTRKT3lmNWpLYU9EZWpYX1NWMWU5WtIBeEFVX3lxTE1yU0lwUzBsdklDQWJSa2JFV3JMTlExVXhwNUFWaHJMQjZLNFJaRGxYMVJGcXhzVnF2RHJaY3ktYk5OLXZMSkxxR2NlMmdlT2dkeVRJSV9fSjVxQWkxYXhUVzZGLTRKT3lmNWpLYU9EZWpYX1NWMWU5Wg?oc=5",
@@ -2156,94 +2250,6 @@
       "score": 11,
       "firstSeenAt": "2026-12-04T19:54:35.561Z",
       "lastSeenAt": "2026-12-07T08:46:46.281Z"
-    },
-    {
-      "title": "An AI agent compiled dossiers on 140 volunteers and exposed a husband's infidelity using photos of his teeth. What other secrets did he uncover? - dev.ua",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xN0pyS2xHRnlqNXRWZTMyT09ncF9iRUQ4QWdzUEtzcS1lbUtzQnk5UXhsVWxSWllUNkpOc3NWeTc5cWZNbV9mTHFNVERNYTNmdGt5NGNXU1RraENzMkRwMHkzRXZlaV9CY09qWjhn?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 13:41:00 GMT",
-      "summary": "An AI agent compiled dossiers on 140 volunteers and exposed a husband's infidelity using photos of his teeth. What other secrets did he uncover? &nbsp;&nbsp; dev.ua",
-      "outlet": "dev.ua",
-      "outletUrl": "https://dev.ua",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-04T19:54:35.561Z",
-      "lastSeenAt": "2026-12-04T21:28:16.566Z"
-    },
-    {
-      "title": "OpenAI Revenue Stalls at $50B, 20% Short of Target. Who Is Most Exposed? - FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2N2YjVNVEtfVGQyaHJ3VU8tTVFscE9OQm5ZTTlxSEtNOVBhd0hIRFZGd2R3akdJS0I4R3hFM1VRTjlMeS1wTmFKaUY2YUw0cmJRMmNReU5WdlJGT3QzYnRhRVE1ODFfU0JhVWo3Tm82V1dSY3N1ZGROVFI5MXMtU1hn?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 13:39:38 GMT",
-      "summary": "OpenAI Revenue Stalls at $50B, 20% Short of Target. Who Is Most Exposed? &nbsp;&nbsp; FinanceFeeds",
-      "outlet": "FinanceFeeds",
-      "outletUrl": "https://financefeeds.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-12-05T03:36:58.263Z",
-      "lastSeenAt": "2026-12-05T13:13:58.282Z"
-    },
-    {
-      "title": "정부, 20조 원대 한국판 국부펀드 추진…내년 5천억 원 현금출자 - Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3VXpKSlFmc1VTQ09qNFc0Q090ZzhVQUJnOUs2c0EtTVp0aVRTM09vc0lkb1lJWURfTlBlV05rZThJMVdfTG9nYVJrN2w0cVFKWHhjWXVoS2kzd0pJYmNuT2tBWjFJNjg?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 13:36:00 GMT",
-      "summary": "정부, 20조 원대 한국판 국부펀드 추진…내년 5천억 원 현금출자 &nbsp;&nbsp; Dosya Haber",
-      "outlet": "Dosya Haber",
-      "outletUrl": "https://dosyahaber.com",
-      "source": "지역 AI·반도체 산업금융",
-      "sourceIds": [
-        "regional-industry-finance"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-05T11:12:18.043Z",
-      "lastSeenAt": "2026-12-06T01:15:34.562Z"
-    },
-    {
-      "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVC1rTWs1RWQ1U1N2RFhad1dSLWJQTENHa1ZVdmc0MF9vc1BPTjAtTFhYMUZpOGh1M09Nb185ZUR1bkIxb1F2S1p5LXBsTEwzQ2V3aGJrYnk0MXBwMlhZRlEwNTFsLXdaNEJoQjgwRnZIRkRCSXBtNV9pM1FFal9HVGdwUXpYQ1RZY2E4X0M4aWZHUGpabWRR?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 13:35:01 GMT",
-      "summary": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? &nbsp;&nbsp; Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outletUrl": "https://finance.yahoo.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-12-04T19:54:35.561Z",
-      "lastSeenAt": "2026-12-05T02:41:01.597Z"
     }
   ]
 }

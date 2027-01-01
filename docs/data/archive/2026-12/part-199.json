@@ -1,7 +1,105 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "How NVIDIA is holding the AI industry together - CNN",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBycHllV1p3Sm5lRkJ3YkpacXN0TGdJVl9McVhyelM4Zmc4dHV6WU1iblRHcUZvQy0xSGtxOXpKT2g1WEU0RnJZNTc1SjQ0a3NWb0MwUnlyZHpDMHFKVS1WMjVScGZuRGdHcnBkUzEzaw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:40:00 GMT",
+      "summary": "How NVIDIA is holding the AI industry together &nbsp;&nbsp; CNN",
+      "outlet": "CNN",
+      "outletUrl": "https://www.cnn.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
+    {
+      "title": "Taking Control of AI Infrastructure - Broadcom",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVJnRVBROHB2U19mNHc4c01vR2tpMWk1QzFKMzU1ZnplUzNzb2V4RFY3YTJmM0F0UENfdEwzM0RzaGtPOTg4bkF1LU1hbnlTcTVtRE1ZbFBFTXdmTVpGVXE0S0c1bTJodGdjNFVHRUM0Q2wxdUZyVWJiRkk4WThFRVVlMlFyeENfajJTbUhUTWJncDFTcEFwZA?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:35:20 GMT",
+      "summary": "Taking Control of AI Infrastructure &nbsp;&nbsp; Broadcom",
+      "outlet": "Broadcom",
+      "outletUrl": "https://expert.broadcom.com",
+      "source": "반도체 기업 공식발표",
+      "sourceIds": [
+        "official-chip-news"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Broadcom"
+      ],
+      "taxonomyHits": [
+        "AI인프라"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-16T17:55:26.210Z",
+      "lastSeenAt": "2026-12-18T18:04:41.048Z"
+    },
+    {
+      "title": "Senators Press Commerce to Probe Nvidia’s China Chip Dealings - MeriTalk",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTF9wZk5uVURydGhqSzB6d2FpazVROUNBNmZ6NEZEMWs1bmVoSWVNU0I4UUxqUTlqaFBWWkdtRk9HRld1aXp5QWdKeHZneW50dkh1cGxSQkY3X0NxWHhNQXdBTThrVUFjUFBQQnFsa0pkMldwNEN1R3hRemNNOXRTZFB2UTJrNDFSQ3dUekdjLThhRnhrd1NaMWRDNA?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:34:27 GMT",
+      "summary": "Senators Press Commerce to Probe Nvidia’s China Chip Dealings &nbsp;&nbsp; MeriTalk",
+      "outlet": "MeriTalk",
+      "outletUrl": "https://www.meritalk.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 18,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
+    {
+      "title": "Watch Oracle’s Cloud Boom Meets Nvidia’s AI Jitters - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVVhacGdtMkI1Qm9QUUlFZFJMTXo4RVZEaWYwUVZ6MjFuNmc4SzZ2TmpMOVFyUVpfdlYwMXVRX0p5czNobkNYUjdaa1ZwSGtxd1hoYkNPeDFkSTJaTTVmOEp2cVJKMkYwMXZSanpaMkZUc3ZhQXYxVTNDeXRzS3hkZUVmclFjakx1eFRPX3hIMVQ1R3M?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:32:24 GMT",
+      "summary": "Watch Oracle’s Cloud Boom Meets Nvidia’s AI Jitters &nbsp;&nbsp; Bloomberg",
+      "outlet": "Bloomberg",
+      "outletUrl": "https://www.bloomberg.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI인프라",
+        "NVIDIA"
+      ],
+      "issueCategory": "AI인프라",
+      "score": 23,
+      "firstSeenAt": "2026-12-16T01:35:09.068Z",
+      "lastSeenAt": "2026-12-16T11:53:17.244Z"
+    },
     {
       "title": "오라클, 주가 11% 급등…구글·메타 420억 달러 계약에 AI 투자 우려 완화 - 제민일보",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Z3lOUmtyRERoV0ZEMDlzSFFPdVU1bjM4M0lrY1ZidEFncXVpbVpyRTZhcDBGdHN4TUNDVzQ0djRkU3dScUM5SlJLWjg4VnBQdDNLazdxQlNxTThKTDB0UDdHN3A1cDQ?oc=5",
@@ -2240,102 +2338,6 @@
       "score": 23,
       "firstSeenAt": "2026-12-15T19:39:37.556Z",
       "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Oracle Stock Forecast 2027: Can 146% Cloud Infrastructure Growth Justify $95 Billion in AI Spending? - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUFkQnROX3FaTW13S0RKaTdUSTExV29lX0xLTGs5NHRSc0JIdllxUDBfMEZOU3RIaUYzaVMxbk43eEk4WmFGS3ZpQ21CMnNXSkZlV1NMM0NqUENjNW5ROHlpZDRmWVBDcHM4UmNZUnI2SU1MeURIOFh5VjhDMkxjVkZhYkg1WkZvdDYxbXRYTk15eFltZ2pQNy1XZmIwb2NaemhPTmVKZmZfbnFuWFdwRWo4RzF2SG5nSEFhSURETElpQQ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 18:21:12 GMT",
-      "summary": "Oracle Stock Forecast 2027: Can 146% Cloud Infrastructure Growth Justify $95 Billion in AI Spending? &nbsp;&nbsp; Coinpaper",
-      "outlet": "Coinpaper",
-      "outletUrl": "https://coinpaper.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "AI인프라"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Google Cloud Deploys Gemini To Close The $2 Trillion Search-Abandonment Gap - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR0ZlZk9Ia1ZBb3ZNQzNjYzdFSHJZUGlyVk5pOGZZUTlMMmlzOG9IbmtQMF9SVmRBd05EZTdfdnJDTGl2T1UwdFo1dW1yVVVIOWp6eHR1eW5iY2pKa3BmVThQVHBSc2VaV2x5cmxXeWtnWV9RUkFhR3FBNnJUU3dHTUFqWl95Ylp5SWQtakk4QzZDTWJWaVZkRXVZZTlfbWJPTEllaXVYd3ZWcFdLRW1IYjhfcDljVS1XSDhGVmlqMDFvM29ZVVNRSA?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 18:19:26 GMT",
-      "summary": "Google Cloud Deploys Gemini To Close The $2 Trillion Search-Abandonment Gap &nbsp;&nbsp; Forbes",
-      "outlet": "Forbes",
-      "outletUrl": "https://www.forbes.com",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 18,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
-    },
-    {
-      "title": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkZkY09ONWQ5Ml9EV2FFSmtUcHFheWhRWTlHRW9Yc18zS3ZKQ0ptRERpWnFBazBPMjV0MG8zYjVMdnNmQU42eEQzZXU1VjlQbFZuOC11d0daZFNaZVp4ZnFaMUVpOC1vMDJkNzJ6OTdvY1FKNTU1Y2FfMy0yR3FBVjNSS1ptUF9CWU1jZg?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 18:18:05 GMT",
-      "summary": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Google DeepMind, 다중 턴 음악 편집 기능을 갖춘 Lyria 4 출시 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3cwWWVXd2drYTBGNExfcXBtc2hSSHRJQmxtZ3ZtX2UwYlhTWjg0WGo4RnNPRXZlZ2Z0RUZPRS11d2xxd2Z4OHJiU2Q1Sm9LZ3JxVnJuX1Faano1QzBDT3JJckkyVzd1djF1WDZHY05aN3k4b0RwYkx4eHphN2x2VDl4U2JPcjJaM3dfSTdNMXk?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 18:18:05 GMT",
-      "summary": "Google DeepMind, 다중 턴 음악 편집 기능을 갖춘 Lyria 4 출시 &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-15T19:39:37.556Z",
-      "lastSeenAt": "2026-12-15T19:46:35.108Z"
     }
   ]
 }

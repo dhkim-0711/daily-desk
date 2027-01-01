@@ -1,7 +1,92 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 15:20:44 GMT",
+      "summary": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips &nbsp;&nbsp; South China Morning Post",
+      "outlet": "South China Morning Post",
+      "outletUrl": "https://www.scmp.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 23,
+      "firstSeenAt": "2026-12-15T05:40:32.498Z",
+      "lastSeenAt": "2026-12-15T07:34:53.007Z"
+    },
+    {
+      "title": "뉴욕증시 3대 지수 반등…기술주 강세에 주가 상승 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ua014QXU3dm5XWjIzZkJzekl1aUUzVEhWWVlNbUY4eTkwVllKREU2WVBCdHQ3cU9rQTdkRVFkRVNQd2xieFlzZTVJOA?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 15:20:00 GMT",
+      "summary": "뉴욕증시 3대 지수 반등…기술주 강세에 주가 상승 &nbsp;&nbsp; 재경일보",
+      "outlet": "재경일보",
+      "outletUrl": "https://news.jkn.co.kr",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-15T05:40:32.498Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "브로드컴 주가 상승, 200일 이동평균선 시험 속 매수세 지지 유지 - Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaENHelBBT1FUTzJ1RTc1VXRISExJd2s0UUFiM3JTNTZyc0x0NDJtVkV1dkNLRXVEcllmRlRkQjFLa0ZaOE93M1gyYVpaTDdoSDR3RnE4YTIyYW0zWS0tX0t0VDlrU2dyRUhXbXVlbGdRcF9reVZ0MG5VOGgwQm04UEw4LWlfM0lGbHVaVS1pX280Wk9tcFpCUw?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 15:18:00 GMT",
+      "summary": "브로드컴 주가 상승, 200일 이동평균선 시험 속 매수세 지지 유지 &nbsp;&nbsp; Traders Union",
+      "outlet": "Traders Union",
+      "outletUrl": "https://tradersunion.com",
+      "source": "AI반도체 시장·수급",
+      "sourceIds": [
+        "ai-chip-capital-market-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-15T05:40:32.498Z",
+      "lastSeenAt": "2026-12-17T10:55:15.224Z"
+    },
+    {
+      "title": "Wall St up as megacaps, chip stocks recoup losses - KFGO",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXkwR1VRNDhNdzBHTWd6d1RJUzFJU1AwRTlZendsZ2FNOHhxVncwdEpLZDBGdTBZLXgyTHR0YnhEdWRaREdLZ2dnUTY5dFY1UjZRckpSS3E3cy1jWGR2dDJyWi1oejJnUGhwaXM0YkEtb0dsVm15QjRnRGlwazNZbWNMNE5Kbk1Wd0dZVkdB?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 15:17:35 GMT",
+      "summary": "Wall St up as megacaps, chip stocks recoup losses &nbsp;&nbsp; KFGO",
+      "outlet": "KFGO",
+      "outletUrl": "https://kfgo.com",
+      "source": "AI 투자·자본시장",
+      "sourceIds": [
+        "ai-investment-market"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-15T05:40:32.498Z",
+      "lastSeenAt": "2026-12-16T11:48:41.076Z"
+    },
     {
       "title": "JPMorgan Sees AI Infrastructure Spending Peak in 2027 - bsinews.id",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uNFJ6ME1VNlZkWnJkZXJQWW1vOWozZmc3RmdaSzdfbFVHMG4yb1ZhRy1aVXJVUWcwVGZmUHItV2t6ZlZhSm5lRlQwRkNETndUSG04dFhYMTFyR1JraUMtaVNB?oc=5",
@@ -2203,97 +2288,6 @@
       "score": 16,
       "firstSeenAt": "2026-12-14T14:27:26.926Z",
       "lastSeenAt": "2026-12-14T14:43:34.064Z"
-    },
-    {
-      "title": "MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZy1qX3dDa3Y5cDVkanZtSVJHV2RoQlJGRkFUTjdHTEFJZTg1RVhQTEFDemF0TWh0bHF5bjdoSzQ4bXJtdnN6UFZidE90eGFnWVQwMFZ1OGpBWkEycEg4VHhIOGhILWFzUWVMLTFydXRTVm9HRGxIOTFNQXBmUmNISTI3Zk01NlpiU21BLUlXTVdQWU5MY0RKQkQyMHVBMkRwRkpRekJqSXl3dzYxWldyZmJVeV9semZaZ212U0JIaHl5S0tmQWI1dlhlVERQQlhLelM1cw?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 13:19:13 GMT",
-      "summary": "MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent &nbsp;&nbsp; USA Today",
-      "outlet": "USA Today",
-      "outletUrl": "https://www.usatoday.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-14T14:27:26.926Z",
-      "lastSeenAt": "2026-12-14T14:43:34.064Z"
-    },
-    {
-      "title": "How the speed of light could help the US catch Nvidia chips smuggled into China - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNajNPN1BUc015OXdOamE5NFNjRHVIV0FfNW02Tno4cnBvU0huRVlYZDlwcXFCOWc0NTFMN1g3UEw2NEVXWk1PM1Zyek5OYnRabWNXNTYzZmJCT1Fkei1nTlNjVFZQUlpKOHRJR1dUaFJnVTAtenhCQ3BIXzJ5ckI4MWo1QXBiTGxlMlZWNEIxUXN4QkZKOFJZX2daNkJZSkQyTWhiR05PUzlLRUtLZzE3S3hFWFVKbjNKOE8zTDVna2NKYU9PVl9YWC1INDFYVWZhX3YtaXotZG1HcENOdVZCSU5VY2xIYTkyNkVoMjd1QzdTaHRl0gH6AUFVX3lxTE1GLXJabXE1azdTamhYVG9xdlFyM1c5OHhYeXdCeWxGVHQ4WDFJVV9LSmdYVmExZi1GSkhCa1hWbmZPYXo3dkpDNERCY0g4cTcxcHotSnhhXzNlRmJ2ZE1FT3ZQTEdva1N0aW1TdjlMWkI5LWIweDVPeWt0ck1RNTlsSlJmRkJrRVRONWFZdmMxZnFad2c0bDVwZDdUREs1amhnZ09QQUVsTVZvSjF2OFo4TklJMTFNX0ltZGVqZndnVVZOTkJpc05USVA0X3prVUlfXy01VmxCYjJ4Y3pzU1FZODFPMkpqMWtmVmVGVW5yUGNNdXdFQU50VlE?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 13:19:00 GMT",
-      "summary": "How the speed of light could help the US catch Nvidia chips smuggled into China &nbsp;&nbsp; The Times of India",
-      "outlet": "The Times of India",
-      "outletUrl": "https://timesofindia.indiatimes.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 18,
-      "firstSeenAt": "2026-12-14T14:27:26.926Z",
-      "lastSeenAt": "2026-12-14T14:43:34.064Z"
-    },
-    {
-      "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGajJzZjZOU05xUmpqOUtlOTYyeXh1RmtPYVluMnlncG9raXlYM3JPQl9mWjJGWjNxNFdoTjZrYWVnXzd4dG5vd3N2UWpNcnJDMERr?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 13:17:37 GMT",
-      "summary": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout &nbsp;&nbsp; شبكة تواصل الإخبارية",
-      "outlet": "شبكة تواصل الإخبارية",
-      "outletUrl": "https://twaslnews1.twaslnews.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-12-14T14:27:26.926Z",
-      "lastSeenAt": "2026-12-15T19:46:35.108Z"
-    },
-    {
-      "title": "DeepSeek, 컴퓨터 사용을 지원하는 V4.1-Flash-1214 출시 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY2VKQ2pUMVJJVnlXUm5DUm1OVXlEaktTR3hlNDh6X0t5RnlCTjZYXzFsMW5TbFlZVmlmWklCTHNkSGstblN0NVdNazRLNDJ6ZGFWdExYaGJ4bnFWZ1JBaEpsdFl6M1FWZnJ5Z0psRlVyNHM5Mk5peXBUUmJpXzBLZHNKZU1uRmM0TU1lTA?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 13:17:04 GMT",
-      "summary": "DeepSeek, 컴퓨터 사용을 지원하는 V4.1-Flash-1214 출시 &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "국내 AI 시장",
-      "sourceIds": [
-        "korea-ai-market"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-15T05:40:32.498Z",
-      "lastSeenAt": "2026-12-15T19:46:35.108Z"
     }
   ]
 }

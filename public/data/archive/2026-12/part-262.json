@@ -1,7 +1,104 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "Netskope Skylight blocks risky AI agent actions on endpoints - Help Net Security",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUHZpd0ZKdjBUMzVNSGJWb09XQ2NVS3hGbVo4NV9jM2poUldwQ1M4ZFdoOVRBT2dzMWh4OVZZS1F6WTFtMEQ1N0pFYXJFZFYweDlRV0tXRXdBZF82a1d2MHVBdkNCcVpydkZ5THVpTm5iTXhuNWNSSmhrSnc4MFUxeDI0Mlp5eUU4a2c?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:28:44 GMT",
+      "summary": "Netskope Skylight blocks risky AI agent actions on endpoints &nbsp;&nbsp; Help Net Security",
+      "outlet": "Help Net Security",
+      "outletUrl": "https://www.helpnetsecurity.com",
+      "source": "AI 서비스·클라우드",
+      "sourceIds": [
+        "ai-agents-cloud"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI에이전트"
+      ],
+      "issueCategory": "AI에이전트",
+      "score": 16,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-11T11:32:17.909Z"
+    },
+    {
+      "title": "공공기관, 국산 반도체 '퍼스트 펭귄' 된다…공공구매 활성화 추진 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ITDZ1dzZGWHNSU2xFOUFHZ2lUN05hZ2FLaWxyT25NR2stdE5BUy1VdmV5UzJUZGl5azY4TVBVMHJfbUFZREY0MTgtSVBNaHpsTFdSaF9qbUZMN0JzRFBJazJKSE1NYWhpa1RyMlR4TFc?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:27:02 GMT",
+      "summary": "공공기관, 국산 반도체 '퍼스트 펭귄' 된다…공공구매 활성화 추진 &nbsp;&nbsp; 신아일보",
+      "outlet": "신아일보",
+      "outletUrl": "https://www.shinailbo.co.kr",
+      "source": "AI반도체 공공사업",
+      "sourceIds": [
+        "ai-chip-public-program",
+        "government-npu-policy",
+        "npu-commercialization"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-13T03:18:44.747Z"
+    },
+    {
+      "title": "공공기관, 국산 AI반도체 '퍼스트 펭귄' 나선다…반도체특별법 우선구매 추진 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SX2JoVDdlM0JRMVh1UWwzUHFYNGZITEpRTTluSzg3dnJOYUI3VEM3dW9CZldiWTFBV0RCaEtHbTRkZUxtTDRfTDA3b2ZRUQ?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:25:58 GMT",
+      "summary": "공공기관, 국산 AI반도체 '퍼스트 펭귄' 나선다…반도체특별법 우선구매 추진 &nbsp;&nbsp; 전자신문",
+      "outlet": "전자신문",
+      "outletUrl": "https://www.etnews.com",
+      "source": "모빌린트",
+      "sourceIds": [
+        "mobilint",
+        "ai-chip-public-program",
+        "government-npu-policy",
+        "npu-commercialization",
+        "ai-chip-policy-finance",
+        "mobilint-broad",
+        "rebellions",
+        "hyperaccel"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "NPU"
+      ],
+      "issueCategory": "NPU",
+      "score": 16,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-13T03:18:44.747Z"
+    },
+    {
+      "title": "Nvidia Puts Jensen Huang on a $1 Salary as Delayed Filing Lists Mounting Legal Risks - Technology Org",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTJuVEZ1TVFqT21RcWdpT2JONTZVMlUyZWpqZlFZOTBFbGVNSWM1NWI2Q2Y2di1wdmp3Z1VfdTE2NjJyV0dYWUVJOUU2ODZjNVlWTTlKcnpaQzJ0SVd5OTFYSzJZTlNaQVlMQ0NUM2tNT3RaVFowanFzRkV4ZG5yRy1WVFNSS3BHVUJtSF9qaVdCdnI2cGd4dVRRbUVBeWlaS3J1bg?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:25:47 GMT",
+      "summary": "Nvidia Puts Jensen Huang on a $1 Salary as Delayed Filing Lists Mounting Legal Risks &nbsp;&nbsp; Technology Org",
+      "outlet": "Technology Org",
+      "outletUrl": "https://www.technology.org",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 15,
+      "firstSeenAt": "2026-12-10T09:59:27.031Z",
+      "lastSeenAt": "2026-12-10T09:59:27.031Z"
+    },
     {
       "title": "국산 AI 반도체, 공공기관 100곳 도입 추진…산업부 19개 기관부터 - 제민일보",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dXlwXzZIQndRRTA1WGRySHRlYWhKSzhET0k2akpIUWt1UGNKb3BBdXJFbGVRTXVrSkdoaEhSeXpyc3dBZE12Z1B6LWJyOXR3a0h1bG9PSko0V3JYRThLMmdDWVdEZw?oc=5",
@@ -2139,102 +2236,6 @@
       "score": 11,
       "firstSeenAt": "2026-12-10T09:59:27.031Z",
       "lastSeenAt": "2026-12-13T03:18:44.747Z"
-    },
-    {
-      "title": "휴림로봇(주), 파라텍 주식 7만7759주 ↑…지분율 3.40% - 데이터투자",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tU3FQOEVMZmowVElXNnAtYml5a09zUkUyclZIbnVXS0J1aVdrSXJscTFBU2kydDZyQzZ3bkhaQ2xSckxxT3N3SWRMc3ZmY3hTRFZNMnVsdmpvMjB0d2U4UXZCV0dZaXhUYThEb0JrN3NhREk?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 07:34:13 GMT",
-      "summary": "휴림로봇(주), 파라텍 주식 7만7759주 ↑…지분율 3.40% &nbsp;&nbsp; 데이터투자",
-      "outlet": "데이터투자",
-      "outletUrl": "https://www.datatooza.com",
-      "source": "국내 가속기 운영 SW 보도",
-      "sourceIds": [
-        "accelerator-software-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-10T14:34:55.375Z"
-    },
-    {
-      "title": "佛 입지·日 보조금·싱가포르 규제완화…세계는 지금 'AI 데이터센터' 속도전 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83ZWZ5V0x0dnlPRjhUTG5Fcng2Ym9BU3hfNFNuek9faWh3VTh5VklFWVhBMEF0Q1VmbXBBZWdpQ19HVVh4LVdBZ25hUmRnU25zbVl5ck5iSkVWLVZm?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 07:34:00 GMT",
-      "summary": "佛 입지·日 보조금·싱가포르 규제완화…세계는 지금 'AI 데이터센터' 속도전 &nbsp;&nbsp; 뉴스핌",
-      "outlet": "뉴스핌",
-      "outletUrl": "https://www.newspim.com",
-      "source": "국내 AI 시장",
-      "sourceIds": [
-        "korea-ai-market",
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "정책",
-      "score": 16,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-13T03:18:44.747Z"
-    },
-    {
-      "title": "코스피, 엔비디아·브로드컴發 훈풍에 5350선 마감…삼전·하이닉스 동반 강세 [투자360] - 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LT1U3cDFGZndQT2xJeTM0Q0ZwTHVocmFBQ1Rka0d0bEV1OVRrRHh3ZnFrVFVZU3o5OUhWVVpOdlI5Z1hBbER2bWxOMGNSdFUtNzU4Rkh3?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 07:33:55 GMT",
-      "summary": "코스피, 엔비디아·브로드컴發 훈풍에 5350선 마감…삼전·하이닉스 동반 강세 [투자360] &nbsp;&nbsp; 헤럴드경제",
-      "outlet": "헤럴드경제",
-      "outletUrl": "https://biz.heraldcorp.com",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 18,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-13T03:18:44.747Z"
-    },
-    {
-      "title": "기업용 AI 판 흔든다…구글 클라우드, '제미나이 에이전트' 글로벌 출시 - 파이낸셜포스트",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5faUpJeGdqanhJZWZWb3o4cTZGeWhkOWJ3Q19FMEthN2ozLTQ3VFY3bDJXNUM5d1NJdndPemtHaDdHWGZUTFcwR2tsVnhRT0hnYS0zMHlDSTR1cXFUTTRHNkpiVEtraXdVbkRRS0RuSlQ2QVlY?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 07:33:37 GMT",
-      "summary": "기업용 AI 판 흔든다…구글 클라우드, '제미나이 에이전트' 글로벌 출시 &nbsp;&nbsp; 파이낸셜포스트",
-      "outlet": "파이낸셜포스트",
-      "outletUrl": "https://www.financialpost.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "AI에이전트",
-        "AI인프라",
-        "Google"
-      ],
-      "issueCategory": "AI인프라",
-      "score": 26,
-      "firstSeenAt": "2026-12-10T09:59:27.031Z",
-      "lastSeenAt": "2026-12-10T15:18:58.997Z"
     }
   ]
 }

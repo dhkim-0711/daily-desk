@@ -1,7 +1,100 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "전남광주통합특별시, 호남권 반도체 클러스터 위해 삼성·SK 출신 영입 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tVm9DU2xKUXlKNGFaQ2ZITXAxeEtWOHN0ZEhSYlhMa2o1NS1Zbzl4WGlqWktST1RNZ2lvVk5fYWNUVHZabk5GeFNEVTkwMU5lNnE5SWRvU3BUTUk1Z21RZGRmNks?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 22:06:14 GMT",
+      "summary": "전남광주통합특별시, 호남권 반도체 클러스터 위해 삼성·SK 출신 영입 &nbsp;&nbsp; 매일일보",
+      "outlet": "매일일보",
+      "outletUrl": "https://www.m-i.kr",
+      "source": "글로벌 기업·한국 반도체 협력",
+      "sourceIds": [
+        "korea-global-chip-cooperation",
+        "semiconductor-cluster-execution"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 8,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-09T22:20:37.153Z"
+    },
+    {
+      "title": "엔비디아 내부통제, 테슬라 합병 무산에 뉴욕증시 AI·반도체 중심 하락 - 글로벌E",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1saXZLTGRhRDQ0WDlXYkNoTVhDMFJtc25FMUFCdUZxSTMxU2ZvQVhIS3p0b2ppazNSLUFfbklPWHIwakF0UVFqUkxLZjFZYlA2dXNqVWo0VURjTVVleGhnYUNycHZMMnBwdm04TEYyQdIBb0FVX3lxTE1saXZLTGRhRDQ0WDlXYkNoTVhDMFJtc25FMUFCdUZxSTMxU2ZvQVhIS3p0b2ppazNSLUFfbklPWHIwakF0UVFqUkxLZjFZYlA2dXNqVWo0VURjTVVleGhnYUNycHZMMnBwdm04TEYyQQ?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 22:02:17 GMT",
+      "summary": "엔비디아 내부통제, 테슬라 합병 무산에 뉴욕증시 AI·반도체 중심 하락 &nbsp;&nbsp; 글로벌E",
+      "outlet": "글로벌E",
+      "outletUrl": "https://www.globale.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "네이버·구글 앱 MAU 격차 첫 100만…'피클 돌풍' AI 주도권 경쟁 확전 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWlp6X1pZOThYVEVLMVQtMjJ3czhEMzFjY0laSExTSTN4dzRoeHItenhrelVvNnYxZWd6Rk1YdmNZUjE0U2tueHlFMnFRMksyaERJcnVOOU5DZ2I2X0ZNR2dqTDd3VjFKMmxxNjNZMTNkUVNITU1sSW51dlhUU2l5RA?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 22:02:03 GMT",
+      "summary": "네이버·구글 앱 MAU 격차 첫 100만…'피클 돌풍' AI 주도권 경쟁 확전 &nbsp;&nbsp; 이데일리",
+      "outlet": "이데일리",
+      "outletUrl": "https://www.edaily.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-07T23:17:47.046Z"
+    },
+    {
+      "title": "Trading Day: AI, Nvidia jitters set gloomy tone - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVl6OUpuSjBXcG9yNm40SVFYek9fczJrRkRnWlRzVUlpMFMtWEhROVAwM3puWmFjdzZCTldLQ2lSM0xlV19EVW54LXd2cDNVa080T0xyMWtpTzJxU0NaNWZkY2hzQzZSNnVaRmNicWltakNKOVhTSFBIak1hUTQ1OXluYXQyaW1fN1REOVMxWDlCalpzdVBTREFXVGZsNHc?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 22:01:59 GMT",
+      "summary": "Trading Day: AI, Nvidia jitters set gloomy tone &nbsp;&nbsp; marketscreener.com",
+      "outlet": "marketscreener.com",
+      "outletUrl": "https://www.marketscreener.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 20,
+      "firstSeenAt": "2026-12-07T23:17:47.046Z",
+      "lastSeenAt": "2026-12-08T11:08:50.168Z"
+    },
     {
       "title": "[뉴욕마감]테슬라·엔비디아 동반 급락에 나스닥 1.49%↓…AI 투자 불안 확산 - 뉴스1",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JS19DM3htWkYwODI2d0owUjI0WHFoWHhZbHRqWmx4aVpmRm90TmtzZUJsX1AyWndvbHQxblFEeGxKN3NhWWtabEo5X0d5YlE1YmFMMFYzOGM?oc=5",
@@ -2188,99 +2281,6 @@
       "score": 15,
       "firstSeenAt": "2026-12-07T23:17:47.046Z",
       "lastSeenAt": "2026-12-07T23:17:47.046Z"
-    },
-    {
-      "title": "News orgs steer AI development away from Big Tech’s capture - Nieman Journalism Lab",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcnlETnVlcXJINHkzei1ucDV5QVRid3hkOHppRlN6elVhLUVhMWd0T0lDRk5pc2FHVDE2SVFJeEw4SU5lM3puVTdkLWpXRGVUZnJibXFjQTR6YTY1Z19BOTcxdHo4SXc1czQzTHN2YW9wcXpKTUZDUFdTcF9VdFVXZmV0TzBtLWxsN0hpQUhMWHNqbjNzTWE3bg?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 20:18:56 GMT",
-      "summary": "News orgs steer AI development away from Big Tech’s capture &nbsp;&nbsp; Nieman Journalism Lab",
-      "outlet": "Nieman Journalism Lab",
-      "outletUrl": "https://www.niemanlab.org",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 13,
-      "firstSeenAt": "2026-12-07T23:17:47.046Z",
-      "lastSeenAt": "2026-12-08T11:08:50.168Z"
-    },
-    {
-      "title": "AI Grinch Threatens Santa Rally as Fed Rate Decision and Nvidia Jitters Loom - FF News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHgySXB6TlVoRnp1MFFMVm5uZHRtRU43LWpoMlpMODlkd3FQMEJfU2RFYzgyOUQ0TDdTTU9FWmw5M1FobzB2aG5hOXVoS0x4aXNZX1BoYnZ0NkpRVG1DN0V3S0FuZ1hLemd2LV9yRkVXcURZSmFYWFREMWM4U3VpU3ZHRVUyU2dnNldGcVF6anRfeWxkWEk1YnlQbnY2eFctN2JqS0hJVQ?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 20:14:43 GMT",
-      "summary": "AI Grinch Threatens Santa Rally as Fed Rate Decision and Nvidia Jitters Loom &nbsp;&nbsp; FF News",
-      "outlet": "FF News",
-      "outletUrl": "https://ffnews.com",
-      "source": "AI 투자·자본시장",
-      "sourceIds": [
-        "ai-investment-market"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-07T23:17:47.046Z",
-      "lastSeenAt": "2026-12-08T11:08:50.168Z"
-    },
-    {
-      "title": "AMD Stock Faces AI Demand Doubts And China Export Scrutiny - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGtUZ09VaWNyQVZOMHdMSmRSaXJMRk5kM0tJWVdLSVprQ0g2SEw3VUNXM1gyUEtlOW1GSWJjcG9iWkxtTVdZLTlSX1hXQXVrbWtiOC1xRHB2WVc4UUZTMERVbW5nQUpKNGJmcHMzY2p0WGFvLUtXQ0k4WElycHF4YzU3UGM4aHBab1JSV2VLRmsyc29KVTdtUjUxUERGT2lzV05HN0JvWUpocnFvT2dJUUhtT0ZvSWdEQXA5SUppdi0td3BvbzF4b0ZKZFhFcWVBSlBDMEZ6M1BUZkdo0gHiAUFVX3lxTE9iSERybDItd1h1REpxRWxpdXpXbU82M2dnaUI2Wm1wU1hqNjBxSVlQdmd5c0hKd0xuSGJuc2pkVjZxX095SVRTemxOVFEyQ0ZGdndTY29nLTV3bm1pc3NuUUdyeTZwSEFKeXVRank5aUhqYVM1R0MwREwwTmdBeFRCWXFfM2V0ZWxvNEN3ZzB4UjF3UFN1SVpYZ19nNm51RV9VQkVGRjU4aTk0SGhLRHBMSDNUdmt3OUt0R1JBLUlwS2d0OU10MnFiUElsOXUwZFJyU0NPOXFEemtCOFFrVlhrUnc?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 20:13:09 GMT",
-      "summary": "AMD Stock Faces AI Demand Doubts And China Export Scrutiny &nbsp;&nbsp; Simply Wall St",
-      "outlet": "Simply Wall St",
-      "outletUrl": "https://simplywall.st",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "AI시장",
-        "수출통제·공급망"
-      ],
-      "issueCategory": "AI시장",
-      "score": 23,
-      "firstSeenAt": "2026-12-07T23:17:47.046Z",
-      "lastSeenAt": "2026-12-07T23:17:47.046Z"
-    },
-    {
-      "title": "AMD 주가, AI 수요에 대한 의구심과 중국 수출 규제 심사에 직면 - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXhUMkhmQUdMd1VtWkttWTI2cW81eENqbXI2dGUxMmQzaDZPUVl1c1FIS1ZvMk9hdjlIMTExcVhhSkhVaThQUlBwRFI0YnhiYktmQVVaWk5EVUZsQUJPWGl2bWJMRTRzUENCcTM0VzhPX1FKNExTeGdQdHhFcUZZTlAyOFJGSnBSWlhNTktqUHhEOXhzSF9QSnpMZHBJeGItbW9aa0NHZULSAa4BQVVfeXFMUHJKcjZQMm1EMGRvbmEwRUVvN0tmMk9qTVdfUHNnZjRDYks5eXdaTXFZOVh3eE4yaXpJX1M1MkMyVzZ5SWhEOHRKNGVfRUw0bk93LUlPX2lXbGVvTDVwSDlfWUpKV3FPWkxIeFB3ZXRRcnNldDhaU3pVbW4wQl9MeEpJYjhzS1FjU0N0c1Qzc2RFS2RoZWQ3TExnZTZwYWowR3ZTSF9Md1dSckUzZ3VR?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 20:13:09 GMT",
-      "summary": "AMD 주가, AI 수요에 대한 의구심과 중국 수출 규제 심사에 직면 &nbsp;&nbsp; Simply Wall St",
-      "outlet": "Simply Wall St",
-      "outletUrl": "https://simplywall.st",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "AMD"
-      ],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 20,
-      "firstSeenAt": "2026-12-07T23:17:47.046Z",
-      "lastSeenAt": "2026-12-10T09:59:27.031Z"
     }
   ]
 }

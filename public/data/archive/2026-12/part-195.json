@@ -1,7 +1,101 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "클루커스, 국내 클라우드 우수기업 선정…NIPA 원장상 수상 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwdkhCQXZuMmNqX2pTdVVad1dTQ2VZM2VmRUN1SFFjVEduWkM1dVkzM3h5eEswb2xEV214U3hHZWlrX3J1X3VpR1NfMHR1Uk95VjRsZHlB?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 01:42:57 GMT",
+      "summary": "클루커스, 국내 클라우드 우수기업 선정…NIPA 원장상 수상 &nbsp;&nbsp; 지디넷코리아",
+      "outlet": "지디넷코리아",
+      "outletUrl": "https://zdnet.co.kr",
+      "source": "NIPA·과기정통부 정책",
+      "sourceIds": [
+        "nipa-msit-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "정책",
+        "AI인프라"
+      ],
+      "issueCategory": "정책",
+      "score": 24,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-18T07:12:44.141Z"
+    },
+    {
+      "title": "뉴욕증시, 美 추가 긴축·AI 투자 우려에 일제히 하락…엔비디아 고점 대비 반토막 - 폴리뉴스 Polinews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrSG9lZ0kxUlJQSVhsMFA5dUE5UlU0ZjI4cldmYkwxakZ2NFFoM0RwT0ROMDVsZ1k5WHQtcDA4WWZwYjlEX1hRSG1KallxWVVOczJ3QXpmQTctNFJiWGl0akNNb1NoNEY4MnhsV3FB?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 01:42:41 GMT",
+      "summary": "뉴욕증시, 美 추가 긴축·AI 투자 우려에 일제히 하락…엔비디아 고점 대비 반토막 &nbsp;&nbsp; 폴리뉴스 Polinews",
+      "outlet": "폴리뉴스 Polinews",
+      "outletUrl": "https://www.polinews.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "AI시장",
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 26,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-16T04:45:10.350Z"
+    },
+    {
+      "title": "한화 건설부문, 직류·액체냉각 기술로 데이터센터 승부 - FETV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwU2V5WjBNYmZIR2J2a2dMOVFONlNvbFdzb0xBcEZ3YjVtYXZHYzloRXBHQ2dycnl3VUVuLVRhZVB6ci0zQ2NXc3hYamJQbFdhaDlLRlBRNy1WaTRzbk5QQjY0Sk1IdVdk?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 01:42:04 GMT",
+      "summary": "한화 건설부문, 직류·액체냉각 기술로 데이터센터 승부 &nbsp;&nbsp; FETV",
+      "outlet": "FETV",
+      "outletUrl": "https://www.fetv.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy",
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 11,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-17T06:23:06.629Z"
+    },
+    {
+      "title": "대우건설, 모듈러사업 시동 ‘AI 데이터센터, 공장서 만든다’ - 한국건설신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFWEdaSTlZX25rU0dNclFNZnJXblJ1N282MV9hUGdlalEyektyS01GM01LOURwal94bGFKUXQ0b1dYN0Nlb2RVVjZYbWZDeWNnRHNYZml1N3FWVU5SOFVqUDlxelhaY1NMWmtv?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 01:41:50 GMT",
+      "summary": "대우건설, 모듈러사업 시동 ‘AI 데이터센터, 공장서 만든다’ &nbsp;&nbsp; 한국건설신문",
+      "outlet": "한국건설신문",
+      "outletUrl": "http://www.conslove.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 16,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-17T10:55:15.224Z"
+    },
     {
       "title": "[AI 활용팁] 구글 플로우 뮤직에서 허밍으로 송년회 노래 제작하기 - AI 매터스",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWa3R3VFJZYUdab2dnN1FnT0hJTG42UG5uQXZFWktBTktsZlNRYUNReVpYbmhPY1dTdU9KTXkySE9wSmRRM0s5UGZLc0hOcG8?oc=5",
@@ -2164,96 +2258,6 @@
       "score": 26,
       "firstSeenAt": "2026-12-16T01:35:09.068Z",
       "lastSeenAt": "2026-12-18T05:47:00.502Z"
-    },
-    {
-      "title": "\"중국 알리바바 임원 업체가 엔비디아 밀수 대형고객\" - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ick0wdWVhZlpBbHAwRHY4eE1fQWhFdFQwd1BsVnJYTHBTS0UwQlE4S01abmp4N1RhdVBYVEszQWh4YkhyM2dFQ0hnZ1MzeXZmci1iVjNmRzhPSUHSAWBBVV95cUxQbUVkU0xwMjMwVXMwQjlrTERTTzFXMWlCUnBtUUd2a1JEWTNiUkowdWJTRE45SlJoUlZCZ0UzcG8zdFdfZHlXOERqSFcyTldkNklwYXYwWHR6OTI1NWt1V1M?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 00:56:23 GMT",
-      "summary": "\"중국 알리바바 임원 업체가 엔비디아 밀수 대형고객\" &nbsp;&nbsp; 연합뉴스",
-      "outlet": "연합뉴스",
-      "outletUrl": "https://www.yna.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "AI시장",
-      "score": 15,
-      "firstSeenAt": "2026-12-16T11:48:41.076Z",
-      "lastSeenAt": "2026-12-16T17:55:26.210Z"
-    },
-    {
-      "title": "제논, 일반청약 경쟁률 123.88대 1…증거금 2180억원 - 정보통신신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Rd05nX2p2YUlPWVA3NFlGZlpMRHBWbV9Qb1lTNE1tYzZkNXR4dkVvQm8yX2VsdS11TFNSS2RiWUNFdk0xeHVEQUwyR1dNY0p1eDNQMnBMWkY4UVhVVTVjVFQ0VFdZODJ30gFsQVVfeXFMUFdkVzF3UDFFVFJwS2tlWmdKSXFPakpOR09RcnlaMnFtZ1FWN0NYUUdsUnFLMU5OQkpPa3pldXVyVVJ1Z241OXhwSkZEUkJ3SkFUWjl2S0J6aGMxaUdsMDlwcUk3OGZVVC1SZWYt?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 00:53:08 GMT",
-      "summary": "제논, 일반청약 경쟁률 123.88대 1…증거금 2180억원 &nbsp;&nbsp; 정보통신신문",
-      "outlet": "정보통신신문",
-      "outletUrl": "https://www.koit.co.kr",
-      "source": "국내 AI 시장",
-      "sourceIds": [
-        "korea-ai-market"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-16T04:45:10.350Z",
-      "lastSeenAt": "2026-12-17T06:23:06.629Z"
-    },
-    {
-      "title": "NAVER Launches Bird Personal AI Agent for Shopping and Bookings - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelljMXFYMjhQUHJ3MDBKcDBJN1NJSHRmbTRacHZYa3FjTkdaUzRiYW1ZdTdvNE02WEFxTVdXRVZtTzBhdl8xa0N6aHE4UGNnczVYMTY0WFhHTE5xT0dQQ3MyalpwYXpycUtCODFLNFh0M2tyeUJua0VVV0NEenNQcXRWMFh1R2EwdkJLbHlB?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 00:53:03 GMT",
-      "summary": "NAVER Launches Bird Personal AI Agent for Shopping and Bookings &nbsp;&nbsp; Unite.AI",
-      "outlet": "Unite.AI",
-      "outletUrl": "https://www.unite.ai",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-16T01:35:09.068Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
-    },
-    {
-      "title": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa05QSzhXQ2pzM2YtcHNpYXhfQi02dU5LNGt6N0ZCYlVlbE1DVmVqYnlSejJTZ3VjXzVxeDBuSWxnR2ZoWWotUlVWMXVMLXZ2djlMQW1semlHRG1WTjRfcU15SG1UeG1Nemp3STU4QUtvQW03RUtsN19fVUdzZ3VQWHgzdmJPNlRfc1AxOWlRRzZiLXVQVDNzUUpmT2oyZDduZ2NtWHdHZUh6cFRDNVNIU2N6Z3pYc3dPS0xFUTBLRVV3MVM0cV9xYVRETXQzdw?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 00:51:59 GMT",
-      "summary": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up &nbsp;&nbsp; PYMNTS.com",
-      "outlet": "PYMNTS.com",
-      "outletUrl": "https://www.pymnts.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "실증·조달"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-16T01:35:09.068Z",
-      "lastSeenAt": "2026-12-17T10:55:15.224Z"
     }
   ]
 }

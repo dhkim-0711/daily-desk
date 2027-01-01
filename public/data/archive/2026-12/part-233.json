@@ -1,7 +1,110 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2QtbGJXektUZXczczRDUDRFSzlEX041YzBOQTh6V0dSS3ZZaEtYdi1oTmFSRFhibndKd1Y3ZUVLaUZlM0pWN2pVa2YtRUlRbHFsZkRtM3FwODV0bXpsVklkYXZYd3M2UXpOZmoyRDRZb0NFYm5YajQzbXlReDg2OUp3dEtCakJ0TG56ekxVTWlpS0lRaXQwbzZkV2puSU0?oc=5",
+      "publishedAt": "Sun, 13 Dec 2026 09:50:36 GMT",
+      "summary": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch? &nbsp;&nbsp; Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "outletUrl": "https://finance.yahoo.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA",
+        "Broadcom"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 19,
+      "firstSeenAt": "2026-12-13T13:36:19.007Z",
+      "lastSeenAt": "2026-12-13T14:23:30.136Z"
+    },
+    {
+      "title": "[기획] 삼성, 리벨리온에 2억달러… 토종 AI칩 키운다 - www.dt.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9POHZpY3phaDJuTGlkc2NLVEhmdGcycDlxWUZzQ2RtaDR5N3hqWVZwYngxRTlZcFNoV010T0o0LTZLWkFael96SU5HMl9VZw?oc=5",
+      "publishedAt": "Sun, 13 Dec 2026 09:44:54 GMT",
+      "summary": "[기획] 삼성, 리벨리온에 2억달러… 토종 AI칩 키운다 &nbsp;&nbsp; www.dt.co.kr",
+      "outlet": "www.dt.co.kr",
+      "outletUrl": "https://www.dt.co.kr",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "리벨리온"
+      ],
+      "taxonomyHits": [
+        "리벨리온"
+      ],
+      "issueCategory": "NPU",
+      "score": 20,
+      "firstSeenAt": "2026-12-13T13:36:19.007Z",
+      "lastSeenAt": "2026-12-13T14:23:30.136Z"
+    },
+    {
+      "title": "SK Hynix and TSMC seek to reduce dependence on Nvidia amid market shifts - scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbldSS0p5Rl9SWVMyN0MwOWJTNVBHNVRCMGpyV3hhd2FSdzZzM28wUUdXTmFjYy1fX09tN3cySUtCZnVnN0gyOHNISzlfOFNuZHp4d1JfOC1kdXE4d2tQR2VZRXdRNGRWemhtRktHWVlna1FGSl93aE9OSWh3dkZ6Q3owVTUybWtkZFAyUkxtalFrZWxzdlBRdzJ2REhESjZSVEFmTVZENUxLanVibzR4NEZpdG8?oc=5",
+      "publishedAt": "Sun, 13 Dec 2026 09:41:48 GMT",
+      "summary": "SK Hynix and TSMC seek to reduce dependence on Nvidia amid market shifts &nbsp;&nbsp; scanx.trade",
+      "outlet": "scanx.trade",
+      "outletUrl": "https://scanx.trade",
+      "source": "해외 AI반도체",
+      "sourceIds": [
+        "global-ai-chip"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA",
+        "TSMC"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "파운드리·패키징"
+      ],
+      "issueCategory": "AI시장",
+      "score": 21,
+      "firstSeenAt": "2026-12-14T14:27:26.926Z",
+      "lastSeenAt": "2026-12-14T14:27:26.926Z"
+    },
+    {
+      "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02UjVvdHoxaGkyM2RCZHU2alZjeU16Ulg3QWdSTFBsSTZzTWdtYzZvUXlXVXN3cXJMOVhHUHpqRHgzaTJQMVBGYmJfN2VDYlpSM1dBYUxieWxuc0xmM1JhWGVoa0JEdU0?oc=5",
+      "publishedAt": "Sun, 13 Dec 2026 09:41:00 GMT",
+      "summary": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토 &nbsp;&nbsp; 연합뉴스TV",
+      "outlet": "연합뉴스TV",
+      "outletUrl": "https://www.yonhapnewstv.co.kr",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "rebellions",
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "리벨리온"
+      ],
+      "taxonomyHits": [
+        "NPU",
+        "리벨리온",
+        "투자·M&A"
+      ],
+      "issueCategory": "NPU",
+      "score": 26,
+      "firstSeenAt": "2026-12-13T13:36:19.007Z",
+      "lastSeenAt": "2026-12-16T04:45:10.350Z"
+    },
     {
       "title": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - BeInCrypto",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwQ29nR2V6YkxsamM1bHRoTFdodG50OVEteVowaXYyTGFOU2EtZUxyeUdVZlhJbHJzZm1abHZBRWkyZk1mcUlURWYxZnc0WXNqUGVSZTRoWlBEcXVIR2ViTks0eUYxdzFzQTNtQlZKSlpKR2M?oc=5",
@@ -2221,98 +2324,6 @@
       "score": 16,
       "firstSeenAt": "2026-12-13T13:36:19.007Z",
       "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "Hengyi Era Unveils Changfeng RISC-V CPU for Data Centers and AI Agent Workloads - Pandaily",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdjZFYlBHUFFUWE1BYVdldDhIeVBvbFQ1cml3UXZsd1dScFdfMmpPVkpDSXQxWm9Qcmc1dGphWDYtSk1TQ0JVbHVLTGVPSGkycTZZaFJHVFpZUld3RU1ZOThOMElKdHVzdzNHNnFuLW5fWDFZVEFXY201cG9MUQ?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 07:14:02 GMT",
-      "summary": "Hengyi Era Unveils Changfeng RISC-V CPU for Data Centers and AI Agent Workloads &nbsp;&nbsp; Pandaily",
-      "outlet": "Pandaily",
-      "outletUrl": "https://pandaily.com",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트",
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 19,
-      "firstSeenAt": "2026-12-13T13:36:19.007Z",
-      "lastSeenAt": "2026-12-13T14:23:30.136Z"
-    },
-    {
-      "title": "반도체 생산-AI데이터센터 운영-첨단냉각장비 제조까지 전남광주통합특별시, ‘대한민국 AI산업 핵심 거점’ 도약 - 더코리아",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52NG1KY0JjSWw2ZFBNdy1lSnRhejZNZElVQ2ZhanAySVB4RTRxVzIxSmhCYjhSeGpURU90aGNNMENkLU5kQTVNcThHTQ?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 07:13:23 GMT",
-      "summary": "반도체 생산-AI데이터센터 운영-첨단냉각장비 제조까지 전남광주통합특별시, ‘대한민국 AI산업 핵심 거점’ 도약 &nbsp;&nbsp; 더코리아",
-      "outlet": "더코리아",
-      "outletUrl": "https://www.thekorea.kr",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution",
-        "korea-ai-market"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 16,
-      "firstSeenAt": "2026-12-13T13:36:19.007Z",
-      "lastSeenAt": "2026-12-16T11:53:17.244Z"
-    },
-    {
-      "title": "구글 \"최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소\" - AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Db0otOHRfY3dKMWhRYXBnQ0lobmFnWVBQbVBaMUR4cV9GWVV2ZTdwVURZUndFeks1ZkItU1RKX001LUg1ZzVKVkdHTHRMVV9WM1ZGZlBlQzJXRUgtOWhZNExwd2JxVGIzZ1E?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 07:12:13 GMT",
-      "summary": "구글 \"최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소\" &nbsp;&nbsp; AI타임스",
-      "outlet": "AI타임스",
-      "outletUrl": "https://www.aitimes.com",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 20,
-      "firstSeenAt": "2026-12-13T13:36:19.007Z",
-      "lastSeenAt": "2026-12-13T14:23:30.136Z"
-    },
-    {
-      "title": "100x ROI Bug Bounty Hunting: Custom AI Agent Harnesses, Reusable Skills, and Exploit Verification + Video - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zaUNUa2x0NlJJal9UalR3TnpyalRiRnluaW1oRldaVFZsdVdJZEJoRlhObnF3bm1OMktZ?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 07:11:17 GMT",
-      "summary": "100x ROI Bug Bounty Hunting: Custom AI Agent Harnesses, Reusable Skills, and Exploit Verification + Video &nbsp;&nbsp; Howl.Link",
-      "outlet": "Howl.Link",
-      "outletUrl": "https://t.co",
-      "source": "AI 서비스·클라우드",
-      "sourceIds": [
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI에이전트"
-      ],
-      "issueCategory": "AI에이전트",
-      "score": 16,
-      "firstSeenAt": "2026-12-13T13:36:19.007Z",
-      "lastSeenAt": "2026-12-13T14:23:30.136Z"
     }
   ]
 }

@@ -1,7 +1,99 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "엔비디아 HBM 수요 비중 50% 아래로…삼성·SK 주도권 경쟁 가열 - 산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82VHV0eEtlaV9HZ3hrSmJybDFvSXU3N1JNTWFQOXEwYXJaVFdGWjByTjBubENKWnMwbnU3NVRmM2hJbWxIOVZDZ1VoWWtPbmVPcDU3V1MwVm1PRFhfMVUtcFZ3SFJGa1V1Si0xYzRrbWzSAXRBVV95cUxPNGFKemRzSV9GRThzMml1dTFSTk5ETWNYM1dHcGZhdF92NGY0TF9XRDJzSnpqY3ZKc1J1dEV4Sno2X0U0dGloS2FhVDhWZFZBVVpOaFJ0Rk5ZNkdIWXd5cko1N3l4a2hvcWFVbWg2WFZFUHI4YQ?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 03:53:16 GMT",
+      "summary": "엔비디아 HBM 수요 비중 50% 아래로…삼성·SK 주도권 경쟁 가열 &nbsp;&nbsp; 산경투데이",
+      "outlet": "산경투데이",
+      "outletUrl": "https://www.sankyungtoday.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure",
+        "korea-global-ai-companies",
+        "ai-chip-policy-finance"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 15,
+      "firstSeenAt": "2026-12-27T05:58:50.562Z",
+      "lastSeenAt": "2026-12-30T02:41:18.006Z"
+    },
+    {
+      "title": "구글, 앤티그래비티서 앱 10개 무료 호스팅 지원 - 토큰포스트",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54Qm9ZOXFPZElmZkd3YTJ4YWdDWjR4OWF5T1VhOU11UWFHdjJCWllxdzRlWG52N0x6MlpwOGMtdWd4MERZUnNQUnBhbFQtRU9C0gFWQVVfeXFMTzBXSTUwZy1kWmdSVGhVeHFHZE5DTk1hY0cxWm95LS1zZjJ2Qmk2Z25uYnk1MzB3SVRFQkFSTnB3Ums1RWVPSjZNQ1NVNU9UQ0JRUWxmdXc?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 03:51:48 GMT",
+      "summary": "구글, 앤티그래비티서 앱 10개 무료 호스팅 지원 &nbsp;&nbsp; 토큰포스트",
+      "outlet": "토큰포스트",
+      "outletUrl": "https://www.tokenpost.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 15,
+      "firstSeenAt": "2026-12-27T05:58:50.562Z",
+      "lastSeenAt": "2026-12-27T13:59:43.300Z"
+    },
+    {
+      "title": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmk2UGlkQ2lvX3FmTEZrTXpNV2tqRFJMZl9EY0F3cWJYLWJCQ1RQZ2JLdXJaYlZKYTR3YzViR2UxSmxYUzhMMklqeVROTklZaGo2bW1CNGFUSXdXYzZITTk2aXJaSjU4bkNGNGMxbTkwd2dQSlJGQzFoMEdmWElkTGh2TGtLajlYcjBEWlk0ZGxYMnhmYzVhMnpPMG9OWHQ1eVM3RVh6aG9OcWFFTVZBY19Vb19RaHQ4SWNpamVyM1padG5XdENBY3hrQlNESkZoN3lN?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 03:51:30 GMT",
+      "summary": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry &nbsp;&nbsp; TIKR.com",
+      "outlet": "TIKR.com",
+      "outletUrl": "https://www.tikr.com",
+      "source": "AI 시장 전체",
+      "sourceIds": [
+        "ai-market-global"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [
+        "AI시장"
+      ],
+      "issueCategory": "AI시장",
+      "score": 16,
+      "firstSeenAt": "2026-12-27T05:58:50.562Z",
+      "lastSeenAt": "2026-12-28T23:20:24.565Z"
+    },
+    {
+      "title": "The Daily Reconcile · Saturday, December 26: vLLM 0.36.0 refuses to start when expert balancing meets LoRA - Buttondown",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTlUQlVfajBLU29LWlY0cnlsSENaUUI1RkExOEJhTGQ2VjdlU210X3dTTGdBczBWOFNKenF5eU9zT0ZpOGtGVDVlajJSRm5zOGlDY240VURHRXBmdS0wbVVLUVh3Ni0zQVZQYnhNVmw5a2F4WjlLLUd2THdkVmlaU0Y1LXBjaVhPb2ZUdzMwQXVPQ2V3VUdySlpLelE2MHZrSGc?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 03:50:03 GMT",
+      "summary": "The Daily Reconcile · Saturday, December 26: vLLM 0.36.0 refuses to start when expert balancing meets LoRA &nbsp;&nbsp; Buttondown",
+      "outlet": "Buttondown",
+      "outletUrl": "https://buttondown.com",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-27T05:58:50.562Z",
+      "lastSeenAt": "2026-12-30T02:41:18.006Z"
+    },
     {
       "title": "경북도, AI·반도체 등 첨단산업 육성 국비 3763억 확보 - 뉴스1",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1SjJBV1QzeUozeEUzN1NQX3FNOFVfWUlTUGdjbkQwUUNZdEJqNTE1TUFfRkhzMWVrVnhPa0ptRnlYZExDcUo3VTJxRkllUEpKVWlWTGtfRW9mTjB5ZC1n?oc=5",
@@ -2114,96 +2206,6 @@
       "score": 11,
       "firstSeenAt": "2026-12-27T01:25:54.307Z",
       "lastSeenAt": "2026-12-29T17:55:44.498Z"
-    },
-    {
-      "title": "Vietnamese businesses look to expand through AI adoption - Theinvestor",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0FMbXFFUnNtZ2xEZ1kyektnVlIwejY1SnpMc1ZBdW93RFllaWpKNXA5SnUzY1JBaDlWdXR5ZWlxcVBiUWg2a1NQWHRtMGdGNWdtYjE3bUFOZVBWaXJEZzNzVWxNdXl1OXBDTG5NTVlrcWhqQVptRUZKZEQ2RThBT0duaDhPS18tNERDLS1VYmx6anNvSnc?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 01:00:00 GMT",
-      "summary": "Vietnamese businesses look to expand through AI adoption &nbsp;&nbsp; Theinvestor",
-      "outlet": "Theinvestor",
-      "outletUrl": "https://theinvestor.vn",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-27T05:58:50.562Z",
-      "lastSeenAt": "2026-12-29T08:13:50.660Z"
-    },
-    {
-      "title": "I never thought NVIDIA would make so much sense in a mini PC - How-To Geek",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Zkw1ak5hek50a19KbWs1MkpYaklxU2hOazhTZngwRnhNX1JkQVptWEtmVURCblEwb20xTklOT0tQTmFTSjZ1Y1AzNkZWOW5YRUxTNmpZOUZpN1FpNEt3?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 01:00:00 GMT",
-      "summary": "I never thought NVIDIA would make so much sense in a mini PC &nbsp;&nbsp; How-To Geek",
-      "outlet": "How-To Geek",
-      "outletUrl": "https://www.howtogeek.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-27T01:25:54.307Z",
-      "lastSeenAt": "2026-12-27T13:59:43.300Z"
-    },
-    {
-      "title": "메모리에 연료전지·ESS 넣어 실증…SK하이닉스, 美 테스트베드 갖춘다 [biz-플러스] - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MFFxRnM2dzBDSEtQeFJMcGtYRXZfYnhmN2ZDUUR4MGFvVm9DUjlTWmtQa0x3OVRzM3VONjByemR0cTJYaHRhdkRBTHZUOGU1VGfSAVNBVV95cUxOSUFVZ2xmOU1YZU4wUUZzbUZiTHctS08tNUwteU1pYXZYeEt5SGJfU2s2TzFMNWZZWFBZWlU5dXM1YTE0ZDJmUXNhYWhtVmVMRjU2OA?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 01:00:00 GMT",
-      "summary": "메모리에 연료전지·ESS 넣어 실증…SK하이닉스, 美 테스트베드 갖춘다 [biz-플러스] &nbsp;&nbsp; 서울경제",
-      "outlet": "서울경제",
-      "outletUrl": "https://www.sedaily.com",
-      "source": "국내 AI 시장",
-      "sourceIds": [
-        "korea-ai-market"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "실증·조달"
-      ],
-      "issueCategory": "실증·조달",
-      "score": 11,
-      "firstSeenAt": "2026-12-27T01:25:54.307Z",
-      "lastSeenAt": "2026-12-29T17:55:44.498Z"
-    },
-    {
-      "title": "전남광주 출범 첫 '베스트 10' 정책은…1위 '호남 반도체' - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KYTltWFVaZl9Vci1ILW9uRGZPTzFrX0VZQ3pKcWtCYlhTckw4TEo5TzVnLThzYi1IcGIwTEptVXFIZmxwMTM1YmMzenBiTG5paEdJZkJFT2ZWQmpMRGY5btIBeEFVX3lxTE9TcjBVWmhiYU9paXFZVEgzMlgwUEVfQUtjNFJQeXVwNUpfYmNGWGZvRGNERXZGY2REUFozLWhVYmZVMXBSczZWNVFWb2VYdjY0UHR0MFB4el9BX3hkTEVOM08wd2ZwMXluZnVQUkdpeEVLOEQ5YVJFOA?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 01:00:00 GMT",
-      "summary": "전남광주 출범 첫 '베스트 10' 정책은…1위 '호남 반도체' &nbsp;&nbsp; 뉴시스",
-      "outlet": "뉴시스",
-      "outletUrl": "https://www.newsis.com",
-      "source": "반도체 클러스터·정책 실행",
-      "sourceIds": [
-        "semiconductor-cluster-execution"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책"
-      ],
-      "issueCategory": "",
-      "score": 11,
-      "firstSeenAt": "2026-12-27T01:25:54.307Z",
-      "lastSeenAt": "2026-12-27T06:18:37.323Z"
     }
   ]
 }

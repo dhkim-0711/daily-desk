@@ -1,7 +1,92 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "Intel Arc B580 Beats AMD and NVIDIA in Long-Term GPU Performance Gains - NoobFeed",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRVJDckRCSGZhVTRxazd1M28yUm1qYmpTczc3V3Exd013OXRCelZlakpCdzJabkVFaDJJNFo0SFBDN0NLQnVGZTM1NGpPYzJVYXNzWWFWZDNTYTZ4cFVheGRVanFZSTNGTzA4bk11TDI?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 18:46:39 GMT",
+      "summary": "Intel Arc B580 Beats AMD and NVIDIA in Long-Term GPU Performance Gains &nbsp;&nbsp; NoobFeed",
+      "outlet": "NoobFeed",
+      "outletUrl": "https://www.noobfeed.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA",
+        "AMD"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "AI시장",
+      "score": 24,
+      "firstSeenAt": "2026-12-24T19:30:44.661Z",
+      "lastSeenAt": "2026-12-25T02:28:35.793Z"
+    },
+    {
+      "title": "Qwen4-35B-A3B-DSpine2-b8: What vLLM's Draft PR Adds - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLbk1pQXZjSHRlTTRCY2RKdWZ0WlYwRjF6TV82VVo5YmxlU0xCcUswenBjT2NtRGYwZFlmc3pqa1Exek1xQ3Y4Z0IxYjQyRERwbGtDbUhGdHZuZnVVZTFQcWJkMHE0ODJ3eGhB?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 18:45:39 GMT",
+      "summary": "Qwen4-35B-A3B-DSpine2-b8: What vLLM's Draft PR Adds &nbsp;&nbsp; OrcaRouter",
+      "outlet": "OrcaRouter",
+      "outletUrl": "https://www.orcarouter.ai",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-24T19:30:44.661Z",
+      "lastSeenAt": "2026-12-27T18:27:47.347Z"
+    },
+    {
+      "title": "Qwen4-35B-A3B-DSpine2-b8: что добавляет черновой PR vLLM - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53aFM2b3NucjJwOEJDRmVZdFRvaUxoandCd0JRelVpOWVxLWFLT2lZbzBpMGllb2lKOUJaOWxjSFR2NUZvS2lVMEM0ME81TV9FWmdsTVEzemY4MEdjb05JVGhCOGdqekxMeGlNcThlYw?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 18:45:39 GMT",
+      "summary": "Qwen4-35B-A3B-DSpine2-b8: что добавляет черновой PR vLLM &nbsp;&nbsp; OrcaRouter",
+      "outlet": "OrcaRouter",
+      "outletUrl": "https://www.orcarouter.ai",
+      "source": "가속기 운영 SW",
+      "sourceIds": [
+        "accelerator-software"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-25T02:28:35.793Z",
+      "lastSeenAt": "2026-12-25T23:13:39.448Z"
+    },
+    {
+      "title": "Qwen4-35B-A3B-DSpine2-b8: vLLM의 드래프트 PR이 추가하는 것 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84N1hZQUNoS01aaWRHNE4zYVIwOEtDLWFJeHFaVnpteE5Nc2ZsMVBEZGdHcVNpakNOM1ctbnZ4cFdUaF9XTlBrWXRiRWQtdGFZUW1YSXdjV29DZTFzZHNqZk5XSXhYdmhiNHo0aFlMcw?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 18:45:39 GMT",
+      "summary": "Qwen4-35B-A3B-DSpine2-b8: vLLM의 드래프트 PR이 추가하는 것 &nbsp;&nbsp; OrcaRouter",
+      "outlet": "OrcaRouter",
+      "outletUrl": "https://www.orcarouter.ai",
+      "source": "국내 가속기 운영 SW 보도",
+      "sourceIds": [
+        "accelerator-software-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-25T11:08:13.937Z",
+      "lastSeenAt": "2026-12-27T06:18:37.323Z"
+    },
     {
       "title": "Qwen4-35B-A3B-DSpine2-b8: vLLM 드래프트 PR이 추가하는 내용 - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84N1hZQUNoS01aaWRHNE4zYVIwOEtDLWFJeHFaVnpteE5Nc2ZsMVBEZGdHcVNpakNOM1ctbnZ4cFdUaF9XTlBrWXRiRWQtdGFZUW1YSXdjV29DZTFzZHNqZk5XSXhYdmhiNHo0aFlMcw?oc=5",
@@ -2165,94 +2250,6 @@
       "score": 17,
       "firstSeenAt": "2026-12-24T17:57:14.028Z",
       "lastSeenAt": "2026-12-26T18:01:55.917Z"
-    },
-    {
-      "title": "Google Plans Advertising Recommendations with Gemini - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTUJwS1hwQkVGZlY3Q2R3ekRpVXZEbXZSUlc1ZWVzN2FCNjVYcW82REJheTBBSmFnNk9FajhNcXNmYnI4T28yYmZEUV9TWklFbDFsZnRkWFNoeDMwZmlPNHlUTTJWY3hRVHBWMGlGWWhId3NETHdDM0RaUzZhN2tIMzJoa25oc3lySnlOMXQ2QQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 16:07:00 GMT",
-      "summary": "Google Plans Advertising Recommendations with Gemini &nbsp;&nbsp; Brief IA",
-      "outlet": "Brief IA",
-      "outletUrl": "https://www.briefia.fr",
-      "source": "Google AI 이슈",
-      "sourceIds": [
-        "google-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Google"
-      ],
-      "taxonomyHits": [
-        "Google"
-      ],
-      "issueCategory": "Google",
-      "score": 15,
-      "firstSeenAt": "2026-12-24T23:16:05.273Z",
-      "lastSeenAt": "2026-12-25T11:28:56.275Z"
-    },
-    {
-      "title": "Samsung poised to reclaim HBM revenue lead from SK hynix in 2027, TrendForce says - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PajBXNVh0ZnFSVVZtbVhqRTBqZW9uaTU4UG1uTDhVNW5ZSkd2V1BMcGVGYTlBMnlOY0ZaNHNoaElPSG1EOUhFcWxfMklUaG5YSzJtLXQtaHp4anRhcDN2allHLVoyT2FVb3RCV1lRSW5TWWs?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 16:05:25 GMT",
-      "summary": "Samsung poised to reclaim HBM revenue lead from SK hynix in 2027, TrendForce says &nbsp;&nbsp; Crypto Briefing",
-      "outlet": "Crypto Briefing",
-      "outletUrl": "https://cryptobriefing.com",
-      "source": "메모리·패키징·인터커넥트",
-      "sourceIds": [
-        "memory-packaging"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "Samsung"
-      ],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 10,
-      "firstSeenAt": "2026-12-26T16:40:38.599Z",
-      "lastSeenAt": "2026-12-27T13:59:43.300Z"
-    },
-    {
-      "title": "Nike Digital Marketing Strategy: Apps, DTC and AI Search - Everything-PR",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajZzWmw0VzZXM1VGMnpKQ1ZjLVM0UmFrN0M4enNyblU5NDBMa3k2MjNxR05zcTFCdzluZUlGVjluSm1UelhsZUZfSE1zZnRKNEZKWjlqcXp4WmNTcDZ1V2ZBYXRxN1ZmNFhIXzVCNW45eWYteEgxSWo1eVdTcm5EMlVxTG5kNmJ4WGlFNnJwbUVocHctalpKcVVKM3V4cUhScElLRERVMnRLQWc?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 16:05:22 GMT",
-      "summary": "Nike Digital Marketing Strategy: Apps, DTC and AI Search &nbsp;&nbsp; Everything-PR",
-      "outlet": "Everything-PR",
-      "outletUrl": "https://everything-pr.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 11,
-      "firstSeenAt": "2026-12-27T00:03:14.175Z",
-      "lastSeenAt": "2026-12-27T13:59:43.300Z"
-    },
-    {
-      "title": "Future Proof: AI Adoption Outpaces Firm Readiness - Wealth Solutions Report",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODBVTlBjUUJFV2M0T0szbWZ1RG9obnpuS01pTjZwUDlxaHI0bUVUeDhubXhQU3dncEY2MGlOLWFobnhYel9hS2ozMEdQNlRkd0ZSX3U3dVpnQ2tuSlo2TGxaNjVSZE1nTXk5VE44UVcwdnZUTXhNVHNtV3E5Qk1HTWdwMkN0VlF1aVdwVDNHR0s?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 16:05:19 GMT",
-      "summary": "Future Proof: AI Adoption Outpaces Firm Readiness &nbsp;&nbsp; Wealth Solutions Report",
-      "outlet": "Wealth Solutions Report",
-      "outletUrl": "https://www.wealthsolutionsreport.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-24T17:57:14.028Z",
-      "lastSeenAt": "2026-12-27T13:59:43.300Z"
     }
   ]
 }

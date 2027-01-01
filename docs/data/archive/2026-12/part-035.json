@@ -1,7 +1,96 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "카이스트, 엔비디아도 인정한 자율주행 AI 기술 개발 - 테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DWGJaSHBZRjdRTkN6S3VnX0VvN0ROT3lod2JjdER4enJzOGxkd0Vsc3daQ2xtRGZzX1h1OVhaVV9yT0tleG9vT1lHUjVYNGtra3JNOGVTLXMzYUhfb09Bd2tuMVZfbkdM?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 00:47:57 GMT",
+      "summary": "카이스트, 엔비디아도 인정한 자율주행 AI 기술 개발 &nbsp;&nbsp; 테크월드",
+      "outlet": "테크월드",
+      "outletUrl": "https://www.epnc.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-29T04:58:59.649Z",
+      "lastSeenAt": "2026-12-29T17:55:44.498Z"
+    },
+    {
+      "title": "같은 GPU로 3배 많은 문서 기억…노타, 세계 AI학회 논문 채택 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RQ0lGYVNWYlhPYlFmbDhEVVRHcWJRYUUwa3lpTThFRnNMdDhmbHByRWxQNTlKenc2LWJXUXRmeEdnZllSQTZ0MzQ0cE1GakNrUzA1Rkdyb3VWQQ?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 00:47:41 GMT",
+      "summary": "같은 GPU로 3배 많은 문서 기억…노타, 세계 AI학회 논문 채택 &nbsp;&nbsp; 파이낸셜뉴스",
+      "outlet": "파이낸셜뉴스",
+      "outletUrl": "https://www.fnnews.com",
+      "source": "국내 가속기 운영 SW 보도",
+      "sourceIds": [
+        "accelerator-software-ko"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-29T04:58:59.649Z",
+      "lastSeenAt": "2026-12-31T22:14:20.298Z"
+    },
+    {
+      "title": "엔비디아 택한 '촉각'에 베팅…네이버 D2SF, AI 2곳 투자 - 파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5abndnY0JZNXhVdTFFaWtWR1lQcm9qeHA0b01xUVpwTXZNSGUweGxCQkZIZzV6NlUtZlllS0FpbWh6cno4ZWY3ZEVwdHdvOFJiLTZfV0U2RlhXR2RubkNuZjVCcWx5YmFYcmpfUnJaQ3h2Rm45?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 00:46:38 GMT",
+      "summary": "엔비디아 택한 '촉각'에 베팅…네이버 D2SF, AI 2곳 투자 &nbsp;&nbsp; 파이낸셜포스트",
+      "outlet": "파이낸셜포스트",
+      "outletUrl": "https://www.financialpost.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "투자·M&A"
+      ],
+      "issueCategory": "AI시장",
+      "score": 23,
+      "firstSeenAt": "2026-12-29T04:58:59.649Z",
+      "lastSeenAt": "2026-12-29T08:13:50.660Z"
+    },
+    {
+      "title": "삼성·SK HBM, 다음 승부처는 '용량'…ASIC 수요 35배 - Counterpoint Research",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNUxOaE9EN2F0UUcyWC1kR2pFdlJPekN2NjM4MlJqOHAxUzZ1bktQZ25CamU3NkctMjQwQnpjczhUU3BEYVhkal80RXN2ODVJMWJyQUNWN19GNENSV1dOMlRTTkhfM3F1dXBoZEpNR19NYUpoWjNUdlNRN0VSZw?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 00:44:26 GMT",
+      "summary": "삼성·SK HBM, 다음 승부처는 '용량'…ASIC 수요 35배 &nbsp;&nbsp; Counterpoint Research",
+      "outlet": "Counterpoint Research",
+      "outletUrl": "https://counterpointresearch.com",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-29T04:58:59.649Z",
+      "lastSeenAt": "2026-12-31T22:14:20.298Z"
+    },
     {
       "title": "'CES 2027' 삼성SDS, '로봇 오케스트레이션 플랫폼' 공개 예고 - 신아일보",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XVkJiSTR0T29aUFdGRzBzY2M1X3lKODctSUhJeW8yamxpYXNMMHdMVVZUeDJLRlJHME5WR09yQVVncm1UQ0djTThRMEJyaDd5NGVKYnB2TUs4M3JMMEhNTWx6OEl3aElsT1Bkc3JKRGw?oc=5",
@@ -688,7 +777,7 @@
       "issueCategory": "",
       "score": 13,
       "firstSeenAt": "2026-12-29T17:55:44.498Z",
-      "lastSeenAt": "2027-01-01T07:13:21.788Z"
+      "lastSeenAt": "2027-01-01T07:28:56.615Z"
     },
     {
       "title": "Taiwan targets NT$1 trillion silicon photonics industry by 2031 as AI drives growth - digitimes",
@@ -2127,100 +2216,6 @@
       "score": 6,
       "firstSeenAt": "2026-12-31T12:11:30.347Z",
       "lastSeenAt": "2026-12-31T22:14:20.298Z"
-    },
-    {
-      "title": "Goldman sees no US recession if AI spending slumps, but stocks are the weak link - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTk2Y3g1RDlES0h3cFpBZmtxeFB0WkZmTXdxQno5VVItTVZ0SmhIaDBxMVF3aW5iVjRvdnpDVV93ZFlPR0xHa0xsZmhucmVqSkF0dFdOTGIyYVNTUUhDdWlpT3pqRTk1cTlLTmFyRkFkaHlwcDlrbnEtRVYtZHR6Unhqb1RRQThPTzhwZWpKN1lRazYzeHZ2c2ZVelhhLUZoc0kwazlsTmhicENIMjVfenhMMA?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 23:33:33 GMT",
-      "summary": "Goldman sees no US recession if AI spending slumps, but stocks are the weak link &nbsp;&nbsp; investingLive",
-      "outlet": "investingLive",
-      "outletUrl": "https://investinglive.com",
-      "source": "AI 시장 전체",
-      "sourceIds": [
-        "ai-market-global"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장"
-      ],
-      "issueCategory": "AI시장",
-      "score": 16,
-      "firstSeenAt": "2026-12-29T04:58:59.649Z",
-      "lastSeenAt": "2026-12-31T22:14:20.298Z"
-    },
-    {
-      "title": "South Korea's Doosan to unveil Nvidia-powered robots at CES - upi",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNVNJNjE3aDlCNXRCd214WjdyM3BLQjhpMHVMVWlSSlQxeVNRY0xodm12UEFfREtydnlfTEhOenB6ZlcxNUhubHFwdTI5Z05XNEp0TkJoV0VzcHZzTnBJYVpZXzVMNUI1b1ZBd1diM1BIVWFiQmVEbjNzT1A3c1lTNlB1VElycU9ySVdJUjRwRWNBa3o0YzUzc213aFh5YW13RjRMM2xEbk11TUdjei1BU21MNy1sR1AwS0hhdHRVd9IBxAFBVV95cUxPYVVCLWMtR0otbWRWbWpaRUE3Ul93dDBhdENFdXcycG0xZkVCNm9xSkYyMkkxUkthVVJLU2tfdUQ4Zjd0cHU4bmJwNURRNnp6SUo0YjNnU3lqZllMVmkzUEhCN3Vhc1Z1bzdzV0dWcDNKUWltd1NBTFNfVkQwcHdRMTBrT0VOOVZiZmlPcWF2LWR5Q25NSno3Vm1Fd1pmdmVrc2tmMUpKMFFaLUhQYnM4RTFOdnF2OXBFb0V5X0hGNDlPdmV2?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 23:33:26 GMT",
-      "summary": "South Korea's Doosan to unveil Nvidia-powered robots at CES &nbsp;&nbsp; upi",
-      "outlet": "upi",
-      "outletUrl": "https://www.upi.com",
-      "source": "NVIDIA 이슈",
-      "sourceIds": [
-        "nvidia-ai"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 15,
-      "firstSeenAt": "2026-12-29T04:58:59.649Z",
-      "lastSeenAt": "2026-12-29T13:59:21.544Z"
-    },
-    {
-      "title": "25000 Spontaneous Coding Agents Scenario: Deconstruct 4 Enterprise AI Multi-Player Modes - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FcnRNT0ZVR1pQM3ZQY1pUZWprdVhoc21PM0wxQzQ1Ql9pSlFqUy1vWVZIOFhORUlWV2dVSUhjWE1hRmtlYTZnUHlSNFdTSHdHSFc0?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 23:33:05 GMT",
-      "summary": "25000 Spontaneous Coding Agents Scenario: Deconstruct 4 Enterprise AI Multi-Player Modes &nbsp;&nbsp; 36Kr",
-      "outlet": "36Kr",
-      "outletUrl": "https://eu.36kr.com",
-      "source": "AI 시장·비즈니스",
-      "sourceIds": [
-        "ai-market-business",
-        "ai-agents-cloud"
-      ],
-      "sourceLang": "en",
-      "region": "global",
-      "companyHits": [],
-      "taxonomyHits": [
-        "AI시장",
-        "AI에이전트"
-      ],
-      "issueCategory": "AI시장",
-      "score": 19,
-      "firstSeenAt": "2026-12-29T04:58:59.649Z",
-      "lastSeenAt": "2026-12-31T15:46:19.506Z"
-    },
-    {
-      "title": "싱가포르, 엔비디아 AI 반도체 서버 불법 이전 혐의로 메가스피드 기소 - 파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ucVJQd1dzdldIVHk3OW5BUnNiYk1iWEYzUEJIVzRUZkhJdWJ4NHpxc3Y1VnlZVW1HOEhVWGVtVjY2ampBd1IzZ3JveVRndnhJSHQ4cm5Lek96dE1GaVVTNkxiemlabVFYMHZQRQ?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 23:33:04 GMT",
-      "summary": "싱가포르, 엔비디아 AI 반도체 서버 불법 이전 혐의로 메가스피드 기소 &nbsp;&nbsp; 파이낸스투데이",
-      "outlet": "파이낸스투데이",
-      "outletUrl": "https://www.fntoday.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "NVIDIA"
-      ],
-      "issueCategory": "NVIDIA",
-      "score": 20,
-      "firstSeenAt": "2026-12-29T04:58:59.649Z",
-      "lastSeenAt": "2026-12-29T17:55:44.498Z"
     }
   ]
 }

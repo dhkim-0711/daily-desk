@@ -1,7 +1,100 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "S&P, 엔비디아 신용등급 ‘AA-’로 한 단계 강등… AI 칩 독주 속 첫 제동 - 글로벌금융신문",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFRE8xQW5hd3lPc3BQX2wxT2VDR2pfOF9LZUlHWEw2dkxlQUVXbHFnVzV4OE5zb0RPQ0xCSEpiTFdRQlY1b2oteDd4X1ZOQkpJMzYwaUVTeGdvYlVLTnRDQzRSd2o?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 23:40:00 GMT",
+      "summary": "S&P, 엔비디아 신용등급 ‘AA-’로 한 단계 강등… AI 칩 독주 속 첫 제동 &nbsp;&nbsp; 글로벌금융신문",
+      "outlet": "글로벌금융신문",
+      "outletUrl": "http://www.gfr.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA"
+      ],
+      "issueCategory": "NVIDIA",
+      "score": 20,
+      "firstSeenAt": "2026-12-23T02:12:21.968Z",
+      "lastSeenAt": "2026-12-23T02:12:21.968Z"
+    },
+    {
+      "title": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ - 프라임경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EUXZXM0pFU0FFX2FQQ01selBtMGxZMFVCMXl3SDNMXzlzTGJOWmJna1RYNUFvMFhsazdmU3Vzck5IWDByc2lqemV6MFZmUnkxaHpUUnpkcjQwZHZNV2xoSQ?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 23:39:49 GMT",
+      "summary": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ &nbsp;&nbsp; 프라임경제",
+      "outlet": "프라임경제",
+      "outletUrl": "https://www.newsprime.co.kr",
+      "source": "해외 빅테크 국내 보도",
+      "sourceIds": [
+        "korea-global-ai-companies"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 18,
+      "firstSeenAt": "2026-12-23T02:12:21.968Z",
+      "lastSeenAt": "2026-12-23T11:24:26.611Z"
+    },
+    {
+      "title": "Google admits AI search reduces website clicks - Techloy",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGlRT2NTbUFfMm1MV1JGd2tmd3AyY25WUWJscHVjMHFmVjJJWGtxRW1FRUtKNzVaUU90NElEcHQ3ckp2NjIzWjVFVFhER3ZxTHNYMjdrZDFEMDAyY1JxQlE2ZGptVEJPSTFuM1kwVkVwNXpEWHVPWXpKTXFYdXNFdUZCcHktZ2tZS3ZnSg?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 23:39:45 GMT",
+      "summary": "Google admits AI search reduces website clicks &nbsp;&nbsp; Techloy",
+      "outlet": "Techloy",
+      "outletUrl": "https://www.techloy.com",
+      "source": "AI 시장·비즈니스",
+      "sourceIds": [
+        "ai-market-business"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "Google"
+      ],
+      "taxonomyHits": [
+        "Google"
+      ],
+      "issueCategory": "Google",
+      "score": 20,
+      "firstSeenAt": "2026-12-23T10:55:36.215Z",
+      "lastSeenAt": "2026-12-23T11:24:26.611Z"
+    },
+    {
+      "title": "최종현학술원, ‘수성자의 전략’ 발간...HBM 한계 넘을 고객 공동설계 제언 - 코리아리포트",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyaUEyQ3B4RWduRDVIQWk3ckZCRUliT3R5XzJPdHBFVzYzWVZkU0dqaVpEQS1PZ0xoM1dQVS1kSmFSOTc4eFhYazQ2WEQ1NWFPVWN3V1lZa1BkZFZCc2pFQ01vUzNqdGROZlVQZWJXelY?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 23:38:52 GMT",
+      "summary": "최종현학술원, ‘수성자의 전략’ 발간...HBM 한계 넘을 고객 공동설계 제언 &nbsp;&nbsp; 코리아리포트",
+      "outlet": "코리아리포트",
+      "outletUrl": "https://www.koreareport.co.kr",
+      "source": "국내 메모리·AI 인프라",
+      "sourceIds": [
+        "korea-infrastructure"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "AI시장",
+      "score": 8,
+      "firstSeenAt": "2026-12-23T02:12:21.968Z",
+      "lastSeenAt": "2026-12-25T23:13:39.448Z"
+    },
     {
       "title": "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks - TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlNDQ2pnYjBYUE1nQmozaGFOLXVLei1MMFpXXzNZaVhXSmd3MEJwRTlxRjJvLWZmWGtnZk5JeVROdDJmdFJPUUpfVm9GYURCdWNjY3Y0b3UyZmJVRWFyTkVtbloweU1VMFNvSUNDUzRYdWZDOHIybmJ5RnFWODU0T1RIblRsSlVMQ01DdWQ5QXdQSkItdGVtM3JpZ3FCSnFXNU9ocnZLbmhrcnM3Qnp3?oc=5",
@@ -1018,7 +1111,7 @@
       "issueCategory": "",
       "score": 17,
       "firstSeenAt": "2026-12-23T02:12:21.968Z",
-      "lastSeenAt": "2027-01-01T07:13:21.788Z"
+      "lastSeenAt": "2027-01-01T07:28:56.615Z"
     },
     {
       "title": "AI 자금조달 병목 현실화…부품업계, 2028년 이후 수요 우려 확산 - 디지털투데이",
@@ -2202,88 +2295,6 @@
       "issueCategory": "AI시장",
       "score": 12,
       "firstSeenAt": "2026-12-24T10:58:03.426Z",
-      "lastSeenAt": "2026-12-25T17:57:14.790Z"
-    },
-    {
-      "title": "반도체 수출통제와 신용등급 강등 이중 충격에 나스닥 급락 - 머니터링",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEVlaHkxdjFzSG5MVU9rZlJwMVAtTUwzczJOTTAyUDhmY2ZwZjdaNmJTeGJ6cVJLWFVLR1dCaXBRRFBOZURHMllDOWJYZ0tkU083TXFud0ZzRGVXV1RTenNJdlQtUnNEbVZxSUhTbzFJODYycGk2OHF6R2hhVmF3MkRMNTNJT0pDeW9yeE45OWxZb3hzWmhLeWJn?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 22:03:37 GMT",
-      "summary": "반도체 수출통제와 신용등급 강등 이중 충격에 나스닥 급락 &nbsp;&nbsp; 머니터링",
-      "outlet": "머니터링",
-      "outletUrl": "https://www.moneytoring.ai",
-      "source": "글로벌 기업·한국 반도체 협력",
-      "sourceIds": [
-        "korea-global-chip-cooperation"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "수출통제·공급망"
-      ],
-      "issueCategory": "수출통제·공급망",
-      "score": 11,
-      "firstSeenAt": "2026-12-22T22:28:34.837Z",
-      "lastSeenAt": "2026-12-23T02:12:21.968Z"
-    },
-    {
-      "title": "[밤사이 세계는] \"2027년 반도체 HBM은 이미 완판\" 外 - 파이낸셜포스트",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpS3lkOWtZNDZYdlFzcGdjaFJOS1N1MGhYbHNhU004dERfZUIwX3gtRWNiSnI5M1h1cUgyMU5lTGJFS1FUdkp3RHBwYVpIMUdwYTRBazRCcDRtdXJvZGxuYnBvSzhpdUtzaHVmcG1pTW03TVl0?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 22:02:16 GMT",
-      "summary": "[밤사이 세계는] \"2027년 반도체 HBM은 이미 완판\" 外 &nbsp;&nbsp; 파이낸셜포스트",
-      "outlet": "파이낸셜포스트",
-      "outletUrl": "https://www.financialpost.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-22T22:28:34.837Z",
-      "lastSeenAt": "2026-12-23T02:12:21.968Z"
-    },
-    {
-      "title": "[밤사이 세계는] \"2027년 반도체 HBM 이미 완판\" 外 - 파이낸셜포스트",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpS3lkOWtZNDZYdlFzcGdjaFJOS1N1MGhYbHNhU004dERfZUIwX3gtRWNiSnI5M1h1cUgyMU5lTGJFS1FUdkp3RHBwYVpIMUdwYTRBazRCcDRtdXJvZGxuYnBvSzhpdUtzaHVmcG1pTW03TVl0?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 22:02:16 GMT",
-      "summary": "[밤사이 세계는] \"2027년 반도체 HBM 이미 완판\" 外 &nbsp;&nbsp; 파이낸셜포스트",
-      "outlet": "파이낸셜포스트",
-      "outletUrl": "https://www.financialpost.co.kr",
-      "source": "국내 메모리·AI 인프라",
-      "sourceIds": [
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "",
-      "score": 8,
-      "firstSeenAt": "2026-12-23T06:14:41.585Z",
-      "lastSeenAt": "2026-12-25T17:57:14.790Z"
-    },
-    {
-      "title": "브로드컴 주가 2%대 하락하며 388달러선 마감 - 재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2SnJydzJLUVF4THNaYW1lTURoci1zTHdBV2RLY2VINkg1cWxKMGdTdW1QWWM5aHBPS0k5dV9ZWlZtN2RSUW96SnhqMA?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 22:02:00 GMT",
-      "summary": "브로드컴 주가 2%대 하락하며 388달러선 마감 &nbsp;&nbsp; 재경일보",
-      "outlet": "재경일보",
-      "outletUrl": "https://news.jkn.co.kr",
-      "source": "AI반도체 시장·수급",
-      "sourceIds": [
-        "ai-chip-capital-market-ko"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [],
-      "issueCategory": "AI시장",
-      "score": 8,
-      "firstSeenAt": "2026-12-23T02:12:21.968Z",
       "lastSeenAt": "2026-12-25T17:57:14.790Z"
     }
   ]

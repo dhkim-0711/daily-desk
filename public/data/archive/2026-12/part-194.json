@@ -1,7 +1,101 @@
 {
   "month": "2026-12",
-  "updatedAt": "2027-01-01T07:13:21.788Z",
+  "updatedAt": "2027-01-01T07:28:56.615Z",
   "articles": [
+    {
+      "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnpPUzZVMzRXWnRVUU9fdVdQazhkVVdRNmNFSm9zQm4wN3h4QXlMQ3g0SjNTVVk5M0lTQnlFTzJpUU5CaExxa1I0c0d2ZF9xNFFuR1ItV2NQOWVhNzF5X190SmhzS1g0bGJ5cXkyR25wdVFzU2tRdWlzQTNNcGQzYVllZVZWNkM5NnNBbFJ4cUNjUUlPRjFleDRkbWpKQ3c?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 03:09:34 GMT",
+      "summary": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China &nbsp;&nbsp; The New York Times",
+      "outlet": "The New York Times",
+      "outletUrl": "https://www.nytimes.com",
+      "source": "NVIDIA 이슈",
+      "sourceIds": [
+        "nvidia-ai"
+      ],
+      "sourceLang": "en",
+      "region": "global",
+      "companyHits": [
+        "NVIDIA"
+      ],
+      "taxonomyHits": [
+        "NVIDIA",
+        "수출통제·공급망"
+      ],
+      "issueCategory": "수출통제·공급망",
+      "score": 18,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-17T18:21:40.852Z"
+    },
+    {
+      "title": "BPA, 부산항 피지컬 AI 전환 추진…국가AI전략위 현장 점검 - BBS 불교방송",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PNE00enQ5M1ZSVVJqN3FuMEZPVVJ0N3hfV0FKOTJka2NzVElSXzJsQ0tzNUVGczFCa3hoaDlZc0tnaFFQQXpMZk45Wk5PaUVySERVVldzUUYxZ25Ub0wwRFdKNG02bzRlSDc4?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 03:09:29 GMT",
+      "summary": "BPA, 부산항 피지컬 AI 전환 추진…국가AI전략위 현장 점검 &nbsp;&nbsp; BBS 불교방송",
+      "outlet": "BBS 불교방송",
+      "outletUrl": "https://news.bbsi.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [],
+      "issueCategory": "",
+      "score": 13,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-16T04:45:10.350Z"
+    },
+    {
+      "title": "한화 건설부문, 데이터센터 사업 확대…전력·냉각 기술 개발 병행 - 로이슈",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CbjdDYUphSUhjVFBGRlZZblNzZ1J6cWVWMUhuc3ZVYzJiZlg3REljcGlPZFlXQ0lVQ0Ffd21EZjF4Y0lKeGNsWGQweDJ6REpKcEk3dW0tb0x0UDlpY1BfX2FpV0FYRnJISUJIYTY0NDdFal8zdDlwTkRR?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 03:09:13 GMT",
+      "summary": "한화 건설부문, 데이터센터 사업 확대…전력·냉각 기술 개발 병행 &nbsp;&nbsp; 로이슈",
+      "outlet": "로이슈",
+      "outletUrl": "https://www.lawissue.co.kr",
+      "source": "국내 AI 정책",
+      "sourceIds": [
+        "korea-ai-policy"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "데이터센터"
+      ],
+      "issueCategory": "데이터센터",
+      "score": 11,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-16T17:55:26.210Z"
+    },
+    {
+      "title": "“국산 NPU 성능 잣대 만든다”⋯ TTA, ‘K-Perf’ 인증 서비스 출범 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YWUVRdWU4RzJoQ3RsanUtb25ReGVWUUNMOTBUbTdTZWcwS3NGN0FrSzRMV0p1Uk1aaWw3Z2hST21DalFoYktBcm00T1NqV083M25wVVU4b2o5UQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 03:05:00 GMT",
+      "summary": "“국산 NPU 성능 잣대 만든다”⋯ TTA, ‘K-Perf’ 인증 서비스 출범 &nbsp;&nbsp; 브릿지경제",
+      "outlet": "브릿지경제",
+      "outletUrl": "https://www.viva100.com",
+      "source": "국내 NPU 기업",
+      "sourceIds": [
+        "korea-npu",
+        "furiosa",
+        "government-npu-policy",
+        "npu-commercialization",
+        "rebellions"
+      ],
+      "sourceLang": "ko",
+      "region": "domestic",
+      "companyHits": [],
+      "taxonomyHits": [
+        "NPU",
+        "K-엔비디아"
+      ],
+      "issueCategory": "NPU",
+      "score": 19,
+      "firstSeenAt": "2026-12-16T04:45:10.350Z",
+      "lastSeenAt": "2026-12-19T01:13:28.377Z"
+    },
     {
       "title": "美 상원, 한국 경유 AI칩 대중 우회수출 조사 착수…HBM도 타깃 - 스페셜타임스",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zTDUwdi03eXlVUjZ6WmxxbWZDaldCWHBraVZJTDR4U0tUWXItMjEyOFhJOUppX2Z6RGdjS1ljX2gydFJTV1FUNWMxb0dOQmZhNGNGb19mcGFQZVJrT3czOEIzam1KMEJ0Q1dQTndQNVZGZw?oc=5",
@@ -2193,100 +2287,6 @@
       "score": 18,
       "firstSeenAt": "2026-12-16T04:45:10.350Z",
       "lastSeenAt": "2026-12-16T17:55:26.210Z"
-    },
-    {
-      "title": "클루커스, 국내 클라우드 우수기업 선정…NIPA 원장상 수상 - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwdkhCQXZuMmNqX2pTdVVad1dTQ2VZM2VmRUN1SFFjVEduWkM1dVkzM3h5eEswb2xEV214U3hHZWlrX3J1X3VpR1NfMHR1Uk95VjRsZHlB?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 01:42:57 GMT",
-      "summary": "클루커스, 국내 클라우드 우수기업 선정…NIPA 원장상 수상 &nbsp;&nbsp; 지디넷코리아",
-      "outlet": "지디넷코리아",
-      "outletUrl": "https://zdnet.co.kr",
-      "source": "NIPA·과기정통부 정책",
-      "sourceIds": [
-        "nipa-msit-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "정책",
-        "AI인프라"
-      ],
-      "issueCategory": "정책",
-      "score": 24,
-      "firstSeenAt": "2026-12-16T04:45:10.350Z",
-      "lastSeenAt": "2026-12-18T07:12:44.141Z"
-    },
-    {
-      "title": "뉴욕증시, 美 추가 긴축·AI 투자 우려에 일제히 하락…엔비디아 고점 대비 반토막 - 폴리뉴스 Polinews",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrSG9lZ0kxUlJQSVhsMFA5dUE5UlU0ZjI4cldmYkwxakZ2NFFoM0RwT0ROMDVsZ1k5WHQtcDA4WWZwYjlEX1hRSG1KallxWVVOczJ3QXpmQTctNFJiWGl0akNNb1NoNEY4MnhsV3FB?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 01:42:41 GMT",
-      "summary": "뉴욕증시, 美 추가 긴축·AI 투자 우려에 일제히 하락…엔비디아 고점 대비 반토막 &nbsp;&nbsp; 폴리뉴스 Polinews",
-      "outlet": "폴리뉴스 Polinews",
-      "outletUrl": "https://www.polinews.co.kr",
-      "source": "해외 빅테크 국내 보도",
-      "sourceIds": [
-        "korea-global-ai-companies"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [
-        "NVIDIA"
-      ],
-      "taxonomyHits": [
-        "AI시장",
-        "NVIDIA",
-        "투자·M&A"
-      ],
-      "issueCategory": "AI시장",
-      "score": 26,
-      "firstSeenAt": "2026-12-16T04:45:10.350Z",
-      "lastSeenAt": "2026-12-16T04:45:10.350Z"
-    },
-    {
-      "title": "한화 건설부문, 직류·액체냉각 기술로 데이터센터 승부 - FETV",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwU2V5WjBNYmZIR2J2a2dMOVFONlNvbFdzb0xBcEZ3YjVtYXZHYzloRXBHQ2dycnl3VUVuLVRhZVB6ci0zQ2NXc3hYamJQbFdhaDlLRlBRNy1WaTRzbk5QQjY0Sk1IdVdk?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 01:42:04 GMT",
-      "summary": "한화 건설부문, 직류·액체냉각 기술로 데이터센터 승부 &nbsp;&nbsp; FETV",
-      "outlet": "FETV",
-      "outletUrl": "https://www.fetv.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy",
-        "korea-infrastructure"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 11,
-      "firstSeenAt": "2026-12-16T04:45:10.350Z",
-      "lastSeenAt": "2026-12-17T06:23:06.629Z"
-    },
-    {
-      "title": "대우건설, 모듈러사업 시동 ‘AI 데이터센터, 공장서 만든다’ - 한국건설신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFWEdaSTlZX25rU0dNclFNZnJXblJ1N282MV9hUGdlalEyektyS01GM01LOURwal94bGFKUXQ0b1dYN0Nlb2RVVjZYbWZDeWNnRHNYZml1N3FWVU5SOFVqUDlxelhaY1NMWmtv?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 01:41:50 GMT",
-      "summary": "대우건설, 모듈러사업 시동 ‘AI 데이터센터, 공장서 만든다’ &nbsp;&nbsp; 한국건설신문",
-      "outlet": "한국건설신문",
-      "outletUrl": "http://www.conslove.co.kr",
-      "source": "국내 AI 정책",
-      "sourceIds": [
-        "korea-ai-policy"
-      ],
-      "sourceLang": "ko",
-      "region": "domestic",
-      "companyHits": [],
-      "taxonomyHits": [
-        "데이터센터"
-      ],
-      "issueCategory": "데이터센터",
-      "score": 16,
-      "firstSeenAt": "2026-12-16T04:45:10.350Z",
-      "lastSeenAt": "2026-12-17T10:55:15.224Z"
     }
   ]
 }
