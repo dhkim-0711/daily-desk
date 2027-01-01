@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:14:20.298Z",
+  "updatedAt": "2027-01-01T02:41:30.546Z",
   "recovery": {
     "source": "git-history",
     "recoveredAt": "2026-08-26T04:32:26.161Z",
@@ -11,9 +11,19 @@
     "collectionStartedAt": "2026-06-12T07:01:33.269Z",
     "collectionStartMonth": "2026-06"
   },
-  "totalArticles": 126178,
-  "storedArticles": 126368,
+  "totalArticles": 126336,
+  "storedArticles": 126526,
   "months": [
+    {
+      "parts": [
+        "2027-01/part-001.json"
+      ],
+      "month": "2027-01",
+      "file": "2027-01.json",
+      "count": 62,
+      "newestPublishedAt": "Fri, 01 Jan 2027 02:35:00 GMT",
+      "oldestPublishedAt": "Fri, 01 Jan 2027 00:00:00 GMT"
+    },
     {
       "parts": [
         "2026-12/part-001.json",
@@ -408,12 +418,13 @@
         "2026-12/part-390.json",
         "2026-12/part-391.json",
         "2026-12/part-392.json",
-        "2026-12/part-393.json"
+        "2026-12/part-393.json",
+        "2026-12/part-394.json"
       ],
       "month": "2026-12",
       "file": "2026-12.json",
-      "count": 39207,
-      "newestPublishedAt": "Thu, 31 Dec 2026 22:03:00 GMT",
+      "count": 39303,
+      "newestPublishedAt": "Thu, 31 Dec 2026 23:57:46 GMT",
       "oldestPublishedAt": "Tue, 01 Dec 2026 00:00:00 GMT"
     },
     {
