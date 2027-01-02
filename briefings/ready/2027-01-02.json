@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "date": "2027-01-02",
+  "cutoff_at": "2027-01-02T09:30:00+09:00",
+  "window_start": "2027-01-01T09:30:00+09:00",
+  "created_at": "2027-01-02T00:48:49Z",
+  "summary_groups": [
+    {
+      "article_numbers": [
+        1
+      ],
+      "bullets": [
+        "LG전자, 차량의 연결·연산·운전자 인식·디스플레이·AI 소프트웨어를 묶은 온스파이어의 CES 2027 공개 예고.",
+        "엔비디아 플랫폼과 첨단운전자지원·고성능 연산을 공동 개발하고, 퀄컴 플랫폼에서 인포테인먼트·운전자지원을 단일 SoC에 통합한 구성 시연 계획."
+      ]
+    },
+    {
+      "article_numbers": [
+        2
+      ],
+      "bullets": [
+        "산업부 집계에서 2026년 12월 반도체 수출 744억5,000만달러, 전년 동월 대비 258.5% 증가.",
+        "AI 인프라 투자에 따른 수요 지속과 연말 출하 집중이 함께 반영. 월간 반도체 수출이 처음으로 700억달러 상회."
+      ]
+    },
+    {
+      "article_numbers": [
+        3
+      ],
+      "bullets": [
+        "인도 ESDS의 자회사, 샤론AI가 구축한 호주 시드니 GPU 클러스터의 설치·시험·인수 확인서를 체결하고 1월 1일 서비스 개시.",
+        "HGX B300 자원 8,208장 중 8,064장이 운영용, 144장이 예비용. 베어메탈 연산과 스토리지를 이용."
+      ]
+    },
+    {
+      "article_numbers": [
+        4
+      ],
+      "bullets": [
+        "러스트 기반 추론엔진 다이알리스, 리눅스 엔비디아 드라이버를 활용해 CUDA 사용자 공간 라이브러리 없이 볼타 GPU 구동 사례 공개.",
+        "개발자는 32GB급 볼타 GPU 4장에서 양자화한 DeepSeek V4.1 Flash의 토큰 생성 속도를 최대 초당 284.1개로 보고."
+      ]
+    },
+    {
+      "article_numbers": [
+        5
+      ],
+      "bullets": [
+        "에포크 AI 추정에서 2026년 2분기 신규 공급 AI칩의 H100 환산 연산능력 비중은 엔비디아 63%, 구글 25%.",
+        "칩 설계사별 출하·판매 물량에 칩별 최대 8비트 연산 성능을 적용한 추정치로, 실제 시스템 처리량과 별개인 공급능력 지표."
+      ]
+    },
+    {
+      "article_numbers": [
+        6
+      ],
+      "bullets": [
+        "미 FCC가 스타클라우드의 저궤도 데이터센터 위성망을 최대 8만8,000기 규모로 허가.",
+        "첫 위성 배치 시한은 2033년 말, 전체 배치 시한은 2040년 말. 허가는 단계별 조건을 포함."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "number": 1,
+      "title": "LG전자, 차량용 AI 플랫폼 온스파이어 예고…엔비디아·퀄컴과 컴퓨팅 통합",
+      "category": "국내 AI 시장",
+      "collected_at": "2027-01-01T02:41:30.546Z",
+      "original_published_at": "2026-12-31T15:21:32.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50RlY4dzZ3QXlNUXEwaHJIeGhteXhOejVmX05PRmhMNjh3cUlCQkVtTExTcnBkZ1dlbFdZNHE4ZzVTUFhuYzBBQ3RjS2ZCbDFEeWVNRy1kZVY1bXppbG9YdjlaUzQ?oc=5",
+      "main_points": [
+        "LG전자는 CES 2027에서 차량용 AI 통합 솔루션 온스파이어를 공개한다고 발표했다. 연결 장치와 고성능 연산부, 탑승자 인식, 디스플레이 및 AI 소프트웨어를 조합하고, 차량 내 에이전트가 상황에 맞게 기능을 연계하는 구성을 시연할 예정이다.",
+        "엔비디아의 하이페리온 연산·센서 플랫폼에는 LG전자의 차량용 소프트웨어를 결합해 첨단운전자지원 및 고성능 연산을 개발하고 있다. 퀄컴 플랫폼에서는 인포테인먼트와 운전자지원 기능을 단일 SoC에서 통합한 구성을 선보일 계획이다. 구글과는 제미나이의 앱 기능 연동 기술을 활용해 차량용 에이전트를 개발 중이다."
+      ],
+      "importance": [
+        "차량용 AI 반도체의 적용 기회가 개별 기능을 맡는 칩에서 차량의 센서·제어·서비스를 연계하는 컴퓨팅 설계로 넓어지고 있다. LG전자가 발표한 역할 분담은 국내 전장기업의 시스템 통합·검증 역량이 글로벌 칩 및 소프트웨어 파트너십의 조건이 될 수 있음을 보여준다."
+      ],
+      "implications": [
+        "단일 SoC에서 인포테인먼트와 운전자지원 기능을 실행하면 연산 자원을 공유할 수 있다. 차량 제조사가 채택을 검토할 때는 서비스 부하가 실시간 제어에 미치는 영향과 기능별 장애 격리, 책임 범위가 주요 평가 항목이 된다.",
+        "다른 차량 플랫폼에 적용할 수 있는 범위는 차량용 인터페이스와 통합 소프트웨어의 재사용성에 달려 있다. CES 시연 이후 완성차별 검증과 제품 공급 단계에서 파트너별 기술의 적용 범위가 구체화될 수 있다."
+      ],
+      "event_id": "lg-onspire-aidv-nvidia-qualcomm-google-integration-2026-12-31",
+      "event_first_published_at": "2026-12-31T10:00:00+09:00",
+      "event_evidence_url": "https://www.yna.co.kr/view/AKR20261231033800003?section=industry/technology-science",
+      "selection_tier": "supplement",
+      "sources": [
+        {
+          "title": "LG전자, 내달 CES서 AI 자동차 설루션 'LG 온스파이어' 공개",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-31T10:00:00+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261231033800003?section=industry/technology-science",
+          "verification": "full_text",
+          "verified_at": "2027-01-02T00:48:49Z"
+        },
+        {
+          "title": "LG Electronics to Unveil LG Onspire at CES 2027, Putting AI at the Heart of the Vehicle",
+          "publisher": "LG전자",
+          "published_at": "2026-12-31",
+          "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/",
+          "verification": "public_primary",
+          "verified_at": "2027-01-02T00:48:49Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "LG 뉴스룸의 12월 31일자 공개 내용과 연합뉴스의 같은 날 10:00 KST 보도를 대조했다. 위런치 원 보도는 12월 31일 15:21 UTC에 발행돼 1월 1일 11:41 KST에 수집됐다."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "한국 12월 반도체 수출 744억5,000만달러…AI 인프라 수요·연말 출하 반영",
+      "category": "해외 AI반도체",
+      "collected_at": "2027-01-01T11:52:14.072Z",
+      "original_published_at": "2027-01-01T09:17:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRzBsWDNFalFuMmE4dEdMSzJ4MDhTWDVaVjVKNHZhbXRlNE9UcjNOcHkybDlIN0FpYkpQaFozSm03eFEyZm5xR0hlQm5TYjJJOEFrV2t4RDJROGFxMFl3Y3E2blVNTHhaOXRsMlNRTTFOOUptb3NXOF9nOUl2UkpTZy1zbmFMWFFKYWZ3UHhlem9qaDBRWjlZaFFjN2RrSzVMUGJPbU5wT2dULWh6Y29RalEzSUZDZUdwVXc?oc=5",
+      "main_points": [
+        "산업통상부는 2026년 12월 반도체 수출이 744억5,000만달러로 전년 동월보다 258.5% 증가했다고 발표했다. 월간 반도체 수출이 처음으로 700억달러를 넘었다. 같은 달 전체 수출은 1,413억달러로 103.3% 늘었다.",
+        "산업부는 반도체 수출 증가의 배경으로 AI 인프라 투자가 뒷받침한 수요와 연말 출하량 집중을 함께 제시했다. 집계는 반도체 품목 전체의 달러 표시 통관액이다. 가속기와 메모리의 개별 품목, 가격과 물량의 기여는 별도 지표를 통해 확인할 수 있다."
+      ],
+      "importance": [
+        "월간 수출 통계에서 반도체는 전년 동월 증가율이 두 배 이상이었던 전체 수출보다 빠르게 늘었다. AI 인프라 수요가 국내 반도체 가치사슬에 미친 영향을 확인할 수 있는 실적 자료이며, 연말 인도 시점이 월별 증가 폭에도 영향을 줬다."
+      ],
+      "implications": [
+        "연초에도 같은 수요가 이어지는지는 월별 출하 일정과 메모리 가격, 고객별 증설 수요를 대조해야 판단할 수 있다. 분기 단위 실적과 제품별 데이터를 함께 보면 월말 출하 집중의 영향과 추세를 구별하는 데 도움이 된다.",
+        "국내 팹리스의 사업화 판단에는 통관액과 함께 설계 수주, 서버용 NPU의 고객 도입과 운영, 반복 구매 데이터가 필요하다. 공급망의 어떤 단계에서 해외 수요가 매출로 이어졌는지를 비교할 수 있기 때문이다."
+      ],
+      "event_id": "motir-2026-december-semiconductor-export-record-2027-01-01",
+      "event_first_published_at": "2027-01-01T11:00:00+09:00",
+      "event_evidence_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "2026년 12월 및 연간 수출입 동향",
+          "publisher": "산업통상부",
+          "published_at": "2027-01-01T11:00:00+09:00",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view",
+          "verification": "public_primary",
+          "verified_at": "2027-01-02T00:48:49Z"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "ESDS, 시드니 GPU 클러스터 상용 운영 개시…B300 8,064장 운영용",
+      "category": "글로벌 가속기 전략적 거래",
+      "collected_at": "2027-01-01T07:13:21.788Z",
+      "original_published_at": "2027-01-01T03:33:09.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0M4TTlQdEtYTHh1VzlwallicXA4cG5LWE9fQldxX2N1cE9zNnotejVzYWU4RjV3blpjMDFhekZ3MWdnTjJXODRSdmNld2x1UGhjMFZ1SW4xRFBhNVhjSUhtZzcxN1pRM0I5dEllUTBVbF9mRERVNG1PNDBQNkloWU9hNXE0LUlvT0RMUC1GQ1FLSmh4cExFU2NjdTNlaVpsMmxJeUVPYUo2Ym9PbURtSEpVNTFRR1JDR1p2eDBOUm1vU2NBakE?oc=5",
+      "main_points": [
+        "인도 클라우드 기업 ESDS는 호주 시드니 노웨스트의 그린스퀘어 데이터센터에서 자회사가 GPU 연산 서비스를 이용하기 시작했다고 거래소에 공시했다. 설비는 샤론AI가 기존 계약에 따라 구축했고, 양측은 설치·시운전·시험·인수 확인서에 서명했다.",
+        "공시된 연산자원은 엔비디아 HGX B300 기반 GPU 8,208장이다. 운영용은 8,064장이고 예비용은 144장이다. 샤론AI는 가상화 계층을 최소화한 베어메탈 GPU 연산과 스토리지 등을 제공한다."
+      ],
+      "importance": [
+        "지난해 공개된 장비 설치와 시험 계획이 고객 이용 개시로 넘어갔다. 운영용과 예비용 물량을 따로 공개해 장비 조달 규모와 실제 서비스에 편성된 용량을 함께 볼 수 있다."
+      ],
+      "implications": [
+        "사업자가 장비를 보유·운영하고 고객사가 서비스를 이용하는 구조에서는 인수 조건과 장애 대응 책임이 서비스 신뢰성에 영향을 준다. 예비 자원을 어떤 기준으로 전환하고 장애 중 고객이 작업을 재개할 수 있는지에 따라 같은 장비 수에서도 이용 경험이 달라진다.",
+        "가동 후에는 GPU 활용률과 고객 워크로드, 연산 자원 추가 확보 여부가 운영 규모의 지속성을 판단할 지표가 된다. 개시일 공시는 계약 단계에서 실제 서비스로 전환된 시점을 확인하는 기준점이다."
+      ],
+      "event_id": "esds-sydney-sharon-ai-b300-commercial-go-live-2027-01-01",
+      "event_first_published_at": "2027-01-01T08:54:00+05:30",
+      "event_evidence_url": "https://bazaarwatch.com/announcement/413584/esds-software-solution-ltd-commencement-of-commercial-operations-of-ai-compute-cluster",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Disclosure under Regulation 30: Commencement of commercial operations of GPU compute cluster in Sydney, Australia",
+          "publisher": "ESDS Software Solution·인도 NSE",
+          "published_at": "2027-01-01",
+          "url": "https://nsearchives.nseindia.com/corporate/ESDS_01012027084657_ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf",
+          "verification": "public_primary",
+          "verified_at": "2027-01-02T00:48:49Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "공시 본문의 서비스 개시일과 BazaarWatch의 동일 BSE 공시 게시 표시가 인도 현지 1월 1일 08:54였다. 같은 날 03:33:09 UTC 보도와 07:13:21 UTC 아카이브 수집을 대조했다."
+        },
+        {
+          "title": "ESDS Software Solution Ltd — Commencement of commercial operations of AI compute cluster",
+          "publisher": "BazaarWatch",
+          "published_at": "2027-01-01T08:54:00+05:30",
+          "url": "https://bazaarwatch.com/announcement/413584/esds-software-solution-ltd-commencement-of-commercial-operations-of-ai-compute-cluster",
+          "verification": "public_reprint",
+          "verified_at": "2027-01-02T00:48:49Z"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "추론엔진 다이알리스, 볼타 GPU 4장에서 CUDA 라이브러리 없이 모델 구동",
+      "category": "NVIDIA 이슈",
+      "collected_at": "2027-01-01T20:30:28.909Z",
+      "original_published_at": "2027-01-01T18:07:41.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUtUcUVoSXFsbUx2bmo0NFc1cHl1Y2VxQ1QtaVZvVHMzUjF4MGZIVWxTd0tram1NWWY5Z1UycHNYeUY0bTQzT29IMXAxbUpsSVJfZnA5eEVXNmtkb3pxcUNzTDdvNFZhSzFERjhxbnRaVFhOZk1xQmVITEFoalVUYzhFM3JPcWFOTDFNVjFQLUhTdk1IN09kcDBMLXRWNGxjUkJrRjdPd2FhRHU1d1Z3Q3hHM1hra210MENxY2dXNm5VS1lOWU85cUx2YUVQTUFyMzdZNkdKREE5aFctS01jSmdGNmk1UdIB6wFBVV95cUxPMkR3NktNZVMzS3plazY5a3VhVWpRWkhoYjdwQXlBWjJXRVAwdGdaTDdjRkY1eHk5dnNTYV9KbC1oaHBvenJTZDlTQnJSYmEtZHJ4Z0dnSmRRS1IyRm5MeVp6N2NkRnNncklXTkJlcFBCNU5CV0k4WmlxbkZoRzNQMS1hamwwZFZvZW9HM0R5T2R6eVdiVUpMVWlSWlk2ZFJ2NFVkMTVScWxmanVCQm9WcS1WYmxHSVBOR0puajV5Vm5nV2RCOUl1cVhHQ2kxQnNTU3ZjdGt6OGNEN1FabV85WjdCODU1S2xKY3g4?oc=5",
+      "main_points": [
+        "독립 개발 프로젝트 다이알리스가 러스트 기반 추론엔진 구현을 공개했다. 리눅스의 엔비디아 GPU 드라이버와 GPU 명령어를 사용하며, CUDA 사용자 공간 라이브러리 없이 추론을 실행하도록 구성했다. 저장소에는 볼타와 블랙웰에서 각각 실행한 사례가 소개됐다.",
+        "Wccftech가 확인한 개발자 시험은 32GB 볼타 GPU 4장과 PCIe 3.0 연결을 사용했다. 저비트 양자화를 적용한 DeepSeek V4.1 Flash에서 최고 토큰 생성속도 초당 284.1개를 보고했다. 수치는 개발자가 제시한 해당 모델·구성의 결과다."
+      ],
+      "importance": [
+        "가속기 세대교체 때 사용자 공간 소프트웨어의 지원 종료가 기존 장비의 활용 범위에 영향을 준다. 이번 구현은 연산 커널과 런타임을 직접 제공하면 구형 가속기에서도 최신 모델을 실행할 수 있는 경로가 생김을 보여준다."
+      ],
+      "implications": [
+        "후속 검증은 동일한 양자화 형식과 출력 품질에서 단일 요청 지연, 배치 처리량, 전력을 맞춰 비교해야 한다. 최고 속도만으로는 장문맥 요청이나 다중 사용자 환경의 운용성을 판단하기 어렵다.",
+        "직접 커널을 유지하는 방식은 신형 모델과 드라이버 업데이트를 추적하는 부담이 크다. 하드웨어 수명을 늘리는 비용 이점이 유지보수와 모델 호환성 검증 비용을 감당할 수 있는지가 산업 적용을 좌우한다."
+      ],
+      "event_id": "dyalith-rust-cuda-free-userspace-volta-inference-benchmark-2027-01-01",
+      "event_first_published_at": "2027-01-01T04:51:00Z",
+      "event_evidence_url": "https://guthlabs.ai/news/story/dyalith-showcases-rust-inference-engine-for-volta-and-blackwell-2027-01-01",
+      "selection_tier": "primary",
+      "sources": [
+        {
+          "title": "Dyalith showcases Rust inference engine for Volta and Blackwell GPUs",
+          "publisher": "Guth News",
+          "published_at": "2027-01-01T04:51:00Z",
+          "url": "https://guthlabs.ai/news/story/dyalith-showcases-rust-inference-engine-for-volta-and-blackwell-2027-01-01",
+          "verification": "full_text",
+          "verified_at": "2027-01-02T00:48:49Z"
+        },
+        {
+          "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+          "publisher": "Wccftech",
+          "published_at": "2027-01-01T18:07:41Z",
+          "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+          "verification": "full_text",
+          "verified_at": "2027-01-02T00:48:49Z"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "에포크 AI, 2026년 2분기 신규 AI칩 연산능력 엔비디아 63%·구글 25% 추정",
+      "category": "해외 빅테크 국내 보도",
+      "collected_at": "2027-01-01T02:41:30.546Z",
+      "original_published_at": "2027-01-01T02:24:49.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xeXRFYlNyTl9OdmNrd19zX1NERkxFUmk2OGxQVlhyOC1IWlNjb3pXVW9JQkpsaVQzUE9aUzlFMVVyOUs5RWxFQVZPWUJIODVTY1VQUzljY0lJQjJkUG12RTlnaHBsX2JIdUE?oc=5",
+      "main_points": [
+        "에포크 AI는 12월 31일 AI칩 설계사별 연산능력 공급 자료를 업데이트했다. 2026년 2분기에 새로 판매되거나 출하된 칩의 이론 연산능력 가운데 엔비디아는 약 63%, 구글은 약 25%를 차지하는 것으로 추정했다. 아마존은 5%, AMD는 4%, 화웨이는 3%로 추산했다.",
+        "자료는 기업 공시, 재무자료, 애널리스트 추정, 보도를 바탕으로 칩별 공급량을 추정한다. 공급량에 조밀 8비트 최고 연산성능을 적용하고 H100 한 장의 성능을 기준으로 환산한다. 설계사별 집계이므로 구글이 자사 활용을 위해 생산한 TPU도 공급 비중에 반영된다."
+      ],
+      "importance": [
+        "외부 고객에게 판매하는 가속기와 클라우드 사업자가 자체 설계한 칩을 공통 단위로 비교할 수 있는 자료다. 자체칩의 역할이 커지면서 상용 칩 판매액으로는 드러나기 어려운 공급 구조의 변화가 보인다."
+      ],
+      "implications": [
+        "실제 서비스에서 가속기별 경쟁력을 판단하려면 연산량 환산치에 모델 지원과 네트워크, 메모리, 커널 최적화, 배포 비용을 함께 봐야 한다. 칩의 이론 연산능력이 동일해도 활용 가능한 추론 처리량은 달라질 수 있다.",
+        "칩 공급 비중의 변화가 외부 조달 선택권으로 이어지는 정도는 클라우드 임대 접근성, 소프트웨어 이식성, 장기 계약 조건에 달려 있다. 다음 분기 데이터에서는 구글 TPU의 활용 확대가 내부 워크로드와 외부 수요에 어떻게 나뉘는지 살필 만하다."
+      ],
+      "event_id": "epoch-ai-h100e-chip-designer-share-q2-2026-update-2026-12-31",
+      "event_first_published_at": "2026-12-31",
+      "event_evidence_url": "https://epoch.ai/graphs/ai-chip-market-share-by-designer",
+      "selection_tier": "supplement",
+      "recency_evidence": "에포크 AI 원문은 12월 31일 업데이트로 표시하며 AI타임스 본문은 31일 현지시간 업데이트라고 명시했다. 동시 보도가 1월 1일 11:24:49 KST에 나왔고 직후 아카이브에 저장됐다. 정확한 업데이트 시각은 표시되지 않아 48시간 이내 미게재 보완으로 분류했다.",
+      "sources": [
+        {
+          "title": "AI chip market share by designer",
+          "publisher": "Epoch AI",
+          "published_at": "2026-12-31",
+          "url": "https://epoch.ai/graphs/ai-chip-market-share-by-designer",
+          "verification": "public_primary",
+          "verified_at": "2027-01-02T00:48:49Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "원문 12월 31일 업데이트의 수치와 정의를 확인했다. AI타임스가 1월 1일 11:24 KST에 같은 결과와 업데이트 날짜를 공개했고, 아카이브에 11:41 KST 수집됐다."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "미 FCC, 스타클라우드 궤도 데이터센터 허가…최대 8만8,000기 계획",
+      "category": "국내 AI 정책",
+      "collected_at": "2026-12-31T22:14:20.298Z",
+      "original_published_at": "2026-12-31T20:22:38.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mZXpjOUlxMjZSUFFlTUlLc2Zpa3h3UW5ubXpELXpjc2ZRRk1SdlRoeWFySTB3SEkxbVJCbzVKYklKa1NzVjgwbDJKZ2k0eV9wdVZuUVpOcU4?oc=5",
+      "main_points": [
+        "미 연방통신위원회(FCC)는 스타클라우드가 저궤도에서 데이터센터로 운용할 최대 8만8,000기의 위성망을 허가했다. 공개 보도에 인용된 명령에는 고도 약 600~850㎞의 다섯 궤도 구간과 단계별 배치 요건이 담겼다.",
+        "Via Satellite가 확인한 일정에 따르면 첫 위성 배치 시한은 2033년 12월 30일이며, 2035년까지 전체의 10%, 2038년까지 절반, 2040년까지 전체를 배치하는 단계가 제시됐다. 스타클라우드는 앞서 궤도에서 데이터센터급 GPU를 운용하는 소규모 시험을 진행한 바 있다."
+      ],
+      "importance": [
+        "개별 위성의 연산 실험을 대규모 시스템 계획으로 확장하는 데 필요한 미국 통신 규제 단계가 진전됐다. 궤도 데이터센터가 사업으로 성립하려면 연산장치와 통신망, 전력 및 열관리 설계를 한 시스템에서 검증해야 한다."
+      ],
+      "implications": [
+        "초기 발사는 궤도상 연산장치의 내구성과 처리량, 지상과의 데이터 전송비용을 확인할 계기가 된다. 대용량 원본을 위성에서 처리해 내려보낼 데이터를 줄이는 업무와 지상 클라우드형 학습에는 서로 다른 비용 구조가 적용된다.",
+        "운용 조건과 배치 일정이 구체화되면 발사·교체 비용, 위성 간 통신, 장기 가동률의 실측 자료를 기준으로 상용성을 평가할 수 있다. 허가된 위성 수는 단계별 계획이 어느 규모까지 허용되는지를 나타낸다."
+      ],
+      "event_id": "fcc-starcloud-orbital-data-center-constellation-decision-2026-12-31",
+      "event_first_published_at": "2026-12-31",
+      "event_evidence_url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+      "selection_tier": "supplement",
+      "recency_evidence": "미 FCC의 허가 발표일은 미국 현지 12월 31일이다. GeekWire는 미국 서부시간 같은 날 11:45(한국시간 1월 1일 04:45)에 명령과 배치 일정을 공개했고, 같은 날 다른 매체에도 결정이 공개됐다. FCC의 세부 게시 시각은 확인되지 않아 48시간 보완으로 분류한다.",
+      "sources": [
+        {
+          "title": "FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
+          "publisher": "GeekWire",
+          "published_at": "2026-12-31T11:45:00-08:00",
+          "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+          "verification": "full_text",
+          "verified_at": "2027-01-02T00:48:49Z"
+        },
+        {
+          "title": "FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites",
+          "publisher": "Via Satellite",
+          "published_at": "2026-12-31",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+          "verification": "full_text",
+          "verified_at": "2027-01-02T00:48:49Z",
+          "available_before_cutoff": true,
+          "cutoff_evidence": "FCC 12월 31일 결정 내용과 미국 서부시간 같은 날 11:45에 공개된 GeekWire 기사, 1월 1일 07:14 KST 아카이브 수집을 대조했다."
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "coverage": {
+      "domestic_npu": {
+        "result": "no_eligible_candidate",
+        "note": "혁신제품 지정의 이번 보도는 4개월 전 동일 제품 지정과 비교해 새 지정·구매가 확인되지 않았다. 인텔리빅스 산불 조기경보는 6월 공개 및 12월 경남 실증 보도와 대조했다. BNK 서버는 기게재와 동일하다. 명확히 새로 공개된 국산 NPU 고객 사업화 후보를 확인하지 못했다. 1월 2일 수집 기록은 05:30:26 및 05:50:53 KST 두 건이며 모두 ok 43·empty 2(Mobilint global, NIPA AI반도체)·failed 0이다. 최신 아카이브 반영은 05:50:56 KST다. 09:20·09:27 실행의 결과 저장은 확인되지 않아 공개 보도·공식 원문 검색으로 보완했다."
+      },
+      "domestic_policy_demand": {
+        "result": "no_eligible_candidate",
+        "note": "NIPA GPU 공모는 공고 원문을 찾았고 1월 1일 회차의 동일 공모다. 광주 NPU센터는 용역·정부안과 국회 확정안 관련 이전 보도 시점이 달랐다. 이번 회차의 신규 예산으로 보지 않았다. 경남 개발·실증, 용인 원삼 가동 및 AIDC 환경권 권고도 기존 공개일과 구분했다. 1월 2일 수집 기록은 05:30:26 및 05:50:53 KST 두 건이며 모두 ok 43·empty 2(Mobilint global, NIPA AI반도체)·failed 0이다. 최신 아카이브 반영은 05:50:56 KST다. 09:20·09:27 실행의 결과 저장은 확인되지 않아 공개 보도·공식 원문 검색으로 보완했다."
+      },
+      "global_accelerators": {
+        "result": "reviewed",
+        "note": "에포크 AI의 연산능력 환산 자료 업데이트와 LG의 차량용 솔루션 협력을 선정했다. 무어스레드 96GB GPU 관련 재보도는 기존 발표와 비교했고 미국 대중 규제 보도는 결정 시점과 선행 보도 차이를 비교했다. 1월 2일 수집 기록은 05:30:26 및 05:50:53 KST 두 건이며 모두 ok 43·empty 2(Mobilint global, NIPA AI반도체)·failed 0이다. 최신 아카이브 반영은 05:50:56 KST다. 09:20·09:27 실행의 결과 저장은 확인되지 않아 공개 보도·공식 원문 검색으로 보완했다."
+      },
+      "operating_software": {
+        "result": "reviewed",
+        "note": "다이알리스 볼타 구동의 공개 사례를 선정했다. MOBIUS-1 Flash는 12월 28일 공개 기록이 있어 1월 1일 재보도를 새 모델 출시로 처리하지 않았다. ROCm·TPU 벤치마크 보도에선 신규 자료의 최초 공개 시각을 확인할 수 있는 근거를 비교했다. 1월 2일 수집 기록은 05:30:26 및 05:50:53 KST 두 건이며 모두 ok 43·empty 2(Mobilint global, NIPA AI반도체)·failed 0이다. 최신 아카이브 반영은 05:50:56 KST다. 09:20·09:27 실행의 결과 저장은 확인되지 않아 공개 보도·공식 원문 검색으로 보완했다."
+      },
+      "memory_packaging_infrastructure": {
+        "result": "reviewed",
+        "note": "국내 수출 실적, 호주 실제 클러스터 가동, 독립적인 궤도 시설 허가를 선정했다. 후공정 아덴텍 자금조달과 북천안 시공 계약은 12월 30일 최초 발표와 날짜를 비교했다. CXMT 관련 보도는 선행 HBM3E 양산 보도와 구분할 근거를 살폈다. 1월 2일 수집 기록은 05:30:26 및 05:50:53 KST 두 건이며 모두 ok 43·empty 2(Mobilint global, NIPA AI반도체)·failed 0이다. 최신 아카이브 반영은 05:50:56 KST다. 09:20·09:27 실행의 결과 저장은 확인되지 않아 공개 보도·공식 원문 검색으로 보완했다."
+      }
+    },
+    "selected": [
+      {
+        "article_number": 1,
+        "reason": "국내 수요산업의 차량용 컴퓨팅에서 글로벌 가속기·차량용 SoC 및 모델 기업과의 구체적인 기술 분담을 공개했다."
+      },
+      {
+        "article_number": 2,
+        "reason": "새 통관 실적이 AI 컴퓨팅 공급망 수요 판단에 직접 관련된다. 산업부 원표의 억달러 단위 744.5억 및 258.5%, 전체 1,413.0억 및 103.3%를 제목·요약·본문과 대조했다."
+      },
+      {
+        "article_number": 3,
+        "reason": "대형 연산 자원의 설치 완료에서 고객 상용 이용으로 넘어간 사실을 거래소 공시로 확인했다. 운영용 8,064과 예비 144의 합계는 8,208장이다."
+      },
+      {
+        "article_number": 4,
+        "reason": "구형 장비의 활용 조건을 바꾸는 공개 추론 구현이다. 프로젝트 및 두 보도의 시험 범위와 개발자 자체 최고치를 대조했다."
+      },
+      {
+        "article_number": 5,
+        "reason": "정량 공급지표의 신규 업데이트다. 디자인 회사별 H100 환산 연산능력 비중과 출하량·매출의 정의 차이를 원자료에서 대조했다."
+      },
+      {
+        "article_number": 6,
+        "reason": "AI 연산 인프라의 배치 범위를 넓히는 구체적인 규제 결정이다. 허가 상한과 실제 배치 단계 및 시한을 구분했다."
+      }
+    ],
+    "excluded": [
+      {
+        "title": "인텔리빅스, 국산 AI 반도체 기반 산불 조기경보 실증 공개:FPN Daily - 소방방재신문",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdlZsZC1qb0tYN0FlbkV0VmJuNlh3OW9fdERDSXcyWWx6UjAzdE5MaHFKbW0ydHp2LXpQMllpY1BKcWhJdVQ3MWRzSmt0M25XWG9CUk0zTnhJaUlDOFZkc1Y0QTFvdDE3Vmt4bVFRaktFamVwRWVHU0lHbG9wTUJhMUdaQjdGNWI0cHMwaVA0TF9yRnZMZ0VCZnFWSGRkMXhIdkNEcTUyVEJ3Qjg5bFBMWnRyYXJZMkRCSlhRbVRrckE2YnhpeGZiWmliVXRHdlFhUFE?oc=5",
+        "reason": "산불 조기경보 실증은 2026년 6월 공개 및 12월 경남 성과 기사에서 이미 확인된다. 이번 보도에서 기간 내 독립 신규 시험이나 고객 계약을 확인하지 못했다."
+      },
+      {
+        "title": "「2027년 AI컴퓨팅 자원 운용지원 사업」 GPU 사용자 모집(27-1차) - 과학기술정보통신부",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2tuNjhtRzd5aGM4bnVoYk1IZ2x1dG9qbXdOZ2RKbFUwMlB6NGN5YVhlOXAwU1RtTWlpUHVnemdhTE9JM1BYb3pPdWNQbU53SjdBeU1LZ3RHSll5dFBJLUtkY1U1S0VEcnF4TS1obHFYRW5VVVZaY3FvZGpfZ2puVXBYZE5nM0hvWktKY0EtZTZILVRNRFVZ?oc=5",
+        "reason": "NIPA 공고의 접수 시작은 12월 31일로 1월 1일 회차의 GPU 3,072장 지원과 같은 공모다."
+      },
+      {
+        "title": "vLLM Semantic Router releases MOBIUS-1 Flash - OpenTools",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSzltd3kyaVNGd3g3TzZWVlAzUnVUdUU1TkE4bldySXU5bThld1dGU0FObzRNeGtWa1JMZndid0RzUkJiTGx6WEk2VmdscEdZMXQwNXh0Njl0bWZtT1pSQjRnU2RaZnYyb01hSTN6bk5UdE1TdG5lUm5XZWZXd1B4ODJpRHlYZw?oc=5",
+        "reason": "공개 기술 자료를 확인했으나 12월 28일 가중치 출시 기록이 있어 재보도만으로 신규성을 부여하지 않았다."
+      },
+      {
+        "title": "AI 반도체 후공정 투자 경쟁 가열…대만 아덴텍 1조 원 조달 - KPI뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQkdEblZYeTd0Z3AwTGtydkVBY1N2Y1hFbWhHTXoxa0pEZGd0ZmJHWi1ZMnFMRnZBaE5JRUhpM3Q4dDAtOWNuMWZTY3BRNmdPdlFDVXFmc9IBU0FVX3lxTFBNSmJSdmJhOEQ3TWtBS2ZNTGJVRG1GWXR2dUw2dmlMcGwwUTJqdGtSZjBXTlkzYmNPZUxjNGdqbU1MWFZyTEw4SXFGeUpUUXVIZ3ZZ?oc=5",
+        "reason": "12월 30일 자금조달 발표를 새해에 전한 기사다. 1월 2일 09:30 기준 48시간 밖이다."
+      },
+      {
+        "title": "인권위, AI 데이터센터 확충 부담 지역 주민과 미래세대에 전가되지 않아야 - 한국공공정책신문",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ySWU0MDA0bG5JYWw2M083NHk4WWhmb1hmQk1wQnd0YlIyUjRiQXZCM09uVjMzSGthdjFsZlF6YVhmRU0?oc=5",
+        "reason": "인권위 공개 원문과 연합뉴스 기사에서 12월 30일 이미 공개된 권고임을 확인했다."
+      },
+      {
+        "title": "Moore Threads is coming for Nvidia with a 96GB GPU and its own DLSS rival - Yahoo Tech",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDJzWWhkQ09heTZpSGdWZ21ZVkgxaXVJN3RyOWw4b2VkOEJYQ24wWW9jMnp0LUhHTGRQMllMYVc3Slh0MUZRT1BZdm81UEVNMVptdTFVamh4MmhLaDRJaEQ2cEpNVDlVdGNiRGZXdVRJNm1yUFkxRHVKM2ppWko3bmJibXlFd1dNZ2JkQmQ4dGZfems?oc=5",
+        "reason": "12월 30일자 회차의 무어스레드 MUSA 가속기 공개 이후 새로운 공급 계약이나 상용 가동이 확인되지 않았다."
+      },
+      {
+        "title": "용인반도체 클러스터 물줄기 새해 첫날 개통, 하반기 생산 '이상 무' - 이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGxiRUlwSlQ1YjZlN19IY21PZ3JmZEhnSmZmMUk3RUNGNnF5d3lsTlJIZjlWQmdJZ1ByVjg5dzhaVlJVV0MzVDJjSHVUNm9HQThKSXp5WU02WUFCajlqR1FPZnk3Q0wtS0tuaThqdmRRMm5JdEtZZEpwU0M1VGc2bA?oc=5",
+        "reason": "1월 1일 회차가 이미 다룬 원삼 일반산단 공업용수 1단계 가동과 동일하다."
+      },
+      {
+        "title": "국산 AI반도체 3사 나란히 혁신제품 지정…리벨리온·퓨리오사에이아이·딥엑스 공공시장 진입 시작",
+        "url": "https://www.jodaleconomy.com/news/articleView.html?idxno=2959",
+        "reason": "본문에 나온 3사 제품 지정은 뉴스1 등의 4개월 전 보도에서 제품명과 지정 상태가 동일했다. 새 조달 발주나 계약이 확인되지 않았다."
+      }
+    ],
+    "count_reason": "신규 공개 시각을 확인한 한국 반도체 수출, ESDS 시드니 클러스터의 상용 가동, 러스트 추론엔진 사례 3건을 우선 선정했다. 다섯 영역에서 공식자료와 대체 공개 본문을 확인한 뒤 차량용 글로벌 협력, AI칩 연산능력 데이터 갱신, 미국 궤도 데이터센터의 조건부 허가 3건을 48시간 미게재 범위에서 보완했다.",
+    "company_overlap_review": "엔비디아는 LG 차량용 플랫폼 협력의 기술 파트너, 에포크 AI 집계의 분석 대상, ESDS 및 다이알리스 사례의 장비 공급사로 각각 등장한다. 차량용 통합 설계, 신규 연산능력 추정, 고객 상용 가동, 런타임 구현은 주체와 변화가 다른 별개 사건이다.",
+    "candidate_counts": {
+      "discovered": 3049,
+      "time_eligible": 1226,
+      "independent_events": 14,
+      "verified": 6,
+      "selected": 6,
+      "basis": "12월 전체 조각 395개와 1월 전체 조각 5개 총 39,910건에서 실제 수집시각이 72시간 범위에 든 자료는 후보 도구 기준 3,048건, 발행시각 메타데이터상 48시간 이내는 1,225건이었다. 직접 검색에서 아카이브에 없던 3사 혁신제품 조달 기사 1건을 시각 적합 기사로 추가 비교했으나 사건 자체는 재보도로 제외했다. 주요 선정 6건과 별도 비교 후 제외 8건의 독립 후보군을 기록했고, 검증 수는 선정용 공개 근거 검증을 완료한 6건이다."
+    },
+    "history_review": {
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-01",
+      "checked_dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "note": "main의 최근 14일 실제 원고를 모두 읽어 기사 제목과 주요 사실·출처·event_id를 대조했다. 국산 NPU 금융권 적용, GPU 공모, 원삼 용수는 기게재 동일 사실을 제외했다."
+    },
+    "event_reviews": [
+      {
+        "article_number": 1,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 21일 원고의 LG·메타 영상처리 ASIC과 다른 차량용 통합 설계 및 파트너십 발표다."
+      },
+      {
+        "article_number": 2,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 30일 카운터포인트의 ASIC용 HBM 비트 수요 전망과 달리 이번 이슈는 1월 1일 공표된 실제 국내 통관 집계다."
+      },
+      {
+        "article_number": 3,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "과거 14일 원고의 NRG·엑셀에너지 전력계약이나 정책 배정과 다른 호주 클러스터 상용 운영 개시다."
+      },
+      {
+        "article_number": 4,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 26일 vLLM의 여러 가속기 백엔드 확대와 별개인 저수준 러스트 추론엔진 구현 공개다."
+      },
+      {
+        "article_number": 5,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "12월 30일 메타 TPU 임차 합의는 개별 기업 조달 사건이고, 이번 원고는 여러 설계사의 2분기 공급능력 추정 자료 업데이트다."
+      },
+      {
+        "article_number": 6,
+        "result": "new_event",
+        "previous_editions": [],
+        "note": "이전 원고의 지상 AI 데이터센터 전력계약과 별개인 스타클라우드 위성망 허가다."
+      }
+    ],
+    "additional_search": {
+      "completed": true,
+      "areas": {
+        "domestic_npu": {
+          "status": "no_eligible_candidate",
+          "queries": "after:2026-12-31 before:2027-01-03 리벨리온 퓨리오사AI 딥엑스 모빌린트 하이퍼엑셀 NPU 공동개발 실증 도입 국산 / 2027년 1월 1일 2일 리벨리온 딥엑스 경남테크노파크 전자신문 국산 NPU 지자체 실증",
+          "official_sources": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172520/view 및 3사 지정 기사 https://www.jodaleconomy.com/news/articleView.html?idxno=2959 를 2026년 기보도 https://www.news1.kr/amp/industry/sb-founded/6274704 와 대조했다.",
+          "result": "혁신제품 지정의 이번 보도는 4개월 전 동일 제품 지정과 비교해 새 지정·구매가 확인되지 않았다. 인텔리빅스 산불 조기경보는 6월 공개 및 12월 경남 실증 보도와 대조했다. BNK 서버는 기게재와 동일하다. 명확히 새로 공개된 국산 NPU 고객 사업화 후보를 확인하지 못했다."
+        },
+        "domestic_policy_demand": {
+          "status": "no_eligible_candidate",
+          "queries": "2027 1월 1일 2일 국산 NPU 과기정통부 NIPA IITP AI반도체 실증 GPU 신규 공고 지원 조달 / 2027년 1월 1일 AI반도체 NPU 지역 국비 실증 대구 광주 경북 테크노파크 반도체 산단 정책 / site:nipa.kr 2027년 1월 1일 GPU NPU 27-1차 AI컴퓨팅 자원 운용지원",
+          "official_sources": "NIPA 공고 https://nipa.kr/home/2-2/17075 에서 12월 31일 접수 개시를 확인했다. 전남광주 의회 자료 https://assem.jeonnam-gwangju.go.kr/assem/viewer.do?minId=612 및 경남 현장 보도 https://m.etnews.com/20261224000086 를 비교했다. IITP 신규 공고, K-Perf 및 지방비·조달·실증 개시도 검색했다.",
+          "result": "NIPA GPU 공모는 공고 원문을 찾았고 1월 1일 회차의 동일 공모다. 광주 NPU센터는 용역·정부안과 국회 확정안 관련 이전 보도 시점이 달랐다. 이번 회차의 신규 예산으로 보지 않았다. 경남 개발·실증, 용인 원삼 가동 및 AIDC 환경권 권고도 기존 공개일과 구분했다."
+        },
+        "global_accelerators": {
+          "status": "reviewed",
+          "queries": "AI accelerator ASIC new deal January 1 2027 Nvidia AMD TPU China fabs chip Reuters / Epoch AI 63 percent NVIDIA 25 Google December 31 2026 compute capacity AI chip market share Epoch / LG Onspire AI mobility January 1 2027 LG newsroom NVIDIA Qualcomm Google",
+          "official_sources": "https://epoch.ai/graphs/ai-chip-market-share-by-designer 원자료와 https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/ 에서 마감 전 공개된 수치와 파트너별 기술을 확인했다.",
+          "result": "에포크 AI의 연산능력 환산 자료 업데이트와 LG의 차량용 솔루션 협력을 선정했다. 무어스레드 96GB GPU 관련 재보도는 기존 발표와 비교했고 미국 대중 규제 보도는 결정 시점과 선행 보도 차이를 비교했다."
+        },
+        "operating_software": {
+          "status": "reviewed",
+          "queries": "after:2026-12-31 before:2027-01-03 vLLM SGLang ROCm GPU compiler runtime January 1 2027 inference / vLLM Semantic Router MOBIUS-1 Flash January 1 2027 github release / Rust inference DeepSeek V4.1 Flash four 2017 Nvidia GPUs without CUDA January 1 GitHub",
+          "official_sources": "https://github.com/dyalith/dyalith 의 프로젝트 설명, https://github.com/sgl-project/sglang/releases 및 https://vllm-sr.ai/docs/model-runtime/supported-models/mobius/overview/ 원자료를 각각 대조했다.",
+          "result": "다이알리스 볼타 구동의 공개 사례를 선정했다. MOBIUS-1 Flash는 12월 28일 공개 기록이 있어 1월 1일 재보도를 새 모델 출시로 처리하지 않았다. ROCm·TPU 벤치마크 보도에선 신규 자료의 최초 공개 시각을 확인할 수 있는 근거를 비교했다."
+        },
+        "memory_packaging_infrastructure": {
+          "status": "reviewed",
+          "queries": "2027년 1월 1일 2일 반도체 12월 수출 산업부 HBM 데이터센터 전력 용인 삼성 하이닉스 / Starcloud FCC December 31 2026 88000 satellites approval orbital data center FCC Starcloud / ESDS starts Sydney cluster 8208 GPUs January 1 2027 subsidiary stock exchange ESDS Software Solution disclosure NVIDIA",
+          "official_sources": "산업부 https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view 와 인도 NSE https://nsearchives.nseindia.com/corporate/ESDS_01012027084657_ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf 를 확인했다. 스타클라우드 FCC 결정은 GeekWire 및 Via Satellite 공개 본문에서 대조했다.",
+          "result": "국내 수출 실적, 호주 실제 클러스터 가동, 독립적인 궤도 시설 허가를 선정했다. 후공정 아덴텍 자금조달과 북천안 시공 계약은 12월 30일 최초 발표와 날짜를 비교했다. CXMT 관련 보도는 선행 HBM3E 양산 보도와 구분할 근거를 살폈다."
+        }
+      },
+      "alternative_sources": "FCC 자체 링크 직접 접근 제한은 명령 내용을 공개한 GeekWire와 Via Satellite로 대조했다. ESDS 인도 거래소 공시는 상세 본문과 BazaarWatch 공개 전재를 대조했다. 전남광주 의회 뷰어 본문 접근 제한은 공개 지역 기사와 정부 자료를 대조하고 해당 후보의 추가 내용은 확인 불가로 처리했다."
+    }
+  }
+}
